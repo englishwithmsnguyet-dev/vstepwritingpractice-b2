@@ -335377,234 +335377,44 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO ĐỒNG Ý 01: HỌC TẬP MỞ RA NHIỀU CƠ HỘI NGHỀ NGHIỆP MỚI Ở MỌI ĐỘ TUỔI",
-                "point_vi": "Học thêm kiến thức và kỹ năng mới giúp người trưởng thành có thêm nhiều cơ hội việc làm tốt hơn.",
-                "point_en": "Learning new knowledge and skills helps adults get better job opportunities at any age.",
+                "title": "LÝ DO ĐỒNG Ý 01: CÓ THÊM KIẾN THỨC VÀ KỸ NĂNG Ở BẤT KỲ ĐỘ TUỔI NÀO",
+                "point_vi": "Học tập giúp mọi người có thêm kiến thức và kỹ năng ở bất kỳ độ tuổi nào.",
+                "point_en": "Learning helps people gain more knowledge and skills at any age.",
                 "point_collocations": [
                   {
-                    "en": "new knowledge and skills",
-                    "vi": "kiến thức và kỹ năng mới"
+                    "en": "gain more knowledge and skills",
+                    "vi": "có thêm kiến thức và kỹ năng"
                   },
                   {
-                    "en": "job opportunities",
-                    "vi": "cơ hội việc làm"
+                    "en": "at any age",
+                    "vi": "ở bất kỳ độ tuổi nào"
                   }
                 ],
-                "evidence_vi": "Thị trường lao động ngày nay thay đổi rất nhanh vì công nghệ mới xuất hiện liên tục. Những người lớn tuổi chịu khó học ngoại ngữ hoặc kỹ năng máy tính vẫn có thể thăng tiến hoặc đổi sang công việc tốt hơn. Nhờ tiếp tục học hỏi, mọi người không bị tụt hậu và có thể cải thiện thu nhập lâu dài.",
-                "evidence_en": "Today's job market changes very quickly because new technology appears all the time. When older workers learn a foreign language or computer skills, they can still get promoted or switch to better jobs. By continuing to learn, people do not fall behind and can improve their income in the long run.",
+                "evidence_vi": "Mọi người có thể học những kiến thức mới để hiểu rõ hơn về thế giới xung quanh. Họ cũng có thể phát triển những kỹ năng hữu ích cho công việc và cuộc sống hằng ngày. Vì vậy, việc học tập giúp con người trở nên hiểu biết và tự tin hơn dù họ đã lớn tuổi.",
+                "evidence_en": "People can learn new things to understand the world around them better. They can also develop useful skills for work and daily life. Therefore, learning helps people become more knowledgeable and confident even when they are older.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "job market",
-                      "vi": "thị trường lao động"
+                      "en": "learn new things",
+                      "vi": "học những điều mới"
                     },
                     {
-                      "en": "all the time",
-                      "vi": "liên tục"
+                      "en": "understand",
+                      "vi": "hiểu"
+                    },
+                    {
+                      "en": "the world around us",
+                      "vi": "thế giới xung quanh chúng ta"
                     }
                   ],
                   [
                     {
-                      "en": "get promoted",
-                      "vi": "được thăng tiến"
+                      "en": "develop skills",
+                      "vi": "phát triển kỹ năng"
                     },
                     {
-                      "en": "computer skills",
-                      "vi": "kỹ năng máy tính"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "fall behind",
-                      "vi": "bị tụt hậu"
-                    },
-                    {
-                      "en": "in the long run",
-                      "vi": "về lâu dài"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "new knowledge and skills",
-                    "vi": "kiến thức và kỹ năng mới"
-                  },
-                  {
-                    "en": "job opportunities",
-                    "vi": "cơ hội việc làm"
-                  },
-                  {
-                    "en": "job market",
-                    "vi": "thị trường lao động"
-                  },
-                  {
-                    "en": "all the time",
-                    "vi": "liên tục"
-                  },
-                  {
-                    "en": "get promoted",
-                    "vi": "được thăng tiến"
-                  },
-                  {
-                    "en": "computer skills",
-                    "vi": "kỹ năng máy tính"
-                  },
-                  {
-                    "en": "fall behind",
-                    "vi": "bị tụt hậu"
-                  },
-                  {
-                    "en": "in the long run",
-                    "vi": "về lâu dài"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO ĐỒNG Ý 02: GIÚP NÃO BỘ MINH MẪN VÀ KHỎE MẠNH KHI VỀ GIÀ",
-                "point_vi": "Việc học tập thường xuyên giúp rèn luyện trí não và giữ tinh thần luôn minh mẫn ở người lớn tuổi.",
-                "point_en": "Regular learning exercises the brain and keeps older people's minds sharp and healthy.",
-                "point_collocations": [
-                  {
-                    "en": "regular learning",
-                    "vi": "việc học tập thường xuyên"
-                  },
-                  {
-                    "en": "exercises the brain",
-                    "vi": "rèn luyện trí não"
-                  },
-                  {
-                    "en": "sharp and healthy",
-                    "vi": "minh mẫn và khỏe mạnh"
-                  }
-                ],
-                "evidence_vi": "Khi đọc sách, học đàn hoặc học một ngôn ngữ mới, bộ não phải hoạt động tích cực và ghi nhớ thông tin mới. Nhiều nghiên cứu chỉ ra rằng người lớn tuổi duy trì thói quen học hỏi thường có trí nhớ tốt hơn và ít bị suy giảm nhận thức. Vì vậy, học tập suốt đời là một cách tuyệt vời để sống vui khỏe và năng động hơn.",
-                "evidence_en": "When people read books, learn an instrument, or study a new language, the brain stays active and remembers new things. Many studies show that older learners often have better memory and less memory loss. Therefore, lifelong learning is a wonderful way to live a happier and healthier life.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "learn an instrument",
-                      "vi": "học một loại nhạc cụ"
-                    },
-                    {
-                      "en": "study a new language",
-                      "vi": "học một ngôn ngữ mới"
-                    },
-                    {
-                      "en": "stays active",
-                      "vi": "duy trì trạng thái hoạt động"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "older learners",
-                      "vi": "người học lớn tuổi"
-                    },
-                    {
-                      "en": "better memory",
-                      "vi": "trí nhớ tốt hơn"
-                    },
-                    {
-                      "en": "less memory loss",
-                      "vi": "ít suy giảm trí nhớ hơn"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "lifelong learning",
-                      "vi": "học tập suốt đời"
-                    },
-                    {
-                      "en": "happier and healthier life",
-                      "vi": "cuộc sống vui vẻ và khỏe mạnh hơn"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "regular learning",
-                    "vi": "việc học tập thường xuyên"
-                  },
-                  {
-                    "en": "exercises the brain",
-                    "vi": "rèn luyện trí não"
-                  },
-                  {
-                    "en": "sharp and healthy",
-                    "vi": "minh mẫn và khỏe mạnh"
-                  },
-                  {
-                    "en": "learn an instrument",
-                    "vi": "học một loại nhạc cụ"
-                  },
-                  {
-                    "en": "study a new language",
-                    "vi": "học một ngôn ngữ mới"
-                  },
-                  {
-                    "en": "stays active",
-                    "vi": "duy trì trạng thái hoạt động"
-                  },
-                  {
-                    "en": "older learners",
-                    "vi": "người học lớn tuổi"
-                  },
-                  {
-                    "en": "better memory",
-                    "vi": "trí nhớ tốt hơn"
-                  },
-                  {
-                    "en": "less memory loss",
-                    "vi": "ít suy giảm trí nhớ hơn"
-                  },
-                  {
-                    "en": "lifelong learning",
-                    "vi": "học tập suốt đời"
-                  },
-                  {
-                    "en": "happier and healthier life",
-                    "vi": "cuộc sống vui vẻ và khỏe mạnh hơn"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO ĐỒNG Ý 03: NGƯỜI LỚN CÓ KINH NGHIỆM SỐNG VÀ MỤC TIÊU HỌC TẬP RÕ RÀNG",
-                "point_vi": "Người lớn tuổi có nhiều kinh nghiệm sống và động lực rõ ràng, giúp họ hiểu bài sâu sắc hơn.",
-                "point_en": "Older learners have rich life experience and clear goals, so they understand lessons deeply.",
-                "point_collocations": [
-                  {
-                    "en": "rich life experience",
-                    "vi": "kinh nghiệm sống phong phú"
-                  },
-                  {
-                    "en": "clear goals",
-                    "vi": "mục tiêu rõ ràng"
-                  },
-                  {
-                    "en": "understand lessons deeply",
-                    "vi": "hiểu bài sâu sắc"
-                  }
-                ],
-                "evidence_vi": "Khác với nhiều bạn trẻ đôi khi học vì bị ép buộc, người lớn thường tự chọn những môn họ thực sự yêu thích hoặc cần thiết. Họ cũng dễ dàng liên hệ kiến thức mới với những trải nghiệm thực tế trong công việc và cuộc sống. Chính động lực rõ ràng và hiểu biết thực tế đó giúp người lớn đạt kết quả tốt dù bắt đầu muộn.",
-                "evidence_en": "Unlike many young people, adults usually choose subjects they truly enjoy or need. They can also easily connect new knowledge with real experiences from their work and daily life. This clear motivation and practical understanding help older learners achieve strong results even when they start late.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "choose subjects",
-                      "vi": "lựa chọn môn học"
-                    },
-                    {
-                      "en": "truly enjoy",
-                      "vi": "thực sự yêu thích"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "connect new knowledge",
-                      "vi": "liên hệ kiến thức mới"
-                    },
-                    {
-                      "en": "real experiences",
-                      "vi": "trải nghiệm thực tế"
+                      "en": "useful skills",
+                      "vi": "những kỹ năng hữu ích"
                     },
                     {
                       "en": "daily life",
@@ -335613,245 +335423,499 @@ const ESSAY_DATA = [
                   ],
                   [
                     {
-                      "en": "clear motivation",
-                      "vi": "động lực rõ ràng"
+                      "en": "become knowledgeable",
+                      "vi": "trở nên hiểu biết"
                     },
                     {
-                      "en": "practical understanding",
-                      "vi": "hiểu biết thực tế"
+                      "en": "confident",
+                      "vi": "tự tin"
                     },
                     {
-                      "en": "achieve strong results",
-                      "vi": "đạt kết quả tốt"
+                      "en": "even when",
+                      "vi": "ngay cả khi"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "rich life experience",
-                    "vi": "kinh nghiệm sống phong phú"
+                    "en": "gain more knowledge and skills",
+                    "vi": "có thêm kiến thức và kỹ năng"
                   },
                   {
-                    "en": "clear goals",
-                    "vi": "mục tiêu rõ ràng"
+                    "en": "at any age",
+                    "vi": "ở bất kỳ độ tuổi nào"
                   },
                   {
-                    "en": "understand lessons deeply",
-                    "vi": "hiểu bài sâu sắc"
+                    "en": "learn new things",
+                    "vi": "học những điều mới"
                   },
                   {
-                    "en": "choose subjects",
-                    "vi": "lựa chọn môn học"
+                    "en": "understand",
+                    "vi": "hiểu"
                   },
                   {
-                    "en": "truly enjoy",
-                    "vi": "thực sự yêu thích"
+                    "en": "the world around us",
+                    "vi": "thế giới xung quanh chúng ta"
                   },
                   {
-                    "en": "connect new knowledge",
-                    "vi": "liên hệ kiến thức mới"
+                    "en": "develop skills",
+                    "vi": "phát triển kỹ năng"
                   },
                   {
-                    "en": "real experiences",
-                    "vi": "trải nghiệm thực tế"
+                    "en": "useful skills",
+                    "vi": "những kỹ năng hữu ích"
                   },
                   {
                     "en": "daily life",
                     "vi": "cuộc sống hằng ngày"
                   },
                   {
-                    "en": "clear motivation",
-                    "vi": "động lực rõ ràng"
+                    "en": "become knowledgeable",
+                    "vi": "trở nên hiểu biết"
                   },
                   {
-                    "en": "practical understanding",
-                    "vi": "hiểu biết thực tế"
+                    "en": "confident",
+                    "vi": "tự tin"
                   },
                   {
-                    "en": "achieve strong results",
-                    "vi": "đạt kết quả tốt"
+                    "en": "even when",
+                    "vi": "ngay cả khi"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 04: CÔNG NGHỆ HIỆN ĐẠI GIÚP VIỆC HỌC DỄ DÀNG Ở MỌI LÚC MỌI NƠI",
-                "point_vi": "Ngày nay Internet và các khóa học trực tuyến giúp mọi người dễ dàng học tập dù ở bất kỳ độ tuổi nào.",
-                "point_en": "Nowadays, the Internet and online courses make it easy for anyone to learn at any age.",
+                "title": "LÝ DO ĐỒNG Ý 02: THÊM CƠ HỘI VIỆC LÀM VÀ CẢI THIỆN SỰ NGHIỆP",
+                "point_vi": "Học tập giúp người lớn tuổi có thêm cơ hội việc làm và cải thiện sự nghiệp.",
+                "point_en": "Learning gives older people more job opportunities and helps them improve their careers.",
                 "point_collocations": [
                   {
-                    "en": "online courses",
-                    "vi": "các khóa học trực tuyến"
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm"
                   },
                   {
-                    "en": "at any age",
-                    "vi": "ở bất kỳ độ tuổi nào"
+                    "en": "improve their careers",
+                    "vi": "cải thiện sự nghiệp"
                   }
                 ],
-                "evidence_vi": "Người bận rộn không cần phải đến lớp hằng ngày mà có thể học qua video, ứng dụng điện thoại hoặc lớp học buổi tối. Họ có thể tự chọn tốc độ học phù hợp và xem lại bài giảng nhiều lần đến khi hiểu rõ. Nhờ sự linh hoạt này, tuổi tác hay thời gian không còn là rào cản lớn đối với việc học.",
-                "evidence_en": "Busy people do not need to go to school every day because they can study through videos, phone apps, or evening classes. They can choose a comfortable learning pace and replay lessons many times until they understand clearly. Thanks to this flexibility, age and time are no longer big barriers to learning.",
+                "evidence_vi": "Một số người có thể học thêm kỹ năng mới để tìm kiếm một công việc tốt hơn. Những người muốn thay đổi nghề nghiệp có thể tham gia các khóa học để chuẩn bị cho công việc mới. Nhờ đó, họ có thể cải thiện thu nhập và có một cuộc sống ổn định hơn.",
+                "evidence_en": "Some people can learn new skills to look for a better job. People who want to change their careers can take courses to prepare for a new job. As a result, they can improve their income and have a more stable life.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "evening classes",
-                      "vi": "lớp học buổi tối"
+                      "en": "learn new skills",
+                      "vi": "học kỹ năng mới"
                     },
                     {
-                      "en": "phone apps",
-                      "vi": "ứng dụng điện thoại"
+                      "en": "look for a job",
+                      "vi": "tìm kiếm công việc"
+                    },
+                    {
+                      "en": "a better job",
+                      "vi": "một công việc tốt hơn"
                     }
                   ],
                   [
                     {
-                      "en": "learning pace",
-                      "vi": "tốc độ học"
+                      "en": "change careers",
+                      "vi": "thay đổi nghề nghiệp"
                     },
                     {
-                      "en": "replay lessons",
-                      "vi": "xem lại bài giảng"
+                      "en": "take courses",
+                      "vi": "tham gia các khóa học"
+                    },
+                    {
+                      "en": "prepare for",
+                      "vi": "chuẩn bị cho"
                     }
                   ],
                   [
                     {
-                      "en": "thanks to",
-                      "vi": "nhờ vào"
+                      "en": "as a result",
+                      "vi": "nhờ đó, kết quả là"
                     },
                     {
-                      "en": "big barriers",
-                      "vi": "rào cản lớn"
+                      "en": "improve their income",
+                      "vi": "cải thiện thu nhập"
+                    },
+                    {
+                      "en": "a stable life",
+                      "vi": "cuộc sống ổn định"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "online courses",
-                    "vi": "các khóa học trực tuyến"
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm"
                   },
                   {
-                    "en": "at any age",
-                    "vi": "ở bất kỳ độ tuổi nào"
+                    "en": "improve their careers",
+                    "vi": "cải thiện sự nghiệp"
                   },
                   {
-                    "en": "evening classes",
-                    "vi": "lớp học buổi tối"
+                    "en": "learn new skills",
+                    "vi": "học kỹ năng mới"
                   },
                   {
-                    "en": "phone apps",
-                    "vi": "ứng dụng điện thoại"
+                    "en": "look for a job",
+                    "vi": "tìm kiếm công việc"
                   },
                   {
-                    "en": "learning pace",
-                    "vi": "tốc độ học"
+                    "en": "a better job",
+                    "vi": "một công việc tốt hơn"
                   },
                   {
-                    "en": "replay lessons",
-                    "vi": "xem lại bài giảng"
+                    "en": "change careers",
+                    "vi": "thay đổi nghề nghiệp"
                   },
                   {
-                    "en": "thanks to",
-                    "vi": "nhờ vào"
+                    "en": "take courses",
+                    "vi": "tham gia các khóa học"
                   },
                   {
-                    "en": "big barriers",
-                    "vi": "rào cản lớn"
+                    "en": "prepare for",
+                    "vi": "chuẩn bị cho"
+                  },
+                  {
+                    "en": "as a result",
+                    "vi": "nhờ đó, kết quả là"
+                  },
+                  {
+                    "en": "improve their income",
+                    "vi": "cải thiện thu nhập"
+                  },
+                  {
+                    "en": "a stable life",
+                    "vi": "cuộc sống ổn định"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 05: MANG LẠI NIỀM VUI, SỰ TỰ TIN VÀ CÁC MỐI QUAN HỆ MỚI",
-                "point_vi": "Tiếp tục học hỏi giúp người lớn mở rộng các mối quan hệ xã hội và cảm thấy cuộc sống ý nghĩa hơn.",
-                "point_en": "Continuing to learn helps adults build new friendships and feel that life is more meaningful.",
+                "title": "LÝ DO ĐỒNG Ý 03: DUY TRÌ TRÍ ÓC KHỎE MẠNH VÀ NĂNG ĐỘNG",
+                "point_vi": "Học tập giúp con người duy trì trí óc khỏe mạnh và năng động.",
+                "point_en": "Learning helps people keep their minds healthy and active.",
                 "point_collocations": [
                   {
-                    "en": "continuing to learn",
-                    "vi": "tiếp tục học hỏi"
-                  },
-                  {
-                    "en": "build new friendships",
-                    "vi": "xây dựng tình bạn mới"
-                  },
-                  {
-                    "en": "more meaningful",
-                    "vi": "ý nghĩa hơn"
+                    "en": "keep their minds healthy and active",
+                    "vi": "duy trì trí óc khỏe mạnh và năng động"
                   }
                 ],
-                "evidence_vi": "Khi tham gia các lớp học nấu ăn, vẽ tranh hay ngoại ngữ, họ có cơ hội gặp gỡ nhiều người có chung sở thích. Việc hoàn thành một mục tiêu mới còn mang lại cảm giác tự hào và tăng sự tự tin trong cuộc sống. Hơn nữa, cha mẹ và ông bà chăm học còn trở thành tấm gương tích cực cho con cháu noi theo.",
-                "evidence_en": "When adults join cooking, painting, or language classes, they can meet many friends with the same hobbies. Completing a new goal also brings a sense of pride and boosts their self-confidence in daily life. Furthermore, when parents and grandparents keep learning, they become great role models for younger generations.",
+                "evidence_vi": "Việc đọc sách hoặc học một ngôn ngữ mới giúp não bộ thường xuyên hoạt động. Những hoạt động này giúp người lớn tuổi rèn luyện trí nhớ và khả năng tư duy. Điều này giúp họ cảm thấy minh mẫn và tích cực hơn trong cuộc sống.",
+                "evidence_en": "Reading books or learning a new language keeps the brain active. These activities help older people improve their memory and thinking skills. This helps them feel more mentally active and positive in life.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "language classes",
-                      "vi": "lớp học ngoại ngữ"
+                      "en": "read books",
+                      "vi": "đọc sách"
                     },
                     {
-                      "en": "same hobbies",
-                      "vi": "cùng sở thích"
+                      "en": "learn a new language",
+                      "vi": "học một ngôn ngữ mới"
+                    },
+                    {
+                      "en": "keep the brain active",
+                      "vi": "duy trì hoạt động của não bộ"
                     }
                   ],
                   [
                     {
-                      "en": "completing a new goal",
-                      "vi": "hoàn thành một mục tiêu mới"
+                      "en": "activities",
+                      "vi": "hoạt động"
                     },
                     {
-                      "en": "sense of pride",
-                      "vi": "cảm giác tự hào"
+                      "en": "improve memory",
+                      "vi": "cải thiện trí nhớ"
                     },
                     {
-                      "en": "boosts their self-confidence",
-                      "vi": "tăng cường sự tự tin"
+                      "en": "thinking skills",
+                      "vi": "kỹ năng tư duy"
                     }
                   ],
                   [
                     {
-                      "en": "great role models",
-                      "vi": "tấm gương tuyệt vời"
+                      "en": "mentally active",
+                      "vi": "minh mẫn, năng động về trí óc"
                     },
                     {
-                      "en": "younger generations",
-                      "vi": "thế hệ trẻ hơn"
+                      "en": "positive",
+                      "vi": "tích cực"
+                    },
+                    {
+                      "en": "in life",
+                      "vi": "trong cuộc sống"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "continuing to learn",
-                    "vi": "tiếp tục học hỏi"
+                    "en": "keep their minds healthy and active",
+                    "vi": "duy trì trí óc khỏe mạnh và năng động"
                   },
                   {
-                    "en": "build new friendships",
-                    "vi": "xây dựng tình bạn mới"
+                    "en": "read books",
+                    "vi": "đọc sách"
                   },
                   {
-                    "en": "more meaningful",
-                    "vi": "ý nghĩa hơn"
+                    "en": "learn a new language",
+                    "vi": "học một ngôn ngữ mới"
                   },
                   {
-                    "en": "language classes",
-                    "vi": "lớp học ngoại ngữ"
+                    "en": "keep the brain active",
+                    "vi": "duy trì hoạt động của não bộ"
                   },
                   {
-                    "en": "same hobbies",
-                    "vi": "cùng sở thích"
+                    "en": "activities",
+                    "vi": "hoạt động"
                   },
                   {
-                    "en": "completing a new goal",
-                    "vi": "hoàn thành một mục tiêu mới"
+                    "en": "improve memory",
+                    "vi": "cải thiện trí nhớ"
                   },
                   {
-                    "en": "sense of pride",
-                    "vi": "cảm giác tự hào"
+                    "en": "thinking skills",
+                    "vi": "kỹ năng tư duy"
                   },
                   {
-                    "en": "boosts their self-confidence",
-                    "vi": "tăng cường sự tự tin"
+                    "en": "mentally active",
+                    "vi": "minh mẫn, năng động về trí óc"
                   },
                   {
-                    "en": "great role models",
-                    "vi": "tấm gương tuyệt vời"
+                    "en": "positive",
+                    "vi": "tích cực"
                   },
                   {
-                    "en": "younger generations",
-                    "vi": "thế hệ trẻ hơn"
+                    "en": "in life",
+                    "vi": "trong cuộc sống"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 04: THEO ĐUỔI SỞ THÍCH VÀ THỰC HIỆN ƯỚC MƠ CÁ NHÂN",
+                "point_vi": "Học tập giúp mọi người theo đuổi sở thích và thực hiện những ước mơ cá nhân.",
+                "point_en": "Learning helps people follow their interests and achieve personal dreams.",
+                "point_collocations": [
+                  {
+                    "en": "follow their interests",
+                    "vi": "theo đuổi sở thích"
+                  },
+                  {
+                    "en": "achieve personal dreams",
+                    "vi": "thực hiện những ước mơ cá nhân"
+                  }
+                ],
+                "evidence_vi": "Một số người có thể học chơi nhạc cụ hoặc vẽ tranh dù họ chưa từng có cơ hội làm điều đó khi còn trẻ. Họ có thể tham gia các lớp học để khám phá những khả năng mới của bản thân. Những trải nghiệm này giúp họ tận hưởng cuộc sống và cảm thấy hài lòng hơn với bản thân.",
+                "evidence_en": "Some people can learn to play musical instruments or paint even if they did not have the chance to do so when they were young. They can join classes to discover new abilities. These experiences help them enjoy life and feel more satisfied with themselves.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "play musical instruments",
+                      "vi": "chơi nhạc cụ"
+                    },
+                    {
+                      "en": "paint",
+                      "vi": "vẽ tranh"
+                    },
+                    {
+                      "en": "have the chance to",
+                      "vi": "có cơ hội làm gì"
+                    },
+                    {
+                      "en": "when they were young",
+                      "vi": "khi họ còn trẻ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "join classes",
+                      "vi": "tham gia các lớp học"
+                    },
+                    {
+                      "en": "discover",
+                      "vi": "khám phá"
+                    },
+                    {
+                      "en": "abilities",
+                      "vi": "khả năng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "experiences",
+                      "vi": "những trải nghiệm"
+                    },
+                    {
+                      "en": "enjoy life",
+                      "vi": "tận hưởng cuộc sống"
+                    },
+                    {
+                      "en": "feel satisfied with",
+                      "vi": "cảm thấy hài lòng với"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "follow their interests",
+                    "vi": "theo đuổi sở thích"
+                  },
+                  {
+                    "en": "achieve personal dreams",
+                    "vi": "thực hiện những ước mơ cá nhân"
+                  },
+                  {
+                    "en": "play musical instruments",
+                    "vi": "chơi nhạc cụ"
+                  },
+                  {
+                    "en": "paint",
+                    "vi": "vẽ tranh"
+                  },
+                  {
+                    "en": "have the chance to",
+                    "vi": "có cơ hội làm gì"
+                  },
+                  {
+                    "en": "when they were young",
+                    "vi": "khi họ còn trẻ"
+                  },
+                  {
+                    "en": "join classes",
+                    "vi": "tham gia các lớp học"
+                  },
+                  {
+                    "en": "discover",
+                    "vi": "khám phá"
+                  },
+                  {
+                    "en": "abilities",
+                    "vi": "khả năng"
+                  },
+                  {
+                    "en": "experiences",
+                    "vi": "những trải nghiệm"
+                  },
+                  {
+                    "en": "enjoy life",
+                    "vi": "tận hưởng cuộc sống"
+                  },
+                  {
+                    "en": "feel satisfied with",
+                    "vi": "cảm thấy hài lòng với"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 05: THÍCH NGHI VỚI NHỮNG THAY ĐỔI TRONG XÃ HỘI HIỆN ĐẠI",
+                "point_vi": "Học tập giúp mọi người thích nghi với những thay đổi trong xã hội hiện đại.",
+                "point_en": "Learning helps people adapt to changes in modern society.",
+                "point_collocations": [
+                  {
+                    "en": "adapt to changes",
+                    "vi": "thích nghi với những thay đổi"
+                  },
+                  {
+                    "en": "modern society",
+                    "vi": "xã hội hiện đại"
+                  }
+                ],
+                "evidence_vi": "Công nghệ phát triển nhanh chóng nên mọi người cần học cách sử dụng những thiết bị và ứng dụng mới. Người lớn tuổi có thể học cách sử dụng Internet để liên lạc với gia đình và tìm kiếm thông tin. Nhờ học hỏi những điều mới, họ có thể tự tin hơn khi sống trong một xã hội hiện đại.",
+                "evidence_en": "Technology develops quickly, so people need to learn how to use new devices and applications. Older people can learn how to use the Internet to contact their families and search for information. By learning new things, they can feel more confident living in modern society.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "develop quickly",
+                      "vi": "phát triển nhanh chóng"
+                    },
+                    {
+                      "en": "learn how to",
+                      "vi": "học cách"
+                    },
+                    {
+                      "en": "devices",
+                      "vi": "thiết bị"
+                    },
+                    {
+                      "en": "applications",
+                      "vi": "ứng dụng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "older people",
+                      "vi": "người lớn tuổi"
+                    },
+                    {
+                      "en": "contact their families",
+                      "vi": "liên lạc với gia đình"
+                    },
+                    {
+                      "en": "search for information",
+                      "vi": "tìm kiếm thông tin"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "learn new things",
+                      "vi": "học hỏi những điều mới"
+                    },
+                    {
+                      "en": "feel confident",
+                      "vi": "cảm thấy tự tin"
+                    },
+                    {
+                      "en": "modern society",
+                      "vi": "xã hội hiện đại"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "adapt to changes",
+                    "vi": "thích nghi với những thay đổi"
+                  },
+                  {
+                    "en": "modern society",
+                    "vi": "xã hội hiện đại"
+                  },
+                  {
+                    "en": "develop quickly",
+                    "vi": "phát triển nhanh chóng"
+                  },
+                  {
+                    "en": "learn how to",
+                    "vi": "học cách"
+                  },
+                  {
+                    "en": "devices",
+                    "vi": "thiết bị"
+                  },
+                  {
+                    "en": "applications",
+                    "vi": "ứng dụng"
+                  },
+                  {
+                    "en": "older people",
+                    "vi": "người lớn tuổi"
+                  },
+                  {
+                    "en": "contact their families",
+                    "vi": "liên lạc với gia đình"
+                  },
+                  {
+                    "en": "search for information",
+                    "vi": "tìm kiếm thông tin"
+                  },
+                  {
+                    "en": "learn new things",
+                    "vi": "học hỏi những điều mới"
+                  },
+                  {
+                    "en": "feel confident",
+                    "vi": "cảm thấy tự tin"
+                  },
+                  {
+                    "en": "modern society",
+                    "vi": "xã hội hiện đại"
                   }
                 ]
               }
@@ -335861,52 +335925,96 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO 01: PHÁT TRIỂN NĂNG LỰC VÀ KHÁM PHÁ SỞ THÍCH MỚI",
-                "point_vi": "Học tập suốt đời cho phép mọi người phát triển năng lực cá nhân và khám phá những sở thích mới ở bất kỳ độ tuổi nào.",
-                "point_en": "Lifelong learning enables people to develop new abilities and explore fresh personal interests at any stage of life.",
+                "title": "LÝ DO ĐỒNG Ý 01: LIÊN TỤC MỞ RỘNG KIẾN THỨC VÀ PHÁT TRIỂN NĂNG LỰC CÁ NHÂN",
+                "point_vi": "Học tập suốt đời giúp con người liên tục mở rộng kiến thức và phát triển năng lực cá nhân.",
+                "point_en": "Lifelong learning allows people to continuously expand their knowledge and develop their personal abilities.",
                 "point_collocations": [
                   {
                     "en": "lifelong learning",
                     "vi": "học tập suốt đời"
                   },
                   {
-                    "en": "develop new abilities",
-                    "vi": "phát triển năng lực mới"
+                    "en": "expand their knowledge",
+                    "vi": "mở rộng kiến thức"
                   },
                   {
-                    "en": "fresh personal interests",
-                    "vi": "sở thích cá nhân mới mẻ"
+                    "en": "develop their personal abilities",
+                    "vi": "phát triển năng lực cá nhân"
                   }
                 ],
-                "evidence_vi": "Người trưởng thành ở mọi lứa tuổi vẫn có thể thành thạo nhiều kỹ năng thực tế như nấu ăn, nhiếp ảnh hoặc một ngoại ngữ mới. Việc tham gia các lớp học cộng đồng sau giờ làm hay khi nghỉ hưu mang lại niềm vui, sự tự hào và mục tiêu sống rõ ràng hơn.",
-                "evidence_en": "Adults of all ages remain fully capable of mastering practical skills such as cooking, photography, or a foreign language. Joining community courses after work or during retirement brings daily joy, pride, and a stronger sense of purpose.",
+                "evidence_vi": "Kiến thức không ngừng thay đổi, vì vậy việc tiếp tục học tập giúp mọi người cập nhật thông tin và hiểu rõ hơn về những vấn đề mới trong xã hội. Việc tiếp xúc với những lĩnh vực mới giúp người học mở rộng kiến thức và nhìn nhận vấn đề từ nhiều góc độ khác nhau. Quá trình học tập cũng khuyến khích tư duy phản biện và giúp con người đưa ra những quyết định sáng suốt hơn. Do đó, tuổi tác không nên là lý do khiến một người ngừng phát triển kiến thức và năng lực của mình.",
+                "evidence_en": "Knowledge is constantly changing, so continuing to learn allows people to stay informed and gain a better understanding of new issues in society. Exposure to new fields helps learners broaden their knowledge and view issues from different perspectives. The learning process also encourages critical thinking and helps people make wiser decisions. Therefore, age should not be a reason for someone to stop developing their knowledge and abilities.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "fully capable of",
-                      "vi": "hoàn toàn có khả năng"
+                      "en": "lifelong learning",
+                      "vi": "học tập suốt đời"
                     },
                     {
-                      "en": "mastering practical skills",
-                      "vi": "thành thạo kỹ năng thực tế"
+                      "en": "constantly changing",
+                      "vi": "không ngừng thay đổi"
                     },
                     {
-                      "en": "foreign language",
-                      "vi": "ngoại ngữ"
+                      "en": "stay informed",
+                      "vi": "cập nhật thông tin"
+                    },
+                    {
+                      "en": "gain a better understanding of",
+                      "vi": "hiểu rõ hơn về"
+                    },
+                    {
+                      "en": "social issues",
+                      "vi": "các vấn đề xã hội"
                     }
                   ],
                   [
                     {
-                      "en": "joining community courses",
-                      "vi": "tham gia các khóa học cộng đồng"
+                      "en": "exposure to",
+                      "vi": "sự tiếp xúc với"
                     },
                     {
-                      "en": "during retirement",
-                      "vi": "trong thời gian nghỉ hưu"
+                      "en": "broaden one's knowledge",
+                      "vi": "mở rộng kiến thức"
                     },
                     {
-                      "en": "sense of purpose",
-                      "vi": "mục tiêu sống rõ ràng"
+                      "en": "view issues",
+                      "vi": "nhìn nhận vấn đề"
+                    },
+                    {
+                      "en": "different perspectives",
+                      "vi": "những góc nhìn khác nhau"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "learning process",
+                      "vi": "quá trình học tập"
+                    },
+                    {
+                      "en": "encourage",
+                      "vi": "khuyến khích"
+                    },
+                    {
+                      "en": "critical thinking",
+                      "vi": "tư duy phản biện"
+                    },
+                    {
+                      "en": "make wise decisions",
+                      "vi": "đưa ra quyết định sáng suốt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "age",
+                      "vi": "tuổi tác"
+                    },
+                    {
+                      "en": "stop doing something",
+                      "vi": "ngừng làm gì"
+                    },
+                    {
+                      "en": "develop knowledge and abilities",
+                      "vi": "phát triển kiến thức và năng lực"
                     }
                   ]
                 ],
@@ -335916,214 +336024,752 @@ const ESSAY_DATA = [
                     "vi": "học tập suốt đời"
                   },
                   {
-                    "en": "develop new abilities",
-                    "vi": "phát triển năng lực mới"
+                    "en": "expand their knowledge",
+                    "vi": "mở rộng kiến thức"
                   },
                   {
-                    "en": "fresh personal interests",
-                    "vi": "sở thích cá nhân mới mẻ"
+                    "en": "develop their personal abilities",
+                    "vi": "phát triển năng lực cá nhân"
                   },
                   {
-                    "en": "fully capable of",
-                    "vi": "hoàn toàn có khả năng"
+                    "en": "lifelong learning",
+                    "vi": "học tập suốt đời"
                   },
                   {
-                    "en": "mastering practical skills",
-                    "vi": "thành thạo kỹ năng thực tế"
+                    "en": "constantly changing",
+                    "vi": "không ngừng thay đổi"
                   },
                   {
-                    "en": "foreign language",
-                    "vi": "ngoại ngữ"
+                    "en": "stay informed",
+                    "vi": "cập nhật thông tin"
                   },
                   {
-                    "en": "joining community courses",
-                    "vi": "tham gia các khóa học cộng đồng"
+                    "en": "gain a better understanding of",
+                    "vi": "hiểu rõ hơn về"
                   },
                   {
-                    "en": "during retirement",
-                    "vi": "trong thời gian nghỉ hưu"
+                    "en": "social issues",
+                    "vi": "các vấn đề xã hội"
                   },
                   {
-                    "en": "sense of purpose",
-                    "vi": "mục tiêu sống rõ ràng"
+                    "en": "exposure to",
+                    "vi": "sự tiếp xúc với"
+                  },
+                  {
+                    "en": "broaden one's knowledge",
+                    "vi": "mở rộng kiến thức"
+                  },
+                  {
+                    "en": "view issues",
+                    "vi": "nhìn nhận vấn đề"
+                  },
+                  {
+                    "en": "different perspectives",
+                    "vi": "những góc nhìn khác nhau"
+                  },
+                  {
+                    "en": "learning process",
+                    "vi": "quá trình học tập"
+                  },
+                  {
+                    "en": "encourage",
+                    "vi": "khuyến khích"
+                  },
+                  {
+                    "en": "critical thinking",
+                    "vi": "tư duy phản biện"
+                  },
+                  {
+                    "en": "make wise decisions",
+                    "vi": "đưa ra quyết định sáng suốt"
+                  },
+                  {
+                    "en": "age",
+                    "vi": "tuổi tác"
+                  },
+                  {
+                    "en": "stop doing something",
+                    "vi": "ngừng làm gì"
+                  },
+                  {
+                    "en": "develop knowledge and abilities",
+                    "vi": "phát triển kiến thức và năng lực"
                   }
                 ]
               },
               {
-                "title": "LÝ DO 02: DUY TRÌ KHẢ NĂNG CẠNH TRANH TRONG CÔNG VIỆC",
-                "point_vi": "Tiếp tục học thêm kỹ năng mới giúp người lao động duy trì lợi thế cạnh tranh trong thị trường việc làm thay đổi nhanh chóng.",
-                "point_en": "Continuing to learn new skills helps employees remain competitive in a fast-changing job market.",
+                "title": "LÝ DO ĐỒNG Ý 02: DUY TRÌ KHẢ NĂNG CẠNH TRANH TRÊN THỊ TRƯỜNG LAO ĐỘNG",
+                "point_vi": "Việc tiếp tục học tập giúp người trưởng thành duy trì khả năng cạnh tranh trên thị trường lao động.",
+                "point_en": "Continuing education helps adults remain competitive in the job market.",
                 "point_collocations": [
                   {
-                    "en": "learn new skills",
-                    "vi": "học kỹ năng mới"
+                    "en": "continuing education",
+                    "vi": "việc tiếp tục học tập"
                   },
                   {
                     "en": "remain competitive",
-                    "vi": "duy trì lợi thế cạnh tranh"
+                    "vi": "duy trì khả năng cạnh tranh"
                   },
                   {
-                    "en": "fast-changing job market",
-                    "vi": "thị trường việc làm thay đổi nhanh chóng"
+                    "en": "in the job market",
+                    "vi": "trên thị trường lao động"
                   }
                 ],
-                "evidence_vi": "Công nghệ hiện đại và các công cụ kỹ thuật số đang thay đổi yêu cầu của hầu hết mọi ngành nghề với tốc độ rất nhanh. Nhân viên ở độ tuổi trung niên có thể tham gia các khóa đào tạo ngắn hạn để cập nhật kỹ năng máy tính, chuyển đổi nghề nghiệp thuận lợi và đủ điều kiện thăng tiến.",
-                "evidence_en": "Modern technology and digital tools are transforming the requirements of nearly every industry at a fast pace. Mid-career workers can take short training courses to update their computer skills, switch careers smoothly, and qualify for meaningful promotions.",
+                "evidence_vi": "Nhiều ngành nghề thay đổi do sự phát triển của công nghệ và những yêu cầu mới từ doanh nghiệp. Người lao động cần cập nhật kiến thức chuyên môn và học thêm kỹ năng để đáp ứng những thay đổi này. Những người sẵn sàng học hỏi có thể tìm kiếm cơ hội thăng tiến hoặc chuyển sang những lĩnh vực có triển vọng tốt hơn. Điều này đặc biệt quan trọng đối với những người muốn thay đổi nghề nghiệp hoặc quay trở lại thị trường lao động sau một thời gian nghỉ việc.",
+                "evidence_en": "Many industries are changing because of technological development and new requirements from employers. Workers need to update their professional knowledge and acquire additional skills to meet these changes. People who are willing to learn can seek promotion opportunities or move into fields with better prospects. This is particularly important for people who want to change careers or return to the job market after a period away from work.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "modern technology",
-                      "vi": "công nghệ hiện đại"
+                      "en": "industries",
+                      "vi": "các ngành nghề"
                     },
                     {
-                      "en": "digital tools",
-                      "vi": "công cụ kỹ thuật số"
+                      "en": "technological development",
+                      "vi": "sự phát triển công nghệ"
                     },
                     {
-                      "en": "at a fast pace",
-                      "vi": "với tốc độ nhanh"
+                      "en": "requirements",
+                      "vi": "yêu cầu"
+                    },
+                    {
+                      "en": "employers",
+                      "vi": "nhà tuyển dụng"
                     }
                   ],
                   [
                     {
-                      "en": "short training courses",
-                      "vi": "các khóa đào tạo ngắn hạn"
+                      "en": "update knowledge",
+                      "vi": "cập nhật kiến thức"
                     },
                     {
-                      "en": "switch careers smoothly",
-                      "vi": "chuyển đổi nghề nghiệp thuận lợi"
+                      "en": "professional knowledge",
+                      "vi": "kiến thức chuyên môn"
                     },
                     {
-                      "en": "qualify for meaningful promotions",
-                      "vi": "đủ điều kiện thăng tiến"
+                      "en": "acquire additional skills",
+                      "vi": "tiếp thu thêm kỹ năng"
+                    },
+                    {
+                      "en": "meet requirements",
+                      "vi": "đáp ứng yêu cầu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "be willing to do something",
+                      "vi": "sẵn sàng làm gì"
+                    },
+                    {
+                      "en": "seek opportunities",
+                      "vi": "tìm kiếm cơ hội"
+                    },
+                    {
+                      "en": "promotion opportunities",
+                      "vi": "cơ hội thăng tiến"
+                    },
+                    {
+                      "en": "career prospects",
+                      "vi": "triển vọng nghề nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "change careers",
+                      "vi": "thay đổi nghề nghiệp"
+                    },
+                    {
+                      "en": "return to the job market",
+                      "vi": "quay trở lại thị trường lao động"
+                    },
+                    {
+                      "en": "a period away from work",
+                      "vi": "một khoảng thời gian không làm việc"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "learn new skills",
-                    "vi": "học kỹ năng mới"
+                    "en": "continuing education",
+                    "vi": "việc tiếp tục học tập"
                   },
                   {
                     "en": "remain competitive",
-                    "vi": "duy trì lợi thế cạnh tranh"
+                    "vi": "duy trì khả năng cạnh tranh"
                   },
                   {
-                    "en": "fast-changing job market",
-                    "vi": "thị trường việc làm thay đổi nhanh chóng"
+                    "en": "in the job market",
+                    "vi": "trên thị trường lao động"
                   },
                   {
-                    "en": "modern technology",
-                    "vi": "công nghệ hiện đại"
+                    "en": "industries",
+                    "vi": "các ngành nghề"
                   },
                   {
-                    "en": "digital tools",
-                    "vi": "công cụ kỹ thuật số"
+                    "en": "technological development",
+                    "vi": "sự phát triển công nghệ"
                   },
                   {
-                    "en": "at a fast pace",
-                    "vi": "với tốc độ nhanh"
+                    "en": "requirements",
+                    "vi": "yêu cầu"
                   },
                   {
-                    "en": "short training courses",
-                    "vi": "các khóa đào tạo ngắn hạn"
+                    "en": "employers",
+                    "vi": "nhà tuyển dụng"
                   },
                   {
-                    "en": "switch careers smoothly",
-                    "vi": "chuyển đổi nghề nghiệp thuận lợi"
+                    "en": "update knowledge",
+                    "vi": "cập nhật kiến thức"
                   },
                   {
-                    "en": "qualify for meaningful promotions",
-                    "vi": "đủ điều kiện thăng tiến"
+                    "en": "professional knowledge",
+                    "vi": "kiến thức chuyên môn"
+                  },
+                  {
+                    "en": "acquire additional skills",
+                    "vi": "tiếp thu thêm kỹ năng"
+                  },
+                  {
+                    "en": "meet requirements",
+                    "vi": "đáp ứng yêu cầu"
+                  },
+                  {
+                    "en": "be willing to do something",
+                    "vi": "sẵn sàng làm gì"
+                  },
+                  {
+                    "en": "seek opportunities",
+                    "vi": "tìm kiếm cơ hội"
+                  },
+                  {
+                    "en": "promotion opportunities",
+                    "vi": "cơ hội thăng tiến"
+                  },
+                  {
+                    "en": "career prospects",
+                    "vi": "triển vọng nghề nghiệp"
+                  },
+                  {
+                    "en": "change careers",
+                    "vi": "thay đổi nghề nghiệp"
+                  },
+                  {
+                    "en": "return to the job market",
+                    "vi": "quay trở lại thị trường lao động"
+                  },
+                  {
+                    "en": "a period away from work",
+                    "vi": "một khoảng thời gian không làm việc"
                   }
                 ]
               },
               {
-                "title": "LÝ DO 03: GIỮ TRÍ NÃO MINH MẪN VÀ BẢO VỆ SỨC KHỎE TINH THẦN",
-                "point_vi": "Việc học tập thường xuyên giúp duy trì trí não linh hoạt và bảo vệ sức khỏe tinh thần khi con người lớn tuổi.",
-                "point_en": "Regular learning keeps the brain active and protects long-term mental health as people grow older.",
+                "title": "LÝ DO ĐỒNG Ý 03: DUY TRÌ SỨC KHỎE TINH THẦN VÀ LÀM CHẬM SUY GIẢM NHẬN THỨC",
+                "point_vi": "Học tập suốt đời góp phần duy trì sức khỏe tinh thần và làm chậm sự suy giảm nhận thức.",
+                "point_en": "Lifelong learning contributes to mental well-being and helps slow cognitive decline.",
                 "point_collocations": [
                   {
-                    "en": "keeps the brain active",
-                    "vi": "giữ trí não hoạt động linh hoạt"
+                    "en": "contribute to",
+                    "vi": "góp phần vào"
                   },
                   {
-                    "en": "long-term mental health",
-                    "vi": "sức khỏe tinh thần lâu dài"
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần"
                   },
                   {
-                    "en": "grow older",
-                    "vi": "lớn tuổi hơn"
+                    "en": "slow cognitive decline",
+                    "vi": "làm chậm sự suy giảm nhận thức"
                   }
                 ],
-                "evidence_vi": "Các nghiên cứu y tế cho thấy việc đọc sách đều đặn, giải câu đố và tìm hiểu môn học mới giúp giữ trí nhớ sắc bén hơn ở tuổi già. Duy trì sự năng động về mặt tinh thần cũng giúp giảm cảm giác buồn chán và cô đơn sau khi nghỉ hưu.",
-                "evidence_en": "Health studies show that regular reading, puzzle solving, and studying new subjects help keep memory sharp in later life. Staying mentally active also reduces feelings of boredom and loneliness during retirement.",
+                "evidence_vi": "Những hoạt động đòi hỏi trí não như học ngoại ngữ, giải câu đố hoặc nghiên cứu một lĩnh vực mới giúp kích thích hoạt động nhận thức. Việc thường xuyên tiếp thu kiến thức mới tạo cơ hội cho con người rèn luyện trí nhớ và duy trì khả năng tư duy. Ngoài lợi ích về nhận thức, việc tham gia các khóa học còn giúp người lớn tuổi duy trì cảm giác có mục tiêu và động lực trong cuộc sống. Những lợi ích này có thể góp phần cải thiện chất lượng cuộc sống và giúp họ duy trì thái độ tích cực khi về già.",
+                "evidence_en": "Activities that challenge the brain, such as learning foreign languages, solving puzzles, or exploring new fields, help stimulate cognitive activity. Regularly acquiring new knowledge gives people opportunities to exercise their memory and maintain their thinking abilities. In addition to cognitive benefits, taking courses helps older adults maintain a sense of purpose and motivation in life. These benefits can improve their quality of life and help them maintain a positive attitude as they grow older.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "puzzle solving",
+                      "en": "challenge the brain",
+                      "vi": "thử thách trí não"
+                    },
+                    {
+                      "en": "solve puzzles",
                       "vi": "giải câu đố"
                     },
                     {
-                      "en": "keep memory sharp",
-                      "vi": "giữ trí nhớ sắc bén"
+                      "en": "explore new fields",
+                      "vi": "khám phá lĩnh vực mới"
                     },
                     {
-                      "en": "in later life",
-                      "vi": "khi về già"
+                      "en": "stimulate cognitive activity",
+                      "vi": "kích thích hoạt động nhận thức"
                     }
                   ],
                   [
                     {
-                      "en": "staying mentally active",
-                      "vi": "duy trì sự năng động về tinh thần"
+                      "en": "acquire knowledge",
+                      "vi": "tiếp thu kiến thức"
                     },
                     {
-                      "en": "boredom and loneliness",
-                      "vi": "sự buồn chán và cô đơn"
+                      "en": "exercise one's memory",
+                      "vi": "rèn luyện trí nhớ"
                     },
                     {
-                      "en": "during retirement",
-                      "vi": "khi nghỉ hưu"
+                      "en": "maintain",
+                      "vi": "duy trì"
+                    },
+                    {
+                      "en": "thinking abilities",
+                      "vi": "khả năng tư duy"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "in addition to",
+                      "vi": "ngoài ... ra"
+                    },
+                    {
+                      "en": "cognitive benefits",
+                      "vi": "lợi ích về nhận thức"
+                    },
+                    {
+                      "en": "a sense of purpose",
+                      "vi": "cảm giác có mục tiêu"
+                    },
+                    {
+                      "en": "motivation",
+                      "vi": "động lực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "contribute to",
+                      "vi": "góp phần vào"
+                    },
+                    {
+                      "en": "quality of life",
+                      "vi": "chất lượng cuộc sống"
+                    },
+                    {
+                      "en": "maintain a positive attitude",
+                      "vi": "duy trì thái độ tích cực"
+                    },
+                    {
+                      "en": "grow older",
+                      "vi": "ngày càng lớn tuổi"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "keeps the brain active",
-                    "vi": "giữ trí não hoạt động linh hoạt"
+                    "en": "contribute to",
+                    "vi": "góp phần vào"
                   },
                   {
-                    "en": "long-term mental health",
-                    "vi": "sức khỏe tinh thần lâu dài"
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần"
                   },
                   {
-                    "en": "grow older",
-                    "vi": "lớn tuổi hơn"
+                    "en": "slow cognitive decline",
+                    "vi": "làm chậm sự suy giảm nhận thức"
                   },
                   {
-                    "en": "puzzle solving",
+                    "en": "challenge the brain",
+                    "vi": "thử thách trí não"
+                  },
+                  {
+                    "en": "solve puzzles",
                     "vi": "giải câu đố"
                   },
                   {
-                    "en": "keep memory sharp",
-                    "vi": "giữ trí nhớ sắc bén"
+                    "en": "explore new fields",
+                    "vi": "khám phá lĩnh vực mới"
                   },
                   {
-                    "en": "in later life",
-                    "vi": "khi về già"
+                    "en": "stimulate cognitive activity",
+                    "vi": "kích thích hoạt động nhận thức"
                   },
                   {
-                    "en": "staying mentally active",
-                    "vi": "duy trì sự năng động về tinh thần"
+                    "en": "acquire knowledge",
+                    "vi": "tiếp thu kiến thức"
                   },
                   {
-                    "en": "boredom and loneliness",
-                    "vi": "sự buồn chán và cô đơn"
+                    "en": "exercise one's memory",
+                    "vi": "rèn luyện trí nhớ"
                   },
                   {
-                    "en": "during retirement",
-                    "vi": "khi nghỉ hưu"
+                    "en": "maintain",
+                    "vi": "duy trì"
+                  },
+                  {
+                    "en": "thinking abilities",
+                    "vi": "khả năng tư duy"
+                  },
+                  {
+                    "en": "in addition to",
+                    "vi": "ngoài ... ra"
+                  },
+                  {
+                    "en": "cognitive benefits",
+                    "vi": "lợi ích về nhận thức"
+                  },
+                  {
+                    "en": "a sense of purpose",
+                    "vi": "cảm giác có mục tiêu"
+                  },
+                  {
+                    "en": "motivation",
+                    "vi": "động lực"
+                  },
+                  {
+                    "en": "contribute to",
+                    "vi": "góp phần vào"
+                  },
+                  {
+                    "en": "quality of life",
+                    "vi": "chất lượng cuộc sống"
+                  },
+                  {
+                    "en": "maintain a positive attitude",
+                    "vi": "duy trì thái độ tích cực"
+                  },
+                  {
+                    "en": "grow older",
+                    "vi": "ngày càng lớn tuổi"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 04: THỰC HIỆN NHỮNG MỤC TIÊU CÁ NHÂN CÒN DANG DỞ",
+                "point_vi": "Học tập ở tuổi trưởng thành giúp con người thực hiện những mục tiêu cá nhân còn dang dở.",
+                "point_en": "Learning in adulthood allows people to pursue personal goals they have not achieved earlier in life.",
+                "point_collocations": [
+                  {
+                    "en": "in adulthood",
+                    "vi": "ở tuổi trưởng thành"
+                  },
+                  {
+                    "en": "pursue personal goals",
+                    "vi": "theo đuổi mục tiêu cá nhân"
+                  },
+                  {
+                    "en": "earlier in life",
+                    "vi": "trước đó trong cuộc đời"
+                  }
+                ],
+                "evidence_vi": "Do áp lực tài chính hoặc trách nhiệm gia đình, một số người không có điều kiện theo đuổi việc học khi còn trẻ. Khi hoàn cảnh trở nên thuận lợi hơn, họ có thể quay lại trường học hoặc tham gia các khóa đào tạo để hoàn thành mục tiêu của mình. Việc hoàn thành những mục tiêu này có thể giúp họ cảm thấy tự hào về bản thân và nâng cao lòng tự trọng. Quan trọng hơn, việc học không chỉ phục vụ nhu cầu nghề nghiệp mà còn giúp mỗi người theo đuổi những đam mê cá nhân.",
+                "evidence_en": "Due to financial pressure or family responsibilities, some people do not have the opportunity to pursue education when they are young. When their circumstances improve, they can return to school or attend training courses to achieve their goals. Achieving these goals can make them feel proud of themselves and improve their self-esteem. More importantly, learning does not only serve career needs but also allows individuals to pursue their personal interests.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "financial pressure",
+                      "vi": "áp lực tài chính"
+                    },
+                    {
+                      "en": "family responsibilities",
+                      "vi": "trách nhiệm gia đình"
+                    },
+                    {
+                      "en": "have the opportunity to",
+                      "vi": "có cơ hội"
+                    },
+                    {
+                      "en": "pursue education",
+                      "vi": "theo đuổi việc học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "circumstances",
+                      "vi": "hoàn cảnh"
+                    },
+                    {
+                      "en": "improve",
+                      "vi": "cải thiện"
+                    },
+                    {
+                      "en": "return to school",
+                      "vi": "quay lại trường học"
+                    },
+                    {
+                      "en": "training courses",
+                      "vi": "các khóa đào tạo"
+                    },
+                    {
+                      "en": "achieve goals",
+                      "vi": "đạt được mục tiêu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "feel proud of",
+                      "vi": "cảm thấy tự hào về"
+                    },
+                    {
+                      "en": "self-esteem",
+                      "vi": "lòng tự trọng"
+                    },
+                    {
+                      "en": "achieve goals",
+                      "vi": "đạt được mục tiêu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "serve career needs",
+                      "vi": "đáp ứng nhu cầu nghề nghiệp"
+                    },
+                    {
+                      "en": "allow someone to do something",
+                      "vi": "cho phép ai làm gì"
+                    },
+                    {
+                      "en": "pursue personal interests",
+                      "vi": "theo đuổi sở thích cá nhân"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "in adulthood",
+                    "vi": "ở tuổi trưởng thành"
+                  },
+                  {
+                    "en": "pursue personal goals",
+                    "vi": "theo đuổi mục tiêu cá nhân"
+                  },
+                  {
+                    "en": "earlier in life",
+                    "vi": "trước đó trong cuộc đời"
+                  },
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính"
+                  },
+                  {
+                    "en": "family responsibilities",
+                    "vi": "trách nhiệm gia đình"
+                  },
+                  {
+                    "en": "have the opportunity to",
+                    "vi": "có cơ hội"
+                  },
+                  {
+                    "en": "pursue education",
+                    "vi": "theo đuổi việc học"
+                  },
+                  {
+                    "en": "circumstances",
+                    "vi": "hoàn cảnh"
+                  },
+                  {
+                    "en": "improve",
+                    "vi": "cải thiện"
+                  },
+                  {
+                    "en": "return to school",
+                    "vi": "quay lại trường học"
+                  },
+                  {
+                    "en": "training courses",
+                    "vi": "các khóa đào tạo"
+                  },
+                  {
+                    "en": "achieve goals",
+                    "vi": "đạt được mục tiêu"
+                  },
+                  {
+                    "en": "feel proud of",
+                    "vi": "cảm thấy tự hào về"
+                  },
+                  {
+                    "en": "self-esteem",
+                    "vi": "lòng tự trọng"
+                  },
+                  {
+                    "en": "achieve goals",
+                    "vi": "đạt được mục tiêu"
+                  },
+                  {
+                    "en": "serve career needs",
+                    "vi": "đáp ứng nhu cầu nghề nghiệp"
+                  },
+                  {
+                    "en": "allow someone to do something",
+                    "vi": "cho phép ai làm gì"
+                  },
+                  {
+                    "en": "pursue personal interests",
+                    "vi": "theo đuổi sở thích cá nhân"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 05: THÍCH NGHI VỚI TIẾN BỘ CÔNG NGHỆ VÀ ĐỜI SỐNG HIỆN ĐẠI",
+                "point_vi": "Học tập giúp người lớn tuổi thích nghi với sự phát triển của công nghệ và những thay đổi trong đời sống hiện đại.",
+                "point_en": "Learning enables older adults to adapt to technological progress and changes in modern life.",
+                "point_collocations": [
+                  {
+                    "en": "adapt to",
+                    "vi": "thích nghi với"
+                  },
+                  {
+                    "en": "technological progress",
+                    "vi": "sự phát triển công nghệ"
+                  },
+                  {
+                    "en": "changes in modern life",
+                    "vi": "những thay đổi trong đời sống hiện đại"
+                  }
+                ],
+                "evidence_vi": "Các dịch vụ ngân hàng, mua sắm và giao tiếp ngày càng được thực hiện trên nền tảng trực tuyến, đòi hỏi mọi người phải có những kỹ năng công nghệ cơ bản. Người lớn tuổi có thể học cách sử dụng điện thoại thông minh và Internet để thực hiện các công việc hằng ngày thuận tiện hơn. Những kỹ năng này giúp họ chủ động hơn trong cuộc sống và giảm sự phụ thuộc vào người thân. Vì vậy, học tập liên tục giúp thu hẹp khoảng cách công nghệ giữa các thế hệ và thúc đẩy sự hòa nhập trong xã hội.",
+                "evidence_en": "Banking, shopping, and communication services are increasingly provided through online platforms, so people need basic technological skills. Older adults can learn how to use smartphones and the Internet to manage daily tasks more conveniently. These skills make them more independent in daily life and reduce their dependence on family members. Therefore, continuous learning helps narrow the technological gap between generations and promotes social inclusion.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online platforms",
+                      "vi": "nền tảng trực tuyến"
+                    },
+                    {
+                      "en": "increasingly",
+                      "vi": "ngày càng"
+                    },
+                    {
+                      "en": "basic technological skills",
+                      "vi": "kỹ năng công nghệ cơ bản"
+                    },
+                    {
+                      "en": "banking services",
+                      "vi": "dịch vụ ngân hàng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "older adults",
+                      "vi": "người lớn tuổi"
+                    },
+                    {
+                      "en": "smartphones",
+                      "vi": "điện thoại thông minh"
+                    },
+                    {
+                      "en": "manage daily tasks",
+                      "vi": "thực hiện các công việc hằng ngày"
+                    },
+                    {
+                      "en": "conveniently",
+                      "vi": "một cách thuận tiện"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "independent",
+                      "vi": "độc lập, chủ động"
+                    },
+                    {
+                      "en": "reduce dependence on",
+                      "vi": "giảm sự phụ thuộc vào"
+                    },
+                    {
+                      "en": "family members",
+                      "vi": "các thành viên trong gia đình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "continuous learning",
+                      "vi": "học tập liên tục"
+                    },
+                    {
+                      "en": "narrow the gap",
+                      "vi": "thu hẹp khoảng cách"
+                    },
+                    {
+                      "en": "technological gap",
+                      "vi": "khoảng cách công nghệ"
+                    },
+                    {
+                      "en": "between generations",
+                      "vi": "giữa các thế hệ"
+                    },
+                    {
+                      "en": "social inclusion",
+                      "vi": "sự hòa nhập xã hội"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "adapt to",
+                    "vi": "thích nghi với"
+                  },
+                  {
+                    "en": "technological progress",
+                    "vi": "sự phát triển công nghệ"
+                  },
+                  {
+                    "en": "changes in modern life",
+                    "vi": "những thay đổi trong đời sống hiện đại"
+                  },
+                  {
+                    "en": "online platforms",
+                    "vi": "nền tảng trực tuyến"
+                  },
+                  {
+                    "en": "increasingly",
+                    "vi": "ngày càng"
+                  },
+                  {
+                    "en": "basic technological skills",
+                    "vi": "kỹ năng công nghệ cơ bản"
+                  },
+                  {
+                    "en": "banking services",
+                    "vi": "dịch vụ ngân hàng"
+                  },
+                  {
+                    "en": "older adults",
+                    "vi": "người lớn tuổi"
+                  },
+                  {
+                    "en": "smartphones",
+                    "vi": "điện thoại thông minh"
+                  },
+                  {
+                    "en": "manage daily tasks",
+                    "vi": "thực hiện các công việc hằng ngày"
+                  },
+                  {
+                    "en": "conveniently",
+                    "vi": "một cách thuận tiện"
+                  },
+                  {
+                    "en": "independent",
+                    "vi": "độc lập, chủ động"
+                  },
+                  {
+                    "en": "reduce dependence on",
+                    "vi": "giảm sự phụ thuộc vào"
+                  },
+                  {
+                    "en": "family members",
+                    "vi": "các thành viên trong gia đình"
+                  },
+                  {
+                    "en": "continuous learning",
+                    "vi": "học tập liên tục"
+                  },
+                  {
+                    "en": "narrow the gap",
+                    "vi": "thu hẹp khoảng cách"
+                  },
+                  {
+                    "en": "technological gap",
+                    "vi": "khoảng cách công nghệ"
+                  },
+                  {
+                    "en": "between generations",
+                    "vi": "giữa các thế hệ"
+                  },
+                  {
+                    "en": "social inclusion",
+                    "vi": "sự hòa nhập xã hội"
                   }
                 ]
               }
@@ -337214,234 +337860,44 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: HỌC TẬP MỞ RA NHIỀU CƠ HỘI NGHỀ NGHIỆP MỚI Ở MỌI ĐỘ TUỔI",
-                    "point_vi": "Học thêm kiến thức và kỹ năng mới giúp người trưởng thành có thêm nhiều cơ hội việc làm tốt hơn.",
-                    "point_en": "Learning new knowledge and skills helps adults get better job opportunities at any age.",
+                    "title": "LÝ DO ĐỒNG Ý 01: CÓ THÊM KIẾN THỨC VÀ KỸ NĂNG Ở BẤT KỲ ĐỘ TUỔI NÀO",
+                    "point_vi": "Học tập giúp mọi người có thêm kiến thức và kỹ năng ở bất kỳ độ tuổi nào.",
+                    "point_en": "Learning helps people gain more knowledge and skills at any age.",
                     "point_collocations": [
                       {
-                        "en": "new knowledge and skills",
-                        "vi": "kiến thức và kỹ năng mới"
+                        "en": "gain more knowledge and skills",
+                        "vi": "có thêm kiến thức và kỹ năng"
                       },
                       {
-                        "en": "job opportunities",
-                        "vi": "cơ hội việc làm"
+                        "en": "at any age",
+                        "vi": "ở bất kỳ độ tuổi nào"
                       }
                     ],
-                    "evidence_vi": "Thị trường lao động ngày nay thay đổi rất nhanh vì công nghệ mới xuất hiện liên tục. Những người lớn tuổi chịu khó học ngoại ngữ hoặc kỹ năng máy tính vẫn có thể thăng tiến hoặc đổi sang công việc tốt hơn. Nhờ tiếp tục học hỏi, mọi người không bị tụt hậu và có thể cải thiện thu nhập lâu dài.",
-                    "evidence_en": "Today's job market changes very quickly because new technology appears all the time. When older workers learn a foreign language or computer skills, they can still get promoted or switch to better jobs. By continuing to learn, people do not fall behind and can improve their income in the long run.",
+                    "evidence_vi": "Mọi người có thể học những kiến thức mới để hiểu rõ hơn về thế giới xung quanh. Họ cũng có thể phát triển những kỹ năng hữu ích cho công việc và cuộc sống hằng ngày. Vì vậy, việc học tập giúp con người trở nên hiểu biết và tự tin hơn dù họ đã lớn tuổi.",
+                    "evidence_en": "People can learn new things to understand the world around them better. They can also develop useful skills for work and daily life. Therefore, learning helps people become more knowledgeable and confident even when they are older.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "job market",
-                          "vi": "thị trường lao động"
+                          "en": "learn new things",
+                          "vi": "học những điều mới"
                         },
                         {
-                          "en": "all the time",
-                          "vi": "liên tục"
+                          "en": "understand",
+                          "vi": "hiểu"
+                        },
+                        {
+                          "en": "the world around us",
+                          "vi": "thế giới xung quanh chúng ta"
                         }
                       ],
                       [
                         {
-                          "en": "get promoted",
-                          "vi": "được thăng tiến"
+                          "en": "develop skills",
+                          "vi": "phát triển kỹ năng"
                         },
                         {
-                          "en": "computer skills",
-                          "vi": "kỹ năng máy tính"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "fall behind",
-                          "vi": "bị tụt hậu"
-                        },
-                        {
-                          "en": "in the long run",
-                          "vi": "về lâu dài"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "new knowledge and skills",
-                        "vi": "kiến thức và kỹ năng mới"
-                      },
-                      {
-                        "en": "job opportunities",
-                        "vi": "cơ hội việc làm"
-                      },
-                      {
-                        "en": "job market",
-                        "vi": "thị trường lao động"
-                      },
-                      {
-                        "en": "all the time",
-                        "vi": "liên tục"
-                      },
-                      {
-                        "en": "get promoted",
-                        "vi": "được thăng tiến"
-                      },
-                      {
-                        "en": "computer skills",
-                        "vi": "kỹ năng máy tính"
-                      },
-                      {
-                        "en": "fall behind",
-                        "vi": "bị tụt hậu"
-                      },
-                      {
-                        "en": "in the long run",
-                        "vi": "về lâu dài"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 02: GIÚP NÃO BỘ MINH MẪN VÀ KHỎE MẠNH KHI VỀ GIÀ",
-                    "point_vi": "Việc học tập thường xuyên giúp rèn luyện trí não và giữ tinh thần luôn minh mẫn ở người lớn tuổi.",
-                    "point_en": "Regular learning exercises the brain and keeps older people's minds sharp and healthy.",
-                    "point_collocations": [
-                      {
-                        "en": "regular learning",
-                        "vi": "việc học tập thường xuyên"
-                      },
-                      {
-                        "en": "exercises the brain",
-                        "vi": "rèn luyện trí não"
-                      },
-                      {
-                        "en": "sharp and healthy",
-                        "vi": "minh mẫn và khỏe mạnh"
-                      }
-                    ],
-                    "evidence_vi": "Khi đọc sách, học đàn hoặc học một ngôn ngữ mới, bộ não phải hoạt động tích cực và ghi nhớ thông tin mới. Nhiều nghiên cứu chỉ ra rằng người lớn tuổi duy trì thói quen học hỏi thường có trí nhớ tốt hơn và ít bị suy giảm nhận thức. Vì vậy, học tập suốt đời là một cách tuyệt vời để sống vui khỏe và năng động hơn.",
-                    "evidence_en": "When people read books, learn an instrument, or study a new language, the brain stays active and remembers new things. Many studies show that older learners often have better memory and less memory loss. Therefore, lifelong learning is a wonderful way to live a happier and healthier life.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "learn an instrument",
-                          "vi": "học một loại nhạc cụ"
-                        },
-                        {
-                          "en": "study a new language",
-                          "vi": "học một ngôn ngữ mới"
-                        },
-                        {
-                          "en": "stays active",
-                          "vi": "duy trì trạng thái hoạt động"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "older learners",
-                          "vi": "người học lớn tuổi"
-                        },
-                        {
-                          "en": "better memory",
-                          "vi": "trí nhớ tốt hơn"
-                        },
-                        {
-                          "en": "less memory loss",
-                          "vi": "ít suy giảm trí nhớ hơn"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "lifelong learning",
-                          "vi": "học tập suốt đời"
-                        },
-                        {
-                          "en": "happier and healthier life",
-                          "vi": "cuộc sống vui vẻ và khỏe mạnh hơn"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "regular learning",
-                        "vi": "việc học tập thường xuyên"
-                      },
-                      {
-                        "en": "exercises the brain",
-                        "vi": "rèn luyện trí não"
-                      },
-                      {
-                        "en": "sharp and healthy",
-                        "vi": "minh mẫn và khỏe mạnh"
-                      },
-                      {
-                        "en": "learn an instrument",
-                        "vi": "học một loại nhạc cụ"
-                      },
-                      {
-                        "en": "study a new language",
-                        "vi": "học một ngôn ngữ mới"
-                      },
-                      {
-                        "en": "stays active",
-                        "vi": "duy trì trạng thái hoạt động"
-                      },
-                      {
-                        "en": "older learners",
-                        "vi": "người học lớn tuổi"
-                      },
-                      {
-                        "en": "better memory",
-                        "vi": "trí nhớ tốt hơn"
-                      },
-                      {
-                        "en": "less memory loss",
-                        "vi": "ít suy giảm trí nhớ hơn"
-                      },
-                      {
-                        "en": "lifelong learning",
-                        "vi": "học tập suốt đời"
-                      },
-                      {
-                        "en": "happier and healthier life",
-                        "vi": "cuộc sống vui vẻ và khỏe mạnh hơn"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 03: NGƯỜI LỚN CÓ KINH NGHIỆM SỐNG VÀ MỤC TIÊU HỌC TẬP RÕ RÀNG",
-                    "point_vi": "Người lớn tuổi có nhiều kinh nghiệm sống và động lực rõ ràng, giúp họ hiểu bài sâu sắc hơn.",
-                    "point_en": "Older learners have rich life experience and clear goals, so they understand lessons deeply.",
-                    "point_collocations": [
-                      {
-                        "en": "rich life experience",
-                        "vi": "kinh nghiệm sống phong phú"
-                      },
-                      {
-                        "en": "clear goals",
-                        "vi": "mục tiêu rõ ràng"
-                      },
-                      {
-                        "en": "understand lessons deeply",
-                        "vi": "hiểu bài sâu sắc"
-                      }
-                    ],
-                    "evidence_vi": "Khác với nhiều bạn trẻ đôi khi học vì bị ép buộc, người lớn thường tự chọn những môn họ thực sự yêu thích hoặc cần thiết. Họ cũng dễ dàng liên hệ kiến thức mới với những trải nghiệm thực tế trong công việc và cuộc sống. Chính động lực rõ ràng và hiểu biết thực tế đó giúp người lớn đạt kết quả tốt dù bắt đầu muộn.",
-                    "evidence_en": "Unlike many young people, adults usually choose subjects they truly enjoy or need. They can also easily connect new knowledge with real experiences from their work and daily life. This clear motivation and practical understanding help older learners achieve strong results even when they start late.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "choose subjects",
-                          "vi": "lựa chọn môn học"
-                        },
-                        {
-                          "en": "truly enjoy",
-                          "vi": "thực sự yêu thích"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "connect new knowledge",
-                          "vi": "liên hệ kiến thức mới"
-                        },
-                        {
-                          "en": "real experiences",
-                          "vi": "trải nghiệm thực tế"
+                          "en": "useful skills",
+                          "vi": "những kỹ năng hữu ích"
                         },
                         {
                           "en": "daily life",
@@ -337450,245 +337906,499 @@ const ESSAY_DATA = [
                       ],
                       [
                         {
-                          "en": "clear motivation",
-                          "vi": "động lực rõ ràng"
+                          "en": "become knowledgeable",
+                          "vi": "trở nên hiểu biết"
                         },
                         {
-                          "en": "practical understanding",
-                          "vi": "hiểu biết thực tế"
+                          "en": "confident",
+                          "vi": "tự tin"
                         },
                         {
-                          "en": "achieve strong results",
-                          "vi": "đạt kết quả tốt"
+                          "en": "even when",
+                          "vi": "ngay cả khi"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "rich life experience",
-                        "vi": "kinh nghiệm sống phong phú"
+                        "en": "gain more knowledge and skills",
+                        "vi": "có thêm kiến thức và kỹ năng"
                       },
                       {
-                        "en": "clear goals",
-                        "vi": "mục tiêu rõ ràng"
+                        "en": "at any age",
+                        "vi": "ở bất kỳ độ tuổi nào"
                       },
                       {
-                        "en": "understand lessons deeply",
-                        "vi": "hiểu bài sâu sắc"
+                        "en": "learn new things",
+                        "vi": "học những điều mới"
                       },
                       {
-                        "en": "choose subjects",
-                        "vi": "lựa chọn môn học"
+                        "en": "understand",
+                        "vi": "hiểu"
                       },
                       {
-                        "en": "truly enjoy",
-                        "vi": "thực sự yêu thích"
+                        "en": "the world around us",
+                        "vi": "thế giới xung quanh chúng ta"
                       },
                       {
-                        "en": "connect new knowledge",
-                        "vi": "liên hệ kiến thức mới"
+                        "en": "develop skills",
+                        "vi": "phát triển kỹ năng"
                       },
                       {
-                        "en": "real experiences",
-                        "vi": "trải nghiệm thực tế"
+                        "en": "useful skills",
+                        "vi": "những kỹ năng hữu ích"
                       },
                       {
                         "en": "daily life",
                         "vi": "cuộc sống hằng ngày"
                       },
                       {
-                        "en": "clear motivation",
-                        "vi": "động lực rõ ràng"
+                        "en": "become knowledgeable",
+                        "vi": "trở nên hiểu biết"
                       },
                       {
-                        "en": "practical understanding",
-                        "vi": "hiểu biết thực tế"
+                        "en": "confident",
+                        "vi": "tự tin"
                       },
                       {
-                        "en": "achieve strong results",
-                        "vi": "đạt kết quả tốt"
+                        "en": "even when",
+                        "vi": "ngay cả khi"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 04: CÔNG NGHỆ HIỆN ĐẠI GIÚP VIỆC HỌC DỄ DÀNG Ở MỌI LÚC MỌI NƠI",
-                    "point_vi": "Ngày nay Internet và các khóa học trực tuyến giúp mọi người dễ dàng học tập dù ở bất kỳ độ tuổi nào.",
-                    "point_en": "Nowadays, the Internet and online courses make it easy for anyone to learn at any age.",
+                    "title": "LÝ DO ĐỒNG Ý 02: THÊM CƠ HỘI VIỆC LÀM VÀ CẢI THIỆN SỰ NGHIỆP",
+                    "point_vi": "Học tập giúp người lớn tuổi có thêm cơ hội việc làm và cải thiện sự nghiệp.",
+                    "point_en": "Learning gives older people more job opportunities and helps them improve their careers.",
                     "point_collocations": [
                       {
-                        "en": "online courses",
-                        "vi": "các khóa học trực tuyến"
+                        "en": "job opportunities",
+                        "vi": "cơ hội việc làm"
                       },
                       {
-                        "en": "at any age",
-                        "vi": "ở bất kỳ độ tuổi nào"
+                        "en": "improve their careers",
+                        "vi": "cải thiện sự nghiệp"
                       }
                     ],
-                    "evidence_vi": "Người bận rộn không cần phải đến lớp hằng ngày mà có thể học qua video, ứng dụng điện thoại hoặc lớp học buổi tối. Họ có thể tự chọn tốc độ học phù hợp và xem lại bài giảng nhiều lần đến khi hiểu rõ. Nhờ sự linh hoạt này, tuổi tác hay thời gian không còn là rào cản lớn đối với việc học.",
-                    "evidence_en": "Busy people do not need to go to school every day because they can study through videos, phone apps, or evening classes. They can choose a comfortable learning pace and replay lessons many times until they understand clearly. Thanks to this flexibility, age and time are no longer big barriers to learning.",
+                    "evidence_vi": "Một số người có thể học thêm kỹ năng mới để tìm kiếm một công việc tốt hơn. Những người muốn thay đổi nghề nghiệp có thể tham gia các khóa học để chuẩn bị cho công việc mới. Nhờ đó, họ có thể cải thiện thu nhập và có một cuộc sống ổn định hơn.",
+                    "evidence_en": "Some people can learn new skills to look for a better job. People who want to change their careers can take courses to prepare for a new job. As a result, they can improve their income and have a more stable life.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "evening classes",
-                          "vi": "lớp học buổi tối"
+                          "en": "learn new skills",
+                          "vi": "học kỹ năng mới"
                         },
                         {
-                          "en": "phone apps",
-                          "vi": "ứng dụng điện thoại"
+                          "en": "look for a job",
+                          "vi": "tìm kiếm công việc"
+                        },
+                        {
+                          "en": "a better job",
+                          "vi": "một công việc tốt hơn"
                         }
                       ],
                       [
                         {
-                          "en": "learning pace",
-                          "vi": "tốc độ học"
+                          "en": "change careers",
+                          "vi": "thay đổi nghề nghiệp"
                         },
                         {
-                          "en": "replay lessons",
-                          "vi": "xem lại bài giảng"
+                          "en": "take courses",
+                          "vi": "tham gia các khóa học"
+                        },
+                        {
+                          "en": "prepare for",
+                          "vi": "chuẩn bị cho"
                         }
                       ],
                       [
                         {
-                          "en": "thanks to",
-                          "vi": "nhờ vào"
+                          "en": "as a result",
+                          "vi": "nhờ đó, kết quả là"
                         },
                         {
-                          "en": "big barriers",
-                          "vi": "rào cản lớn"
+                          "en": "improve their income",
+                          "vi": "cải thiện thu nhập"
+                        },
+                        {
+                          "en": "a stable life",
+                          "vi": "cuộc sống ổn định"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "online courses",
-                        "vi": "các khóa học trực tuyến"
+                        "en": "job opportunities",
+                        "vi": "cơ hội việc làm"
                       },
                       {
-                        "en": "at any age",
-                        "vi": "ở bất kỳ độ tuổi nào"
+                        "en": "improve their careers",
+                        "vi": "cải thiện sự nghiệp"
                       },
                       {
-                        "en": "evening classes",
-                        "vi": "lớp học buổi tối"
+                        "en": "learn new skills",
+                        "vi": "học kỹ năng mới"
                       },
                       {
-                        "en": "phone apps",
-                        "vi": "ứng dụng điện thoại"
+                        "en": "look for a job",
+                        "vi": "tìm kiếm công việc"
                       },
                       {
-                        "en": "learning pace",
-                        "vi": "tốc độ học"
+                        "en": "a better job",
+                        "vi": "một công việc tốt hơn"
                       },
                       {
-                        "en": "replay lessons",
-                        "vi": "xem lại bài giảng"
+                        "en": "change careers",
+                        "vi": "thay đổi nghề nghiệp"
                       },
                       {
-                        "en": "thanks to",
-                        "vi": "nhờ vào"
+                        "en": "take courses",
+                        "vi": "tham gia các khóa học"
                       },
                       {
-                        "en": "big barriers",
-                        "vi": "rào cản lớn"
+                        "en": "prepare for",
+                        "vi": "chuẩn bị cho"
+                      },
+                      {
+                        "en": "as a result",
+                        "vi": "nhờ đó, kết quả là"
+                      },
+                      {
+                        "en": "improve their income",
+                        "vi": "cải thiện thu nhập"
+                      },
+                      {
+                        "en": "a stable life",
+                        "vi": "cuộc sống ổn định"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 05: MANG LẠI NIỀM VUI, SỰ TỰ TIN VÀ CÁC MỐI QUAN HỆ MỚI",
-                    "point_vi": "Tiếp tục học hỏi giúp người lớn mở rộng các mối quan hệ xã hội và cảm thấy cuộc sống ý nghĩa hơn.",
-                    "point_en": "Continuing to learn helps adults build new friendships and feel that life is more meaningful.",
+                    "title": "LÝ DO ĐỒNG Ý 03: DUY TRÌ TRÍ ÓC KHỎE MẠNH VÀ NĂNG ĐỘNG",
+                    "point_vi": "Học tập giúp con người duy trì trí óc khỏe mạnh và năng động.",
+                    "point_en": "Learning helps people keep their minds healthy and active.",
                     "point_collocations": [
                       {
-                        "en": "continuing to learn",
-                        "vi": "tiếp tục học hỏi"
-                      },
-                      {
-                        "en": "build new friendships",
-                        "vi": "xây dựng tình bạn mới"
-                      },
-                      {
-                        "en": "more meaningful",
-                        "vi": "ý nghĩa hơn"
+                        "en": "keep their minds healthy and active",
+                        "vi": "duy trì trí óc khỏe mạnh và năng động"
                       }
                     ],
-                    "evidence_vi": "Khi tham gia các lớp học nấu ăn, vẽ tranh hay ngoại ngữ, họ có cơ hội gặp gỡ nhiều người có chung sở thích. Việc hoàn thành một mục tiêu mới còn mang lại cảm giác tự hào và tăng sự tự tin trong cuộc sống. Hơn nữa, cha mẹ và ông bà chăm học còn trở thành tấm gương tích cực cho con cháu noi theo.",
-                    "evidence_en": "When adults join cooking, painting, or language classes, they can meet many friends with the same hobbies. Completing a new goal also brings a sense of pride and boosts their self-confidence in daily life. Furthermore, when parents and grandparents keep learning, they become great role models for younger generations.",
+                    "evidence_vi": "Việc đọc sách hoặc học một ngôn ngữ mới giúp não bộ thường xuyên hoạt động. Những hoạt động này giúp người lớn tuổi rèn luyện trí nhớ và khả năng tư duy. Điều này giúp họ cảm thấy minh mẫn và tích cực hơn trong cuộc sống.",
+                    "evidence_en": "Reading books or learning a new language keeps the brain active. These activities help older people improve their memory and thinking skills. This helps them feel more mentally active and positive in life.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "language classes",
-                          "vi": "lớp học ngoại ngữ"
+                          "en": "read books",
+                          "vi": "đọc sách"
                         },
                         {
-                          "en": "same hobbies",
-                          "vi": "cùng sở thích"
+                          "en": "learn a new language",
+                          "vi": "học một ngôn ngữ mới"
+                        },
+                        {
+                          "en": "keep the brain active",
+                          "vi": "duy trì hoạt động của não bộ"
                         }
                       ],
                       [
                         {
-                          "en": "completing a new goal",
-                          "vi": "hoàn thành một mục tiêu mới"
+                          "en": "activities",
+                          "vi": "hoạt động"
                         },
                         {
-                          "en": "sense of pride",
-                          "vi": "cảm giác tự hào"
+                          "en": "improve memory",
+                          "vi": "cải thiện trí nhớ"
                         },
                         {
-                          "en": "boosts their self-confidence",
-                          "vi": "tăng cường sự tự tin"
+                          "en": "thinking skills",
+                          "vi": "kỹ năng tư duy"
                         }
                       ],
                       [
                         {
-                          "en": "great role models",
-                          "vi": "tấm gương tuyệt vời"
+                          "en": "mentally active",
+                          "vi": "minh mẫn, năng động về trí óc"
                         },
                         {
-                          "en": "younger generations",
-                          "vi": "thế hệ trẻ hơn"
+                          "en": "positive",
+                          "vi": "tích cực"
+                        },
+                        {
+                          "en": "in life",
+                          "vi": "trong cuộc sống"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "continuing to learn",
-                        "vi": "tiếp tục học hỏi"
+                        "en": "keep their minds healthy and active",
+                        "vi": "duy trì trí óc khỏe mạnh và năng động"
                       },
                       {
-                        "en": "build new friendships",
-                        "vi": "xây dựng tình bạn mới"
+                        "en": "read books",
+                        "vi": "đọc sách"
                       },
                       {
-                        "en": "more meaningful",
-                        "vi": "ý nghĩa hơn"
+                        "en": "learn a new language",
+                        "vi": "học một ngôn ngữ mới"
                       },
                       {
-                        "en": "language classes",
-                        "vi": "lớp học ngoại ngữ"
+                        "en": "keep the brain active",
+                        "vi": "duy trì hoạt động của não bộ"
                       },
                       {
-                        "en": "same hobbies",
-                        "vi": "cùng sở thích"
+                        "en": "activities",
+                        "vi": "hoạt động"
                       },
                       {
-                        "en": "completing a new goal",
-                        "vi": "hoàn thành một mục tiêu mới"
+                        "en": "improve memory",
+                        "vi": "cải thiện trí nhớ"
                       },
                       {
-                        "en": "sense of pride",
-                        "vi": "cảm giác tự hào"
+                        "en": "thinking skills",
+                        "vi": "kỹ năng tư duy"
                       },
                       {
-                        "en": "boosts their self-confidence",
-                        "vi": "tăng cường sự tự tin"
+                        "en": "mentally active",
+                        "vi": "minh mẫn, năng động về trí óc"
                       },
                       {
-                        "en": "great role models",
-                        "vi": "tấm gương tuyệt vời"
+                        "en": "positive",
+                        "vi": "tích cực"
                       },
                       {
-                        "en": "younger generations",
-                        "vi": "thế hệ trẻ hơn"
+                        "en": "in life",
+                        "vi": "trong cuộc sống"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: THEO ĐUỔI SỞ THÍCH VÀ THỰC HIỆN ƯỚC MƠ CÁ NHÂN",
+                    "point_vi": "Học tập giúp mọi người theo đuổi sở thích và thực hiện những ước mơ cá nhân.",
+                    "point_en": "Learning helps people follow their interests and achieve personal dreams.",
+                    "point_collocations": [
+                      {
+                        "en": "follow their interests",
+                        "vi": "theo đuổi sở thích"
+                      },
+                      {
+                        "en": "achieve personal dreams",
+                        "vi": "thực hiện những ước mơ cá nhân"
+                      }
+                    ],
+                    "evidence_vi": "Một số người có thể học chơi nhạc cụ hoặc vẽ tranh dù họ chưa từng có cơ hội làm điều đó khi còn trẻ. Họ có thể tham gia các lớp học để khám phá những khả năng mới của bản thân. Những trải nghiệm này giúp họ tận hưởng cuộc sống và cảm thấy hài lòng hơn với bản thân.",
+                    "evidence_en": "Some people can learn to play musical instruments or paint even if they did not have the chance to do so when they were young. They can join classes to discover new abilities. These experiences help them enjoy life and feel more satisfied with themselves.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "play musical instruments",
+                          "vi": "chơi nhạc cụ"
+                        },
+                        {
+                          "en": "paint",
+                          "vi": "vẽ tranh"
+                        },
+                        {
+                          "en": "have the chance to",
+                          "vi": "có cơ hội làm gì"
+                        },
+                        {
+                          "en": "when they were young",
+                          "vi": "khi họ còn trẻ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "join classes",
+                          "vi": "tham gia các lớp học"
+                        },
+                        {
+                          "en": "discover",
+                          "vi": "khám phá"
+                        },
+                        {
+                          "en": "abilities",
+                          "vi": "khả năng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "experiences",
+                          "vi": "những trải nghiệm"
+                        },
+                        {
+                          "en": "enjoy life",
+                          "vi": "tận hưởng cuộc sống"
+                        },
+                        {
+                          "en": "feel satisfied with",
+                          "vi": "cảm thấy hài lòng với"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "follow their interests",
+                        "vi": "theo đuổi sở thích"
+                      },
+                      {
+                        "en": "achieve personal dreams",
+                        "vi": "thực hiện những ước mơ cá nhân"
+                      },
+                      {
+                        "en": "play musical instruments",
+                        "vi": "chơi nhạc cụ"
+                      },
+                      {
+                        "en": "paint",
+                        "vi": "vẽ tranh"
+                      },
+                      {
+                        "en": "have the chance to",
+                        "vi": "có cơ hội làm gì"
+                      },
+                      {
+                        "en": "when they were young",
+                        "vi": "khi họ còn trẻ"
+                      },
+                      {
+                        "en": "join classes",
+                        "vi": "tham gia các lớp học"
+                      },
+                      {
+                        "en": "discover",
+                        "vi": "khám phá"
+                      },
+                      {
+                        "en": "abilities",
+                        "vi": "khả năng"
+                      },
+                      {
+                        "en": "experiences",
+                        "vi": "những trải nghiệm"
+                      },
+                      {
+                        "en": "enjoy life",
+                        "vi": "tận hưởng cuộc sống"
+                      },
+                      {
+                        "en": "feel satisfied with",
+                        "vi": "cảm thấy hài lòng với"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: THÍCH NGHI VỚI NHỮNG THAY ĐỔI TRONG XÃ HỘI HIỆN ĐẠI",
+                    "point_vi": "Học tập giúp mọi người thích nghi với những thay đổi trong xã hội hiện đại.",
+                    "point_en": "Learning helps people adapt to changes in modern society.",
+                    "point_collocations": [
+                      {
+                        "en": "adapt to changes",
+                        "vi": "thích nghi với những thay đổi"
+                      },
+                      {
+                        "en": "modern society",
+                        "vi": "xã hội hiện đại"
+                      }
+                    ],
+                    "evidence_vi": "Công nghệ phát triển nhanh chóng nên mọi người cần học cách sử dụng những thiết bị và ứng dụng mới. Người lớn tuổi có thể học cách sử dụng Internet để liên lạc với gia đình và tìm kiếm thông tin. Nhờ học hỏi những điều mới, họ có thể tự tin hơn khi sống trong một xã hội hiện đại.",
+                    "evidence_en": "Technology develops quickly, so people need to learn how to use new devices and applications. Older people can learn how to use the Internet to contact their families and search for information. By learning new things, they can feel more confident living in modern society.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "develop quickly",
+                          "vi": "phát triển nhanh chóng"
+                        },
+                        {
+                          "en": "learn how to",
+                          "vi": "học cách"
+                        },
+                        {
+                          "en": "devices",
+                          "vi": "thiết bị"
+                        },
+                        {
+                          "en": "applications",
+                          "vi": "ứng dụng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "older people",
+                          "vi": "người lớn tuổi"
+                        },
+                        {
+                          "en": "contact their families",
+                          "vi": "liên lạc với gia đình"
+                        },
+                        {
+                          "en": "search for information",
+                          "vi": "tìm kiếm thông tin"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "learn new things",
+                          "vi": "học hỏi những điều mới"
+                        },
+                        {
+                          "en": "feel confident",
+                          "vi": "cảm thấy tự tin"
+                        },
+                        {
+                          "en": "modern society",
+                          "vi": "xã hội hiện đại"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "adapt to changes",
+                        "vi": "thích nghi với những thay đổi"
+                      },
+                      {
+                        "en": "modern society",
+                        "vi": "xã hội hiện đại"
+                      },
+                      {
+                        "en": "develop quickly",
+                        "vi": "phát triển nhanh chóng"
+                      },
+                      {
+                        "en": "learn how to",
+                        "vi": "học cách"
+                      },
+                      {
+                        "en": "devices",
+                        "vi": "thiết bị"
+                      },
+                      {
+                        "en": "applications",
+                        "vi": "ứng dụng"
+                      },
+                      {
+                        "en": "older people",
+                        "vi": "người lớn tuổi"
+                      },
+                      {
+                        "en": "contact their families",
+                        "vi": "liên lạc với gia đình"
+                      },
+                      {
+                        "en": "search for information",
+                        "vi": "tìm kiếm thông tin"
+                      },
+                      {
+                        "en": "learn new things",
+                        "vi": "học hỏi những điều mới"
+                      },
+                      {
+                        "en": "feel confident",
+                        "vi": "cảm thấy tự tin"
+                      },
+                      {
+                        "en": "modern society",
+                        "vi": "xã hội hiện đại"
                       }
                     ]
                   }
@@ -337698,52 +338408,96 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO 01: PHÁT TRIỂN NĂNG LỰC VÀ KHÁM PHÁ SỞ THÍCH MỚI",
-                    "point_vi": "Học tập suốt đời cho phép mọi người phát triển năng lực cá nhân và khám phá những sở thích mới ở bất kỳ độ tuổi nào.",
-                    "point_en": "Lifelong learning enables people to develop new abilities and explore fresh personal interests at any stage of life.",
+                    "title": "LÝ DO ĐỒNG Ý 01: LIÊN TỤC MỞ RỘNG KIẾN THỨC VÀ PHÁT TRIỂN NĂNG LỰC CÁ NHÂN",
+                    "point_vi": "Học tập suốt đời giúp con người liên tục mở rộng kiến thức và phát triển năng lực cá nhân.",
+                    "point_en": "Lifelong learning allows people to continuously expand their knowledge and develop their personal abilities.",
                     "point_collocations": [
                       {
                         "en": "lifelong learning",
                         "vi": "học tập suốt đời"
                       },
                       {
-                        "en": "develop new abilities",
-                        "vi": "phát triển năng lực mới"
+                        "en": "expand their knowledge",
+                        "vi": "mở rộng kiến thức"
                       },
                       {
-                        "en": "fresh personal interests",
-                        "vi": "sở thích cá nhân mới mẻ"
+                        "en": "develop their personal abilities",
+                        "vi": "phát triển năng lực cá nhân"
                       }
                     ],
-                    "evidence_vi": "Người trưởng thành ở mọi lứa tuổi vẫn có thể thành thạo nhiều kỹ năng thực tế như nấu ăn, nhiếp ảnh hoặc một ngoại ngữ mới. Việc tham gia các lớp học cộng đồng sau giờ làm hay khi nghỉ hưu mang lại niềm vui, sự tự hào và mục tiêu sống rõ ràng hơn.",
-                    "evidence_en": "Adults of all ages remain fully capable of mastering practical skills such as cooking, photography, or a foreign language. Joining community courses after work or during retirement brings daily joy, pride, and a stronger sense of purpose.",
+                    "evidence_vi": "Kiến thức không ngừng thay đổi, vì vậy việc tiếp tục học tập giúp mọi người cập nhật thông tin và hiểu rõ hơn về những vấn đề mới trong xã hội. Việc tiếp xúc với những lĩnh vực mới giúp người học mở rộng kiến thức và nhìn nhận vấn đề từ nhiều góc độ khác nhau. Quá trình học tập cũng khuyến khích tư duy phản biện và giúp con người đưa ra những quyết định sáng suốt hơn. Do đó, tuổi tác không nên là lý do khiến một người ngừng phát triển kiến thức và năng lực của mình.",
+                    "evidence_en": "Knowledge is constantly changing, so continuing to learn allows people to stay informed and gain a better understanding of new issues in society. Exposure to new fields helps learners broaden their knowledge and view issues from different perspectives. The learning process also encourages critical thinking and helps people make wiser decisions. Therefore, age should not be a reason for someone to stop developing their knowledge and abilities.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "fully capable of",
-                          "vi": "hoàn toàn có khả năng"
+                          "en": "lifelong learning",
+                          "vi": "học tập suốt đời"
                         },
                         {
-                          "en": "mastering practical skills",
-                          "vi": "thành thạo kỹ năng thực tế"
+                          "en": "constantly changing",
+                          "vi": "không ngừng thay đổi"
                         },
                         {
-                          "en": "foreign language",
-                          "vi": "ngoại ngữ"
+                          "en": "stay informed",
+                          "vi": "cập nhật thông tin"
+                        },
+                        {
+                          "en": "gain a better understanding of",
+                          "vi": "hiểu rõ hơn về"
+                        },
+                        {
+                          "en": "social issues",
+                          "vi": "các vấn đề xã hội"
                         }
                       ],
                       [
                         {
-                          "en": "joining community courses",
-                          "vi": "tham gia các khóa học cộng đồng"
+                          "en": "exposure to",
+                          "vi": "sự tiếp xúc với"
                         },
                         {
-                          "en": "during retirement",
-                          "vi": "trong thời gian nghỉ hưu"
+                          "en": "broaden one's knowledge",
+                          "vi": "mở rộng kiến thức"
                         },
                         {
-                          "en": "sense of purpose",
-                          "vi": "mục tiêu sống rõ ràng"
+                          "en": "view issues",
+                          "vi": "nhìn nhận vấn đề"
+                        },
+                        {
+                          "en": "different perspectives",
+                          "vi": "những góc nhìn khác nhau"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "learning process",
+                          "vi": "quá trình học tập"
+                        },
+                        {
+                          "en": "encourage",
+                          "vi": "khuyến khích"
+                        },
+                        {
+                          "en": "critical thinking",
+                          "vi": "tư duy phản biện"
+                        },
+                        {
+                          "en": "make wise decisions",
+                          "vi": "đưa ra quyết định sáng suốt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "age",
+                          "vi": "tuổi tác"
+                        },
+                        {
+                          "en": "stop doing something",
+                          "vi": "ngừng làm gì"
+                        },
+                        {
+                          "en": "develop knowledge and abilities",
+                          "vi": "phát triển kiến thức và năng lực"
                         }
                       ]
                     ],
@@ -337753,214 +338507,752 @@ const ESSAY_DATA = [
                         "vi": "học tập suốt đời"
                       },
                       {
-                        "en": "develop new abilities",
-                        "vi": "phát triển năng lực mới"
+                        "en": "expand their knowledge",
+                        "vi": "mở rộng kiến thức"
                       },
                       {
-                        "en": "fresh personal interests",
-                        "vi": "sở thích cá nhân mới mẻ"
+                        "en": "develop their personal abilities",
+                        "vi": "phát triển năng lực cá nhân"
                       },
                       {
-                        "en": "fully capable of",
-                        "vi": "hoàn toàn có khả năng"
+                        "en": "lifelong learning",
+                        "vi": "học tập suốt đời"
                       },
                       {
-                        "en": "mastering practical skills",
-                        "vi": "thành thạo kỹ năng thực tế"
+                        "en": "constantly changing",
+                        "vi": "không ngừng thay đổi"
                       },
                       {
-                        "en": "foreign language",
-                        "vi": "ngoại ngữ"
+                        "en": "stay informed",
+                        "vi": "cập nhật thông tin"
                       },
                       {
-                        "en": "joining community courses",
-                        "vi": "tham gia các khóa học cộng đồng"
+                        "en": "gain a better understanding of",
+                        "vi": "hiểu rõ hơn về"
                       },
                       {
-                        "en": "during retirement",
-                        "vi": "trong thời gian nghỉ hưu"
+                        "en": "social issues",
+                        "vi": "các vấn đề xã hội"
                       },
                       {
-                        "en": "sense of purpose",
-                        "vi": "mục tiêu sống rõ ràng"
+                        "en": "exposure to",
+                        "vi": "sự tiếp xúc với"
+                      },
+                      {
+                        "en": "broaden one's knowledge",
+                        "vi": "mở rộng kiến thức"
+                      },
+                      {
+                        "en": "view issues",
+                        "vi": "nhìn nhận vấn đề"
+                      },
+                      {
+                        "en": "different perspectives",
+                        "vi": "những góc nhìn khác nhau"
+                      },
+                      {
+                        "en": "learning process",
+                        "vi": "quá trình học tập"
+                      },
+                      {
+                        "en": "encourage",
+                        "vi": "khuyến khích"
+                      },
+                      {
+                        "en": "critical thinking",
+                        "vi": "tư duy phản biện"
+                      },
+                      {
+                        "en": "make wise decisions",
+                        "vi": "đưa ra quyết định sáng suốt"
+                      },
+                      {
+                        "en": "age",
+                        "vi": "tuổi tác"
+                      },
+                      {
+                        "en": "stop doing something",
+                        "vi": "ngừng làm gì"
+                      },
+                      {
+                        "en": "develop knowledge and abilities",
+                        "vi": "phát triển kiến thức và năng lực"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO 02: DUY TRÌ KHẢ NĂNG CẠNH TRANH TRONG CÔNG VIỆC",
-                    "point_vi": "Tiếp tục học thêm kỹ năng mới giúp người lao động duy trì lợi thế cạnh tranh trong thị trường việc làm thay đổi nhanh chóng.",
-                    "point_en": "Continuing to learn new skills helps employees remain competitive in a fast-changing job market.",
+                    "title": "LÝ DO ĐỒNG Ý 02: DUY TRÌ KHẢ NĂNG CẠNH TRANH TRÊN THỊ TRƯỜNG LAO ĐỘNG",
+                    "point_vi": "Việc tiếp tục học tập giúp người trưởng thành duy trì khả năng cạnh tranh trên thị trường lao động.",
+                    "point_en": "Continuing education helps adults remain competitive in the job market.",
                     "point_collocations": [
                       {
-                        "en": "learn new skills",
-                        "vi": "học kỹ năng mới"
+                        "en": "continuing education",
+                        "vi": "việc tiếp tục học tập"
                       },
                       {
                         "en": "remain competitive",
-                        "vi": "duy trì lợi thế cạnh tranh"
+                        "vi": "duy trì khả năng cạnh tranh"
                       },
                       {
-                        "en": "fast-changing job market",
-                        "vi": "thị trường việc làm thay đổi nhanh chóng"
+                        "en": "in the job market",
+                        "vi": "trên thị trường lao động"
                       }
                     ],
-                    "evidence_vi": "Công nghệ hiện đại và các công cụ kỹ thuật số đang thay đổi yêu cầu của hầu hết mọi ngành nghề với tốc độ rất nhanh. Nhân viên ở độ tuổi trung niên có thể tham gia các khóa đào tạo ngắn hạn để cập nhật kỹ năng máy tính, chuyển đổi nghề nghiệp thuận lợi và đủ điều kiện thăng tiến.",
-                    "evidence_en": "Modern technology and digital tools are transforming the requirements of nearly every industry at a fast pace. Mid-career workers can take short training courses to update their computer skills, switch careers smoothly, and qualify for meaningful promotions.",
+                    "evidence_vi": "Nhiều ngành nghề thay đổi do sự phát triển của công nghệ và những yêu cầu mới từ doanh nghiệp. Người lao động cần cập nhật kiến thức chuyên môn và học thêm kỹ năng để đáp ứng những thay đổi này. Những người sẵn sàng học hỏi có thể tìm kiếm cơ hội thăng tiến hoặc chuyển sang những lĩnh vực có triển vọng tốt hơn. Điều này đặc biệt quan trọng đối với những người muốn thay đổi nghề nghiệp hoặc quay trở lại thị trường lao động sau một thời gian nghỉ việc.",
+                    "evidence_en": "Many industries are changing because of technological development and new requirements from employers. Workers need to update their professional knowledge and acquire additional skills to meet these changes. People who are willing to learn can seek promotion opportunities or move into fields with better prospects. This is particularly important for people who want to change careers or return to the job market after a period away from work.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "modern technology",
-                          "vi": "công nghệ hiện đại"
+                          "en": "industries",
+                          "vi": "các ngành nghề"
                         },
                         {
-                          "en": "digital tools",
-                          "vi": "công cụ kỹ thuật số"
+                          "en": "technological development",
+                          "vi": "sự phát triển công nghệ"
                         },
                         {
-                          "en": "at a fast pace",
-                          "vi": "với tốc độ nhanh"
+                          "en": "requirements",
+                          "vi": "yêu cầu"
+                        },
+                        {
+                          "en": "employers",
+                          "vi": "nhà tuyển dụng"
                         }
                       ],
                       [
                         {
-                          "en": "short training courses",
-                          "vi": "các khóa đào tạo ngắn hạn"
+                          "en": "update knowledge",
+                          "vi": "cập nhật kiến thức"
                         },
                         {
-                          "en": "switch careers smoothly",
-                          "vi": "chuyển đổi nghề nghiệp thuận lợi"
+                          "en": "professional knowledge",
+                          "vi": "kiến thức chuyên môn"
                         },
                         {
-                          "en": "qualify for meaningful promotions",
-                          "vi": "đủ điều kiện thăng tiến"
+                          "en": "acquire additional skills",
+                          "vi": "tiếp thu thêm kỹ năng"
+                        },
+                        {
+                          "en": "meet requirements",
+                          "vi": "đáp ứng yêu cầu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "be willing to do something",
+                          "vi": "sẵn sàng làm gì"
+                        },
+                        {
+                          "en": "seek opportunities",
+                          "vi": "tìm kiếm cơ hội"
+                        },
+                        {
+                          "en": "promotion opportunities",
+                          "vi": "cơ hội thăng tiến"
+                        },
+                        {
+                          "en": "career prospects",
+                          "vi": "triển vọng nghề nghiệp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "change careers",
+                          "vi": "thay đổi nghề nghiệp"
+                        },
+                        {
+                          "en": "return to the job market",
+                          "vi": "quay trở lại thị trường lao động"
+                        },
+                        {
+                          "en": "a period away from work",
+                          "vi": "một khoảng thời gian không làm việc"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "learn new skills",
-                        "vi": "học kỹ năng mới"
+                        "en": "continuing education",
+                        "vi": "việc tiếp tục học tập"
                       },
                       {
                         "en": "remain competitive",
-                        "vi": "duy trì lợi thế cạnh tranh"
+                        "vi": "duy trì khả năng cạnh tranh"
                       },
                       {
-                        "en": "fast-changing job market",
-                        "vi": "thị trường việc làm thay đổi nhanh chóng"
+                        "en": "in the job market",
+                        "vi": "trên thị trường lao động"
                       },
                       {
-                        "en": "modern technology",
-                        "vi": "công nghệ hiện đại"
+                        "en": "industries",
+                        "vi": "các ngành nghề"
                       },
                       {
-                        "en": "digital tools",
-                        "vi": "công cụ kỹ thuật số"
+                        "en": "technological development",
+                        "vi": "sự phát triển công nghệ"
                       },
                       {
-                        "en": "at a fast pace",
-                        "vi": "với tốc độ nhanh"
+                        "en": "requirements",
+                        "vi": "yêu cầu"
                       },
                       {
-                        "en": "short training courses",
-                        "vi": "các khóa đào tạo ngắn hạn"
+                        "en": "employers",
+                        "vi": "nhà tuyển dụng"
                       },
                       {
-                        "en": "switch careers smoothly",
-                        "vi": "chuyển đổi nghề nghiệp thuận lợi"
+                        "en": "update knowledge",
+                        "vi": "cập nhật kiến thức"
                       },
                       {
-                        "en": "qualify for meaningful promotions",
-                        "vi": "đủ điều kiện thăng tiến"
+                        "en": "professional knowledge",
+                        "vi": "kiến thức chuyên môn"
+                      },
+                      {
+                        "en": "acquire additional skills",
+                        "vi": "tiếp thu thêm kỹ năng"
+                      },
+                      {
+                        "en": "meet requirements",
+                        "vi": "đáp ứng yêu cầu"
+                      },
+                      {
+                        "en": "be willing to do something",
+                        "vi": "sẵn sàng làm gì"
+                      },
+                      {
+                        "en": "seek opportunities",
+                        "vi": "tìm kiếm cơ hội"
+                      },
+                      {
+                        "en": "promotion opportunities",
+                        "vi": "cơ hội thăng tiến"
+                      },
+                      {
+                        "en": "career prospects",
+                        "vi": "triển vọng nghề nghiệp"
+                      },
+                      {
+                        "en": "change careers",
+                        "vi": "thay đổi nghề nghiệp"
+                      },
+                      {
+                        "en": "return to the job market",
+                        "vi": "quay trở lại thị trường lao động"
+                      },
+                      {
+                        "en": "a period away from work",
+                        "vi": "một khoảng thời gian không làm việc"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO 03: GIỮ TRÍ NÃO MINH MẪN VÀ BẢO VỆ SỨC KHỎE TINH THẦN",
-                    "point_vi": "Việc học tập thường xuyên giúp duy trì trí não linh hoạt và bảo vệ sức khỏe tinh thần khi con người lớn tuổi.",
-                    "point_en": "Regular learning keeps the brain active and protects long-term mental health as people grow older.",
+                    "title": "LÝ DO ĐỒNG Ý 03: DUY TRÌ SỨC KHỎE TINH THẦN VÀ LÀM CHẬM SUY GIẢM NHẬN THỨC",
+                    "point_vi": "Học tập suốt đời góp phần duy trì sức khỏe tinh thần và làm chậm sự suy giảm nhận thức.",
+                    "point_en": "Lifelong learning contributes to mental well-being and helps slow cognitive decline.",
                     "point_collocations": [
                       {
-                        "en": "keeps the brain active",
-                        "vi": "giữ trí não hoạt động linh hoạt"
+                        "en": "contribute to",
+                        "vi": "góp phần vào"
                       },
                       {
-                        "en": "long-term mental health",
-                        "vi": "sức khỏe tinh thần lâu dài"
+                        "en": "mental well-being",
+                        "vi": "sức khỏe tinh thần"
                       },
                       {
-                        "en": "grow older",
-                        "vi": "lớn tuổi hơn"
+                        "en": "slow cognitive decline",
+                        "vi": "làm chậm sự suy giảm nhận thức"
                       }
                     ],
-                    "evidence_vi": "Các nghiên cứu y tế cho thấy việc đọc sách đều đặn, giải câu đố và tìm hiểu môn học mới giúp giữ trí nhớ sắc bén hơn ở tuổi già. Duy trì sự năng động về mặt tinh thần cũng giúp giảm cảm giác buồn chán và cô đơn sau khi nghỉ hưu.",
-                    "evidence_en": "Health studies show that regular reading, puzzle solving, and studying new subjects help keep memory sharp in later life. Staying mentally active also reduces feelings of boredom and loneliness during retirement.",
+                    "evidence_vi": "Những hoạt động đòi hỏi trí não như học ngoại ngữ, giải câu đố hoặc nghiên cứu một lĩnh vực mới giúp kích thích hoạt động nhận thức. Việc thường xuyên tiếp thu kiến thức mới tạo cơ hội cho con người rèn luyện trí nhớ và duy trì khả năng tư duy. Ngoài lợi ích về nhận thức, việc tham gia các khóa học còn giúp người lớn tuổi duy trì cảm giác có mục tiêu và động lực trong cuộc sống. Những lợi ích này có thể góp phần cải thiện chất lượng cuộc sống và giúp họ duy trì thái độ tích cực khi về già.",
+                    "evidence_en": "Activities that challenge the brain, such as learning foreign languages, solving puzzles, or exploring new fields, help stimulate cognitive activity. Regularly acquiring new knowledge gives people opportunities to exercise their memory and maintain their thinking abilities. In addition to cognitive benefits, taking courses helps older adults maintain a sense of purpose and motivation in life. These benefits can improve their quality of life and help them maintain a positive attitude as they grow older.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "puzzle solving",
+                          "en": "challenge the brain",
+                          "vi": "thử thách trí não"
+                        },
+                        {
+                          "en": "solve puzzles",
                           "vi": "giải câu đố"
                         },
                         {
-                          "en": "keep memory sharp",
-                          "vi": "giữ trí nhớ sắc bén"
+                          "en": "explore new fields",
+                          "vi": "khám phá lĩnh vực mới"
                         },
                         {
-                          "en": "in later life",
-                          "vi": "khi về già"
+                          "en": "stimulate cognitive activity",
+                          "vi": "kích thích hoạt động nhận thức"
                         }
                       ],
                       [
                         {
-                          "en": "staying mentally active",
-                          "vi": "duy trì sự năng động về tinh thần"
+                          "en": "acquire knowledge",
+                          "vi": "tiếp thu kiến thức"
                         },
                         {
-                          "en": "boredom and loneliness",
-                          "vi": "sự buồn chán và cô đơn"
+                          "en": "exercise one's memory",
+                          "vi": "rèn luyện trí nhớ"
                         },
                         {
-                          "en": "during retirement",
-                          "vi": "khi nghỉ hưu"
+                          "en": "maintain",
+                          "vi": "duy trì"
+                        },
+                        {
+                          "en": "thinking abilities",
+                          "vi": "khả năng tư duy"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "in addition to",
+                          "vi": "ngoài ... ra"
+                        },
+                        {
+                          "en": "cognitive benefits",
+                          "vi": "lợi ích về nhận thức"
+                        },
+                        {
+                          "en": "a sense of purpose",
+                          "vi": "cảm giác có mục tiêu"
+                        },
+                        {
+                          "en": "motivation",
+                          "vi": "động lực"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "contribute to",
+                          "vi": "góp phần vào"
+                        },
+                        {
+                          "en": "quality of life",
+                          "vi": "chất lượng cuộc sống"
+                        },
+                        {
+                          "en": "maintain a positive attitude",
+                          "vi": "duy trì thái độ tích cực"
+                        },
+                        {
+                          "en": "grow older",
+                          "vi": "ngày càng lớn tuổi"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "keeps the brain active",
-                        "vi": "giữ trí não hoạt động linh hoạt"
+                        "en": "contribute to",
+                        "vi": "góp phần vào"
                       },
                       {
-                        "en": "long-term mental health",
-                        "vi": "sức khỏe tinh thần lâu dài"
+                        "en": "mental well-being",
+                        "vi": "sức khỏe tinh thần"
                       },
                       {
-                        "en": "grow older",
-                        "vi": "lớn tuổi hơn"
+                        "en": "slow cognitive decline",
+                        "vi": "làm chậm sự suy giảm nhận thức"
                       },
                       {
-                        "en": "puzzle solving",
+                        "en": "challenge the brain",
+                        "vi": "thử thách trí não"
+                      },
+                      {
+                        "en": "solve puzzles",
                         "vi": "giải câu đố"
                       },
                       {
-                        "en": "keep memory sharp",
-                        "vi": "giữ trí nhớ sắc bén"
+                        "en": "explore new fields",
+                        "vi": "khám phá lĩnh vực mới"
                       },
                       {
-                        "en": "in later life",
-                        "vi": "khi về già"
+                        "en": "stimulate cognitive activity",
+                        "vi": "kích thích hoạt động nhận thức"
                       },
                       {
-                        "en": "staying mentally active",
-                        "vi": "duy trì sự năng động về tinh thần"
+                        "en": "acquire knowledge",
+                        "vi": "tiếp thu kiến thức"
                       },
                       {
-                        "en": "boredom and loneliness",
-                        "vi": "sự buồn chán và cô đơn"
+                        "en": "exercise one's memory",
+                        "vi": "rèn luyện trí nhớ"
                       },
                       {
-                        "en": "during retirement",
-                        "vi": "khi nghỉ hưu"
+                        "en": "maintain",
+                        "vi": "duy trì"
+                      },
+                      {
+                        "en": "thinking abilities",
+                        "vi": "khả năng tư duy"
+                      },
+                      {
+                        "en": "in addition to",
+                        "vi": "ngoài ... ra"
+                      },
+                      {
+                        "en": "cognitive benefits",
+                        "vi": "lợi ích về nhận thức"
+                      },
+                      {
+                        "en": "a sense of purpose",
+                        "vi": "cảm giác có mục tiêu"
+                      },
+                      {
+                        "en": "motivation",
+                        "vi": "động lực"
+                      },
+                      {
+                        "en": "contribute to",
+                        "vi": "góp phần vào"
+                      },
+                      {
+                        "en": "quality of life",
+                        "vi": "chất lượng cuộc sống"
+                      },
+                      {
+                        "en": "maintain a positive attitude",
+                        "vi": "duy trì thái độ tích cực"
+                      },
+                      {
+                        "en": "grow older",
+                        "vi": "ngày càng lớn tuổi"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: THỰC HIỆN NHỮNG MỤC TIÊU CÁ NHÂN CÒN DANG DỞ",
+                    "point_vi": "Học tập ở tuổi trưởng thành giúp con người thực hiện những mục tiêu cá nhân còn dang dở.",
+                    "point_en": "Learning in adulthood allows people to pursue personal goals they have not achieved earlier in life.",
+                    "point_collocations": [
+                      {
+                        "en": "in adulthood",
+                        "vi": "ở tuổi trưởng thành"
+                      },
+                      {
+                        "en": "pursue personal goals",
+                        "vi": "theo đuổi mục tiêu cá nhân"
+                      },
+                      {
+                        "en": "earlier in life",
+                        "vi": "trước đó trong cuộc đời"
+                      }
+                    ],
+                    "evidence_vi": "Do áp lực tài chính hoặc trách nhiệm gia đình, một số người không có điều kiện theo đuổi việc học khi còn trẻ. Khi hoàn cảnh trở nên thuận lợi hơn, họ có thể quay lại trường học hoặc tham gia các khóa đào tạo để hoàn thành mục tiêu của mình. Việc hoàn thành những mục tiêu này có thể giúp họ cảm thấy tự hào về bản thân và nâng cao lòng tự trọng. Quan trọng hơn, việc học không chỉ phục vụ nhu cầu nghề nghiệp mà còn giúp mỗi người theo đuổi những đam mê cá nhân.",
+                    "evidence_en": "Due to financial pressure or family responsibilities, some people do not have the opportunity to pursue education when they are young. When their circumstances improve, they can return to school or attend training courses to achieve their goals. Achieving these goals can make them feel proud of themselves and improve their self-esteem. More importantly, learning does not only serve career needs but also allows individuals to pursue their personal interests.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "financial pressure",
+                          "vi": "áp lực tài chính"
+                        },
+                        {
+                          "en": "family responsibilities",
+                          "vi": "trách nhiệm gia đình"
+                        },
+                        {
+                          "en": "have the opportunity to",
+                          "vi": "có cơ hội"
+                        },
+                        {
+                          "en": "pursue education",
+                          "vi": "theo đuổi việc học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "circumstances",
+                          "vi": "hoàn cảnh"
+                        },
+                        {
+                          "en": "improve",
+                          "vi": "cải thiện"
+                        },
+                        {
+                          "en": "return to school",
+                          "vi": "quay lại trường học"
+                        },
+                        {
+                          "en": "training courses",
+                          "vi": "các khóa đào tạo"
+                        },
+                        {
+                          "en": "achieve goals",
+                          "vi": "đạt được mục tiêu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "feel proud of",
+                          "vi": "cảm thấy tự hào về"
+                        },
+                        {
+                          "en": "self-esteem",
+                          "vi": "lòng tự trọng"
+                        },
+                        {
+                          "en": "achieve goals",
+                          "vi": "đạt được mục tiêu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "serve career needs",
+                          "vi": "đáp ứng nhu cầu nghề nghiệp"
+                        },
+                        {
+                          "en": "allow someone to do something",
+                          "vi": "cho phép ai làm gì"
+                        },
+                        {
+                          "en": "pursue personal interests",
+                          "vi": "theo đuổi sở thích cá nhân"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "in adulthood",
+                        "vi": "ở tuổi trưởng thành"
+                      },
+                      {
+                        "en": "pursue personal goals",
+                        "vi": "theo đuổi mục tiêu cá nhân"
+                      },
+                      {
+                        "en": "earlier in life",
+                        "vi": "trước đó trong cuộc đời"
+                      },
+                      {
+                        "en": "financial pressure",
+                        "vi": "áp lực tài chính"
+                      },
+                      {
+                        "en": "family responsibilities",
+                        "vi": "trách nhiệm gia đình"
+                      },
+                      {
+                        "en": "have the opportunity to",
+                        "vi": "có cơ hội"
+                      },
+                      {
+                        "en": "pursue education",
+                        "vi": "theo đuổi việc học"
+                      },
+                      {
+                        "en": "circumstances",
+                        "vi": "hoàn cảnh"
+                      },
+                      {
+                        "en": "improve",
+                        "vi": "cải thiện"
+                      },
+                      {
+                        "en": "return to school",
+                        "vi": "quay lại trường học"
+                      },
+                      {
+                        "en": "training courses",
+                        "vi": "các khóa đào tạo"
+                      },
+                      {
+                        "en": "achieve goals",
+                        "vi": "đạt được mục tiêu"
+                      },
+                      {
+                        "en": "feel proud of",
+                        "vi": "cảm thấy tự hào về"
+                      },
+                      {
+                        "en": "self-esteem",
+                        "vi": "lòng tự trọng"
+                      },
+                      {
+                        "en": "achieve goals",
+                        "vi": "đạt được mục tiêu"
+                      },
+                      {
+                        "en": "serve career needs",
+                        "vi": "đáp ứng nhu cầu nghề nghiệp"
+                      },
+                      {
+                        "en": "allow someone to do something",
+                        "vi": "cho phép ai làm gì"
+                      },
+                      {
+                        "en": "pursue personal interests",
+                        "vi": "theo đuổi sở thích cá nhân"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: THÍCH NGHI VỚI TIẾN BỘ CÔNG NGHỆ VÀ ĐỜI SỐNG HIỆN ĐẠI",
+                    "point_vi": "Học tập giúp người lớn tuổi thích nghi với sự phát triển của công nghệ và những thay đổi trong đời sống hiện đại.",
+                    "point_en": "Learning enables older adults to adapt to technological progress and changes in modern life.",
+                    "point_collocations": [
+                      {
+                        "en": "adapt to",
+                        "vi": "thích nghi với"
+                      },
+                      {
+                        "en": "technological progress",
+                        "vi": "sự phát triển công nghệ"
+                      },
+                      {
+                        "en": "changes in modern life",
+                        "vi": "những thay đổi trong đời sống hiện đại"
+                      }
+                    ],
+                    "evidence_vi": "Các dịch vụ ngân hàng, mua sắm và giao tiếp ngày càng được thực hiện trên nền tảng trực tuyến, đòi hỏi mọi người phải có những kỹ năng công nghệ cơ bản. Người lớn tuổi có thể học cách sử dụng điện thoại thông minh và Internet để thực hiện các công việc hằng ngày thuận tiện hơn. Những kỹ năng này giúp họ chủ động hơn trong cuộc sống và giảm sự phụ thuộc vào người thân. Vì vậy, học tập liên tục giúp thu hẹp khoảng cách công nghệ giữa các thế hệ và thúc đẩy sự hòa nhập trong xã hội.",
+                    "evidence_en": "Banking, shopping, and communication services are increasingly provided through online platforms, so people need basic technological skills. Older adults can learn how to use smartphones and the Internet to manage daily tasks more conveniently. These skills make them more independent in daily life and reduce their dependence on family members. Therefore, continuous learning helps narrow the technological gap between generations and promotes social inclusion.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "online platforms",
+                          "vi": "nền tảng trực tuyến"
+                        },
+                        {
+                          "en": "increasingly",
+                          "vi": "ngày càng"
+                        },
+                        {
+                          "en": "basic technological skills",
+                          "vi": "kỹ năng công nghệ cơ bản"
+                        },
+                        {
+                          "en": "banking services",
+                          "vi": "dịch vụ ngân hàng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "older adults",
+                          "vi": "người lớn tuổi"
+                        },
+                        {
+                          "en": "smartphones",
+                          "vi": "điện thoại thông minh"
+                        },
+                        {
+                          "en": "manage daily tasks",
+                          "vi": "thực hiện các công việc hằng ngày"
+                        },
+                        {
+                          "en": "conveniently",
+                          "vi": "một cách thuận tiện"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "independent",
+                          "vi": "độc lập, chủ động"
+                        },
+                        {
+                          "en": "reduce dependence on",
+                          "vi": "giảm sự phụ thuộc vào"
+                        },
+                        {
+                          "en": "family members",
+                          "vi": "các thành viên trong gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "continuous learning",
+                          "vi": "học tập liên tục"
+                        },
+                        {
+                          "en": "narrow the gap",
+                          "vi": "thu hẹp khoảng cách"
+                        },
+                        {
+                          "en": "technological gap",
+                          "vi": "khoảng cách công nghệ"
+                        },
+                        {
+                          "en": "between generations",
+                          "vi": "giữa các thế hệ"
+                        },
+                        {
+                          "en": "social inclusion",
+                          "vi": "sự hòa nhập xã hội"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "adapt to",
+                        "vi": "thích nghi với"
+                      },
+                      {
+                        "en": "technological progress",
+                        "vi": "sự phát triển công nghệ"
+                      },
+                      {
+                        "en": "changes in modern life",
+                        "vi": "những thay đổi trong đời sống hiện đại"
+                      },
+                      {
+                        "en": "online platforms",
+                        "vi": "nền tảng trực tuyến"
+                      },
+                      {
+                        "en": "increasingly",
+                        "vi": "ngày càng"
+                      },
+                      {
+                        "en": "basic technological skills",
+                        "vi": "kỹ năng công nghệ cơ bản"
+                      },
+                      {
+                        "en": "banking services",
+                        "vi": "dịch vụ ngân hàng"
+                      },
+                      {
+                        "en": "older adults",
+                        "vi": "người lớn tuổi"
+                      },
+                      {
+                        "en": "smartphones",
+                        "vi": "điện thoại thông minh"
+                      },
+                      {
+                        "en": "manage daily tasks",
+                        "vi": "thực hiện các công việc hằng ngày"
+                      },
+                      {
+                        "en": "conveniently",
+                        "vi": "một cách thuận tiện"
+                      },
+                      {
+                        "en": "independent",
+                        "vi": "độc lập, chủ động"
+                      },
+                      {
+                        "en": "reduce dependence on",
+                        "vi": "giảm sự phụ thuộc vào"
+                      },
+                      {
+                        "en": "family members",
+                        "vi": "các thành viên trong gia đình"
+                      },
+                      {
+                        "en": "continuous learning",
+                        "vi": "học tập liên tục"
+                      },
+                      {
+                        "en": "narrow the gap",
+                        "vi": "thu hẹp khoảng cách"
+                      },
+                      {
+                        "en": "technological gap",
+                        "vi": "khoảng cách công nghệ"
+                      },
+                      {
+                        "en": "between generations",
+                        "vi": "giữa các thế hệ"
+                      },
+                      {
+                        "en": "social inclusion",
+                        "vi": "sự hòa nhập xã hội"
                       }
                     ]
                   }
@@ -339046,433 +340338,601 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 01: TRÍ NHỚ VÀ KHẢ NĂNG TIẾP THU GIẢM DẦN THEO TUỔI TÁC",
-                    "point_vi": "Khi lớn tuổi, trí nhớ và tốc độ tiếp thu kiến thức mới thường chậm hơn so với thời trẻ.",
-                    "point_en": "As people grow older, their memory and ability to learn new things often become slower.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: NGƯỜI LỚN TUỔI GẶP KHÓ KHĂN HƠN KHI TIẾP THU KIẾN THỨC MỚI",
+                    "point_vi": "Người lớn tuổi có thể gặp khó khăn hơn trong việc tiếp thu kiến thức mới.",
+                    "point_en": "Older people may find it more difficult to learn new things.",
                     "point_collocations": [
                       {
-                        "en": "grow older",
-                        "vi": "lớn tuổi hơn"
+                        "en": "older people",
+                        "vi": "người lớn tuổi"
                       },
                       {
-                        "en": "ability to learn",
-                        "vi": "khả năng học hỏi"
+                        "en": "find it more difficult to",
+                        "vi": "cảm thấy khó khăn hơn khi"
+                      },
+                      {
+                        "en": "learn new things",
+                        "vi": "học những điều mới"
                       }
                     ],
-                    "evidence_vi": "Trẻ em và thanh niên thường dễ nhớ từ vựng, công thức và thích nghi nhanh với kỹ năng mới. Ngược lại, người lớn tuổi thường phải ôn đi ôn lại nhiều lần mà vẫn dễ quên kiến thức vừa học. Điều này khiến việc học một số lĩnh vực khó như ngoại ngữ hay lập trình trở nên rất vất vả.",
-                    "evidence_en": "Children and young people usually remember new words, formulas, and new skills very quickly. In contrast, older learners often have to review the same lesson many times and still forget it easily. This makes studying difficult fields like foreign languages or coding much harder for them.",
+                    "evidence_vi": "Một số người lớn tuổi có thể mất nhiều thời gian hơn để ghi nhớ thông tin mới. Họ có thể gặp khó khăn khi học những kỹ năng đòi hỏi sử dụng công nghệ hiện đại. Vì vậy, quá trình học tập có thể trở nên chậm hơn và đòi hỏi nhiều nỗ lực hơn.",
+                    "evidence_en": "Some older people may need more time to remember new information. They may have difficulty learning skills that require the use of modern technology. Therefore, the learning process may become slower and require more effort.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "remember new words",
-                          "vi": "nhớ từ vựng mới"
+                          "en": "older people",
+                          "vi": "người lớn tuổi"
                         },
                         {
-                          "en": "very quickly",
-                          "vi": "rất nhanh chóng"
+                          "en": "need more time",
+                          "vi": "cần nhiều thời gian hơn"
+                        },
+                        {
+                          "en": "remember information",
+                          "vi": "ghi nhớ thông tin"
                         }
                       ],
                       [
                         {
-                          "en": "in contrast",
-                          "vi": "ngược lại"
+                          "en": "have difficulty doing something",
+                          "vi": "gặp khó khăn khi làm gì"
                         },
                         {
-                          "en": "review the same lesson",
-                          "vi": "ôn lại cùng một bài học"
+                          "en": "require",
+                          "vi": "đòi hỏi"
+                        },
+                        {
+                          "en": "modern technology",
+                          "vi": "công nghệ hiện đại"
                         }
                       ],
                       [
                         {
-                          "en": "difficult fields",
-                          "vi": "lĩnh vực khó"
+                          "en": "learning process",
+                          "vi": "quá trình học tập"
                         },
                         {
-                          "en": "much harder",
-                          "vi": "vất vả hơn nhiều"
+                          "en": "slower",
+                          "vi": "chậm hơn"
+                        },
+                        {
+                          "en": "require more effort",
+                          "vi": "đòi hỏi nhiều nỗ lực hơn"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "grow older",
-                        "vi": "lớn tuổi hơn"
+                        "en": "older people",
+                        "vi": "người lớn tuổi"
                       },
                       {
-                        "en": "ability to learn",
-                        "vi": "khả năng học hỏi"
+                        "en": "find it more difficult to",
+                        "vi": "cảm thấy khó khăn hơn khi"
                       },
                       {
-                        "en": "remember new words",
-                        "vi": "nhớ từ vựng mới"
+                        "en": "learn new things",
+                        "vi": "học những điều mới"
                       },
                       {
-                        "en": "very quickly",
-                        "vi": "rất nhanh chóng"
+                        "en": "older people",
+                        "vi": "người lớn tuổi"
                       },
                       {
-                        "en": "in contrast",
-                        "vi": "ngược lại"
+                        "en": "need more time",
+                        "vi": "cần nhiều thời gian hơn"
                       },
                       {
-                        "en": "review the same lesson",
-                        "vi": "ôn lại cùng một bài học"
+                        "en": "remember information",
+                        "vi": "ghi nhớ thông tin"
                       },
                       {
-                        "en": "difficult fields",
-                        "vi": "lĩnh vực khó"
+                        "en": "have difficulty doing something",
+                        "vi": "gặp khó khăn khi làm gì"
                       },
                       {
-                        "en": "much harder",
-                        "vi": "vất vả hơn nhiều"
+                        "en": "require",
+                        "vi": "đòi hỏi"
+                      },
+                      {
+                        "en": "modern technology",
+                        "vi": "công nghệ hiện đại"
+                      },
+                      {
+                        "en": "learning process",
+                        "vi": "quá trình học tập"
+                      },
+                      {
+                        "en": "slower",
+                        "vi": "chậm hơn"
+                      },
+                      {
+                        "en": "require more effort",
+                        "vi": "đòi hỏi nhiều nỗ lực hơn"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 02: NGƯỜI LỚN CÓ QUÁ NHIỀU TRÁCH NHIỆM GIA ĐÌNH VÀ CÔNG VIỆC",
-                    "point_vi": "Người trưởng thành thường rất bận rộn với công việc và gia đình nên khó có đủ thời gian học tập.",
-                    "point_en": "Adults are often very busy with work and family, so they rarely have enough time to study.",
+                    "title": "LÝ DO PHẢN ĐỐI 02: TRÁCH NHIỆM GIA ĐÌNH VÀ CÔNG VIỆC LÀM GIẢM THỜI GIAN HỌC",
+                    "point_vi": "Trách nhiệm gia đình và công việc khiến người trưởng thành có ít thời gian học tập.",
+                    "point_en": "Family and work responsibilities leave adults with less time to study.",
                     "point_collocations": [
                       {
-                        "en": "busy with work and family",
-                        "vi": "bận rộn với công việc và gia đình"
+                        "en": "family and work responsibilities",
+                        "vi": "trách nhiệm gia đình và công việc"
                       },
                       {
-                        "en": "enough time to study",
-                        "vi": "đủ thời gian học tập"
+                        "en": "less time to study",
+                        "vi": "ít thời gian học tập hơn"
                       }
                     ],
-                    "evidence_vi": "Hầu hết người đi làm phải làm việc 8 tiếng mỗi ngày, sau đó còn chăm sóc con cái và làm việc nhà. Sau một ngày dài mệt mỏi, họ rất khó giữ được năng lượng và sự tập trung để ngồi học bài vào buổi tối. Vì thiếu thời gian luyện tập đều đặn, nhiều người dễ nản lòng và bỏ dở khóa học giữa chừng.",
-                    "evidence_en": "Most working adults spend eight hours at their jobs every day and then take care of children and housework. After a long tiring day, it is very hard for them to keep enough energy and focus to study at night. Without regular practice time, many adults quickly feel tired and give up halfway through a course.",
+                    "evidence_vi": "Nhiều người phải dành phần lớn thời gian cho công việc để kiếm thu nhập. Họ cũng cần chăm sóc con cái và thực hiện những công việc gia đình. Do đó, họ có thể không đủ thời gian và năng lượng để tham gia các khóa học thường xuyên.",
+                    "evidence_en": "Many people have to spend most of their time working to earn an income. They also need to take care of their children and do household chores. As a result, they may not have enough time and energy to attend courses regularly.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "working adults",
-                          "vi": "người lớn đi làm"
+                          "en": "spend time doing something",
+                          "vi": "dành thời gian làm gì"
                         },
+                        {
+                          "en": "most of their time",
+                          "vi": "phần lớn thời gian"
+                        },
+                        {
+                          "en": "earn an income",
+                          "vi": "kiếm thu nhập"
+                        }
+                      ],
+                      [
                         {
                           "en": "take care of",
                           "vi": "chăm sóc"
+                        },
+                        {
+                          "en": "children",
+                          "vi": "con cái"
+                        },
+                        {
+                          "en": "household chores",
+                          "vi": "công việc nhà"
                         }
                       ],
                       [
                         {
-                          "en": "long tiring day",
-                          "vi": "ngày dài mệt mỏi"
+                          "en": "enough time and energy",
+                          "vi": "đủ thời gian và năng lượng"
                         },
                         {
-                          "en": "keep enough energy",
-                          "vi": "giữ đủ năng lượng"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "regular practice",
-                          "vi": "luyện tập đều đặn"
+                          "en": "attend courses",
+                          "vi": "tham gia khóa học"
                         },
                         {
-                          "en": "give up halfway",
-                          "vi": "bỏ dở giữa chừng"
+                          "en": "regularly",
+                          "vi": "thường xuyên"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "busy with work and family",
-                        "vi": "bận rộn với công việc và gia đình"
+                        "en": "family and work responsibilities",
+                        "vi": "trách nhiệm gia đình và công việc"
                       },
                       {
-                        "en": "enough time to study",
-                        "vi": "đủ thời gian học tập"
+                        "en": "less time to study",
+                        "vi": "ít thời gian học tập hơn"
                       },
                       {
-                        "en": "working adults",
-                        "vi": "người lớn đi làm"
+                        "en": "spend time doing something",
+                        "vi": "dành thời gian làm gì"
+                      },
+                      {
+                        "en": "most of their time",
+                        "vi": "phần lớn thời gian"
+                      },
+                      {
+                        "en": "earn an income",
+                        "vi": "kiếm thu nhập"
                       },
                       {
                         "en": "take care of",
                         "vi": "chăm sóc"
                       },
                       {
-                        "en": "long tiring day",
-                        "vi": "ngày dài mệt mỏi"
+                        "en": "children",
+                        "vi": "con cái"
                       },
                       {
-                        "en": "keep enough energy",
-                        "vi": "giữ đủ năng lượng"
+                        "en": "household chores",
+                        "vi": "công việc nhà"
                       },
                       {
-                        "en": "regular practice",
-                        "vi": "luyện tập đều đặn"
+                        "en": "enough time and energy",
+                        "vi": "đủ thời gian và năng lượng"
                       },
                       {
-                        "en": "give up halfway",
-                        "vi": "bỏ dở giữa chừng"
+                        "en": "attend courses",
+                        "vi": "tham gia khóa học"
+                      },
+                      {
+                        "en": "regularly",
+                        "vi": "thường xuyên"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 03: MỘT SỐ NGÀNH NGHỀ VÀ KỸ NĂNG ĐÒI HỎI PHẢI HỌC TỪ SỚM",
-                    "point_vi": "Nhiều ngành nghề đặc thù yêu cầu nền tảng đào tạo lâu dài hoặc thể lực tốt nên khó bắt đầu khi đã muộn.",
-                    "point_en": "Many special careers require long training or strong physical health, so it is hard to start late.",
+                    "title": "LÝ DO PHẢN ĐỐI 03: CHI PHÍ GIÁO DỤC LÀ RÀO CẢN KHI LỚN TUỔI",
+                    "point_vi": "Chi phí giáo dục có thể là rào cản đối với những người muốn học tập khi lớn tuổi.",
+                    "point_en": "Education costs can be a barrier for people who want to study at an older age.",
                     "point_collocations": [
                       {
-                        "en": "special careers",
-                        "vi": "ngành nghề đặc thù"
+                        "en": "education costs",
+                        "vi": "chi phí giáo dục"
                       },
                       {
-                        "en": "strong physical health",
-                        "vi": "thể lực tốt"
+                        "en": "a barrier for",
+                        "vi": "một rào cản đối với"
+                      },
+                      {
+                        "en": "at an older age",
+                        "vi": "khi lớn tuổi"
                       }
                     ],
-                    "evidence_vi": "Ví dụ, vận động viên chuyên nghiệp, nghệ sĩ múa hay bác sĩ phẫu thuật cần nhiều năm rèn luyện từ khi còn rất trẻ. Ngoài ra, nhiều công ty vẫn ưu tiên tuyển dụng ứng viên trẻ vì họ năng động và có thể gắn bó lâu dài hơn. Do đó, bắt đầu học một nghề hoàn toàn mới ở tuổi 50 hoặc 60 thường mang lại ít cơ hội thành công hơn.",
-                    "evidence_en": "For example, professional athletes, dancers, or surgeons need many years of training from a very young age. In addition, many companies still prefer hiring younger workers for long-term employment. As a result, starting a completely new career at age fifty or sixty often brings fewer chances of success.",
+                    "evidence_vi": "Một số khóa học chuyên môn hoặc chương trình đào tạo có thể yêu cầu học phí cao. Những người có thu nhập thấp có thể gặp khó khăn trong việc chi trả cho các khóa học này. Vì vậy, không phải ai cũng có đủ điều kiện tài chính để tiếp tục học tập trong suốt cuộc đời.",
+                    "evidence_en": "Some professional courses or training programmes may require high tuition fees. People with low incomes may have difficulty paying for these courses. Therefore, not everyone has enough money to continue studying throughout their lives.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "professional athletes",
-                          "vi": "vận động viên chuyên nghiệp"
+                          "en": "professional courses",
+                          "vi": "khóa học chuyên môn"
                         },
                         {
-                          "en": "from a very young age",
-                          "vi": "từ khi còn rất trẻ"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "prefer hiring",
-                          "vi": "ưu tiên tuyển dụng"
+                          "en": "training programmes",
+                          "vi": "chương trình đào tạo"
                         },
-                        {
-                          "en": "younger workers",
-                          "vi": "nhân viên trẻ"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "completely new career",
-                          "vi": "nghề hoàn toàn mới"
-                        },
-                        {
-                          "en": "chances of success",
-                          "vi": "cơ hội thành công"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "special careers",
-                        "vi": "ngành nghề đặc thù"
-                      },
-                      {
-                        "en": "strong physical health",
-                        "vi": "thể lực tốt"
-                      },
-                      {
-                        "en": "professional athletes",
-                        "vi": "vận động viên chuyên nghiệp"
-                      },
-                      {
-                        "en": "from a very young age",
-                        "vi": "từ khi còn rất trẻ"
-                      },
-                      {
-                        "en": "prefer hiring",
-                        "vi": "ưu tiên tuyển dụng"
-                      },
-                      {
-                        "en": "younger workers",
-                        "vi": "nhân viên trẻ"
-                      },
-                      {
-                        "en": "completely new career",
-                        "vi": "nghề hoàn toàn mới"
-                      },
-                      {
-                        "en": "chances of success",
-                        "vi": "cơ hội thành công"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO PHẢN ĐỐI 04: CHI PHÍ HỌC TẬP CÓ THỂ TẠO ÁP LỰC TÀI CHÍNH CHO GIA ĐÌNH",
-                    "point_vi": "Đầu tư tiền bạc vào việc học khi đã lớn tuổi có thể gây áp lực tài chính cho bản thân và gia đình.",
-                    "point_en": "Spending money on education later in life can create financial pressure for people and their families.",
-                    "point_collocations": [
-                      {
-                        "en": "later in life",
-                        "vi": "khi đã lớn tuổi"
-                      },
-                      {
-                        "en": "financial pressure",
-                        "vi": "áp lực tài chính"
-                      }
-                    ],
-                    "evidence_vi": "Các chương trình đại học hoặc khóa đào tạo chuyên sâu thường có học phí khá cao và kéo dài nhiều năm. Trong khi đó, người trung niên còn phải lo chi phí sinh hoạt, tiền học cho con và tiết kiệm cho tuổi nghỉ hưu. Nếu thời gian đi làm còn lại không dài, khoản đầu tư đó có thể không kịp mang lại lợi ích xứng đáng.",
-                    "evidence_en": "University degrees or professional training courses often have high tuition fees and take several years. Meanwhile, middle-aged people must also pay living costs, children's education, and save for retirement. If they only have a few working years left, that investment may not bring enough return in time.",
-                    "evidence_collocations": [
-                      [
                         {
                           "en": "tuition fees",
                           "vi": "học phí"
                         },
                         {
-                          "en": "take several years",
-                          "vi": "kéo dài nhiều năm"
+                          "en": "require",
+                          "vi": "yêu cầu"
                         }
                       ],
                       [
                         {
-                          "en": "living costs",
-                          "vi": "chi phí sinh hoạt"
+                          "en": "low incomes",
+                          "vi": "thu nhập thấp"
                         },
                         {
-                          "en": "save for retirement",
-                          "vi": "tiết kiệm cho tuổi nghỉ hưu"
+                          "en": "have difficulty doing something",
+                          "vi": "gặp khó khăn khi làm gì"
+                        },
+                        {
+                          "en": "pay for",
+                          "vi": "chi trả cho"
                         }
                       ],
                       [
                         {
-                          "en": "working years left",
-                          "vi": "số năm đi làm còn lại"
+                          "en": "financial conditions",
+                          "vi": "điều kiện tài chính"
                         },
                         {
-                          "en": "bring enough return",
-                          "vi": "mang lại lợi ích xứng đáng"
+                          "en": "continue studying",
+                          "vi": "tiếp tục học tập"
+                        },
+                        {
+                          "en": "throughout their lives",
+                          "vi": "trong suốt cuộc đời"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "later in life",
-                        "vi": "khi đã lớn tuổi"
+                        "en": "education costs",
+                        "vi": "chi phí giáo dục"
                       },
                       {
-                        "en": "financial pressure",
-                        "vi": "áp lực tài chính"
+                        "en": "a barrier for",
+                        "vi": "một rào cản đối với"
+                      },
+                      {
+                        "en": "at an older age",
+                        "vi": "khi lớn tuổi"
+                      },
+                      {
+                        "en": "professional courses",
+                        "vi": "khóa học chuyên môn"
+                      },
+                      {
+                        "en": "training programmes",
+                        "vi": "chương trình đào tạo"
                       },
                       {
                         "en": "tuition fees",
                         "vi": "học phí"
                       },
                       {
-                        "en": "take several years",
-                        "vi": "kéo dài nhiều năm"
+                        "en": "require",
+                        "vi": "yêu cầu"
                       },
                       {
-                        "en": "living costs",
-                        "vi": "chi phí sinh hoạt"
+                        "en": "low incomes",
+                        "vi": "thu nhập thấp"
                       },
                       {
-                        "en": "save for retirement",
-                        "vi": "tiết kiệm cho tuổi nghỉ hưu"
+                        "en": "have difficulty doing something",
+                        "vi": "gặp khó khăn khi làm gì"
                       },
                       {
-                        "en": "working years left",
-                        "vi": "số năm đi làm còn lại"
+                        "en": "pay for",
+                        "vi": "chi trả cho"
                       },
                       {
-                        "en": "bring enough return",
-                        "vi": "mang lại lợi ích xứng đáng"
+                        "en": "financial conditions",
+                        "vi": "điều kiện tài chính"
+                      },
+                      {
+                        "en": "continue studying",
+                        "vi": "tiếp tục học tập"
+                      },
+                      {
+                        "en": "throughout their lives",
+                        "vi": "trong suốt cuộc đời"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 05: TÂM LÝ E NGẠI VÀ KHÓ THÍCH NGHI VỚI CÁCH HỌC MỚI",
-                    "point_vi": "Nhiều người lớn tuổi cảm thấy ngại ngùng khi học chung với người trẻ và khó làm quen với công nghệ mới.",
-                    "point_en": "Many older people feel shy studying with younger classmates and struggle with modern learning technology.",
+                    "title": "LÝ DO PHẢN ĐỐI 04: VẤN ĐỀ SỨC KHỎE KHIẾN VIỆC HỌC KHÓ KHĂN",
+                    "point_vi": "Một số người lớn tuổi có vấn đề về sức khỏe khiến việc học tập trở nên khó khăn.",
+                    "point_en": "Some older people have health problems that make learning difficult.",
                     "point_collocations": [
                       {
-                        "en": "younger classmates",
-                        "vi": "bạn học trẻ tuổi hơn"
+                        "en": "health problems",
+                        "vi": "vấn đề về sức khỏe"
                       },
                       {
-                        "en": "modern learning technology",
-                        "vi": "công nghệ học tập hiện đại"
+                        "en": "make learning difficult",
+                        "vi": "khiến việc học trở nên khó khăn"
                       }
                     ],
-                    "evidence_vi": "Phương pháp giáo dục ngày nay sử dụng rất nhiều máy tính, phần mềm trực tuyến và bài tập nhóm năng động. Người lớn tuổi vốn quen cách học truyền thống có thể cảm thấy căng thẳng và sợ bị tụt lại so với các bạn trẻ. Áp lực tâm lý này đôi khi khiến việc học ở tuổi cao không còn thoải mái và hiệu quả nữa.",
-                    "evidence_en": "Modern education relies heavily on computers, online software, and fast-paced group activities. Older learners used to traditional classrooms may feel stressed and afraid of falling behind younger peers. This mental pressure can sometimes make studying at an older age less comfortable and less effective.",
+                    "evidence_vi": "Các vấn đề về thị lực hoặc thính lực có thể khiến họ khó đọc tài liệu và nghe giảng. Những người mắc bệnh mãn tính có thể cần dành nhiều thời gian hơn cho việc nghỉ ngơi và điều trị. Vì thế, họ có thể không đủ sức khỏe để tham gia các chương trình học tập kéo dài.",
+                    "evidence_en": "Problems with eyesight or hearing may make it difficult for them to read materials and listen to lessons. People with chronic illnesses may need to spend more time resting and receiving medical treatment. Therefore, they may not be healthy enough to take part in long-term study programmes.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "relies heavily on",
-                          "vi": "phụ thuộc nhiều vào"
+                          "en": "eyesight",
+                          "vi": "thị lực"
                         },
                         {
-                          "en": "online software",
-                          "vi": "phần mềm trực tuyến"
+                          "en": "hearing",
+                          "vi": "thính lực"
                         },
                         {
-                          "en": "fast-paced group activities",
-                          "vi": "hoạt động nhóm nhịp độ nhanh"
+                          "en": "reading materials",
+                          "vi": "tài liệu đọc"
+                        },
+                        {
+                          "en": "listen to lessons",
+                          "vi": "nghe bài giảng"
                         }
                       ],
                       [
                         {
-                          "en": "traditional classrooms",
-                          "vi": "lớp học truyền thống"
+                          "en": "chronic illnesses",
+                          "vi": "bệnh mãn tính"
                         },
                         {
-                          "en": "feel stressed",
-                          "vi": "cảm thấy căng thẳng"
+                          "en": "spend time doing something",
+                          "vi": "dành thời gian làm gì"
                         },
                         {
-                          "en": "falling behind younger peers",
-                          "vi": "tụt lại phía sau bạn trẻ"
+                          "en": "rest",
+                          "vi": "nghỉ ngơi"
+                        },
+                        {
+                          "en": "medical treatment",
+                          "vi": "điều trị y tế"
                         }
                       ],
                       [
                         {
-                          "en": "mental pressure",
-                          "vi": "áp lực tâm lý"
+                          "en": "healthy enough to",
+                          "vi": "đủ khỏe để"
                         },
                         {
-                          "en": "at an older age",
-                          "vi": "ở độ tuổi cao"
+                          "en": "take part in",
+                          "vi": "tham gia"
+                        },
+                        {
+                          "en": "long-term programmes",
+                          "vi": "các chương trình dài hạn"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "younger classmates",
-                        "vi": "bạn học trẻ tuổi hơn"
+                        "en": "health problems",
+                        "vi": "vấn đề về sức khỏe"
                       },
                       {
-                        "en": "modern learning technology",
-                        "vi": "công nghệ học tập hiện đại"
+                        "en": "make learning difficult",
+                        "vi": "khiến việc học trở nên khó khăn"
                       },
                       {
-                        "en": "relies heavily on",
-                        "vi": "phụ thuộc nhiều vào"
+                        "en": "eyesight",
+                        "vi": "thị lực"
                       },
                       {
-                        "en": "online software",
-                        "vi": "phần mềm trực tuyến"
+                        "en": "hearing",
+                        "vi": "thính lực"
                       },
                       {
-                        "en": "fast-paced group activities",
-                        "vi": "hoạt động nhóm nhịp độ nhanh"
+                        "en": "reading materials",
+                        "vi": "tài liệu đọc"
                       },
                       {
-                        "en": "traditional classrooms",
-                        "vi": "lớp học truyền thống"
+                        "en": "listen to lessons",
+                        "vi": "nghe bài giảng"
                       },
                       {
-                        "en": "feel stressed",
-                        "vi": "cảm thấy căng thẳng"
+                        "en": "chronic illnesses",
+                        "vi": "bệnh mãn tính"
                       },
                       {
-                        "en": "falling behind younger peers",
-                        "vi": "tụt lại phía sau bạn trẻ"
+                        "en": "spend time doing something",
+                        "vi": "dành thời gian làm gì"
                       },
                       {
-                        "en": "mental pressure",
-                        "vi": "áp lực tâm lý"
+                        "en": "rest",
+                        "vi": "nghỉ ngơi"
                       },
                       {
-                        "en": "at an older age",
-                        "vi": "ở độ tuổi cao"
+                        "en": "medical treatment",
+                        "vi": "điều trị y tế"
+                      },
+                      {
+                        "en": "healthy enough to",
+                        "vi": "đủ khỏe để"
+                      },
+                      {
+                        "en": "take part in",
+                        "vi": "tham gia"
+                      },
+                      {
+                        "en": "long-term programmes",
+                        "vi": "các chương trình dài hạn"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 05: MỘT SỐ KỸ NĂNG CẦN HỌC TỪ SỚM ĐỂ ĐẠT KẾT QUẢ TỐT NHẤT",
+                    "point_vi": "Một số kiến thức và kỹ năng cần được học từ sớm để đạt kết quả tốt nhất.",
+                    "point_en": "Some knowledge and skills need to be learned early to achieve the best results.",
+                    "point_collocations": [
+                      {
+                        "en": "be learned early",
+                        "vi": "được học từ sớm"
+                      },
+                      {
+                        "en": "achieve the best results",
+                        "vi": "đạt kết quả tốt nhất"
+                      }
+                    ],
+                    "evidence_vi": "Trẻ em thường có nhiều thời gian và cơ hội để phát triển những kỹ năng cơ bản như đọc, viết và ngoại ngữ. Một số kỹ năng như phát âm hoặc chơi nhạc cụ có thể cần nhiều năm luyện tập để đạt trình độ cao. Nếu bắt đầu quá muộn, một số người có thể không đủ thời gian để đạt được mục tiêu mong muốn.",
+                    "evidence_en": "Children often have more time and opportunities to develop basic skills such as reading, writing, and foreign languages. Some skills, such as pronunciation or playing musical instruments, may require years of practice to reach a high level. If they start too late, some people may not have enough time to achieve their desired goals.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "opportunities",
+                          "vi": "cơ hội"
+                        },
+                        {
+                          "en": "develop basic skills",
+                          "vi": "phát triển kỹ năng cơ bản"
+                        },
+                        {
+                          "en": "reading and writing",
+                          "vi": "đọc và viết"
+                        },
+                        {
+                          "en": "foreign languages",
+                          "vi": "ngoại ngữ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "pronunciation",
+                          "vi": "phát âm"
+                        },
+                        {
+                          "en": "musical instruments",
+                          "vi": "nhạc cụ"
+                        },
+                        {
+                          "en": "years of practice",
+                          "vi": "nhiều năm luyện tập"
+                        },
+                        {
+                          "en": "reach a high level",
+                          "vi": "đạt trình độ cao"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "start too late",
+                          "vi": "bắt đầu quá muộn"
+                        },
+                        {
+                          "en": "enough time",
+                          "vi": "đủ thời gian"
+                        },
+                        {
+                          "en": "achieve goals",
+                          "vi": "đạt được mục tiêu"
+                        },
+                        {
+                          "en": "desired",
+                          "vi": "mong muốn"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "be learned early",
+                        "vi": "được học từ sớm"
+                      },
+                      {
+                        "en": "achieve the best results",
+                        "vi": "đạt kết quả tốt nhất"
+                      },
+                      {
+                        "en": "opportunities",
+                        "vi": "cơ hội"
+                      },
+                      {
+                        "en": "develop basic skills",
+                        "vi": "phát triển kỹ năng cơ bản"
+                      },
+                      {
+                        "en": "reading and writing",
+                        "vi": "đọc và viết"
+                      },
+                      {
+                        "en": "foreign languages",
+                        "vi": "ngoại ngữ"
+                      },
+                      {
+                        "en": "pronunciation",
+                        "vi": "phát âm"
+                      },
+                      {
+                        "en": "musical instruments",
+                        "vi": "nhạc cụ"
+                      },
+                      {
+                        "en": "years of practice",
+                        "vi": "nhiều năm luyện tập"
+                      },
+                      {
+                        "en": "reach a high level",
+                        "vi": "đạt trình độ cao"
+                      },
+                      {
+                        "en": "start too late",
+                        "vi": "bắt đầu quá muộn"
+                      },
+                      {
+                        "en": "enough time",
+                        "vi": "đủ thời gian"
+                      },
+                      {
+                        "en": "achieve goals",
+                        "vi": "đạt được mục tiêu"
+                      },
+                      {
+                        "en": "desired",
+                        "vi": "mong muốn"
                       }
                     ]
                   }
@@ -339482,269 +340942,835 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO 01: TRÍ NHỚ VÀ THỂ LỰC SUY GIẢM KHI LỚN TUỔI",
-                    "point_vi": "Sự suy giảm tự nhiên về trí nhớ và năng lượng khiến việc học các kỹ năng phức tạp trở nên khó khăn hơn nhiều khi về già.",
-                    "point_en": "Natural declines in memory and energy make mastering complex new skills significantly harder in later life.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: THAY ĐỔI KHẢ NĂNG NHẬN THỨC KHIẾN VIỆC HỌC KHÓ HƠN",
+                    "point_vi": "Những thay đổi về khả năng nhận thức có thể khiến việc tiếp thu kiến thức trở nên khó khăn hơn khi con người già đi.",
+                    "point_en": "Changes in cognitive abilities can make learning more challenging as people grow older.",
                     "point_collocations": [
                       {
-                        "en": "natural declines in memory",
-                        "vi": "sự suy giảm tự nhiên về trí nhớ"
+                        "en": "cognitive abilities",
+                        "vi": "khả năng nhận thức"
                       },
                       {
-                        "en": "mastering complex new skills",
-                        "vi": "thành thạo kỹ năng mới phức tạp"
+                        "en": "make learning more challenging",
+                        "vi": "khiến việc học trở nên khó khăn hơn"
                       },
                       {
-                        "en": "in later life",
-                        "vi": "khi về già"
+                        "en": "as people grow older",
+                        "vi": "khi con người già đi"
                       }
                     ],
-                    "evidence_vi": "Khi tuổi tác tăng cao, việc ghi nhớ từ vựng mới, thao tác máy tính hoặc các quy tắc kỹ thuật thường tốn nhiều thời gian và công sức hơn hẳn. Người học lớn tuổi dễ cảm thấy mệt mỏi và nản lòng khi phải theo kịp tiến độ nhanh của các bạn học trẻ tuổi.",
-                    "evidence_en": "When people grow older, they often need far more time and repeated effort to remember new vocabulary, computer procedures, or technical rules. Older learners often feel exhausted or discouraged when trying to keep pace with younger classmates in demanding courses.",
+                    "evidence_vi": "Một số chức năng nhận thức như tốc độ xử lý thông tin và trí nhớ có thể suy giảm theo tuổi tác. Điều này có thể khiến người lớn tuổi cần nhiều thời gian và phương pháp học tập phù hợp hơn để hiểu những kiến thức phức tạp. Những khó khăn này đặc biệt rõ rệt trong các lĩnh vực đòi hỏi khả năng phản ứng nhanh hoặc ghi nhớ nhiều thông tin trong thời gian ngắn. Do đó, mặc dù việc học vẫn có thể diễn ra ở tuổi trưởng thành, quá trình này không phải lúc nào cũng dễ dàng hoặc đạt hiệu quả như mong muốn.",
+                    "evidence_en": "Certain cognitive functions, such as information-processing speed and memory, may decline with age. This may require older learners to spend more time and use more suitable learning methods to understand complex information. These difficulties are particularly noticeable in fields that require quick responses or the ability to remember large amounts of information within a short period. Therefore, although learning is still possible in adulthood, the process is not always easy or as effective as expected.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "repeated effort",
-                          "vi": "nỗ lực lặp đi lặp lại"
+                          "en": "cognitive functions",
+                          "vi": "các chức năng nhận thức"
                         },
                         {
-                          "en": "computer procedures",
-                          "vi": "thao tác máy tính"
+                          "en": "information-processing speed",
+                          "vi": "tốc độ xử lý thông tin"
                         },
                         {
-                          "en": "technical rules",
-                          "vi": "quy tắc kỹ thuật"
+                          "en": "memory",
+                          "vi": "trí nhớ"
+                        },
+                        {
+                          "en": "decline with age",
+                          "vi": "suy giảm theo tuổi tác"
                         }
                       ],
                       [
                         {
-                          "en": "exhausted or discouraged",
-                          "vi": "mệt mỏi hoặc nản lòng"
+                          "en": "older learners",
+                          "vi": "người học lớn tuổi"
                         },
                         {
-                          "en": "keep pace with",
-                          "vi": "theo kịp tiến độ của"
+                          "en": "suitable learning methods",
+                          "vi": "phương pháp học tập phù hợp"
                         },
                         {
-                          "en": "demanding courses",
-                          "vi": "các khóa học đòi hỏi cao"
+                          "en": "complex information",
+                          "vi": "thông tin phức tạp"
+                        },
+                        {
+                          "en": "require more time",
+                          "vi": "đòi hỏi nhiều thời gian hơn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "particularly noticeable",
+                          "vi": "đặc biệt rõ rệt"
+                        },
+                        {
+                          "en": "require quick responses",
+                          "vi": "đòi hỏi phản ứng nhanh"
+                        },
+                        {
+                          "en": "large amounts of information",
+                          "vi": "lượng thông tin lớn"
+                        },
+                        {
+                          "en": "within a short period",
+                          "vi": "trong một khoảng thời gian ngắn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "adulthood",
+                          "vi": "tuổi trưởng thành"
+                        },
+                        {
+                          "en": "as effective as expected",
+                          "vi": "hiệu quả như mong đợi"
+                        },
+                        {
+                          "en": "learning process",
+                          "vi": "quá trình học tập"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "natural declines in memory",
-                        "vi": "sự suy giảm tự nhiên về trí nhớ"
+                        "en": "cognitive abilities",
+                        "vi": "khả năng nhận thức"
                       },
                       {
-                        "en": "mastering complex new skills",
-                        "vi": "thành thạo kỹ năng mới phức tạp"
+                        "en": "make learning more challenging",
+                        "vi": "khiến việc học trở nên khó khăn hơn"
                       },
                       {
-                        "en": "in later life",
-                        "vi": "khi về già"
+                        "en": "as people grow older",
+                        "vi": "khi con người già đi"
                       },
                       {
-                        "en": "repeated effort",
-                        "vi": "nỗ lực lặp đi lặp lại"
+                        "en": "cognitive functions",
+                        "vi": "các chức năng nhận thức"
                       },
                       {
-                        "en": "computer procedures",
-                        "vi": "thao tác máy tính"
+                        "en": "information-processing speed",
+                        "vi": "tốc độ xử lý thông tin"
                       },
                       {
-                        "en": "technical rules",
-                        "vi": "quy tắc kỹ thuật"
+                        "en": "memory",
+                        "vi": "trí nhớ"
                       },
                       {
-                        "en": "exhausted or discouraged",
-                        "vi": "mệt mỏi hoặc nản lòng"
+                        "en": "decline with age",
+                        "vi": "suy giảm theo tuổi tác"
                       },
                       {
-                        "en": "keep pace with",
-                        "vi": "theo kịp tiến độ của"
+                        "en": "older learners",
+                        "vi": "người học lớn tuổi"
                       },
                       {
-                        "en": "demanding courses",
-                        "vi": "các khóa học đòi hỏi cao"
+                        "en": "suitable learning methods",
+                        "vi": "phương pháp học tập phù hợp"
+                      },
+                      {
+                        "en": "complex information",
+                        "vi": "thông tin phức tạp"
+                      },
+                      {
+                        "en": "require more time",
+                        "vi": "đòi hỏi nhiều thời gian hơn"
+                      },
+                      {
+                        "en": "particularly noticeable",
+                        "vi": "đặc biệt rõ rệt"
+                      },
+                      {
+                        "en": "require quick responses",
+                        "vi": "đòi hỏi phản ứng nhanh"
+                      },
+                      {
+                        "en": "large amounts of information",
+                        "vi": "lượng thông tin lớn"
+                      },
+                      {
+                        "en": "within a short period",
+                        "vi": "trong một khoảng thời gian ngắn"
+                      },
+                      {
+                        "en": "adulthood",
+                        "vi": "tuổi trưởng thành"
+                      },
+                      {
+                        "en": "as effective as expected",
+                        "vi": "hiệu quả như mong đợi"
+                      },
+                      {
+                        "en": "learning process",
+                        "vi": "quá trình học tập"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO 02: ÁP LỰC THỜI GIAN VÀ TÀI CHÍNH TỪ CÔNG VIỆC VÀ GIA ĐÌNH",
-                    "point_vi": "Người trưởng thành phải gánh vác nhiều trách nhiệm công việc và gia đình nên rất thiếu thời gian lẫn tài chính cho việc học.",
-                    "point_en": "Working adults carry heavy professional and family responsibilities that leave very little time or money for formal study.",
+                    "title": "LÝ DO PHẢN ĐỐI 02: ÁP LỰC CÔNG VIỆC VÀ TRÁCH NHIỆM GIA ĐÌNH HẠN CHẾ VIỆC HỌC",
+                    "point_vi": "Áp lực công việc và trách nhiệm gia đình có thể hạn chế khả năng tham gia các chương trình giáo dục của người trưởng thành.",
+                    "point_en": "Work pressure and family responsibilities can limit adults' ability to participate in educational programmes.",
                     "point_collocations": [
                       {
-                        "en": "working adults",
-                        "vi": "người trưởng thành đi làm"
+                        "en": "work pressure",
+                        "vi": "áp lực công việc"
                       },
                       {
                         "en": "family responsibilities",
                         "vi": "trách nhiệm gia đình"
                       },
                       {
-                        "en": "formal study",
-                        "vi": "việc học chính quy"
+                        "en": "participate in educational programmes",
+                        "vi": "tham gia các chương trình giáo dục"
                       }
                     ],
-                    "evidence_vi": "Người ở tuổi trung niên thường phải duy trì thu nhập ổn định, chi trả sinh hoạt phí và chăm sóc cả con nhỏ lẫn cha mẹ già. Việc dành nhiều năm cùng khoản học phí lớn cho một tấm bằng mới có thể tạo ra áp lực tài chính nặng nề cho cả gia đình.",
-                    "evidence_en": "Middle-aged workers usually need to maintain a steady income, pay household bills, and care for both children and elderly parents. Spending several years and high tuition fees on a new degree can place serious financial strain on the entire household.",
+                    "evidence_vi": "Những người đang đi làm thường phải ưu tiên thời gian cho công việc để đảm bảo thu nhập và duy trì sự ổn định tài chính. Bên cạnh đó, việc chăm sóc con cái và hỗ trợ các thành viên trong gia đình có thể chiếm phần lớn thời gian rảnh của họ. Những trách nhiệm này khiến họ khó duy trì lịch học ổn định hoặc hoàn thành các chương trình đào tạo dài hạn. Vì vậy, cơ hội học tập trên thực tế có thể bị giới hạn bởi hoàn cảnh sống chứ không chỉ bởi động lực cá nhân.",
+                    "evidence_en": "Working adults often have to prioritise their jobs to maintain their income and financial stability. In addition, taking care of children and supporting family members can take up much of their free time. These responsibilities make it difficult for them to maintain a regular study schedule or complete long-term training programmes. Therefore, learning opportunities in practice may be limited by personal circumstances rather than individual motivation alone.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "maintain a steady income",
-                          "vi": "duy trì thu nhập ổn định"
+                          "en": "working adults",
+                          "vi": "người trưởng thành đang đi làm"
                         },
                         {
-                          "en": "pay household bills",
-                          "vi": "chi trả hóa đơn gia đình"
+                          "en": "prioritise",
+                          "vi": "ưu tiên"
                         },
                         {
-                          "en": "elderly parents",
-                          "vi": "cha mẹ già"
+                          "en": "maintain income",
+                          "vi": "duy trì thu nhập"
+                        },
+                        {
+                          "en": "financial stability",
+                          "vi": "sự ổn định tài chính"
                         }
                       ],
                       [
                         {
-                          "en": "high tuition fees",
-                          "vi": "học phí cao"
+                          "en": "in addition",
+                          "vi": "bên cạnh đó"
                         },
                         {
-                          "en": "serious financial strain",
-                          "vi": "áp lực tài chính nghiêm trọng"
+                          "en": "take care of",
+                          "vi": "chăm sóc"
                         },
                         {
-                          "en": "the entire household",
-                          "vi": "cả gia đình"
+                          "en": "support family members",
+                          "vi": "hỗ trợ các thành viên trong gia đình"
+                        },
+                        {
+                          "en": "take up free time",
+                          "vi": "chiếm thời gian rảnh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "responsibilities",
+                          "vi": "trách nhiệm"
+                        },
+                        {
+                          "en": "maintain a regular study schedule",
+                          "vi": "duy trì lịch học ổn định"
+                        },
+                        {
+                          "en": "complete",
+                          "vi": "hoàn thành"
+                        },
+                        {
+                          "en": "long-term training programmes",
+                          "vi": "chương trình đào tạo dài hạn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "in practice",
+                          "vi": "trên thực tế"
+                        },
+                        {
+                          "en": "be limited by",
+                          "vi": "bị giới hạn bởi"
+                        },
+                        {
+                          "en": "personal circumstances",
+                          "vi": "hoàn cảnh cá nhân"
+                        },
+                        {
+                          "en": "individual motivation",
+                          "vi": "động lực cá nhân"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "working adults",
-                        "vi": "người trưởng thành đi làm"
+                        "en": "work pressure",
+                        "vi": "áp lực công việc"
                       },
                       {
                         "en": "family responsibilities",
                         "vi": "trách nhiệm gia đình"
                       },
                       {
-                        "en": "formal study",
-                        "vi": "việc học chính quy"
+                        "en": "participate in educational programmes",
+                        "vi": "tham gia các chương trình giáo dục"
                       },
                       {
-                        "en": "maintain a steady income",
-                        "vi": "duy trì thu nhập ổn định"
+                        "en": "working adults",
+                        "vi": "người trưởng thành đang đi làm"
                       },
                       {
-                        "en": "pay household bills",
-                        "vi": "chi trả hóa đơn gia đình"
+                        "en": "prioritise",
+                        "vi": "ưu tiên"
                       },
                       {
-                        "en": "elderly parents",
-                        "vi": "cha mẹ già"
+                        "en": "maintain income",
+                        "vi": "duy trì thu nhập"
                       },
                       {
-                        "en": "high tuition fees",
-                        "vi": "học phí cao"
+                        "en": "financial stability",
+                        "vi": "sự ổn định tài chính"
                       },
                       {
-                        "en": "serious financial strain",
-                        "vi": "áp lực tài chính nghiêm trọng"
+                        "en": "in addition",
+                        "vi": "bên cạnh đó"
                       },
                       {
-                        "en": "the entire household",
-                        "vi": "cả gia đình"
+                        "en": "take care of",
+                        "vi": "chăm sóc"
+                      },
+                      {
+                        "en": "support family members",
+                        "vi": "hỗ trợ các thành viên trong gia đình"
+                      },
+                      {
+                        "en": "take up free time",
+                        "vi": "chiếm thời gian rảnh"
+                      },
+                      {
+                        "en": "responsibilities",
+                        "vi": "trách nhiệm"
+                      },
+                      {
+                        "en": "maintain a regular study schedule",
+                        "vi": "duy trì lịch học ổn định"
+                      },
+                      {
+                        "en": "complete",
+                        "vi": "hoàn thành"
+                      },
+                      {
+                        "en": "long-term training programmes",
+                        "vi": "chương trình đào tạo dài hạn"
+                      },
+                      {
+                        "en": "in practice",
+                        "vi": "trên thực tế"
+                      },
+                      {
+                        "en": "be limited by",
+                        "vi": "bị giới hạn bởi"
+                      },
+                      {
+                        "en": "personal circumstances",
+                        "vi": "hoàn cảnh cá nhân"
+                      },
+                      {
+                        "en": "individual motivation",
+                        "vi": "động lực cá nhân"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO 03: LỢI ÍCH NGHỀ NGHIỆP HẠN CHẾ DO NHÀ TUYỂN DỤNG ƯU TIÊN NGƯỜI TRẺ",
-                    "point_vi": "Nhà tuyển dụng thường ưu tiên sinh viên trẻ tuổi nên bằng cấp học muộn đôi khi mang lại lợi ích nghề nghiệp khá hạn chế.",
-                    "point_en": "Employers frequently prefer younger graduates, so obtaining formal qualifications late in life may offer limited career returns.",
+                    "title": "LÝ DO PHẢN ĐỐI 03: GÁNH NẶNG TÀI CHÍNH NGĂN CẢN VIỆC HỌC Ở TUỔI TRƯỞNG THÀNH",
+                    "point_vi": "Gánh nặng tài chính có thể ngăn cản nhiều người tiếp tục theo đuổi việc học ở tuổi trưởng thành.",
+                    "point_en": "Financial burdens can prevent many people from pursuing further education in adulthood.",
                     "point_collocations": [
                       {
-                        "en": "younger graduates",
-                        "vi": "sinh viên tốt nghiệp trẻ tuổi"
+                        "en": "financial burdens",
+                        "vi": "gánh nặng tài chính"
                       },
                       {
-                        "en": "obtaining formal qualifications",
-                        "vi": "lấy bằng cấp chính quy"
+                        "en": "prevent someone from",
+                        "vi": "ngăn cản ai làm gì"
                       },
                       {
-                        "en": "limited career returns",
-                        "vi": "lợi ích nghề nghiệp hạn chế"
+                        "en": "pursue further education",
+                        "vi": "tiếp tục theo đuổi việc học"
                       }
                     ],
-                    "evidence_vi": "Trong nhiều lĩnh vực cạnh tranh cao, doanh nghiệp thường e ngại tuyển dụng người mới bắt đầu ở độ tuổi bốn mươi hay năm mươi vì thời gian cống hiến còn lại ít hơn. Ngay cả sau khi hoàn thành khóa học khó, người học lớn tuổi vẫn có thể chật vật tìm việc làm thu nhập tốt để thu hồi chi phí học tập.",
-                    "evidence_en": "In many competitive industries, companies hesitate to hire beginners in their forties or fifties because they have fewer working years remaining. Even after completing a demanding programme, older learners may struggle to secure well-paid entry-level roles or recover their educational costs.",
+                    "evidence_vi": "Các chương trình đào tạo chuyên môn, khóa học trực tuyến có chứng chỉ hoặc chương trình đại học có thể đòi hỏi khoản đầu tư đáng kể. Đối với những người có thu nhập thấp hoặc phải nuôi sống gia đình, việc chi trả cho giáo dục có thể không phải là ưu tiên hàng đầu. Ngoài học phí, họ còn có thể phải chịu chi phí cho tài liệu, thiết bị và việc đi lại. Vì thế, cơ hội học tập suốt đời không thực sự bình đẳng đối với tất cả mọi người.",
+                    "evidence_en": "Professional training programmes, certified online courses, or university programmes may require considerable financial investment. For people with low incomes or family dependants, paying for education may not be their top priority. Apart from tuition fees, they may also have to cover the costs of learning materials, equipment, and transportation. As a result, lifelong learning opportunities are not equally accessible to everyone.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "competitive industries",
-                          "vi": "ngành nghề cạnh tranh cao"
+                          "en": "professional training programmes",
+                          "vi": "chương trình đào tạo chuyên môn"
                         },
                         {
-                          "en": "hesitate to hire",
-                          "vi": "ngần ngại tuyển dụng"
+                          "en": "certified online courses",
+                          "vi": "khóa học trực tuyến có chứng chỉ"
                         },
                         {
-                          "en": "fewer working years remaining",
-                          "vi": "ít năm làm việc còn lại hơn"
+                          "en": "require",
+                          "vi": "đòi hỏi"
+                        },
+                        {
+                          "en": "considerable financial investment",
+                          "vi": "khoản đầu tư tài chính đáng kể"
                         }
                       ],
                       [
                         {
-                          "en": "demanding programme",
-                          "vi": "chương trình học khó"
+                          "en": "low incomes",
+                          "vi": "thu nhập thấp"
                         },
                         {
-                          "en": "well-paid entry-level roles",
-                          "vi": "vị trí khởi điểm lương cao"
+                          "en": "family dependants",
+                          "vi": "những người phụ thuộc trong gia đình"
                         },
                         {
-                          "en": "recover their educational costs",
-                          "vi": "thu hồi chi phí học tập"
+                          "en": "pay for education",
+                          "vi": "chi trả cho giáo dục"
+                        },
+                        {
+                          "en": "top priority",
+                          "vi": "ưu tiên hàng đầu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "apart from",
+                          "vi": "ngoài"
+                        },
+                        {
+                          "en": "tuition fees",
+                          "vi": "học phí"
+                        },
+                        {
+                          "en": "cover the costs",
+                          "vi": "chi trả các khoản chi phí"
+                        },
+                        {
+                          "en": "learning materials",
+                          "vi": "tài liệu học tập"
+                        },
+                        {
+                          "en": "transportation",
+                          "vi": "phương tiện đi lại"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lifelong learning opportunities",
+                          "vi": "cơ hội học tập suốt đời"
+                        },
+                        {
+                          "en": "equally accessible",
+                          "vi": "có khả năng tiếp cận bình đẳng"
+                        },
+                        {
+                          "en": "everyone",
+                          "vi": "tất cả mọi người"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "younger graduates",
-                        "vi": "sinh viên tốt nghiệp trẻ tuổi"
+                        "en": "financial burdens",
+                        "vi": "gánh nặng tài chính"
                       },
                       {
-                        "en": "obtaining formal qualifications",
-                        "vi": "lấy bằng cấp chính quy"
+                        "en": "prevent someone from",
+                        "vi": "ngăn cản ai làm gì"
                       },
                       {
-                        "en": "limited career returns",
-                        "vi": "lợi ích nghề nghiệp hạn chế"
+                        "en": "pursue further education",
+                        "vi": "tiếp tục theo đuổi việc học"
                       },
                       {
-                        "en": "competitive industries",
-                        "vi": "ngành nghề cạnh tranh cao"
+                        "en": "professional training programmes",
+                        "vi": "chương trình đào tạo chuyên môn"
                       },
                       {
-                        "en": "hesitate to hire",
-                        "vi": "ngần ngại tuyển dụng"
+                        "en": "certified online courses",
+                        "vi": "khóa học trực tuyến có chứng chỉ"
                       },
                       {
-                        "en": "fewer working years remaining",
-                        "vi": "ít năm làm việc còn lại hơn"
+                        "en": "require",
+                        "vi": "đòi hỏi"
                       },
                       {
-                        "en": "demanding programme",
-                        "vi": "chương trình học khó"
+                        "en": "considerable financial investment",
+                        "vi": "khoản đầu tư tài chính đáng kể"
                       },
                       {
-                        "en": "well-paid entry-level roles",
-                        "vi": "vị trí khởi điểm lương cao"
+                        "en": "low incomes",
+                        "vi": "thu nhập thấp"
                       },
                       {
-                        "en": "recover their educational costs",
-                        "vi": "thu hồi chi phí học tập"
+                        "en": "family dependants",
+                        "vi": "những người phụ thuộc trong gia đình"
+                      },
+                      {
+                        "en": "pay for education",
+                        "vi": "chi trả cho giáo dục"
+                      },
+                      {
+                        "en": "top priority",
+                        "vi": "ưu tiên hàng đầu"
+                      },
+                      {
+                        "en": "apart from",
+                        "vi": "ngoài"
+                      },
+                      {
+                        "en": "tuition fees",
+                        "vi": "học phí"
+                      },
+                      {
+                        "en": "cover the costs",
+                        "vi": "chi trả các khoản chi phí"
+                      },
+                      {
+                        "en": "learning materials",
+                        "vi": "tài liệu học tập"
+                      },
+                      {
+                        "en": "transportation",
+                        "vi": "phương tiện đi lại"
+                      },
+                      {
+                        "en": "lifelong learning opportunities",
+                        "vi": "cơ hội học tập suốt đời"
+                      },
+                      {
+                        "en": "equally accessible",
+                        "vi": "có khả năng tiếp cận bình đẳng"
+                      },
+                      {
+                        "en": "everyone",
+                        "vi": "tất cả mọi người"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 04: VẤN ĐỀ SỨC KHỎE THỂ CHẤT VÀ TINH THẦN HẠN CHẾ KHẢ NĂNG HỌC",
+                    "point_vi": "Những vấn đề sức khỏe thể chất và tinh thần có thể hạn chế khả năng học tập của người lớn tuổi.",
+                    "point_en": "Physical and mental health problems can limit older people's ability to learn.",
+                    "point_collocations": [
+                      {
+                        "en": "physical and mental health problems",
+                        "vi": "vấn đề sức khỏe thể chất và tinh thần"
+                      },
+                      {
+                        "en": "limit someone's ability to learn",
+                        "vi": "hạn chế khả năng học tập của ai"
+                      }
+                    ],
+                    "evidence_vi": "Một số bệnh lý liên quan đến tuổi tác có thể ảnh hưởng đến thị lực, thính lực hoặc khả năng ghi nhớ của người học. Những hạn chế này có thể khiến họ gặp khó khăn khi tham gia các lớp học truyền thống hoặc sử dụng tài liệu học tập trực tuyến. Những người mắc bệnh mãn tính cũng có thể cần ưu tiên việc điều trị và nghỉ ngơi thay vì dành thời gian cho các chương trình học tập căng thẳng. Vì vậy, khả năng tiếp tục học tập của mỗi người còn phụ thuộc vào tình trạng sức khỏe và điều kiện cá nhân.",
+                    "evidence_en": "Certain age-related health conditions can affect learners' eyesight, hearing, or memory. These limitations may make it difficult for them to attend traditional classes or use online learning materials. People with chronic illnesses may also need to prioritise medical treatment and rest instead of spending time on demanding study programmes. Therefore, each person's ability to continue learning also depends on their health and personal circumstances.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "age-related health conditions",
+                          "vi": "các vấn đề sức khỏe liên quan đến tuổi tác"
+                        },
+                        {
+                          "en": "affect",
+                          "vi": "ảnh hưởng đến"
+                        },
+                        {
+                          "en": "eyesight",
+                          "vi": "thị lực"
+                        },
+                        {
+                          "en": "hearing",
+                          "vi": "thính lực"
+                        },
+                        {
+                          "en": "memory",
+                          "vi": "trí nhớ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "limitations",
+                          "vi": "những hạn chế"
+                        },
+                        {
+                          "en": "attend traditional classes",
+                          "vi": "tham gia các lớp học truyền thống"
+                        },
+                        {
+                          "en": "online learning materials",
+                          "vi": "tài liệu học tập trực tuyến"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "chronic illnesses",
+                          "vi": "bệnh mãn tính"
+                        },
+                        {
+                          "en": "prioritise",
+                          "vi": "ưu tiên"
+                        },
+                        {
+                          "en": "medical treatment",
+                          "vi": "điều trị y tế"
+                        },
+                        {
+                          "en": "demanding study programmes",
+                          "vi": "chương trình học tập đòi hỏi nhiều nỗ lực"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "ability to continue learning",
+                          "vi": "khả năng tiếp tục học tập"
+                        },
+                        {
+                          "en": "depend on",
+                          "vi": "phụ thuộc vào"
+                        },
+                        {
+                          "en": "health conditions",
+                          "vi": "tình trạng sức khỏe"
+                        },
+                        {
+                          "en": "personal circumstances",
+                          "vi": "hoàn cảnh cá nhân"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "physical and mental health problems",
+                        "vi": "vấn đề sức khỏe thể chất và tinh thần"
+                      },
+                      {
+                        "en": "limit someone's ability to learn",
+                        "vi": "hạn chế khả năng học tập của ai"
+                      },
+                      {
+                        "en": "age-related health conditions",
+                        "vi": "các vấn đề sức khỏe liên quan đến tuổi tác"
+                      },
+                      {
+                        "en": "affect",
+                        "vi": "ảnh hưởng đến"
+                      },
+                      {
+                        "en": "eyesight",
+                        "vi": "thị lực"
+                      },
+                      {
+                        "en": "hearing",
+                        "vi": "thính lực"
+                      },
+                      {
+                        "en": "memory",
+                        "vi": "trí nhớ"
+                      },
+                      {
+                        "en": "limitations",
+                        "vi": "những hạn chế"
+                      },
+                      {
+                        "en": "attend traditional classes",
+                        "vi": "tham gia các lớp học truyền thống"
+                      },
+                      {
+                        "en": "online learning materials",
+                        "vi": "tài liệu học tập trực tuyến"
+                      },
+                      {
+                        "en": "chronic illnesses",
+                        "vi": "bệnh mãn tính"
+                      },
+                      {
+                        "en": "prioritise",
+                        "vi": "ưu tiên"
+                      },
+                      {
+                        "en": "medical treatment",
+                        "vi": "điều trị y tế"
+                      },
+                      {
+                        "en": "demanding study programmes",
+                        "vi": "chương trình học tập đòi hỏi nhiều nỗ lực"
+                      },
+                      {
+                        "en": "ability to continue learning",
+                        "vi": "khả năng tiếp tục học tập"
+                      },
+                      {
+                        "en": "depend on",
+                        "vi": "phụ thuộc vào"
+                      },
+                      {
+                        "en": "health conditions",
+                        "vi": "tình trạng sức khỏe"
+                      },
+                      {
+                        "en": "personal circumstances",
+                        "vi": "hoàn cảnh cá nhân"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 05: MỘT SỐ LĨNH VỰC ĐÒI HỎI BẮT ĐẦU SỚM VÀ RÈN LUYỆN LÂU DÀI",
+                    "point_vi": "Một số lĩnh vực đòi hỏi người học phải bắt đầu sớm và có quá trình rèn luyện lâu dài.",
+                    "point_en": "Some fields require learners to start early and undergo years of intensive practice.",
+                    "point_collocations": [
+                      {
+                        "en": "start early",
+                        "vi": "bắt đầu sớm"
+                      },
+                      {
+                        "en": "years of intensive practice",
+                        "vi": "nhiều năm rèn luyện chuyên sâu"
+                      }
+                    ],
+                    "evidence_vi": "Những lĩnh vực như thể thao chuyên nghiệp, âm nhạc và nghệ thuật biểu diễn thường đòi hỏi quá trình rèn luyện kéo dài từ khi còn trẻ. Việc bắt đầu sớm giúp người học có thêm thời gian để xây dựng nền tảng kỹ thuật và cải thiện năng lực chuyên môn. Nếu bắt đầu ở độ tuổi quá cao, một số người có thể không đủ thời gian để đạt đến trình độ chuyên nghiệp. Điều này cho thấy mặc dù con người có thể học ở bất kỳ giai đoạn nào, thời điểm bắt đầu vẫn có thể ảnh hưởng đến kết quả cuối cùng.",
+                    "evidence_en": "Fields such as professional sports, music, and performing arts often require years of training from an early age. Starting early gives learners more time to build technical foundations and improve their professional abilities. If they start at a much older age, some people may not have enough time to reach a professional level. This shows that although people can learn at any stage of life, the time they start can still influence their final results.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "professional sports",
+                          "vi": "thể thao chuyên nghiệp"
+                        },
+                        {
+                          "en": "performing arts",
+                          "vi": "nghệ thuật biểu diễn"
+                        },
+                        {
+                          "en": "years of training",
+                          "vi": "nhiều năm đào tạo"
+                        },
+                        {
+                          "en": "from an early age",
+                          "vi": "từ khi còn nhỏ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "starting early",
+                          "vi": "việc bắt đầu sớm"
+                        },
+                        {
+                          "en": "build a foundation",
+                          "vi": "xây dựng nền tảng"
+                        },
+                        {
+                          "en": "technical foundations",
+                          "vi": "nền tảng kỹ thuật"
+                        },
+                        {
+                          "en": "professional abilities",
+                          "vi": "năng lực chuyên môn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "at an older age",
+                          "vi": "ở độ tuổi lớn hơn"
+                        },
+                        {
+                          "en": "enough time",
+                          "vi": "đủ thời gian"
+                        },
+                        {
+                          "en": "reach a professional level",
+                          "vi": "đạt đến trình độ chuyên nghiệp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "at any stage of life",
+                          "vi": "ở bất kỳ giai đoạn nào của cuộc đời"
+                        },
+                        {
+                          "en": "the time they start",
+                          "vi": "thời điểm họ bắt đầu"
+                        },
+                        {
+                          "en": "influence",
+                          "vi": "ảnh hưởng đến"
+                        },
+                        {
+                          "en": "final results",
+                          "vi": "kết quả cuối cùng"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "start early",
+                        "vi": "bắt đầu sớm"
+                      },
+                      {
+                        "en": "years of intensive practice",
+                        "vi": "nhiều năm rèn luyện chuyên sâu"
+                      },
+                      {
+                        "en": "professional sports",
+                        "vi": "thể thao chuyên nghiệp"
+                      },
+                      {
+                        "en": "performing arts",
+                        "vi": "nghệ thuật biểu diễn"
+                      },
+                      {
+                        "en": "years of training",
+                        "vi": "nhiều năm đào tạo"
+                      },
+                      {
+                        "en": "from an early age",
+                        "vi": "từ khi còn nhỏ"
+                      },
+                      {
+                        "en": "starting early",
+                        "vi": "việc bắt đầu sớm"
+                      },
+                      {
+                        "en": "build a foundation",
+                        "vi": "xây dựng nền tảng"
+                      },
+                      {
+                        "en": "technical foundations",
+                        "vi": "nền tảng kỹ thuật"
+                      },
+                      {
+                        "en": "professional abilities",
+                        "vi": "năng lực chuyên môn"
+                      },
+                      {
+                        "en": "at an older age",
+                        "vi": "ở độ tuổi lớn hơn"
+                      },
+                      {
+                        "en": "enough time",
+                        "vi": "đủ thời gian"
+                      },
+                      {
+                        "en": "reach a professional level",
+                        "vi": "đạt đến trình độ chuyên nghiệp"
+                      },
+                      {
+                        "en": "at any stage of life",
+                        "vi": "ở bất kỳ giai đoạn nào của cuộc đời"
+                      },
+                      {
+                        "en": "the time they start",
+                        "vi": "thời điểm họ bắt đầu"
+                      },
+                      {
+                        "en": "influence",
+                        "vi": "ảnh hưởng đến"
+                      },
+                      {
+                        "en": "final results",
+                        "vi": "kết quả cuối cùng"
                       }
                     ]
                   }
