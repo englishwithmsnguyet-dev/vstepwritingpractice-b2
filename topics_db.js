@@ -328406,7 +328406,7 @@ const ESSAY_DATA = [
                   }
                 ],
                 "evidence_vi": "Tiếp xúc với màn hình trong thời gian dài có thể gây mỏi mắt và khiến trẻ hình thành thói quen sử dụng thiết bị điện tử không lành mạnh. Khi dành quá nhiều thời gian cho điện thoại, trẻ có ít thời gian hơn để chơi thể thao hoặc tham gia các hoạt động ngoài trời. Lối sống ít vận động có thể làm tăng nguy cơ thừa cân và ảnh hưởng đến sự phát triển thể chất của trẻ. Nếu không được hướng dẫn đúng cách, trẻ có thể hình thành thói quen phụ thuộc vào điện thoại từ khi còn nhỏ.",
-                "evidence_en": "Long periods of screen exposure can cause eye strain and encourage children to develop unhealthy digital habits. When children spend too much time on their phones, they have less time to play sports or take part in outdoor activities. A sedentary lifestyle can increase the risk of obesity and affect children's physical development. Without proper guidance, children may develop a dependence on mobile phones at an early age.",
+                "evidence_en": "Long periods of screen exposure can cause eye strain and encourage children to develop unhealthy digital habits. When children spend too much time on their phones, they have less time to play sports or take part in outdoor activities. An inactive lifestyle can increase the risk of obesity and affect children's physical development. Without proper guidance, children may develop a dependence on mobile phones at an early age.",
                 "evidence_collocations": [
                   [
                     {
@@ -328446,7 +328446,7 @@ const ESSAY_DATA = [
                   ],
                   [
                     {
-                      "en": "sedentary lifestyle",
+                      "en": "inactive lifestyle",
                       "vi": "lối sống ít vận động"
                     },
                     {
@@ -328523,7 +328523,7 @@ const ESSAY_DATA = [
                     "vi": "có ít thời gian hơn để"
                   },
                   {
-                    "en": "sedentary lifestyle",
+                    "en": "inactive lifestyle",
                     "vi": "lối sống ít vận động"
                   },
                   {
@@ -331028,7 +331028,7 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Tiếp xúc với màn hình trong thời gian dài có thể gây mỏi mắt và khiến trẻ hình thành thói quen sử dụng thiết bị điện tử không lành mạnh. Khi dành quá nhiều thời gian cho điện thoại, trẻ có ít thời gian hơn để chơi thể thao hoặc tham gia các hoạt động ngoài trời. Lối sống ít vận động có thể làm tăng nguy cơ thừa cân và ảnh hưởng đến sự phát triển thể chất của trẻ. Nếu không được hướng dẫn đúng cách, trẻ có thể hình thành thói quen phụ thuộc vào điện thoại từ khi còn nhỏ.",
-                    "evidence_en": "Long periods of screen exposure can cause eye strain and encourage children to develop unhealthy digital habits. When children spend too much time on their phones, they have less time to play sports or take part in outdoor activities. A sedentary lifestyle can increase the risk of obesity and affect children's physical development. Without proper guidance, children may develop a dependence on mobile phones at an early age.",
+                    "evidence_en": "Long periods of screen exposure can cause eye strain and encourage children to develop unhealthy digital habits. When children spend too much time on their phones, they have less time to play sports or take part in outdoor activities. An inactive lifestyle can increase the risk of obesity and affect children's physical development. Without proper guidance, children may develop a dependence on mobile phones at an early age.",
                     "evidence_collocations": [
                       [
                         {
@@ -331068,7 +331068,7 @@ const ESSAY_DATA = [
                       ],
                       [
                         {
-                          "en": "sedentary lifestyle",
+                          "en": "inactive lifestyle",
                           "vi": "lối sống ít vận động"
                         },
                         {
@@ -331145,7 +331145,7 @@ const ESSAY_DATA = [
                         "vi": "có ít thời gian hơn để"
                       },
                       {
-                        "en": "sedentary lifestyle",
+                        "en": "inactive lifestyle",
                         "vi": "lối sống ít vận động"
                       },
                       {
@@ -335498,7 +335498,7 @@ const ESSAY_DATA = [
                   }
                 ],
                 "evidence_vi": "Một số người có thể học thêm kỹ năng mới để tìm kiếm một công việc tốt hơn. Những người muốn thay đổi nghề nghiệp có thể tham gia các khóa học để chuẩn bị cho công việc mới. Nhờ đó, họ có thể cải thiện thu nhập và có một cuộc sống ổn định hơn.",
-                "evidence_en": "Some people can learn new skills to look for a better job. People who want to change their careers can take courses to prepare for a new job. As a result, they can improve their income and have a more stable life.",
+                "evidence_en": "Some people can learn new skills to look for a better job. Adults can take courses to prepare for a new job when they want to change their careers. As a result, they can improve their income and have a more stable life.",
                 "evidence_collocations": [
                   [
                     {
@@ -336265,7 +336265,7 @@ const ESSAY_DATA = [
               {
                 "title": "LÝ DO ĐỒNG Ý 03: DUY TRÌ SỨC KHỎE TINH THẦN VÀ LÀM CHẬM SUY GIẢM NHẬN THỨC",
                 "point_vi": "Học tập suốt đời góp phần duy trì sức khỏe tinh thần và làm chậm sự suy giảm nhận thức.",
-                "point_en": "Lifelong learning contributes to mental well-being and helps slow cognitive decline.",
+                "point_en": "Lifelong learning contributes to mental well-being and helps slow mental decline.",
                 "point_collocations": [
                   {
                     "en": "contribute to",
@@ -336276,12 +336276,12 @@ const ESSAY_DATA = [
                     "vi": "sức khỏe tinh thần"
                   },
                   {
-                    "en": "slow cognitive decline",
+                    "en": "slow mental decline",
                     "vi": "làm chậm sự suy giảm nhận thức"
                   }
                 ],
                 "evidence_vi": "Những hoạt động đòi hỏi trí não như học ngoại ngữ, giải câu đố hoặc nghiên cứu một lĩnh vực mới giúp kích thích hoạt động nhận thức. Việc thường xuyên tiếp thu kiến thức mới tạo cơ hội cho con người rèn luyện trí nhớ và duy trì khả năng tư duy. Ngoài lợi ích về nhận thức, việc tham gia các khóa học còn giúp người lớn tuổi duy trì cảm giác có mục tiêu và động lực trong cuộc sống. Những lợi ích này có thể góp phần cải thiện chất lượng cuộc sống và giúp họ duy trì thái độ tích cực khi về già.",
-                "evidence_en": "Activities that challenge the brain, such as learning foreign languages, solving puzzles, or exploring new fields, help stimulate cognitive activity. Regularly acquiring new knowledge gives people opportunities to exercise their memory and maintain their thinking abilities. In addition to cognitive benefits, taking courses helps older adults maintain a sense of purpose and motivation in life. These benefits can improve their quality of life and help them maintain a positive attitude as they grow older.",
+                "evidence_en": "Activities that challenge the brain, such as learning foreign languages, solving puzzles, or exploring new fields, help stimulate brain activity. Regularly acquiring new knowledge gives people opportunities to exercise their memory and maintain their thinking abilities. In addition to mental benefits, taking courses helps older adults maintain a sense of purpose and motivation in life. These benefits can improve their quality of life and help them maintain a positive attitude as they grow older.",
                 "evidence_collocations": [
                   [
                     {
@@ -336297,7 +336297,7 @@ const ESSAY_DATA = [
                       "vi": "khám phá lĩnh vực mới"
                     },
                     {
-                      "en": "stimulate cognitive activity",
+                      "en": "stimulate brain activity",
                       "vi": "kích thích hoạt động nhận thức"
                     }
                   ],
@@ -336325,7 +336325,7 @@ const ESSAY_DATA = [
                       "vi": "ngoài ... ra"
                     },
                     {
-                      "en": "cognitive benefits",
+                      "en": "mental benefits",
                       "vi": "lợi ích về nhận thức"
                     },
                     {
@@ -336366,7 +336366,7 @@ const ESSAY_DATA = [
                     "vi": "sức khỏe tinh thần"
                   },
                   {
-                    "en": "slow cognitive decline",
+                    "en": "slow mental decline",
                     "vi": "làm chậm sự suy giảm nhận thức"
                   },
                   {
@@ -336382,7 +336382,7 @@ const ESSAY_DATA = [
                     "vi": "khám phá lĩnh vực mới"
                   },
                   {
-                    "en": "stimulate cognitive activity",
+                    "en": "stimulate brain activity",
                     "vi": "kích thích hoạt động nhận thức"
                   },
                   {
@@ -336406,7 +336406,7 @@ const ESSAY_DATA = [
                     "vi": "ngoài ... ra"
                   },
                   {
-                    "en": "cognitive benefits",
+                    "en": "mental benefits",
                     "vi": "lợi ích về nhận thức"
                   },
                   {
@@ -337981,7 +337981,7 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Một số người có thể học thêm kỹ năng mới để tìm kiếm một công việc tốt hơn. Những người muốn thay đổi nghề nghiệp có thể tham gia các khóa học để chuẩn bị cho công việc mới. Nhờ đó, họ có thể cải thiện thu nhập và có một cuộc sống ổn định hơn.",
-                    "evidence_en": "Some people can learn new skills to look for a better job. People who want to change their careers can take courses to prepare for a new job. As a result, they can improve their income and have a more stable life.",
+                    "evidence_en": "Some people can learn new skills to look for a better job. Adults can take courses to prepare for a new job when they want to change their careers. As a result, they can improve their income and have a more stable life.",
                     "evidence_collocations": [
                       [
                         {
@@ -338748,7 +338748,7 @@ const ESSAY_DATA = [
                   {
                     "title": "LÝ DO ĐỒNG Ý 03: DUY TRÌ SỨC KHỎE TINH THẦN VÀ LÀM CHẬM SUY GIẢM NHẬN THỨC",
                     "point_vi": "Học tập suốt đời góp phần duy trì sức khỏe tinh thần và làm chậm sự suy giảm nhận thức.",
-                    "point_en": "Lifelong learning contributes to mental well-being and helps slow cognitive decline.",
+                    "point_en": "Lifelong learning contributes to mental well-being and helps slow mental decline.",
                     "point_collocations": [
                       {
                         "en": "contribute to",
@@ -338759,12 +338759,12 @@ const ESSAY_DATA = [
                         "vi": "sức khỏe tinh thần"
                       },
                       {
-                        "en": "slow cognitive decline",
+                        "en": "slow mental decline",
                         "vi": "làm chậm sự suy giảm nhận thức"
                       }
                     ],
                     "evidence_vi": "Những hoạt động đòi hỏi trí não như học ngoại ngữ, giải câu đố hoặc nghiên cứu một lĩnh vực mới giúp kích thích hoạt động nhận thức. Việc thường xuyên tiếp thu kiến thức mới tạo cơ hội cho con người rèn luyện trí nhớ và duy trì khả năng tư duy. Ngoài lợi ích về nhận thức, việc tham gia các khóa học còn giúp người lớn tuổi duy trì cảm giác có mục tiêu và động lực trong cuộc sống. Những lợi ích này có thể góp phần cải thiện chất lượng cuộc sống và giúp họ duy trì thái độ tích cực khi về già.",
-                    "evidence_en": "Activities that challenge the brain, such as learning foreign languages, solving puzzles, or exploring new fields, help stimulate cognitive activity. Regularly acquiring new knowledge gives people opportunities to exercise their memory and maintain their thinking abilities. In addition to cognitive benefits, taking courses helps older adults maintain a sense of purpose and motivation in life. These benefits can improve their quality of life and help them maintain a positive attitude as they grow older.",
+                    "evidence_en": "Activities that challenge the brain, such as learning foreign languages, solving puzzles, or exploring new fields, help stimulate brain activity. Regularly acquiring new knowledge gives people opportunities to exercise their memory and maintain their thinking abilities. In addition to mental benefits, taking courses helps older adults maintain a sense of purpose and motivation in life. These benefits can improve their quality of life and help them maintain a positive attitude as they grow older.",
                     "evidence_collocations": [
                       [
                         {
@@ -338780,7 +338780,7 @@ const ESSAY_DATA = [
                           "vi": "khám phá lĩnh vực mới"
                         },
                         {
-                          "en": "stimulate cognitive activity",
+                          "en": "stimulate brain activity",
                           "vi": "kích thích hoạt động nhận thức"
                         }
                       ],
@@ -338808,7 +338808,7 @@ const ESSAY_DATA = [
                           "vi": "ngoài ... ra"
                         },
                         {
-                          "en": "cognitive benefits",
+                          "en": "mental benefits",
                           "vi": "lợi ích về nhận thức"
                         },
                         {
@@ -338849,7 +338849,7 @@ const ESSAY_DATA = [
                         "vi": "sức khỏe tinh thần"
                       },
                       {
-                        "en": "slow cognitive decline",
+                        "en": "slow mental decline",
                         "vi": "làm chậm sự suy giảm nhận thức"
                       },
                       {
@@ -338865,7 +338865,7 @@ const ESSAY_DATA = [
                         "vi": "khám phá lĩnh vực mới"
                       },
                       {
-                        "en": "stimulate cognitive activity",
+                        "en": "stimulate brain activity",
                         "vi": "kích thích hoạt động nhận thức"
                       },
                       {
@@ -338889,7 +338889,7 @@ const ESSAY_DATA = [
                         "vi": "ngoài ... ra"
                       },
                       {
-                        "en": "cognitive benefits",
+                        "en": "mental benefits",
                         "vi": "lợi ích về nhận thức"
                       },
                       {
@@ -340562,7 +340562,7 @@ const ESSAY_DATA = [
                   {
                     "title": "LÝ DO PHẢN ĐỐI 03: CHI PHÍ GIÁO DỤC LÀ RÀO CẢN KHI LỚN TUỔI",
                     "point_vi": "Chi phí giáo dục có thể là rào cản đối với những người muốn học tập khi lớn tuổi.",
-                    "point_en": "Education costs can be a barrier for people who want to study at an older age.",
+                    "point_en": "Education costs can be a barrier for adults when they want to study at an older age.",
                     "point_collocations": [
                       {
                         "en": "education costs",
@@ -340944,10 +340944,10 @@ const ESSAY_DATA = [
                   {
                     "title": "LÝ DO PHẢN ĐỐI 01: THAY ĐỔI KHẢ NĂNG NHẬN THỨC KHIẾN VIỆC HỌC KHÓ HƠN",
                     "point_vi": "Những thay đổi về khả năng nhận thức có thể khiến việc tiếp thu kiến thức trở nên khó khăn hơn khi con người già đi.",
-                    "point_en": "Changes in cognitive abilities can make learning more challenging as people grow older.",
+                    "point_en": "Changes in thinking abilities can make learning more challenging as people grow older.",
                     "point_collocations": [
                       {
-                        "en": "cognitive abilities",
+                        "en": "thinking abilities",
                         "vi": "khả năng nhận thức"
                       },
                       {
@@ -340960,11 +340960,11 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Một số chức năng nhận thức như tốc độ xử lý thông tin và trí nhớ có thể suy giảm theo tuổi tác. Điều này có thể khiến người lớn tuổi cần nhiều thời gian và phương pháp học tập phù hợp hơn để hiểu những kiến thức phức tạp. Những khó khăn này đặc biệt rõ rệt trong các lĩnh vực đòi hỏi khả năng phản ứng nhanh hoặc ghi nhớ nhiều thông tin trong thời gian ngắn. Do đó, mặc dù việc học vẫn có thể diễn ra ở tuổi trưởng thành, quá trình này không phải lúc nào cũng dễ dàng hoặc đạt hiệu quả như mong muốn.",
-                    "evidence_en": "Certain cognitive functions, such as information-processing speed and memory, may decline with age. This may require older learners to spend more time and use more suitable learning methods to understand complex information. These difficulties are particularly noticeable in fields that require quick responses or the ability to remember large amounts of information within a short period. Therefore, although learning is still possible in adulthood, the process is not always easy or as effective as expected.",
+                    "evidence_en": "Certain mental functions, such as information-processing speed and memory, may decline with age. This may require older learners to spend more time and use more suitable learning methods to understand complex information. These difficulties are particularly noticeable in fields that require quick responses or the ability to remember large amounts of information within a short period. Therefore, although learning is still possible in adulthood, the process is not always easy or as effective as expected.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "cognitive functions",
+                          "en": "mental functions",
                           "vi": "các chức năng nhận thức"
                         },
                         {
@@ -341033,7 +341033,7 @@ const ESSAY_DATA = [
                     ],
                     "collocations": [
                       {
-                        "en": "cognitive abilities",
+                        "en": "thinking abilities",
                         "vi": "khả năng nhận thức"
                       },
                       {
@@ -341045,7 +341045,7 @@ const ESSAY_DATA = [
                         "vi": "khi con người già đi"
                       },
                       {
-                        "en": "cognitive functions",
+                        "en": "mental functions",
                         "vi": "các chức năng nhận thức"
                       },
                       {
@@ -342999,7 +342999,7 @@ const ESSAY_DATA = [
                   }
                 ],
                 "evidence_vi": "Những người không có xe máy hoặc ô tô vẫn có thể sử dụng xe buýt để đi học và đi làm. Xe buýt giúp người cao tuổi và những người không thể tự lái xe di chuyển dễ dàng hơn. Vì vậy, xe buýt giúp nhiều người tiếp cận các dịch vụ và địa điểm quan trọng trong thành phố.",
-                "evidence_en": "People without motorbikes or cars can still use buses to travel to school and work. Buses help elderly people and those who cannot drive travel more easily. Therefore, buses help more people reach important services and places in the city.",
+                "evidence_en": "People without motorbikes or cars can still use buses to travel to school and work. Buses help elderly people and people unable to drive travel more easily. Therefore, buses help more people reach important services and places in the city.",
                 "evidence_collocations": [
                   [
                     {
@@ -343226,7 +343226,7 @@ const ESSAY_DATA = [
                   }
                 ],
                 "evidence_vi": "Một chiếc xe buýt có sức chứa lớn, cho phép nhiều hành khách di chuyển trên cùng một phương tiện thay vì sử dụng nhiều xe cá nhân. Khi xe buýt trở thành lựa chọn phổ biến, số lượng xe máy và ô tô cá nhân lưu thông trên đường có thể giảm đáng kể. Điều này giúp hạn chế tình trạng ùn tắc, đặc biệt tại các tuyến đường đông đúc và vào giờ cao điểm. Nhờ giao thông thông thoáng hơn, người dân có thể di chuyển thuận lợi và dành ít thời gian hơn cho việc đi lại.",
-                "evidence_en": "A bus has a large passenger capacity, allowing many people to travel in one vehicle instead of using multiple private cars or motorbikes. When buses become a popular choice, the number of private motorbikes and cars on the roads can decrease significantly. This helps reduce traffic congestion, particularly on busy roads and during rush hours. With smoother traffic, people can travel more conveniently and spend less time commuting.",
+                "evidence_en": "A bus has a large passenger capacity, so it allows many people to travel in one vehicle instead of using multiple private cars or motorbikes. When buses become a popular choice, the number of private motorbikes and cars on the roads can decrease significantly. This helps reduce traffic congestion, particularly on busy roads and during rush hours. With smoother traffic, people can travel more conveniently and spend less time commuting.",
                 "evidence_collocations": [
                   [
                     {
@@ -343737,7 +343737,7 @@ const ESSAY_DATA = [
                   }
                 ],
                 "evidence_vi": "Không phải ai cũng đủ khả năng tài chính để sở hữu ô tô hoặc xe máy, đặc biệt là sinh viên và những người có thu nhập thấp. Một mạng lưới xe buýt rộng khắp có thể kết nối khu dân cư với trường học, bệnh viện, khu công nghiệp và các trung tâm thương mại. Điều này giúp những người không có phương tiện cá nhân tiếp cận các dịch vụ thiết yếu và có thêm cơ hội học tập, làm việc. Một hệ thống xe buýt dễ tiếp cận cũng góp phần xây dựng môi trường giao thông công bằng và hòa nhập hơn.",
-                "evidence_en": "Not everyone can afford to own a car or motorbike, particularly students and people on low incomes. A well-developed bus network can connect residential areas with schools, hospitals, industrial zones, and shopping centres. This enables people without private vehicles to access essential services and gain better educational and employment opportunities. An accessible bus system also helps create a more equitable and inclusive transportation environment.",
+                "evidence_en": "Not everyone can afford to own a car or motorbike, particularly students and people on low incomes. A well-developed bus network can connect residential areas with schools, hospitals, industrial zones, and shopping centres. This enables people without private vehicles to access essential services and gain better educational and employment opportunities. An accessible bus system also helps create a fairer and more inclusive transportation environment.",
                 "evidence_collocations": [
                   [
                     {
@@ -343799,7 +343799,7 @@ const ESSAY_DATA = [
                       "vi": "dễ tiếp cận"
                     },
                     {
-                      "en": "equitable",
+                      "en": "fair",
                       "vi": "công bằng"
                     },
                     {
@@ -343874,7 +343874,7 @@ const ESSAY_DATA = [
                     "vi": "dễ tiếp cận"
                   },
                   {
-                    "en": "equitable",
+                    "en": "fair",
                     "vi": "công bằng"
                   },
                   {
@@ -344916,7 +344916,7 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Những người không có xe máy hoặc ô tô vẫn có thể sử dụng xe buýt để đi học và đi làm. Xe buýt giúp người cao tuổi và những người không thể tự lái xe di chuyển dễ dàng hơn. Vì vậy, xe buýt giúp nhiều người tiếp cận các dịch vụ và địa điểm quan trọng trong thành phố.",
-                    "evidence_en": "People without motorbikes or cars can still use buses to travel to school and work. Buses help elderly people and those who cannot drive travel more easily. Therefore, buses help more people reach important services and places in the city.",
+                    "evidence_en": "People without motorbikes or cars can still use buses to travel to school and work. Buses help elderly people and people unable to drive travel more easily. Therefore, buses help more people reach important services and places in the city.",
                     "evidence_collocations": [
                       [
                         {
@@ -345143,7 +345143,7 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Một chiếc xe buýt có sức chứa lớn, cho phép nhiều hành khách di chuyển trên cùng một phương tiện thay vì sử dụng nhiều xe cá nhân. Khi xe buýt trở thành lựa chọn phổ biến, số lượng xe máy và ô tô cá nhân lưu thông trên đường có thể giảm đáng kể. Điều này giúp hạn chế tình trạng ùn tắc, đặc biệt tại các tuyến đường đông đúc và vào giờ cao điểm. Nhờ giao thông thông thoáng hơn, người dân có thể di chuyển thuận lợi và dành ít thời gian hơn cho việc đi lại.",
-                    "evidence_en": "A bus has a large passenger capacity, allowing many people to travel in one vehicle instead of using multiple private cars or motorbikes. When buses become a popular choice, the number of private motorbikes and cars on the roads can decrease significantly. This helps reduce traffic congestion, particularly on busy roads and during rush hours. With smoother traffic, people can travel more conveniently and spend less time commuting.",
+                    "evidence_en": "A bus has a large passenger capacity, so it allows many people to travel in one vehicle instead of using multiple private cars or motorbikes. When buses become a popular choice, the number of private motorbikes and cars on the roads can decrease significantly. This helps reduce traffic congestion, particularly on busy roads and during rush hours. With smoother traffic, people can travel more conveniently and spend less time commuting.",
                     "evidence_collocations": [
                       [
                         {
@@ -345654,7 +345654,7 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Không phải ai cũng đủ khả năng tài chính để sở hữu ô tô hoặc xe máy, đặc biệt là sinh viên và những người có thu nhập thấp. Một mạng lưới xe buýt rộng khắp có thể kết nối khu dân cư với trường học, bệnh viện, khu công nghiệp và các trung tâm thương mại. Điều này giúp những người không có phương tiện cá nhân tiếp cận các dịch vụ thiết yếu và có thêm cơ hội học tập, làm việc. Một hệ thống xe buýt dễ tiếp cận cũng góp phần xây dựng môi trường giao thông công bằng và hòa nhập hơn.",
-                    "evidence_en": "Not everyone can afford to own a car or motorbike, particularly students and people on low incomes. A well-developed bus network can connect residential areas with schools, hospitals, industrial zones, and shopping centres. This enables people without private vehicles to access essential services and gain better educational and employment opportunities. An accessible bus system also helps create a more equitable and inclusive transportation environment.",
+                    "evidence_en": "Not everyone can afford to own a car or motorbike, particularly students and people on low incomes. A well-developed bus network can connect residential areas with schools, hospitals, industrial zones, and shopping centres. This enables people without private vehicles to access essential services and gain better educational and employment opportunities. An accessible bus system also helps create a fairer and more inclusive transportation environment.",
                     "evidence_collocations": [
                       [
                         {
@@ -345716,7 +345716,7 @@ const ESSAY_DATA = [
                           "vi": "dễ tiếp cận"
                         },
                         {
-                          "en": "equitable",
+                          "en": "fair",
                           "vi": "công bằng"
                         },
                         {
@@ -345791,7 +345791,7 @@ const ESSAY_DATA = [
                         "vi": "dễ tiếp cận"
                       },
                       {
-                        "en": "equitable",
+                        "en": "fair",
                         "vi": "công bằng"
                       },
                       {
@@ -346777,7 +346777,7 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Một số người cần phương tiện riêng để đưa đón con cái hoặc chở nhiều đồ đạc. Những người làm việc vào ban đêm có thể không có xe buýt phù hợp để về nhà. Vì vậy, phương tiện cá nhân vẫn cần thiết đối với một số nhóm người.",
-                    "evidence_en": "Some people need private vehicles to take their children to school or carry many things. People who work at night may not have suitable buses to get home. Therefore, private vehicles are still necessary for some groups of people.",
+                    "evidence_en": "Some people need private vehicles to take their children to school or carry many things. Workers may not have suitable buses to get home when they work at night. Therefore, private vehicles are still necessary for some groups of people.",
                     "evidence_collocations": [
                       [
                         {
@@ -347306,7 +347306,7 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Vào giờ cao điểm, số lượng hành khách có thể vượt quá sức chứa của xe buýt, khiến nhiều người phải đứng trong suốt hành trình. Không gian chật chội và thiếu chỗ ngồi có thể gây mệt mỏi, đặc biệt đối với người cao tuổi, phụ nữ mang thai và người khuyết tật. Việc phải chen chúc trong xe cũng có thể khiến hành khách cảm thấy căng thẳng và không thoải mái khi di chuyển hằng ngày. Nếu chất lượng trải nghiệm không được cải thiện, người dân có thể tiếp tục lựa chọn phương tiện cá nhân thay vì chuyển sang xe buýt.",
-                    "evidence_en": "During rush hours, the number of passengers may exceed bus capacity, forcing many people to stand throughout their journeys. Limited space and insufficient seating can cause discomfort, particularly for elderly people, pregnant women, and people with disabilities. Being in overcrowded buses can also make passengers feel stressed and uncomfortable during their daily journeys. If the travel experience does not improve, people may continue choosing private vehicles instead of switching to buses.",
+                    "evidence_en": "During rush hours, the number of passengers may exceed bus capacity, and this forces many people to stand throughout their journeys. Limited space and insufficient seating can cause discomfort, particularly for elderly people, pregnant women, and people with disabilities. Being in overcrowded buses can also make passengers feel stressed and uncomfortable during their daily journeys. If the travel experience does not improve, people may continue choosing private vehicles instead of switching to buses.",
                     "evidence_collocations": [
                       [
                         {
@@ -348276,439 +348276,449 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO ĐỒNG Ý 01: TIẾT KIỆM THỜI GIAN CHO VIỆC HỌC",
-                "point_vi": "Không phải nấu ăn hay làm việc nhà giúp trẻ em tiết kiệm nhiều thời gian hơn cho việc học tập.",
-                "point_en": "Not having to cook or do housework helps children save much more time for studying.",
+                "title": "LÝ DO ĐỒNG Ý 01: DỊCH VỤ HIỆN ĐẠI GIÚP GIA ĐÌNH XỬ LÝ CÔNG VIỆC HẰNG NGÀY",
+                "point_vi": "Trẻ em không cần dành quá nhiều thời gian cho việc nhà vì các dịch vụ hiện đại có thể giúp gia đình giải quyết những công việc hằng ngày.",
+                "point_en": "Children do not need to spend much time on household chores because modern services can help families manage their daily responsibilities.",
                 "point_collocations": [
                   {
-                    "en": "do housework",
-                    "vi": "làm việc nhà"
+                    "en": "household chores",
+                    "vi": "việc nhà"
                   },
                   {
-                    "en": "save much more time",
-                    "vi": "tiết kiệm nhiều thời gian hơn"
+                    "en": "modern services",
+                    "vi": "các dịch vụ hiện đại"
+                  },
+                  {
+                    "en": "daily responsibilities",
+                    "vi": "những công việc hằng ngày"
                   }
                 ],
-                "evidence_vi": "Khi không bận rộn với việc nhà, học sinh có thể ưu tiên việc học và hoàn thành bài tập đầy đủ hơn. Ngoài giờ trên lớp, các em còn có thêm thời gian tập trung phát triển bản thân qua đọc sách, thể thao và năng khiếu. Nhờ dành nhiều công sức cho học tập như vậy, trẻ em dễ đạt kết quả tốt hơn ở trường và các kỳ thi quan trọng.",
-                "evidence_en": "When children are not busy with chores, they can focus more on their studies and finish homework properly. After class, they also have more time to focus on self-development through reading, sports, and personal talents. By spending more effort on learning, children can achieve better results at school and in important exams.",
+                "evidence_vi": "Các dịch vụ giao đồ ăn giúp gia đình có bữa ăn mà không cần dành nhiều thời gian nấu nướng. Các thiết bị gia dụng hiện đại giúp việc dọn dẹp nhà cửa trở nên dễ dàng và nhanh chóng hơn. Cha mẹ có thể thuê người giúp việc để xử lý những công việc gia đình tốn nhiều thời gian.",
+                "evidence_en": "Food delivery services help families have meals without spending much time cooking. Modern household appliances make cleaning the house easier and faster. Parents can hire domestic helpers to deal with time-consuming household tasks.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "busy with chores",
-                      "vi": "bận rộn với việc nhà"
+                      "en": "food delivery services",
+                      "vi": "dịch vụ giao đồ ăn"
                     },
                     {
-                      "en": "focus more on their studies",
-                      "vi": "tập trung hơn vào việc học"
-                    },
-                    {
-                      "en": "finish homework properly",
-                      "vi": "hoàn thành bài tập đầy đủ"
+                      "en": "spend time doing something",
+                      "vi": "dành thời gian làm việc gì"
                     }
                   ],
                   [
                     {
-                      "en": "focus on self-development",
-                      "vi": "tập trung phát triển bản thân"
+                      "en": "household appliances",
+                      "vi": "thiết bị gia dụng"
                     },
                     {
-                      "en": "personal talents",
-                      "vi": "năng khiếu cá nhân"
+                      "en": "clean the house",
+                      "vi": "dọn dẹp nhà cửa"
                     }
                   ],
                   [
                     {
-                      "en": "spending more effort",
-                      "vi": "dành nhiều công sức hơn"
+                      "en": "hire domestic helpers",
+                      "vi": "thuê người giúp việc"
                     },
                     {
-                      "en": "achieve better results",
-                      "vi": "đạt kết quả tốt hơn"
-                    },
-                    {
-                      "en": "important exams",
-                      "vi": "kỳ thi quan trọng"
+                      "en": "time-consuming tasks",
+                      "vi": "những công việc tốn thời gian"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "do housework",
-                    "vi": "làm việc nhà"
+                    "en": "household chores",
+                    "vi": "việc nhà"
                   },
                   {
-                    "en": "save much more time",
-                    "vi": "tiết kiệm nhiều thời gian hơn"
+                    "en": "modern services",
+                    "vi": "các dịch vụ hiện đại"
                   },
                   {
-                    "en": "busy with chores",
-                    "vi": "bận rộn với việc nhà"
+                    "en": "daily responsibilities",
+                    "vi": "những công việc hằng ngày"
                   },
                   {
-                    "en": "focus more on their studies",
-                    "vi": "tập trung hơn vào việc học"
+                    "en": "food delivery services",
+                    "vi": "dịch vụ giao đồ ăn"
                   },
                   {
-                    "en": "finish homework properly",
-                    "vi": "hoàn thành bài tập đầy đủ"
+                    "en": "spend time doing something",
+                    "vi": "dành thời gian làm việc gì"
                   },
                   {
-                    "en": "focus on self-development",
-                    "vi": "tập trung phát triển bản thân"
+                    "en": "household appliances",
+                    "vi": "thiết bị gia dụng"
                   },
                   {
-                    "en": "personal talents",
-                    "vi": "năng khiếu cá nhân"
+                    "en": "clean the house",
+                    "vi": "dọn dẹp nhà cửa"
                   },
                   {
-                    "en": "spending more effort",
-                    "vi": "dành nhiều công sức hơn"
+                    "en": "hire domestic helpers",
+                    "vi": "thuê người giúp việc"
                   },
                   {
-                    "en": "achieve better results",
-                    "vi": "đạt kết quả tốt hơn"
-                  },
-                  {
-                    "en": "important exams",
-                    "vi": "kỳ thi quan trọng"
+                    "en": "time-consuming tasks",
+                    "vi": "những công việc tốn thời gian"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 02: CÓ NHIỀU DỊCH VỤ HỖ TRỢ HIỆN ĐẠI",
-                "point_vi": "Trong xã hội hiện đại, có rất nhiều thiết bị và dịch vụ hỗ trợ nên trẻ em không cần mất thời gian học việc nhà từ sớm.",
-                "point_en": "In modern society, there are many smart devices and services, so children do not need to learn housework early.",
+                "title": "LÝ DO ĐỒNG Ý 02: TRẺ NÊN TẬP TRUNG VÀO HỌC TẬP VÀ SỞ THÍCH CÁ NHÂN",
+                "point_vi": "Trẻ em nên tập trung nhiều hơn vào việc học tập và phát triển sở thích cá nhân.",
+                "point_en": "Children should focus more on their academic development and personal interests.",
                 "point_collocations": [
                   {
-                    "en": "modern society",
-                    "vi": "xã hội hiện đại"
+                    "en": "focus more on",
+                    "vi": "tập trung nhiều hơn vào"
                   },
                   {
-                    "en": "smart devices and services",
-                    "vi": "thiết bị và dịch vụ thông minh"
+                    "en": "academic development",
+                    "vi": "sự phát triển học tập"
+                  },
+                  {
+                    "en": "personal interests",
+                    "vi": "sở thích cá nhân"
                   }
                 ],
-                "evidence_vi": "Hầu hết gia đình ngày nay đều có các thiết bị gia dụng tiện lợi như máy giặt, máy rửa bát, robot hút bụi và nồi chiên không dầu. Bên cạnh đó, các dịch vụ hỗ trợ tại nhà như giao đồ ăn lành mạnh và dọn dẹp theo giờ ngày càng phổ biến và dễ sử dụng. Nhờ những tiện ích này, khối lượng việc nhà hằng ngày đã giảm đi rất nhiều so với trước đây.",
-                "evidence_en": "Most families today have convenient home appliances such as washing machines, dishwashers, robot vacuums, and air fryers. Besides, home support services like healthy meal delivery and hourly cleaning are becoming more popular and easy to use. Thanks to these modern tools, the amount of daily housework has been greatly reduced compared to the past.",
+                "evidence_vi": "Trẻ em cần dành đủ thời gian để hoàn thành bài tập và chuẩn bị cho các kỳ thi ở trường. Việc tham gia các lớp học và hoạt động ngoại khóa giúp trẻ phát triển những kỹ năng hữu ích. Nếu phải làm quá nhiều việc nhà, trẻ có thể cảm thấy mệt mỏi và không có đủ thời gian nghỉ ngơi.",
+                "evidence_en": "Children need enough time to finish their homework and prepare for school exams. Taking part in classes and extracurricular activities helps children develop useful skills. If children have to do too much housework, they may feel tired and not have enough time to rest.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "convenient home appliances",
-                      "vi": "thiết bị gia dụng tiện lợi"
+                      "en": "finish homework",
+                      "vi": "hoàn thành bài tập"
                     },
                     {
-                      "en": "washing machines",
-                      "vi": "máy giặt"
+                      "en": "prepare for exams",
+                      "vi": "chuẩn bị cho các kỳ thi"
                     }
                   ],
                   [
                     {
-                      "en": "home support services",
-                      "vi": "dịch vụ hỗ trợ tại nhà"
+                      "en": "take part in",
+                      "vi": "tham gia"
                     },
                     {
-                      "en": "meal delivery",
-                      "vi": "giao đồ ăn"
+                      "en": "develop useful skills",
+                      "vi": "phát triển những kỹ năng hữu ích"
                     }
                   ],
                   [
                     {
-                      "en": "daily housework",
-                      "vi": "khối lượng việc nhà hằng ngày"
+                      "en": "do housework",
+                      "vi": "làm việc nhà"
                     },
                     {
-                      "en": "greatly reduced",
-                      "vi": "giảm đi rất nhiều"
+                      "en": "not have enough time",
+                      "vi": "không có đủ thời gian"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "modern society",
-                    "vi": "xã hội hiện đại"
+                    "en": "focus more on",
+                    "vi": "tập trung nhiều hơn vào"
                   },
                   {
-                    "en": "smart devices and services",
-                    "vi": "thiết bị và dịch vụ thông minh"
+                    "en": "academic development",
+                    "vi": "sự phát triển học tập"
                   },
                   {
-                    "en": "convenient home appliances",
-                    "vi": "thiết bị gia dụng tiện lợi"
+                    "en": "personal interests",
+                    "vi": "sở thích cá nhân"
                   },
                   {
-                    "en": "washing machines",
+                    "en": "finish homework",
+                    "vi": "hoàn thành bài tập"
+                  },
+                  {
+                    "en": "prepare for exams",
+                    "vi": "chuẩn bị cho các kỳ thi"
+                  },
+                  {
+                    "en": "take part in",
+                    "vi": "tham gia"
+                  },
+                  {
+                    "en": "develop useful skills",
+                    "vi": "phát triển những kỹ năng hữu ích"
+                  },
+                  {
+                    "en": "do housework",
+                    "vi": "làm việc nhà"
+                  },
+                  {
+                    "en": "not have enough time",
+                    "vi": "không có đủ thời gian"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 03: KHÔNG PHẢI TRẺ NÀO CŨNG YÊU THÍCH NẤU ĂN HAY VIỆC NHÀ",
+                "point_vi": "Không phải trẻ em nào cũng yêu thích việc nấu ăn hoặc làm việc nhà.",
+                "point_en": "Not every child is interested in cooking or doing household chores.",
+                "point_collocations": [
+                  {
+                    "en": "be interested in",
+                    "vi": "yêu thích, quan tâm đến"
+                  },
+                  {
+                    "en": "doing household chores",
+                    "vi": "làm việc nhà"
+                  }
+                ],
+                "evidence_vi": "Một số trẻ thích dành thời gian cho thể thao, âm nhạc hoặc những sở thích khác hơn là nấu ăn. Việc bắt trẻ làm những công việc mà chúng không yêu thích có thể khiến chúng cảm thấy không thoải mái. Trẻ em có thể học những kỹ năng khác phù hợp hơn với sở thích và năng lực của mình.",
+                "evidence_en": "Some children prefer spending time on sports, music, or other interests rather than cooking. Making children do tasks they dislike can make them feel uncomfortable. Children can learn other skills that are more suitable for their interests and abilities.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "prefer doing something",
+                      "vi": "thích làm việc gì hơn"
+                    },
+                    {
+                      "en": "rather than",
+                      "vi": "thay vì"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "dislike doing something",
+                      "vi": "không thích làm việc gì"
+                    },
+                    {
+                      "en": "feel uncomfortable",
+                      "vi": "cảm thấy không thoải mái"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "be suitable for",
+                      "vi": "phù hợp với"
+                    },
+                    {
+                      "en": "abilities",
+                      "vi": "năng lực"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "be interested in",
+                    "vi": "yêu thích, quan tâm đến"
+                  },
+                  {
+                    "en": "doing household chores",
+                    "vi": "làm việc nhà"
+                  },
+                  {
+                    "en": "prefer doing something",
+                    "vi": "thích làm việc gì hơn"
+                  },
+                  {
+                    "en": "rather than",
+                    "vi": "thay vì"
+                  },
+                  {
+                    "en": "dislike doing something",
+                    "vi": "không thích làm việc gì"
+                  },
+                  {
+                    "en": "feel uncomfortable",
+                    "vi": "cảm thấy không thoải mái"
+                  },
+                  {
+                    "en": "be suitable for",
+                    "vi": "phù hợp với"
+                  },
+                  {
+                    "en": "abilities",
+                    "vi": "năng lực"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 04: CÔNG NGHỆ HIỆN ĐẠI GIÚP VIỆC NHÀ ÍT VẤT VẢ HƠN",
+                "point_vi": "Công nghệ hiện đại có thể giúp các công việc gia đình trở nên ít vất vả hơn.",
+                "point_en": "Modern technology can make household tasks less difficult.",
+                "point_collocations": [
+                  {
+                    "en": "modern technology",
+                    "vi": "công nghệ hiện đại"
+                  },
+                  {
+                    "en": "household tasks",
+                    "vi": "các công việc gia đình"
+                  },
+                  {
+                    "en": "less difficult",
+                    "vi": "ít vất vả hơn"
+                  }
+                ],
+                "evidence_vi": "Nồi cơm điện và máy giặt giúp mọi người tiết kiệm thời gian khi làm việc nhà. Một số thiết bị nhà bếp giúp mọi người chuẩn bị thức ăn nhanh chóng hơn. Trẻ em có thể sử dụng những thiết bị đơn giản để hỗ trợ gia đình mà không cần học quá nhiều kỹ năng nấu nướng.",
+                "evidence_en": "Rice cookers and washing machines help people save time when doing housework. Some kitchen appliances help people prepare food more quickly. Children can use simple devices to help their families without learning too many cooking skills.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "rice cooker",
+                      "vi": "nồi cơm điện"
+                    },
+                    {
+                      "en": "washing machine",
+                      "vi": "máy giặt"
+                    },
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "kitchen appliances",
+                      "vi": "thiết bị nhà bếp"
+                    },
+                    {
+                      "en": "prepare food",
+                      "vi": "chuẩn bị thức ăn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "simple devices",
+                      "vi": "thiết bị đơn giản"
+                    },
+                    {
+                      "en": "cooking skills",
+                      "vi": "kỹ năng nấu ăn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "modern technology",
+                    "vi": "công nghệ hiện đại"
+                  },
+                  {
+                    "en": "household tasks",
+                    "vi": "các công việc gia đình"
+                  },
+                  {
+                    "en": "less difficult",
+                    "vi": "ít vất vả hơn"
+                  },
+                  {
+                    "en": "rice cooker",
+                    "vi": "nồi cơm điện"
+                  },
+                  {
+                    "en": "washing machine",
                     "vi": "máy giặt"
                   },
                   {
-                    "en": "home support services",
-                    "vi": "dịch vụ hỗ trợ tại nhà"
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian"
                   },
                   {
-                    "en": "meal delivery",
-                    "vi": "giao đồ ăn"
+                    "en": "kitchen appliances",
+                    "vi": "thiết bị nhà bếp"
                   },
                   {
-                    "en": "daily housework",
-                    "vi": "khối lượng việc nhà hằng ngày"
+                    "en": "prepare food",
+                    "vi": "chuẩn bị thức ăn"
                   },
                   {
-                    "en": "greatly reduced",
-                    "vi": "giảm đi rất nhiều"
+                    "en": "simple devices",
+                    "vi": "thiết bị đơn giản"
+                  },
+                  {
+                    "en": "cooking skills",
+                    "vi": "kỹ năng nấu ăn"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 03: TRÁNH ÁP ĐẶT TRÁCH NHIỆM NỘI TRỢ LÊN TRẺ EM GÁI",
-                "point_vi": "Không bắt buộc bé gái học nấu ăn và việc nhà giúp tránh áp đặt trách nhiệm nội trợ lên trẻ em gái.",
-                "point_en": "Not forcing girls to learn cooking and chores helps avoid placing housework duties unfairly on girls.",
+                "title": "LÝ DO ĐỒNG Ý 05: GIA ĐÌNH ĐƯỢC TỰ DO QUYẾT ĐỊNH CÁCH PHÂN CHIA VIỆC NHÀ",
+                "point_vi": "Các gia đình nên được tự do quyết định cách tổ chức và phân chia công việc nhà.",
+                "point_en": "Families should be free to decide how household responsibilities are managed.",
                 "point_collocations": [
                   {
-                    "en": "housework duties",
-                    "vi": "trách nhiệm nội trợ"
+                    "en": "be free to decide",
+                    "vi": "tự do quyết định"
                   },
                   {
-                    "en": "not forcing girls",
-                    "vi": "không ép buộc bé gái"
+                    "en": "household responsibilities",
+                    "vi": "trách nhiệm việc nhà"
                   }
                 ],
-                "evidence_vi": "Trong xã hội văn minh, gia đình không nên xem việc nhà là trách nhiệm riêng của phụ nữ và trẻ em gái. Thay đổi quan niệm này giúp tránh định kiến giới lỗi thời vốn từng hạn chế vai trò của phụ nữ trong quá khứ. Nhờ đó, các bé gái có nhiều cơ hội phát triển sở thích cá nhân và theo đuổi sự nghiệp mơ ước giống như bé trai.",
-                "evidence_en": "In a modern society, families should not see housework as the duty of women and girls alone. Changing this view helps avoid old gender stereotypes that used to limit women's roles in the past. As a result, girls have more chances to develop their own hobbies and pursue their dream careers just like boys.",
+                "evidence_vi": "Mỗi gia đình có hoàn cảnh tài chính và lối sống khác nhau. Một số gia đình có thể thuê người giúp việc, trong khi những gia đình khác tự làm việc nhà. Cha mẹ nên lựa chọn cách phân chia công việc phù hợp với hoàn cảnh của gia đình mình.",
+                "evidence_en": "Every family has different financial conditions and lifestyles. Some families can hire domestic helpers, while others do the housework themselves. Parents should choose a way of sharing household tasks that suits their family situation.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "duty of women",
-                      "vi": "trách nhiệm của phụ nữ"
+                      "en": "financial conditions",
+                      "vi": "điều kiện tài chính"
                     },
                     {
-                      "en": "alone",
-                      "vi": "riêng / một mình"
+                      "en": "lifestyles",
+                      "vi": "lối sống"
                     }
                   ],
                   [
                     {
-                      "en": "gender stereotypes",
-                      "vi": "định kiến giới"
+                      "en": "hire domestic helpers",
+                      "vi": "thuê người giúp việc"
                     },
                     {
-                      "en": "limit women's roles",
-                      "vi": "hạn chế vai trò phụ nữ"
+                      "en": "do the housework",
+                      "vi": "làm việc nhà"
                     }
                   ],
                   [
                     {
-                      "en": "develop their own hobbies",
-                      "vi": "phát triển sở thích"
+                      "en": "share household tasks",
+                      "vi": "chia sẻ công việc nhà"
                     },
                     {
-                      "en": "dream careers",
-                      "vi": "sự nghiệp mơ ước"
+                      "en": "family situation",
+                      "vi": "hoàn cảnh gia đình"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "housework duties",
-                    "vi": "trách nhiệm nội trợ"
+                    "en": "be free to decide",
+                    "vi": "tự do quyết định"
                   },
                   {
-                    "en": "not forcing girls",
-                    "vi": "không ép buộc bé gái"
+                    "en": "household responsibilities",
+                    "vi": "trách nhiệm việc nhà"
                   },
                   {
-                    "en": "duty of women",
-                    "vi": "trách nhiệm của phụ nữ"
+                    "en": "financial conditions",
+                    "vi": "điều kiện tài chính"
                   },
                   {
-                    "en": "alone",
-                    "vi": "riêng / một mình"
+                    "en": "lifestyles",
+                    "vi": "lối sống"
                   },
                   {
-                    "en": "gender stereotypes",
-                    "vi": "định kiến giới"
+                    "en": "hire domestic helpers",
+                    "vi": "thuê người giúp việc"
                   },
                   {
-                    "en": "limit women's roles",
-                    "vi": "hạn chế vai trò phụ nữ"
+                    "en": "do the housework",
+                    "vi": "làm việc nhà"
                   },
                   {
-                    "en": "develop their own hobbies",
-                    "vi": "phát triển sở thích"
+                    "en": "share household tasks",
+                    "vi": "chia sẻ công việc nhà"
                   },
                   {
-                    "en": "dream careers",
-                    "vi": "sự nghiệp mơ ước"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO ĐỒNG Ý 04: GIẢM ÁP LỰC VÀ CĂNG THẲNG",
-                "point_vi": "Không phải gánh thêm việc bếp núc và dọn dẹp giúp trẻ em giảm đáng kể áp lực và căng thẳng hằng ngày.",
-                "point_en": "Not having to handle cooking and cleaning helps reduce daily pressure and stress for children.",
-                "point_collocations": [
-                  {
-                    "en": "daily pressure and stress",
-                    "vi": "áp lực và căng thẳng hằng ngày"
-                  },
-                  {
-                    "en": "reduce",
-                    "vi": "giảm bớt"
-                  }
-                ],
-                "evidence_vi": "Chương trình học hiện nay khá nặng, nên miễn việc nhà giúp giảm gánh nặng cho trẻ sau một ngày dài ở trường. Các em sẽ có thêm thời gian nghỉ ngơi, ngủ đủ giấc và vui chơi cùng gia đình, bạn bè. Điều này giúp các em giữ được tinh thần thoải mái và cân bằng cuộc sống tốt hơn ngay từ tuổi nhỏ.",
-                "evidence_en": "School programs today are heavy, so skipping chores helps lighten the burden on kids after a long school day. Children will have more time to rest, get enough sleep, and have fun with family and friends. This helps them keep a relaxed mind and enjoy a better life balance from a young age.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "lighten the burden",
-                      "vi": "giảm gánh nặng"
-                    },
-                    {
-                      "en": "long school day",
-                      "vi": "ngày học dài"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "more time to rest",
-                      "vi": "thêm thời gian nghỉ ngơi"
-                    },
-                    {
-                      "en": "get enough sleep",
-                      "vi": "ngủ đủ giấc"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "relaxed mind",
-                      "vi": "tinh thần thoải mái"
-                    },
-                    {
-                      "en": "life balance",
-                      "vi": "cân bằng cuộc sống"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "daily pressure and stress",
-                    "vi": "áp lực và căng thẳng hằng ngày"
-                  },
-                  {
-                    "en": "reduce",
-                    "vi": "giảm bớt"
-                  },
-                  {
-                    "en": "lighten the burden",
-                    "vi": "giảm gánh nặng"
-                  },
-                  {
-                    "en": "long school day",
-                    "vi": "ngày học dài"
-                  },
-                  {
-                    "en": "more time to rest",
-                    "vi": "thêm thời gian nghỉ ngơi"
-                  },
-                  {
-                    "en": "get enough sleep",
-                    "vi": "ngủ đủ giấc"
-                  },
-                  {
-                    "en": "relaxed mind",
-                    "vi": "tinh thần thoải mái"
-                  },
-                  {
-                    "en": "life balance",
-                    "vi": "cân bằng cuộc sống"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO ĐỒNG Ý 05: PHÁT TRIỂN KỸ NĂNG PHÙ HỢP THỜI ĐẠI",
-                "point_vi": "Thay vì dành nhiều giờ làm việc nhà, trẻ em nên tập trung phát triển những kỹ năng phù hợp với thời đại mới.",
-                "point_en": "Instead of spending hours on chores, children should focus on developing useful skills for the modern world.",
-                "point_collocations": [
-                  {
-                    "en": "spending hours on chores",
-                    "vi": "dành nhiều giờ làm việc nhà"
-                  },
-                  {
-                    "en": "developing useful skills",
-                    "vi": "phát triển kỹ năng hữu ích"
-                  },
-                  {
-                    "en": "the modern world",
-                    "vi": "thế giới hiện đại"
-                  }
-                ],
-                "evidence_vi": "Trẻ em ngày nay cần tập trung vào các kỹ năng hiện đại như sử dụng máy tính, làm chủ công cụ số và học ngoại ngữ. Dành quá nhiều thời gian cho việc nhà hằng ngày khiến các em còn ít năng lượng cho những kỹ năng tương lai thiết yếu này.",
-                "evidence_en": "Children today need to focus on modern skills such as using computers, mastering digital tools, and learning foreign languages. Spending too much time on daily chores leaves less energy for these essential future skills.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "modern skills",
-                      "vi": "kỹ năng hiện đại"
-                    },
-                    {
-                      "en": "mastering digital tools",
-                      "vi": "làm chủ công cụ số"
-                    },
-                    {
-                      "en": "learning foreign languages",
-                      "vi": "học ngoại ngữ"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "daily chores",
-                      "vi": "việc nhà hằng ngày"
-                    },
-                    {
-                      "en": "leaves less energy",
-                      "vi": "khiến còn ít năng lượng hơn"
-                    },
-                    {
-                      "en": "essential future skills",
-                      "vi": "kỹ năng tương lai thiết yếu"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "spending hours on chores",
-                    "vi": "dành nhiều giờ làm việc nhà"
-                  },
-                  {
-                    "en": "developing useful skills",
-                    "vi": "phát triển kỹ năng hữu ích"
-                  },
-                  {
-                    "en": "the modern world",
-                    "vi": "thế giới hiện đại"
-                  },
-                  {
-                    "en": "modern skills",
-                    "vi": "kỹ năng hiện đại"
-                  },
-                  {
-                    "en": "mastering digital tools",
-                    "vi": "làm chủ công cụ số"
-                  },
-                  {
-                    "en": "learning foreign languages",
-                    "vi": "học ngoại ngữ"
-                  },
-                  {
-                    "en": "daily chores",
-                    "vi": "việc nhà hằng ngày"
-                  },
-                  {
-                    "en": "leaves less energy",
-                    "vi": "khiến còn ít năng lượng hơn"
-                  },
-                  {
-                    "en": "essential future skills",
-                    "vi": "kỹ năng tương lai thiết yếu"
+                    "en": "family situation",
+                    "vi": "hoàn cảnh gia đình"
                   }
                 ]
               }
@@ -348718,441 +348728,651 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO ĐỒNG Ý 01: TIẾT KIỆM THỜI GIAN CHO VIỆC HỌC (SAVING TIME FOR ACADEMIC PURSUITS)",
-                "point_vi": "Miễn giảm việc nấu ăn và nội trợ giúp trẻ em tiết kiệm quỹ thời gian quý giá để đầu tư cho học tập.",
-                "point_en": "Freeing children from cooking and housework allows them to dedicate valuable time to their academic pursuits.",
+                "title": "LÝ DO ĐỒNG Ý 01: DỊCH VỤ HIỆN ĐẠI GIÚP GIA ĐÌNH XỬ LÝ CÔNG VIỆC HẰNG NGÀY",
+                "point_vi": "Trẻ em không cần dành quá nhiều thời gian cho việc nhà vì các dịch vụ hiện đại có thể giúp gia đình giải quyết những công việc hằng ngày.",
+                "point_en": "Children do not need to spend much time on household chores because modern services can help families manage their daily responsibilities.",
                 "point_collocations": [
                   {
-                    "en": "academic pursuits",
-                    "vi": "việc học tập"
+                    "en": "household chores",
+                    "vi": "việc nhà"
                   },
                   {
-                    "en": "dedicate valuable time",
-                    "vi": "dành thời gian quý giá"
+                    "en": "modern services",
+                    "vi": "các dịch vụ hiện đại"
+                  },
+                  {
+                    "en": "daily responsibilities",
+                    "vi": "những công việc hằng ngày"
                   }
                 ],
-                "evidence_vi": "Khi không bị phân tâm bởi công việc nhà hằng ngày, học sinh có thể ưu tiên việc học và đào sâu kiến thức chuyên môn. Các em cũng có điều kiện tập trung phát triển bản thân thông qua câu lạc bộ, thể thao và các hoạt động năng khiếu. Nhờ phân bổ thời gian hiệu quả như vậy, trẻ thường đạt kết quả học tập xuất sắc hơn và mở rộng cơ hội vào các trường tốt.",
-                "evidence_en": "Without daily domestic distractions, students can prioritize their academic workload and master complex subjects more thoroughly. They also gain ample opportunity to focus on personal growth through clubs, athletics, and creative pursuits. Through such focused effort, young learners tend to achieve stronger academic outcomes and secure better educational opportunities.",
+                "evidence_vi": "Các dịch vụ giao đồ ăn và đặt món trực tuyến cho phép gia đình chuẩn bị bữa ăn mà không cần dành quá nhiều thời gian vào việc nấu nướng. Các thiết bị như máy rửa bát và máy hút bụi có thể giảm đáng kể khối lượng công việc nhà mà các thành viên trong gia đình phải thực hiện. Những gia đình có điều kiện tài chính có thể thuê người giúp việc để đảm nhận các công việc thường ngày, đặc biệt khi cha mẹ có lịch trình bận rộn. Nhờ sự hỗ trợ của các dịch vụ này, trẻ em có thể dành nhiều thời gian hơn cho việc học tập, nghỉ ngơi và tham gia các hoạt động ngoại khóa.",
+                "evidence_en": "Food delivery and online ordering services allow families to prepare meals without spending excessive time on cooking. Appliances such as dishwashers and vacuum cleaners can significantly reduce the amount of housework family members have to do. Families with sufficient financial resources can hire domestic helpers to take care of daily tasks, especially when parents have busy schedules. With the support of these services, children can spend more time studying, relaxing, and taking part in extracurricular activities.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "academic workload",
-                      "vi": "khối lượng học tập"
+                      "en": "online ordering services",
+                      "vi": "dịch vụ đặt hàng trực tuyến"
                     },
                     {
-                      "en": "domestic distractions",
-                      "vi": "xao nhãng việc nhà"
+                      "en": "spend excessive time on something",
+                      "vi": "dành quá nhiều thời gian cho việc gì"
                     }
                   ],
                   [
                     {
-                      "en": "personal growth",
-                      "vi": "phát triển bản thân"
+                      "en": "significantly reduce",
+                      "vi": "giảm đáng kể"
                     },
                     {
-                      "en": "creative pursuits",
-                      "vi": "hoạt động năng khiếu"
+                      "en": "dishwasher",
+                      "vi": "máy rửa bát"
+                    },
+                    {
+                      "en": "vacuum cleaner",
+                      "vi": "máy hút bụi"
                     }
                   ],
                   [
                     {
-                      "en": "stronger academic outcomes",
-                      "vi": "kết quả học tập tốt hơn"
+                      "en": "sufficient financial resources",
+                      "vi": "nguồn tài chính đầy đủ"
                     },
                     {
-                      "en": "educational opportunities",
-                      "vi": "cơ hội giáo dục"
+                      "en": "take care of daily tasks",
+                      "vi": "đảm nhận các công việc hằng ngày"
+                    },
+                    {
+                      "en": "busy schedules",
+                      "vi": "lịch trình bận rộn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "with the support of",
+                      "vi": "với sự hỗ trợ của"
+                    },
+                    {
+                      "en": "extracurricular activities",
+                      "vi": "hoạt động ngoại khóa"
+                    },
+                    {
+                      "en": "take part in",
+                      "vi": "tham gia"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "academic pursuits",
-                    "vi": "việc học tập"
+                    "en": "household chores",
+                    "vi": "việc nhà"
                   },
                   {
-                    "en": "dedicate valuable time",
-                    "vi": "dành thời gian quý giá"
+                    "en": "modern services",
+                    "vi": "các dịch vụ hiện đại"
                   },
                   {
-                    "en": "academic workload",
-                    "vi": "khối lượng học tập"
+                    "en": "daily responsibilities",
+                    "vi": "những công việc hằng ngày"
                   },
                   {
-                    "en": "domestic distractions",
-                    "vi": "xao nhãng việc nhà"
+                    "en": "online ordering services",
+                    "vi": "dịch vụ đặt hàng trực tuyến"
                   },
                   {
-                    "en": "personal growth",
-                    "vi": "phát triển bản thân"
+                    "en": "spend excessive time on something",
+                    "vi": "dành quá nhiều thời gian cho việc gì"
                   },
                   {
-                    "en": "creative pursuits",
-                    "vi": "hoạt động năng khiếu"
+                    "en": "significantly reduce",
+                    "vi": "giảm đáng kể"
                   },
                   {
-                    "en": "stronger academic outcomes",
-                    "vi": "kết quả học tập tốt hơn"
+                    "en": "dishwasher",
+                    "vi": "máy rửa bát"
                   },
                   {
-                    "en": "educational opportunities",
-                    "vi": "cơ hội giáo dục"
+                    "en": "vacuum cleaner",
+                    "vi": "máy hút bụi"
+                  },
+                  {
+                    "en": "sufficient financial resources",
+                    "vi": "nguồn tài chính đầy đủ"
+                  },
+                  {
+                    "en": "take care of daily tasks",
+                    "vi": "đảm nhận các công việc hằng ngày"
+                  },
+                  {
+                    "en": "busy schedules",
+                    "vi": "lịch trình bận rộn"
+                  },
+                  {
+                    "en": "with the support of",
+                    "vi": "với sự hỗ trợ của"
+                  },
+                  {
+                    "en": "extracurricular activities",
+                    "vi": "hoạt động ngoại khóa"
+                  },
+                  {
+                    "en": "take part in",
+                    "vi": "tham gia"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 02: CÓ NHIỀU DỊCH VỤ HỖ TRỢ HIỆN ĐẠI (AVAILABILITY OF MODERN APPLIANCES & SERVICES)",
-                "point_vi": "Sự phổ biến của thiết bị thông minh và dịch vụ tiện ích khiến kỹ năng nội trợ thủ công không còn quá cấp thiết với trẻ em.",
-                "point_en": "The widespread availability of smart appliances and domestic services makes traditional housework far less essential for children today.",
+                "title": "LÝ DO ĐỒNG Ý 02: TRẺ NÊN TẬP TRUNG VÀO HỌC TẬP VÀ SỞ THÍCH CÁ NHÂN",
+                "point_vi": "Trẻ em nên tập trung nhiều hơn vào việc học tập và phát triển sở thích cá nhân.",
+                "point_en": "Children should focus more on their academic development and personal interests.",
                 "point_collocations": [
                   {
-                    "en": "widespread availability",
-                    "vi": "sự phổ biến rộng rãi"
+                    "en": "focus more on",
+                    "vi": "tập trung nhiều hơn vào"
                   },
                   {
-                    "en": "domestic services",
-                    "vi": "dịch vụ hỗ trợ tại nhà"
+                    "en": "academic development",
+                    "vi": "sự phát triển học tập"
+                  },
+                  {
+                    "en": "personal interests",
+                    "vi": "sở thích cá nhân"
                   }
                 ],
-                "evidence_vi": "Các thiết bị gia dụng tiện lợi như máy rửa bát, máy giặt sấy và robot hút bụi đã tự động hóa phần lớn công việc dọn dẹp. Đồng thời, nhiều dịch vụ hỗ trợ tại nhà như cung cấp bữa ăn dinh dưỡng hay vệ sinh theo giờ giúp các gia đình tiết kiệm công sức. Nhờ sự hỗ trợ của công nghệ và dịch vụ, khối lượng việc nhà giảm mạnh nên trẻ không nhất thiết phải học nội trợ từ quá sớm.",
-                "evidence_en": "Convenient household appliances such as dishwashers, washer-dryers, and robotic vacuums have automated most routine cleaning. At the same time, affordable home services like nutritious meal delivery and on-demand cleaning save families considerable effort. Because technology and services dramatically lighten domestic workloads, children no longer need early manual training in chores.",
+                "evidence_vi": "Ở những giai đoạn học tập quan trọng, trẻ cần ưu tiên việc học để củng cố kiến thức và đạt kết quả tốt trong các kỳ thi. Các hoạt động như chơi thể thao, học nhạc hoặc tham gia câu lạc bộ giúp trẻ khám phá năng lực và phát triển sở thích cá nhân. Việc phải đảm nhận quá nhiều trách nhiệm gia đình có thể tạo thêm áp lực và ảnh hưởng đến sức khỏe tinh thần của trẻ. Cha mẹ có thể phân chia công việc gia đình hợp lý để trẻ có đủ thời gian cân bằng giữa học tập, giải trí và nghỉ ngơi.",
+                "evidence_en": "During important stages of education, children need to prioritize their studies to strengthen their knowledge and achieve good examination results. Activities such as playing sports, learning music, or joining clubs help children discover their abilities and develop personal interests. Having to take on too many family responsibilities can create additional pressure and affect children's mental well-being. Parents can divide household responsibilities appropriately so that children have enough time to balance their studies, entertainment, and rest.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "household appliances",
-                      "vi": "thiết bị gia dụng"
+                      "en": "prioritize their studies",
+                      "vi": "ưu tiên việc học"
                     },
                     {
-                      "en": "automated",
-                      "vi": "tự động hóa"
+                      "en": "strengthen their knowledge",
+                      "vi": "củng cố kiến thức"
+                    },
+                    {
+                      "en": "examination results",
+                      "vi": "kết quả thi"
                     }
                   ],
                   [
                     {
-                      "en": "nutritious meal delivery",
-                      "vi": "giao bữa ăn dinh dưỡng"
+                      "en": "discover their abilities",
+                      "vi": "khám phá năng lực"
                     },
                     {
-                      "en": "on-demand cleaning",
-                      "vi": "dọn dẹp theo yêu cầu"
+                      "en": "personal interests",
+                      "vi": "sở thích cá nhân"
                     }
                   ],
                   [
                     {
-                      "en": "domestic workloads",
-                      "vi": "khối lượng việc nhà"
+                      "en": "take on responsibilities",
+                      "vi": "đảm nhận trách nhiệm"
                     },
                     {
-                      "en": "dramatically lighten",
-                      "vi": "giảm mạnh"
+                      "en": "additional pressure",
+                      "vi": "áp lực thêm"
+                    },
+                    {
+                      "en": "mental well-being",
+                      "vi": "sức khỏe tinh thần"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "divide responsibilities",
+                      "vi": "phân chia trách nhiệm"
+                    },
+                    {
+                      "en": "appropriately",
+                      "vi": "một cách hợp lý"
+                    },
+                    {
+                      "en": "balance A and B",
+                      "vi": "cân bằng A và B"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "widespread availability",
-                    "vi": "sự phổ biến rộng rãi"
+                    "en": "focus more on",
+                    "vi": "tập trung nhiều hơn vào"
                   },
                   {
-                    "en": "domestic services",
-                    "vi": "dịch vụ hỗ trợ tại nhà"
+                    "en": "academic development",
+                    "vi": "sự phát triển học tập"
                   },
                   {
-                    "en": "household appliances",
-                    "vi": "thiết bị gia dụng"
+                    "en": "personal interests",
+                    "vi": "sở thích cá nhân"
                   },
                   {
-                    "en": "automated",
-                    "vi": "tự động hóa"
+                    "en": "prioritize their studies",
+                    "vi": "ưu tiên việc học"
                   },
                   {
-                    "en": "nutritious meal delivery",
-                    "vi": "giao bữa ăn dinh dưỡng"
+                    "en": "strengthen their knowledge",
+                    "vi": "củng cố kiến thức"
                   },
                   {
-                    "en": "on-demand cleaning",
-                    "vi": "dọn dẹp theo yêu cầu"
+                    "en": "examination results",
+                    "vi": "kết quả thi"
                   },
                   {
-                    "en": "domestic workloads",
-                    "vi": "khối lượng việc nhà"
+                    "en": "discover their abilities",
+                    "vi": "khám phá năng lực"
                   },
                   {
-                    "en": "dramatically lighten",
-                    "vi": "giảm mạnh"
+                    "en": "personal interests",
+                    "vi": "sở thích cá nhân"
+                  },
+                  {
+                    "en": "take on responsibilities",
+                    "vi": "đảm nhận trách nhiệm"
+                  },
+                  {
+                    "en": "additional pressure",
+                    "vi": "áp lực thêm"
+                  },
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần"
+                  },
+                  {
+                    "en": "divide responsibilities",
+                    "vi": "phân chia trách nhiệm"
+                  },
+                  {
+                    "en": "appropriately",
+                    "vi": "một cách hợp lý"
+                  },
+                  {
+                    "en": "balance A and B",
+                    "vi": "cân bằng A và B"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 03: TRÁNH ÁP ĐẶT TRÁCH NHIỆM NỘI TRỢ LÊN TRẺ EM GÁI (BREAKING GENDER STEREOTYPES)",
-                "point_vi": "Loại bỏ kỳ vọng rằng bé gái phải học nấu ăn và việc nhà giúp xóa bỏ định kiến giới và thúc đẩy bình đẳng.",
-                "point_en": "Removing the expectation that girls must learn cooking and chores helps dismantle gender stereotypes and advance equality.",
+                "title": "LÝ DO ĐỒNG Ý 03: KHÔNG PHẢI TRẺ NÀO CŨNG YÊU THÍCH NẤU ĂN HAY VIỆC NHÀ",
+                "point_vi": "Không phải trẻ em nào cũng yêu thích việc nấu ăn hoặc làm việc nhà.",
+                "point_en": "Not every child is interested in cooking or doing household chores.",
                 "point_collocations": [
                   {
-                    "en": "dismantle gender stereotypes",
-                    "vi": "xóa bỏ định kiến giới"
+                    "en": "be interested in",
+                    "vi": "yêu thích, quan tâm đến"
                   },
                   {
-                    "en": "advance equality",
-                    "vi": "thúc đẩy bình đẳng"
+                    "en": "doing household chores",
+                    "vi": "làm việc nhà"
                   }
                 ],
-                "evidence_vi": "Xã hội hiện đại cần chấm dứt quan niệm lạc hậu coi việc nội trợ là bổn phận mặc định của riêng phụ nữ và trẻ em gái. Việc không áp đặt vai trò bếp núc lên bé gái giúp tránh định kiến giới và xây dựng tư duy bình đẳng ngay trong gia đình. Khi được giải phóng khỏi khuôn mẫu truyền thống, các em gái có thêm cơ hội theo đuổi sở thích và phát triển sự nghiệp lớn.",
-                "evidence_en": "Modern society must reject the outdated notion that domestic labor is exclusively the responsibility of women and girls. Refraining from imposing domestic roles on girls prevents harmful gender bias and encourages genuine equality within the family. Freed from traditional constraints, young girls enjoy broader opportunities to explore their passions and pursue ambitious careers.",
+                "evidence_vi": "Trẻ em có những sở thích và thế mạnh khác nhau, vì vậy không phải tất cả đều muốn dành thời gian cho các hoạt động liên quan đến nấu ăn và dọn dẹp. Việc ép buộc trẻ tham gia những công việc không phù hợp với sở thích có thể khiến các em mất động lực và hình thành thái độ tiêu cực. Cha mẹ nên khuyến khích trẻ khám phá những lĩnh vực khác nhau thay vì yêu cầu tất cả các em phải phát triển cùng một nhóm kỹ năng. Trẻ có thể học những kỹ năng cần thiết khi trưởng thành, nhưng không nhất thiết phải dành quá nhiều thời gian cho chúng trong những năm đi học.",
+                "evidence_en": "Children have different interests and strengths, so not all of them want to spend time on cooking and cleaning activities. Forcing children to take part in activities that do not match their interests may reduce their motivation and create negative attitudes. Parents should encourage children to explore different areas instead of expecting all of them to develop the same set of skills. Children can learn essential skills as they grow older, but they do not necessarily need to spend too much time on them during their school years.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "outdated notion",
-                      "vi": "quan niệm lạc hậu"
+                      "en": "interests and strengths",
+                      "vi": "sở thích và thế mạnh"
                     },
                     {
-                      "en": "domestic labor",
-                      "vi": "công việc nội trợ"
+                      "en": "activities related to",
+                      "vi": "các hoạt động liên quan đến"
                     }
                   ],
                   [
                     {
-                      "en": "harmful gender bias",
-                      "vi": "định kiến giới có hại"
+                      "en": "force somebody to do something",
+                      "vi": "ép buộc ai làm gì"
                     },
                     {
-                      "en": "genuine equality",
-                      "vi": "bình đẳng thực chất"
+                      "en": "reduce motivation",
+                      "vi": "làm giảm động lực"
+                    },
+                    {
+                      "en": "negative attitudes",
+                      "vi": "thái độ tiêu cực"
                     }
                   ],
                   [
                     {
-                      "en": "traditional constraints",
-                      "vi": "khuôn mẫu truyền thống"
+                      "en": "encourage somebody to do something",
+                      "vi": "khuyến khích ai làm gì"
                     },
                     {
-                      "en": "ambitious careers",
-                      "vi": "sự nghiệp lớn"
+                      "en": "explore different areas",
+                      "vi": "khám phá những lĩnh vực khác nhau"
+                    },
+                    {
+                      "en": "a set of skills",
+                      "vi": "một nhóm kỹ năng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "essential skills",
+                      "vi": "kỹ năng thiết yếu"
+                    },
+                    {
+                      "en": "grow older",
+                      "vi": "trưởng thành hơn"
+                    },
+                    {
+                      "en": "school years",
+                      "vi": "những năm đi học"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "dismantle gender stereotypes",
-                    "vi": "xóa bỏ định kiến giới"
+                    "en": "be interested in",
+                    "vi": "yêu thích, quan tâm đến"
                   },
                   {
-                    "en": "advance equality",
-                    "vi": "thúc đẩy bình đẳng"
+                    "en": "doing household chores",
+                    "vi": "làm việc nhà"
                   },
                   {
-                    "en": "outdated notion",
-                    "vi": "quan niệm lạc hậu"
+                    "en": "interests and strengths",
+                    "vi": "sở thích và thế mạnh"
                   },
                   {
-                    "en": "domestic labor",
-                    "vi": "công việc nội trợ"
+                    "en": "activities related to",
+                    "vi": "các hoạt động liên quan đến"
                   },
                   {
-                    "en": "harmful gender bias",
-                    "vi": "định kiến giới có hại"
+                    "en": "force somebody to do something",
+                    "vi": "ép buộc ai làm gì"
                   },
                   {
-                    "en": "genuine equality",
-                    "vi": "bình đẳng thực chất"
+                    "en": "reduce motivation",
+                    "vi": "làm giảm động lực"
                   },
                   {
-                    "en": "traditional constraints",
-                    "vi": "khuôn mẫu truyền thống"
+                    "en": "negative attitudes",
+                    "vi": "thái độ tiêu cực"
                   },
                   {
-                    "en": "ambitious careers",
-                    "vi": "sự nghiệp lớn"
+                    "en": "encourage somebody to do something",
+                    "vi": "khuyến khích ai làm gì"
+                  },
+                  {
+                    "en": "explore different areas",
+                    "vi": "khám phá những lĩnh vực khác nhau"
+                  },
+                  {
+                    "en": "a set of skills",
+                    "vi": "một nhóm kỹ năng"
+                  },
+                  {
+                    "en": "essential skills",
+                    "vi": "kỹ năng thiết yếu"
+                  },
+                  {
+                    "en": "grow older",
+                    "vi": "trưởng thành hơn"
+                  },
+                  {
+                    "en": "school years",
+                    "vi": "những năm đi học"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 04: GIẢM ÁP LỰC VÀ CĂNG THẲNG (REDUCING DAILY STRESS & BURNOUT)",
-                "point_vi": "Không phải gánh vác công việc nhà giúp trẻ giảm bớt áp lực hằng ngày và bảo vệ sức khỏe tinh thần.",
-                "point_en": "Relieving children of housework significantly reduces daily pressure and safeguards their mental well-being.",
+                "title": "LÝ DO ĐỒNG Ý 04: CÔNG NGHỆ HIỆN ĐẠI GIÚP VIỆC NHÀ ÍT VẤT VẢ HƠN",
+                "point_vi": "Công nghệ hiện đại có thể giúp các công việc gia đình trở nên ít vất vả hơn.",
+                "point_en": "Modern technology can make household tasks less difficult.",
                 "point_collocations": [
                   {
-                    "en": "reduces daily pressure",
-                    "vi": "giảm áp lực hằng ngày"
+                    "en": "modern technology",
+                    "vi": "công nghệ hiện đại"
                   },
                   {
-                    "en": "safeguards their mental well-being",
-                    "vi": "bảo vệ sức khỏe tinh thần"
+                    "en": "household tasks",
+                    "vi": "các công việc gia đình"
+                  },
+                  {
+                    "en": "less difficult",
+                    "vi": "ít vất vả hơn"
                   }
                 ],
-                "evidence_vi": "Học sinh ngày nay vốn đã đối mặt với lịch học dày đặc, nên không phải làm việc nhà giúp giảm gánh nặng thể chất lẫn tinh thần. Các em có thêm thời gian nghỉ ngơi quý giá, ngủ đủ giấc và nạp lại năng lượng sau những giờ học căng thẳng. Nhờ đó, trẻ duy trì được sự cân bằng cuộc sống lành mạnh và giữ tinh thần hứng khởi cho hành trình trưởng thành.",
-                "evidence_en": "Today's students already face demanding schedules, so avoiding chores eases both physical fatigue and mental strain. They gain much-needed rest, sufficient sleep, and time to recharge after stressful school days. Consequently, children can maintain a healthier life balance and stay emotionally strong as they grow.",
+                "evidence_vi": "Những thiết bị gia dụng thông minh có thể tự động hóa một số công việc, giúp giảm thời gian và công sức cần thiết để duy trì một ngôi nhà sạch sẽ. Các thiết bị nhà bếp hiện đại cho phép mọi người chuẩn bị những bữa ăn đơn giản mà không cần có kiến thức nấu ăn chuyên sâu. Những tiến bộ công nghệ giúp giảm sự phụ thuộc vào lao động thủ công trong nhiều hoạt động gia đình. Vì nhiều công việc có thể được thực hiện bằng máy móc, trẻ em không cần dành quá nhiều thời gian để học cách xử lý từng công việc theo phương pháp truyền thống.",
+                "evidence_en": "Smart household appliances can automate certain tasks, and this reduces the time and effort needed to maintain a clean home. Modern kitchen appliances allow people to prepare simple meals without having advanced cooking knowledge. Technological advances reduce the need for manual work in many household activities. Since many tasks can be completed by machines, children do not need to spend excessive time learning how to handle every task in traditional ways.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "face demanding schedules",
-                      "vi": "đối mặt với lịch học dày đặc"
+                      "en": "automate certain tasks",
+                      "vi": "tự động hóa một số công việc"
                     },
                     {
-                      "en": "physical fatigue",
-                      "vi": "mệt mỏi về thể chất"
+                      "en": "time and effort",
+                      "vi": "thời gian và công sức"
                     },
                     {
-                      "en": "mental strain",
-                      "vi": "căng thẳng tinh thần"
+                      "en": "maintain a clean home",
+                      "vi": "duy trì một ngôi nhà sạch sẽ"
                     }
                   ],
                   [
                     {
-                      "en": "much-needed rest",
-                      "vi": "sự nghỉ ngơi rất cần thiết"
+                      "en": "advanced cooking knowledge",
+                      "vi": "kiến thức nấu ăn chuyên sâu"
                     },
                     {
-                      "en": "sufficient sleep",
-                      "vi": "giấc ngủ đầy đủ"
-                    },
-                    {
-                      "en": "stressful school days",
-                      "vi": "những ngày học căng thẳng"
+                      "en": "prepare simple meals",
+                      "vi": "chuẩn bị những bữa ăn đơn giản"
                     }
                   ],
                   [
                     {
-                      "en": "healthier life balance",
-                      "vi": "cân bằng cuộc sống lành mạnh hơn"
+                      "en": "technological advances",
+                      "vi": "những tiến bộ công nghệ"
                     },
                     {
-                      "en": "stay emotionally strong",
-                      "vi": "giữ tinh thần vững vàng"
+                      "en": "manual work",
+                      "vi": "lao động thủ công"
+                    },
+                    {
+                      "en": "reduce the need for",
+                      "vi": "giảm nhu cầu về"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "be completed by machines",
+                      "vi": "được hoàn thành bằng máy móc"
+                    },
+                    {
+                      "en": "handle a task",
+                      "vi": "xử lý một công việc"
+                    },
+                    {
+                      "en": "traditional ways",
+                      "vi": "những phương pháp truyền thống"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "reduces daily pressure",
-                    "vi": "giảm áp lực hằng ngày"
+                    "en": "modern technology",
+                    "vi": "công nghệ hiện đại"
                   },
                   {
-                    "en": "safeguards their mental well-being",
-                    "vi": "bảo vệ sức khỏe tinh thần"
+                    "en": "household tasks",
+                    "vi": "các công việc gia đình"
                   },
                   {
-                    "en": "face demanding schedules",
-                    "vi": "đối mặt với lịch học dày đặc"
+                    "en": "less difficult",
+                    "vi": "ít vất vả hơn"
                   },
                   {
-                    "en": "physical fatigue",
-                    "vi": "mệt mỏi về thể chất"
+                    "en": "automate certain tasks",
+                    "vi": "tự động hóa một số công việc"
                   },
                   {
-                    "en": "mental strain",
-                    "vi": "căng thẳng tinh thần"
+                    "en": "time and effort",
+                    "vi": "thời gian và công sức"
                   },
                   {
-                    "en": "much-needed rest",
-                    "vi": "sự nghỉ ngơi rất cần thiết"
+                    "en": "maintain a clean home",
+                    "vi": "duy trì một ngôi nhà sạch sẽ"
                   },
                   {
-                    "en": "sufficient sleep",
-                    "vi": "giấc ngủ đầy đủ"
+                    "en": "advanced cooking knowledge",
+                    "vi": "kiến thức nấu ăn chuyên sâu"
                   },
                   {
-                    "en": "stressful school days",
-                    "vi": "những ngày học căng thẳng"
+                    "en": "prepare simple meals",
+                    "vi": "chuẩn bị những bữa ăn đơn giản"
                   },
                   {
-                    "en": "healthier life balance",
-                    "vi": "cân bằng cuộc sống lành mạnh hơn"
+                    "en": "technological advances",
+                    "vi": "những tiến bộ công nghệ"
                   },
                   {
-                    "en": "stay emotionally strong",
-                    "vi": "giữ tinh thần vững vàng"
+                    "en": "manual work",
+                    "vi": "lao động thủ công"
+                  },
+                  {
+                    "en": "reduce the need for",
+                    "vi": "giảm nhu cầu về"
+                  },
+                  {
+                    "en": "be completed by machines",
+                    "vi": "được hoàn thành bằng máy móc"
+                  },
+                  {
+                    "en": "handle a task",
+                    "vi": "xử lý một công việc"
+                  },
+                  {
+                    "en": "traditional ways",
+                    "vi": "những phương pháp truyền thống"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 05: PHÁT TRIỂN KỸ NĂNG PHÙ HỢP THỜI ĐẠI (BUILDING FUTURE-READY SKILLS)",
-                "point_vi": "Thời gian tuổi thơ nên được ưu tiên cho việc trang bị những kỹ năng hiện đại đáp ứng yêu cầu của tương lai.",
-                "point_en": "Childhood time is better invested in developing future-ready skills demanded by the modern economy.",
+                "title": "LÝ DO ĐỒNG Ý 05: GIA ĐÌNH ĐƯỢC TỰ DO QUYẾT ĐỊNH CÁCH PHÂN CHIA VIỆC NHÀ",
+                "point_vi": "Các gia đình nên được tự do quyết định cách tổ chức và phân chia công việc nhà.",
+                "point_en": "Families should be free to decide how household responsibilities are managed.",
                 "point_collocations": [
                   {
-                    "en": "future-ready skills",
-                    "vi": "kỹ năng sẵn sàng cho tương lai"
+                    "en": "be free to decide",
+                    "vi": "tự do quyết định"
                   },
                   {
-                    "en": "the modern economy",
-                    "vi": "nền kinh tế hiện đại"
+                    "en": "household responsibilities",
+                    "vi": "trách nhiệm việc nhà"
                   }
                 ],
-                "evidence_vi": "Thế hệ trẻ cần chú trọng kỹ năng số như lập trình, sử dụng công cụ công nghệ và ngoại ngữ để hội nhập toàn cầu. Bên cạnh đó, các em cần không gian rèn luyện tư duy phản biện, sáng tạo và giải quyết vấn đề phức tạp. Đầu tư sớm vào những năng lực cốt lõi này sẽ giúp trẻ sẵn sàng cho tương lai và thích ứng linh hoạt với thị trường lao động.",
-                "evidence_en": "Young people need to prioritize digital literacy, technological fluency, and foreign languages to succeed in a globalized world. In addition, they require time to sharpen critical thinking, creativity, and complex problem-solving abilities. Investing early in these core competencies leaves children far better prepared for the rapidly evolving future job market.",
+                "evidence_vi": "Khả năng tài chính, lịch trình làm việc và số lượng thành viên có thể ảnh hưởng đến cách mỗi gia đình tổ chức công việc nhà. Những gia đình có điều kiện thuê người giúp việc có thể lựa chọn hình thức hỗ trợ này để giảm bớt gánh nặng công việc cho các thành viên. Không có một cách phân chia công việc nhà duy nhất phù hợp với mọi gia đình vì mỗi gia đình có những nhu cầu và ưu tiên riêng. Việc tôn trọng sự lựa chọn của mỗi gia đình giúp cha mẹ xây dựng một môi trường sống phù hợp với điều kiện và mong muốn của các thành viên.",
+                "evidence_en": "Financial resources, work schedules, and the number of family members can influence how each family organizes household tasks. Families that can afford domestic help may choose this form of support to reduce the workload for their members. There is no single way of sharing household responsibilities that suits every family because each family has its own needs and priorities. Respecting each family's choices helps parents create a living environment that suits the members' circumstances and wishes.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "digital literacy",
-                      "vi": "kiến thức kỹ thuật số"
+                      "en": "financial resources",
+                      "vi": "nguồn tài chính"
                     },
                     {
-                      "en": "technological fluency",
-                      "vi": "sự thành thạo công nghệ"
+                      "en": "work schedules",
+                      "vi": "lịch trình làm việc"
                     },
                     {
-                      "en": "globalized world",
-                      "vi": "thế giới toàn cầu hóa"
+                      "en": "organize household tasks",
+                      "vi": "tổ chức công việc nhà"
                     }
                   ],
                   [
                     {
-                      "en": "sharpen critical thinking",
-                      "vi": "rèn luyện tư duy phản biện"
+                      "en": "afford domestic help",
+                      "vi": "có đủ khả năng thuê người giúp việc"
                     },
                     {
-                      "en": "complex problem-solving abilities",
-                      "vi": "năng lực giải quyết vấn đề phức tạp"
+                      "en": "form of support",
+                      "vi": "hình thức hỗ trợ"
+                    },
+                    {
+                      "en": "reduce the workload",
+                      "vi": "giảm khối lượng công việc"
                     }
                   ],
                   [
                     {
-                      "en": "core competencies",
-                      "vi": "năng lực cốt lõi"
+                      "en": "household responsibilities",
+                      "vi": "trách nhiệm gia đình"
                     },
                     {
-                      "en": "future job market",
-                      "vi": "thị trường việc làm tương lai"
+                      "en": "individual needs and priorities",
+                      "vi": "nhu cầu và ưu tiên riêng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "respect somebody's choices",
+                      "vi": "tôn trọng sự lựa chọn của ai"
+                    },
+                    {
+                      "en": "living environment",
+                      "vi": "môi trường sống"
+                    },
+                    {
+                      "en": "circumstances and wishes",
+                      "vi": "hoàn cảnh và mong muốn"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "future-ready skills",
-                    "vi": "kỹ năng sẵn sàng cho tương lai"
+                    "en": "be free to decide",
+                    "vi": "tự do quyết định"
                   },
                   {
-                    "en": "the modern economy",
-                    "vi": "nền kinh tế hiện đại"
+                    "en": "household responsibilities",
+                    "vi": "trách nhiệm việc nhà"
                   },
                   {
-                    "en": "digital literacy",
-                    "vi": "kiến thức kỹ thuật số"
+                    "en": "financial resources",
+                    "vi": "nguồn tài chính"
                   },
                   {
-                    "en": "technological fluency",
-                    "vi": "sự thành thạo công nghệ"
+                    "en": "work schedules",
+                    "vi": "lịch trình làm việc"
                   },
                   {
-                    "en": "globalized world",
-                    "vi": "thế giới toàn cầu hóa"
+                    "en": "organize household tasks",
+                    "vi": "tổ chức công việc nhà"
                   },
                   {
-                    "en": "sharpen critical thinking",
-                    "vi": "rèn luyện tư duy phản biện"
+                    "en": "afford domestic help",
+                    "vi": "có đủ khả năng thuê người giúp việc"
                   },
                   {
-                    "en": "complex problem-solving abilities",
-                    "vi": "năng lực giải quyết vấn đề phức tạp"
+                    "en": "form of support",
+                    "vi": "hình thức hỗ trợ"
                   },
                   {
-                    "en": "core competencies",
-                    "vi": "năng lực cốt lõi"
+                    "en": "reduce the workload",
+                    "vi": "giảm khối lượng công việc"
                   },
                   {
-                    "en": "future job market",
-                    "vi": "thị trường việc làm tương lai"
+                    "en": "household responsibilities",
+                    "vi": "trách nhiệm gia đình"
+                  },
+                  {
+                    "en": "individual needs and priorities",
+                    "vi": "nhu cầu và ưu tiên riêng"
+                  },
+                  {
+                    "en": "respect somebody's choices",
+                    "vi": "tôn trọng sự lựa chọn của ai"
+                  },
+                  {
+                    "en": "living environment",
+                    "vi": "môi trường sống"
+                  },
+                  {
+                    "en": "circumstances and wishes",
+                    "vi": "hoàn cảnh và mong muốn"
                   }
                 ]
               }
@@ -350039,439 +350259,449 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: TIẾT KIỆM THỜI GIAN CHO VIỆC HỌC",
-                    "point_vi": "Không phải nấu ăn hay làm việc nhà giúp trẻ em tiết kiệm nhiều thời gian hơn cho việc học tập.",
-                    "point_en": "Not having to cook or do housework helps children save much more time for studying.",
+                    "title": "LÝ DO ĐỒNG Ý 01: DỊCH VỤ HIỆN ĐẠI GIÚP GIA ĐÌNH XỬ LÝ CÔNG VIỆC HẰNG NGÀY",
+                    "point_vi": "Trẻ em không cần dành quá nhiều thời gian cho việc nhà vì các dịch vụ hiện đại có thể giúp gia đình giải quyết những công việc hằng ngày.",
+                    "point_en": "Children do not need to spend much time on household chores because modern services can help families manage their daily responsibilities.",
                     "point_collocations": [
                       {
-                        "en": "do housework",
-                        "vi": "làm việc nhà"
+                        "en": "household chores",
+                        "vi": "việc nhà"
                       },
                       {
-                        "en": "save much more time",
-                        "vi": "tiết kiệm nhiều thời gian hơn"
+                        "en": "modern services",
+                        "vi": "các dịch vụ hiện đại"
+                      },
+                      {
+                        "en": "daily responsibilities",
+                        "vi": "những công việc hằng ngày"
                       }
                     ],
-                    "evidence_vi": "Khi không bận rộn với việc nhà, học sinh có thể ưu tiên việc học và hoàn thành bài tập đầy đủ hơn. Ngoài giờ trên lớp, các em còn có thêm thời gian tập trung phát triển bản thân qua đọc sách, thể thao và năng khiếu. Nhờ dành nhiều công sức cho học tập như vậy, trẻ em dễ đạt kết quả tốt hơn ở trường và các kỳ thi quan trọng.",
-                    "evidence_en": "When children are not busy with chores, they can focus more on their studies and finish homework properly. After class, they also have more time to focus on self-development through reading, sports, and personal talents. By spending more effort on learning, children can achieve better results at school and in important exams.",
+                    "evidence_vi": "Các dịch vụ giao đồ ăn giúp gia đình có bữa ăn mà không cần dành nhiều thời gian nấu nướng. Các thiết bị gia dụng hiện đại giúp việc dọn dẹp nhà cửa trở nên dễ dàng và nhanh chóng hơn. Cha mẹ có thể thuê người giúp việc để xử lý những công việc gia đình tốn nhiều thời gian.",
+                    "evidence_en": "Food delivery services help families have meals without spending much time cooking. Modern household appliances make cleaning the house easier and faster. Parents can hire domestic helpers to deal with time-consuming household tasks.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "busy with chores",
-                          "vi": "bận rộn với việc nhà"
+                          "en": "food delivery services",
+                          "vi": "dịch vụ giao đồ ăn"
                         },
                         {
-                          "en": "focus more on their studies",
-                          "vi": "tập trung hơn vào việc học"
-                        },
-                        {
-                          "en": "finish homework properly",
-                          "vi": "hoàn thành bài tập đầy đủ"
+                          "en": "spend time doing something",
+                          "vi": "dành thời gian làm việc gì"
                         }
                       ],
                       [
                         {
-                          "en": "focus on self-development",
-                          "vi": "tập trung phát triển bản thân"
+                          "en": "household appliances",
+                          "vi": "thiết bị gia dụng"
                         },
                         {
-                          "en": "personal talents",
-                          "vi": "năng khiếu cá nhân"
+                          "en": "clean the house",
+                          "vi": "dọn dẹp nhà cửa"
                         }
                       ],
                       [
                         {
-                          "en": "spending more effort",
-                          "vi": "dành nhiều công sức hơn"
+                          "en": "hire domestic helpers",
+                          "vi": "thuê người giúp việc"
                         },
                         {
-                          "en": "achieve better results",
-                          "vi": "đạt kết quả tốt hơn"
-                        },
-                        {
-                          "en": "important exams",
-                          "vi": "kỳ thi quan trọng"
+                          "en": "time-consuming tasks",
+                          "vi": "những công việc tốn thời gian"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "do housework",
-                        "vi": "làm việc nhà"
+                        "en": "household chores",
+                        "vi": "việc nhà"
                       },
                       {
-                        "en": "save much more time",
-                        "vi": "tiết kiệm nhiều thời gian hơn"
+                        "en": "modern services",
+                        "vi": "các dịch vụ hiện đại"
                       },
                       {
-                        "en": "busy with chores",
-                        "vi": "bận rộn với việc nhà"
+                        "en": "daily responsibilities",
+                        "vi": "những công việc hằng ngày"
                       },
                       {
-                        "en": "focus more on their studies",
-                        "vi": "tập trung hơn vào việc học"
+                        "en": "food delivery services",
+                        "vi": "dịch vụ giao đồ ăn"
                       },
                       {
-                        "en": "finish homework properly",
-                        "vi": "hoàn thành bài tập đầy đủ"
+                        "en": "spend time doing something",
+                        "vi": "dành thời gian làm việc gì"
                       },
                       {
-                        "en": "focus on self-development",
-                        "vi": "tập trung phát triển bản thân"
+                        "en": "household appliances",
+                        "vi": "thiết bị gia dụng"
                       },
                       {
-                        "en": "personal talents",
-                        "vi": "năng khiếu cá nhân"
+                        "en": "clean the house",
+                        "vi": "dọn dẹp nhà cửa"
                       },
                       {
-                        "en": "spending more effort",
-                        "vi": "dành nhiều công sức hơn"
+                        "en": "hire domestic helpers",
+                        "vi": "thuê người giúp việc"
                       },
                       {
-                        "en": "achieve better results",
-                        "vi": "đạt kết quả tốt hơn"
-                      },
-                      {
-                        "en": "important exams",
-                        "vi": "kỳ thi quan trọng"
+                        "en": "time-consuming tasks",
+                        "vi": "những công việc tốn thời gian"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 02: CÓ NHIỀU DỊCH VỤ HỖ TRỢ HIỆN ĐẠI",
-                    "point_vi": "Trong xã hội hiện đại, có rất nhiều thiết bị và dịch vụ hỗ trợ nên trẻ em không cần mất thời gian học việc nhà từ sớm.",
-                    "point_en": "In modern society, there are many smart devices and services, so children do not need to learn housework early.",
+                    "title": "LÝ DO ĐỒNG Ý 02: TRẺ NÊN TẬP TRUNG VÀO HỌC TẬP VÀ SỞ THÍCH CÁ NHÂN",
+                    "point_vi": "Trẻ em nên tập trung nhiều hơn vào việc học tập và phát triển sở thích cá nhân.",
+                    "point_en": "Children should focus more on their academic development and personal interests.",
                     "point_collocations": [
                       {
-                        "en": "modern society",
-                        "vi": "xã hội hiện đại"
+                        "en": "focus more on",
+                        "vi": "tập trung nhiều hơn vào"
                       },
                       {
-                        "en": "smart devices and services",
-                        "vi": "thiết bị và dịch vụ thông minh"
+                        "en": "academic development",
+                        "vi": "sự phát triển học tập"
+                      },
+                      {
+                        "en": "personal interests",
+                        "vi": "sở thích cá nhân"
                       }
                     ],
-                    "evidence_vi": "Hầu hết gia đình ngày nay đều có các thiết bị gia dụng tiện lợi như máy giặt, máy rửa bát, robot hút bụi và nồi chiên không dầu. Bên cạnh đó, các dịch vụ hỗ trợ tại nhà như giao đồ ăn lành mạnh và dọn dẹp theo giờ ngày càng phổ biến và dễ sử dụng. Nhờ những tiện ích này, khối lượng việc nhà hằng ngày đã giảm đi rất nhiều so với trước đây.",
-                    "evidence_en": "Most families today have convenient home appliances such as washing machines, dishwashers, robot vacuums, and air fryers. Besides, home support services like healthy meal delivery and hourly cleaning are becoming more popular and easy to use. Thanks to these modern tools, the amount of daily housework has been greatly reduced compared to the past.",
+                    "evidence_vi": "Trẻ em cần dành đủ thời gian để hoàn thành bài tập và chuẩn bị cho các kỳ thi ở trường. Việc tham gia các lớp học và hoạt động ngoại khóa giúp trẻ phát triển những kỹ năng hữu ích. Nếu phải làm quá nhiều việc nhà, trẻ có thể cảm thấy mệt mỏi và không có đủ thời gian nghỉ ngơi.",
+                    "evidence_en": "Children need enough time to finish their homework and prepare for school exams. Taking part in classes and extracurricular activities helps children develop useful skills. If children have to do too much housework, they may feel tired and not have enough time to rest.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "convenient home appliances",
-                          "vi": "thiết bị gia dụng tiện lợi"
+                          "en": "finish homework",
+                          "vi": "hoàn thành bài tập"
                         },
                         {
-                          "en": "washing machines",
-                          "vi": "máy giặt"
+                          "en": "prepare for exams",
+                          "vi": "chuẩn bị cho các kỳ thi"
                         }
                       ],
                       [
                         {
-                          "en": "home support services",
-                          "vi": "dịch vụ hỗ trợ tại nhà"
+                          "en": "take part in",
+                          "vi": "tham gia"
                         },
                         {
-                          "en": "meal delivery",
-                          "vi": "giao đồ ăn"
+                          "en": "develop useful skills",
+                          "vi": "phát triển những kỹ năng hữu ích"
                         }
                       ],
                       [
                         {
-                          "en": "daily housework",
-                          "vi": "khối lượng việc nhà hằng ngày"
+                          "en": "do housework",
+                          "vi": "làm việc nhà"
                         },
                         {
-                          "en": "greatly reduced",
-                          "vi": "giảm đi rất nhiều"
+                          "en": "not have enough time",
+                          "vi": "không có đủ thời gian"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "modern society",
-                        "vi": "xã hội hiện đại"
+                        "en": "focus more on",
+                        "vi": "tập trung nhiều hơn vào"
                       },
                       {
-                        "en": "smart devices and services",
-                        "vi": "thiết bị và dịch vụ thông minh"
+                        "en": "academic development",
+                        "vi": "sự phát triển học tập"
                       },
                       {
-                        "en": "convenient home appliances",
-                        "vi": "thiết bị gia dụng tiện lợi"
+                        "en": "personal interests",
+                        "vi": "sở thích cá nhân"
                       },
                       {
-                        "en": "washing machines",
+                        "en": "finish homework",
+                        "vi": "hoàn thành bài tập"
+                      },
+                      {
+                        "en": "prepare for exams",
+                        "vi": "chuẩn bị cho các kỳ thi"
+                      },
+                      {
+                        "en": "take part in",
+                        "vi": "tham gia"
+                      },
+                      {
+                        "en": "develop useful skills",
+                        "vi": "phát triển những kỹ năng hữu ích"
+                      },
+                      {
+                        "en": "do housework",
+                        "vi": "làm việc nhà"
+                      },
+                      {
+                        "en": "not have enough time",
+                        "vi": "không có đủ thời gian"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: KHÔNG PHẢI TRẺ NÀO CŨNG YÊU THÍCH NẤU ĂN HAY VIỆC NHÀ",
+                    "point_vi": "Không phải trẻ em nào cũng yêu thích việc nấu ăn hoặc làm việc nhà.",
+                    "point_en": "Not every child is interested in cooking or doing household chores.",
+                    "point_collocations": [
+                      {
+                        "en": "be interested in",
+                        "vi": "yêu thích, quan tâm đến"
+                      },
+                      {
+                        "en": "doing household chores",
+                        "vi": "làm việc nhà"
+                      }
+                    ],
+                    "evidence_vi": "Một số trẻ thích dành thời gian cho thể thao, âm nhạc hoặc những sở thích khác hơn là nấu ăn. Việc bắt trẻ làm những công việc mà chúng không yêu thích có thể khiến chúng cảm thấy không thoải mái. Trẻ em có thể học những kỹ năng khác phù hợp hơn với sở thích và năng lực của mình.",
+                    "evidence_en": "Some children prefer spending time on sports, music, or other interests rather than cooking. Making children do tasks they dislike can make them feel uncomfortable. Children can learn other skills that are more suitable for their interests and abilities.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "prefer doing something",
+                          "vi": "thích làm việc gì hơn"
+                        },
+                        {
+                          "en": "rather than",
+                          "vi": "thay vì"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "dislike doing something",
+                          "vi": "không thích làm việc gì"
+                        },
+                        {
+                          "en": "feel uncomfortable",
+                          "vi": "cảm thấy không thoải mái"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "be suitable for",
+                          "vi": "phù hợp với"
+                        },
+                        {
+                          "en": "abilities",
+                          "vi": "năng lực"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "be interested in",
+                        "vi": "yêu thích, quan tâm đến"
+                      },
+                      {
+                        "en": "doing household chores",
+                        "vi": "làm việc nhà"
+                      },
+                      {
+                        "en": "prefer doing something",
+                        "vi": "thích làm việc gì hơn"
+                      },
+                      {
+                        "en": "rather than",
+                        "vi": "thay vì"
+                      },
+                      {
+                        "en": "dislike doing something",
+                        "vi": "không thích làm việc gì"
+                      },
+                      {
+                        "en": "feel uncomfortable",
+                        "vi": "cảm thấy không thoải mái"
+                      },
+                      {
+                        "en": "be suitable for",
+                        "vi": "phù hợp với"
+                      },
+                      {
+                        "en": "abilities",
+                        "vi": "năng lực"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: CÔNG NGHỆ HIỆN ĐẠI GIÚP VIỆC NHÀ ÍT VẤT VẢ HƠN",
+                    "point_vi": "Công nghệ hiện đại có thể giúp các công việc gia đình trở nên ít vất vả hơn.",
+                    "point_en": "Modern technology can make household tasks less difficult.",
+                    "point_collocations": [
+                      {
+                        "en": "modern technology",
+                        "vi": "công nghệ hiện đại"
+                      },
+                      {
+                        "en": "household tasks",
+                        "vi": "các công việc gia đình"
+                      },
+                      {
+                        "en": "less difficult",
+                        "vi": "ít vất vả hơn"
+                      }
+                    ],
+                    "evidence_vi": "Nồi cơm điện và máy giặt giúp mọi người tiết kiệm thời gian khi làm việc nhà. Một số thiết bị nhà bếp giúp mọi người chuẩn bị thức ăn nhanh chóng hơn. Trẻ em có thể sử dụng những thiết bị đơn giản để hỗ trợ gia đình mà không cần học quá nhiều kỹ năng nấu nướng.",
+                    "evidence_en": "Rice cookers and washing machines help people save time when doing housework. Some kitchen appliances help people prepare food more quickly. Children can use simple devices to help their families without learning too many cooking skills.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "rice cooker",
+                          "vi": "nồi cơm điện"
+                        },
+                        {
+                          "en": "washing machine",
+                          "vi": "máy giặt"
+                        },
+                        {
+                          "en": "save time",
+                          "vi": "tiết kiệm thời gian"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "kitchen appliances",
+                          "vi": "thiết bị nhà bếp"
+                        },
+                        {
+                          "en": "prepare food",
+                          "vi": "chuẩn bị thức ăn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "simple devices",
+                          "vi": "thiết bị đơn giản"
+                        },
+                        {
+                          "en": "cooking skills",
+                          "vi": "kỹ năng nấu ăn"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "modern technology",
+                        "vi": "công nghệ hiện đại"
+                      },
+                      {
+                        "en": "household tasks",
+                        "vi": "các công việc gia đình"
+                      },
+                      {
+                        "en": "less difficult",
+                        "vi": "ít vất vả hơn"
+                      },
+                      {
+                        "en": "rice cooker",
+                        "vi": "nồi cơm điện"
+                      },
+                      {
+                        "en": "washing machine",
                         "vi": "máy giặt"
                       },
                       {
-                        "en": "home support services",
-                        "vi": "dịch vụ hỗ trợ tại nhà"
+                        "en": "save time",
+                        "vi": "tiết kiệm thời gian"
                       },
                       {
-                        "en": "meal delivery",
-                        "vi": "giao đồ ăn"
+                        "en": "kitchen appliances",
+                        "vi": "thiết bị nhà bếp"
                       },
                       {
-                        "en": "daily housework",
-                        "vi": "khối lượng việc nhà hằng ngày"
+                        "en": "prepare food",
+                        "vi": "chuẩn bị thức ăn"
                       },
                       {
-                        "en": "greatly reduced",
-                        "vi": "giảm đi rất nhiều"
+                        "en": "simple devices",
+                        "vi": "thiết bị đơn giản"
+                      },
+                      {
+                        "en": "cooking skills",
+                        "vi": "kỹ năng nấu ăn"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 03: TRÁNH ÁP ĐẶT TRÁCH NHIỆM NỘI TRỢ LÊN TRẺ EM GÁI",
-                    "point_vi": "Không bắt buộc bé gái học nấu ăn và việc nhà giúp tránh áp đặt trách nhiệm nội trợ lên trẻ em gái.",
-                    "point_en": "Not forcing girls to learn cooking and chores helps avoid placing housework duties unfairly on girls.",
+                    "title": "LÝ DO ĐỒNG Ý 05: GIA ĐÌNH ĐƯỢC TỰ DO QUYẾT ĐỊNH CÁCH PHÂN CHIA VIỆC NHÀ",
+                    "point_vi": "Các gia đình nên được tự do quyết định cách tổ chức và phân chia công việc nhà.",
+                    "point_en": "Families should be free to decide how household responsibilities are managed.",
                     "point_collocations": [
                       {
-                        "en": "housework duties",
-                        "vi": "trách nhiệm nội trợ"
+                        "en": "be free to decide",
+                        "vi": "tự do quyết định"
                       },
                       {
-                        "en": "not forcing girls",
-                        "vi": "không ép buộc bé gái"
+                        "en": "household responsibilities",
+                        "vi": "trách nhiệm việc nhà"
                       }
                     ],
-                    "evidence_vi": "Trong xã hội văn minh, gia đình không nên xem việc nhà là trách nhiệm riêng của phụ nữ và trẻ em gái. Thay đổi quan niệm này giúp tránh định kiến giới lỗi thời vốn từng hạn chế vai trò của phụ nữ trong quá khứ. Nhờ đó, các bé gái có nhiều cơ hội phát triển sở thích cá nhân và theo đuổi sự nghiệp mơ ước giống như bé trai.",
-                    "evidence_en": "In a modern society, families should not see housework as the duty of women and girls alone. Changing this view helps avoid old gender stereotypes that used to limit women's roles in the past. As a result, girls have more chances to develop their own hobbies and pursue their dream careers just like boys.",
+                    "evidence_vi": "Mỗi gia đình có hoàn cảnh tài chính và lối sống khác nhau. Một số gia đình có thể thuê người giúp việc, trong khi những gia đình khác tự làm việc nhà. Cha mẹ nên lựa chọn cách phân chia công việc phù hợp với hoàn cảnh của gia đình mình.",
+                    "evidence_en": "Every family has different financial conditions and lifestyles. Some families can hire domestic helpers, while others do the housework themselves. Parents should choose a way of sharing household tasks that suits their family situation.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "duty of women",
-                          "vi": "trách nhiệm của phụ nữ"
+                          "en": "financial conditions",
+                          "vi": "điều kiện tài chính"
                         },
                         {
-                          "en": "alone",
-                          "vi": "riêng / một mình"
+                          "en": "lifestyles",
+                          "vi": "lối sống"
                         }
                       ],
                       [
                         {
-                          "en": "gender stereotypes",
-                          "vi": "định kiến giới"
+                          "en": "hire domestic helpers",
+                          "vi": "thuê người giúp việc"
                         },
                         {
-                          "en": "limit women's roles",
-                          "vi": "hạn chế vai trò phụ nữ"
+                          "en": "do the housework",
+                          "vi": "làm việc nhà"
                         }
                       ],
                       [
                         {
-                          "en": "develop their own hobbies",
-                          "vi": "phát triển sở thích"
+                          "en": "share household tasks",
+                          "vi": "chia sẻ công việc nhà"
                         },
                         {
-                          "en": "dream careers",
-                          "vi": "sự nghiệp mơ ước"
+                          "en": "family situation",
+                          "vi": "hoàn cảnh gia đình"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "housework duties",
-                        "vi": "trách nhiệm nội trợ"
+                        "en": "be free to decide",
+                        "vi": "tự do quyết định"
                       },
                       {
-                        "en": "not forcing girls",
-                        "vi": "không ép buộc bé gái"
+                        "en": "household responsibilities",
+                        "vi": "trách nhiệm việc nhà"
                       },
                       {
-                        "en": "duty of women",
-                        "vi": "trách nhiệm của phụ nữ"
+                        "en": "financial conditions",
+                        "vi": "điều kiện tài chính"
                       },
                       {
-                        "en": "alone",
-                        "vi": "riêng / một mình"
+                        "en": "lifestyles",
+                        "vi": "lối sống"
                       },
                       {
-                        "en": "gender stereotypes",
-                        "vi": "định kiến giới"
+                        "en": "hire domestic helpers",
+                        "vi": "thuê người giúp việc"
                       },
                       {
-                        "en": "limit women's roles",
-                        "vi": "hạn chế vai trò phụ nữ"
+                        "en": "do the housework",
+                        "vi": "làm việc nhà"
                       },
                       {
-                        "en": "develop their own hobbies",
-                        "vi": "phát triển sở thích"
+                        "en": "share household tasks",
+                        "vi": "chia sẻ công việc nhà"
                       },
                       {
-                        "en": "dream careers",
-                        "vi": "sự nghiệp mơ ước"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 04: GIẢM ÁP LỰC VÀ CĂNG THẲNG",
-                    "point_vi": "Không phải gánh thêm việc bếp núc và dọn dẹp giúp trẻ em giảm đáng kể áp lực và căng thẳng hằng ngày.",
-                    "point_en": "Not having to handle cooking and cleaning helps reduce daily pressure and stress for children.",
-                    "point_collocations": [
-                      {
-                        "en": "daily pressure and stress",
-                        "vi": "áp lực và căng thẳng hằng ngày"
-                      },
-                      {
-                        "en": "reduce",
-                        "vi": "giảm bớt"
-                      }
-                    ],
-                    "evidence_vi": "Chương trình học hiện nay khá nặng, nên miễn việc nhà giúp giảm gánh nặng cho trẻ sau một ngày dài ở trường. Các em sẽ có thêm thời gian nghỉ ngơi, ngủ đủ giấc và vui chơi cùng gia đình, bạn bè. Điều này giúp các em giữ được tinh thần thoải mái và cân bằng cuộc sống tốt hơn ngay từ tuổi nhỏ.",
-                    "evidence_en": "School programs today are heavy, so skipping chores helps lighten the burden on kids after a long school day. Children will have more time to rest, get enough sleep, and have fun with family and friends. This helps them keep a relaxed mind and enjoy a better life balance from a young age.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "lighten the burden",
-                          "vi": "giảm gánh nặng"
-                        },
-                        {
-                          "en": "long school day",
-                          "vi": "ngày học dài"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "more time to rest",
-                          "vi": "thêm thời gian nghỉ ngơi"
-                        },
-                        {
-                          "en": "get enough sleep",
-                          "vi": "ngủ đủ giấc"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "relaxed mind",
-                          "vi": "tinh thần thoải mái"
-                        },
-                        {
-                          "en": "life balance",
-                          "vi": "cân bằng cuộc sống"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "daily pressure and stress",
-                        "vi": "áp lực và căng thẳng hằng ngày"
-                      },
-                      {
-                        "en": "reduce",
-                        "vi": "giảm bớt"
-                      },
-                      {
-                        "en": "lighten the burden",
-                        "vi": "giảm gánh nặng"
-                      },
-                      {
-                        "en": "long school day",
-                        "vi": "ngày học dài"
-                      },
-                      {
-                        "en": "more time to rest",
-                        "vi": "thêm thời gian nghỉ ngơi"
-                      },
-                      {
-                        "en": "get enough sleep",
-                        "vi": "ngủ đủ giấc"
-                      },
-                      {
-                        "en": "relaxed mind",
-                        "vi": "tinh thần thoải mái"
-                      },
-                      {
-                        "en": "life balance",
-                        "vi": "cân bằng cuộc sống"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 05: PHÁT TRIỂN KỸ NĂNG PHÙ HỢP THỜI ĐẠI",
-                    "point_vi": "Thay vì dành nhiều giờ làm việc nhà, trẻ em nên tập trung phát triển những kỹ năng phù hợp với thời đại mới.",
-                    "point_en": "Instead of spending hours on chores, children should focus on developing useful skills for the modern world.",
-                    "point_collocations": [
-                      {
-                        "en": "spending hours on chores",
-                        "vi": "dành nhiều giờ làm việc nhà"
-                      },
-                      {
-                        "en": "developing useful skills",
-                        "vi": "phát triển kỹ năng hữu ích"
-                      },
-                      {
-                        "en": "the modern world",
-                        "vi": "thế giới hiện đại"
-                      }
-                    ],
-                    "evidence_vi": "Trẻ em ngày nay cần tập trung vào các kỹ năng hiện đại như sử dụng máy tính, làm chủ công cụ số và học ngoại ngữ. Dành quá nhiều thời gian cho việc nhà hằng ngày khiến các em còn ít năng lượng cho những kỹ năng tương lai thiết yếu này.",
-                    "evidence_en": "Children today need to focus on modern skills such as using computers, mastering digital tools, and learning foreign languages. Spending too much time on daily chores leaves less energy for these essential future skills.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "modern skills",
-                          "vi": "kỹ năng hiện đại"
-                        },
-                        {
-                          "en": "mastering digital tools",
-                          "vi": "làm chủ công cụ số"
-                        },
-                        {
-                          "en": "learning foreign languages",
-                          "vi": "học ngoại ngữ"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "daily chores",
-                          "vi": "việc nhà hằng ngày"
-                        },
-                        {
-                          "en": "leaves less energy",
-                          "vi": "khiến còn ít năng lượng hơn"
-                        },
-                        {
-                          "en": "essential future skills",
-                          "vi": "kỹ năng tương lai thiết yếu"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "spending hours on chores",
-                        "vi": "dành nhiều giờ làm việc nhà"
-                      },
-                      {
-                        "en": "developing useful skills",
-                        "vi": "phát triển kỹ năng hữu ích"
-                      },
-                      {
-                        "en": "the modern world",
-                        "vi": "thế giới hiện đại"
-                      },
-                      {
-                        "en": "modern skills",
-                        "vi": "kỹ năng hiện đại"
-                      },
-                      {
-                        "en": "mastering digital tools",
-                        "vi": "làm chủ công cụ số"
-                      },
-                      {
-                        "en": "learning foreign languages",
-                        "vi": "học ngoại ngữ"
-                      },
-                      {
-                        "en": "daily chores",
-                        "vi": "việc nhà hằng ngày"
-                      },
-                      {
-                        "en": "leaves less energy",
-                        "vi": "khiến còn ít năng lượng hơn"
-                      },
-                      {
-                        "en": "essential future skills",
-                        "vi": "kỹ năng tương lai thiết yếu"
+                        "en": "family situation",
+                        "vi": "hoàn cảnh gia đình"
                       }
                     ]
                   }
@@ -350481,441 +350711,651 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: TIẾT KIỆM THỜI GIAN CHO VIỆC HỌC (SAVING TIME FOR ACADEMIC PURSUITS)",
-                    "point_vi": "Miễn giảm việc nấu ăn và nội trợ giúp trẻ em tiết kiệm quỹ thời gian quý giá để đầu tư cho học tập.",
-                    "point_en": "Freeing children from cooking and housework allows them to dedicate valuable time to their academic pursuits.",
+                    "title": "LÝ DO ĐỒNG Ý 01: DỊCH VỤ HIỆN ĐẠI GIÚP GIA ĐÌNH XỬ LÝ CÔNG VIỆC HẰNG NGÀY",
+                    "point_vi": "Trẻ em không cần dành quá nhiều thời gian cho việc nhà vì các dịch vụ hiện đại có thể giúp gia đình giải quyết những công việc hằng ngày.",
+                    "point_en": "Children do not need to spend much time on household chores because modern services can help families manage their daily responsibilities.",
                     "point_collocations": [
                       {
-                        "en": "academic pursuits",
-                        "vi": "việc học tập"
+                        "en": "household chores",
+                        "vi": "việc nhà"
                       },
                       {
-                        "en": "dedicate valuable time",
-                        "vi": "dành thời gian quý giá"
+                        "en": "modern services",
+                        "vi": "các dịch vụ hiện đại"
+                      },
+                      {
+                        "en": "daily responsibilities",
+                        "vi": "những công việc hằng ngày"
                       }
                     ],
-                    "evidence_vi": "Khi không bị phân tâm bởi công việc nhà hằng ngày, học sinh có thể ưu tiên việc học và đào sâu kiến thức chuyên môn. Các em cũng có điều kiện tập trung phát triển bản thân thông qua câu lạc bộ, thể thao và các hoạt động năng khiếu. Nhờ phân bổ thời gian hiệu quả như vậy, trẻ thường đạt kết quả học tập xuất sắc hơn và mở rộng cơ hội vào các trường tốt.",
-                    "evidence_en": "Without daily domestic distractions, students can prioritize their academic workload and master complex subjects more thoroughly. They also gain ample opportunity to focus on personal growth through clubs, athletics, and creative pursuits. Through such focused effort, young learners tend to achieve stronger academic outcomes and secure better educational opportunities.",
+                    "evidence_vi": "Các dịch vụ giao đồ ăn và đặt món trực tuyến cho phép gia đình chuẩn bị bữa ăn mà không cần dành quá nhiều thời gian vào việc nấu nướng. Các thiết bị như máy rửa bát và máy hút bụi có thể giảm đáng kể khối lượng công việc nhà mà các thành viên trong gia đình phải thực hiện. Những gia đình có điều kiện tài chính có thể thuê người giúp việc để đảm nhận các công việc thường ngày, đặc biệt khi cha mẹ có lịch trình bận rộn. Nhờ sự hỗ trợ của các dịch vụ này, trẻ em có thể dành nhiều thời gian hơn cho việc học tập, nghỉ ngơi và tham gia các hoạt động ngoại khóa.",
+                    "evidence_en": "Food delivery and online ordering services allow families to prepare meals without spending excessive time on cooking. Appliances such as dishwashers and vacuum cleaners can significantly reduce the amount of housework family members have to do. Families with sufficient financial resources can hire domestic helpers to take care of daily tasks, especially when parents have busy schedules. With the support of these services, children can spend more time studying, relaxing, and taking part in extracurricular activities.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "academic workload",
-                          "vi": "khối lượng học tập"
+                          "en": "online ordering services",
+                          "vi": "dịch vụ đặt hàng trực tuyến"
                         },
                         {
-                          "en": "domestic distractions",
-                          "vi": "xao nhãng việc nhà"
+                          "en": "spend excessive time on something",
+                          "vi": "dành quá nhiều thời gian cho việc gì"
                         }
                       ],
                       [
                         {
-                          "en": "personal growth",
-                          "vi": "phát triển bản thân"
+                          "en": "significantly reduce",
+                          "vi": "giảm đáng kể"
                         },
                         {
-                          "en": "creative pursuits",
-                          "vi": "hoạt động năng khiếu"
+                          "en": "dishwasher",
+                          "vi": "máy rửa bát"
+                        },
+                        {
+                          "en": "vacuum cleaner",
+                          "vi": "máy hút bụi"
                         }
                       ],
                       [
                         {
-                          "en": "stronger academic outcomes",
-                          "vi": "kết quả học tập tốt hơn"
+                          "en": "sufficient financial resources",
+                          "vi": "nguồn tài chính đầy đủ"
                         },
                         {
-                          "en": "educational opportunities",
-                          "vi": "cơ hội giáo dục"
+                          "en": "take care of daily tasks",
+                          "vi": "đảm nhận các công việc hằng ngày"
+                        },
+                        {
+                          "en": "busy schedules",
+                          "vi": "lịch trình bận rộn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "with the support of",
+                          "vi": "với sự hỗ trợ của"
+                        },
+                        {
+                          "en": "extracurricular activities",
+                          "vi": "hoạt động ngoại khóa"
+                        },
+                        {
+                          "en": "take part in",
+                          "vi": "tham gia"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "academic pursuits",
-                        "vi": "việc học tập"
+                        "en": "household chores",
+                        "vi": "việc nhà"
                       },
                       {
-                        "en": "dedicate valuable time",
-                        "vi": "dành thời gian quý giá"
+                        "en": "modern services",
+                        "vi": "các dịch vụ hiện đại"
                       },
                       {
-                        "en": "academic workload",
-                        "vi": "khối lượng học tập"
+                        "en": "daily responsibilities",
+                        "vi": "những công việc hằng ngày"
                       },
                       {
-                        "en": "domestic distractions",
-                        "vi": "xao nhãng việc nhà"
+                        "en": "online ordering services",
+                        "vi": "dịch vụ đặt hàng trực tuyến"
                       },
                       {
-                        "en": "personal growth",
-                        "vi": "phát triển bản thân"
+                        "en": "spend excessive time on something",
+                        "vi": "dành quá nhiều thời gian cho việc gì"
                       },
                       {
-                        "en": "creative pursuits",
-                        "vi": "hoạt động năng khiếu"
+                        "en": "significantly reduce",
+                        "vi": "giảm đáng kể"
                       },
                       {
-                        "en": "stronger academic outcomes",
-                        "vi": "kết quả học tập tốt hơn"
+                        "en": "dishwasher",
+                        "vi": "máy rửa bát"
                       },
                       {
-                        "en": "educational opportunities",
-                        "vi": "cơ hội giáo dục"
+                        "en": "vacuum cleaner",
+                        "vi": "máy hút bụi"
+                      },
+                      {
+                        "en": "sufficient financial resources",
+                        "vi": "nguồn tài chính đầy đủ"
+                      },
+                      {
+                        "en": "take care of daily tasks",
+                        "vi": "đảm nhận các công việc hằng ngày"
+                      },
+                      {
+                        "en": "busy schedules",
+                        "vi": "lịch trình bận rộn"
+                      },
+                      {
+                        "en": "with the support of",
+                        "vi": "với sự hỗ trợ của"
+                      },
+                      {
+                        "en": "extracurricular activities",
+                        "vi": "hoạt động ngoại khóa"
+                      },
+                      {
+                        "en": "take part in",
+                        "vi": "tham gia"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 02: CÓ NHIỀU DỊCH VỤ HỖ TRỢ HIỆN ĐẠI (AVAILABILITY OF MODERN APPLIANCES & SERVICES)",
-                    "point_vi": "Sự phổ biến của thiết bị thông minh và dịch vụ tiện ích khiến kỹ năng nội trợ thủ công không còn quá cấp thiết với trẻ em.",
-                    "point_en": "The widespread availability of smart appliances and domestic services makes traditional housework far less essential for children today.",
+                    "title": "LÝ DO ĐỒNG Ý 02: TRẺ NÊN TẬP TRUNG VÀO HỌC TẬP VÀ SỞ THÍCH CÁ NHÂN",
+                    "point_vi": "Trẻ em nên tập trung nhiều hơn vào việc học tập và phát triển sở thích cá nhân.",
+                    "point_en": "Children should focus more on their academic development and personal interests.",
                     "point_collocations": [
                       {
-                        "en": "widespread availability",
-                        "vi": "sự phổ biến rộng rãi"
+                        "en": "focus more on",
+                        "vi": "tập trung nhiều hơn vào"
                       },
                       {
-                        "en": "domestic services",
-                        "vi": "dịch vụ hỗ trợ tại nhà"
+                        "en": "academic development",
+                        "vi": "sự phát triển học tập"
+                      },
+                      {
+                        "en": "personal interests",
+                        "vi": "sở thích cá nhân"
                       }
                     ],
-                    "evidence_vi": "Các thiết bị gia dụng tiện lợi như máy rửa bát, máy giặt sấy và robot hút bụi đã tự động hóa phần lớn công việc dọn dẹp. Đồng thời, nhiều dịch vụ hỗ trợ tại nhà như cung cấp bữa ăn dinh dưỡng hay vệ sinh theo giờ giúp các gia đình tiết kiệm công sức. Nhờ sự hỗ trợ của công nghệ và dịch vụ, khối lượng việc nhà giảm mạnh nên trẻ không nhất thiết phải học nội trợ từ quá sớm.",
-                    "evidence_en": "Convenient household appliances such as dishwashers, washer-dryers, and robotic vacuums have automated most routine cleaning. At the same time, affordable home services like nutritious meal delivery and on-demand cleaning save families considerable effort. Because technology and services dramatically lighten domestic workloads, children no longer need early manual training in chores.",
+                    "evidence_vi": "Ở những giai đoạn học tập quan trọng, trẻ cần ưu tiên việc học để củng cố kiến thức và đạt kết quả tốt trong các kỳ thi. Các hoạt động như chơi thể thao, học nhạc hoặc tham gia câu lạc bộ giúp trẻ khám phá năng lực và phát triển sở thích cá nhân. Việc phải đảm nhận quá nhiều trách nhiệm gia đình có thể tạo thêm áp lực và ảnh hưởng đến sức khỏe tinh thần của trẻ. Cha mẹ có thể phân chia công việc gia đình hợp lý để trẻ có đủ thời gian cân bằng giữa học tập, giải trí và nghỉ ngơi.",
+                    "evidence_en": "During important stages of education, children need to prioritize their studies to strengthen their knowledge and achieve good examination results. Activities such as playing sports, learning music, or joining clubs help children discover their abilities and develop personal interests. Having to take on too many family responsibilities can create additional pressure and affect children's mental well-being. Parents can divide household responsibilities appropriately so that children have enough time to balance their studies, entertainment, and rest.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "household appliances",
-                          "vi": "thiết bị gia dụng"
+                          "en": "prioritize their studies",
+                          "vi": "ưu tiên việc học"
                         },
                         {
-                          "en": "automated",
-                          "vi": "tự động hóa"
+                          "en": "strengthen their knowledge",
+                          "vi": "củng cố kiến thức"
+                        },
+                        {
+                          "en": "examination results",
+                          "vi": "kết quả thi"
                         }
                       ],
                       [
                         {
-                          "en": "nutritious meal delivery",
-                          "vi": "giao bữa ăn dinh dưỡng"
+                          "en": "discover their abilities",
+                          "vi": "khám phá năng lực"
                         },
                         {
-                          "en": "on-demand cleaning",
-                          "vi": "dọn dẹp theo yêu cầu"
+                          "en": "personal interests",
+                          "vi": "sở thích cá nhân"
                         }
                       ],
                       [
                         {
-                          "en": "domestic workloads",
-                          "vi": "khối lượng việc nhà"
+                          "en": "take on responsibilities",
+                          "vi": "đảm nhận trách nhiệm"
                         },
                         {
-                          "en": "dramatically lighten",
-                          "vi": "giảm mạnh"
+                          "en": "additional pressure",
+                          "vi": "áp lực thêm"
+                        },
+                        {
+                          "en": "mental well-being",
+                          "vi": "sức khỏe tinh thần"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "divide responsibilities",
+                          "vi": "phân chia trách nhiệm"
+                        },
+                        {
+                          "en": "appropriately",
+                          "vi": "một cách hợp lý"
+                        },
+                        {
+                          "en": "balance A and B",
+                          "vi": "cân bằng A và B"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "widespread availability",
-                        "vi": "sự phổ biến rộng rãi"
+                        "en": "focus more on",
+                        "vi": "tập trung nhiều hơn vào"
                       },
                       {
-                        "en": "domestic services",
-                        "vi": "dịch vụ hỗ trợ tại nhà"
+                        "en": "academic development",
+                        "vi": "sự phát triển học tập"
                       },
                       {
-                        "en": "household appliances",
-                        "vi": "thiết bị gia dụng"
+                        "en": "personal interests",
+                        "vi": "sở thích cá nhân"
                       },
                       {
-                        "en": "automated",
-                        "vi": "tự động hóa"
+                        "en": "prioritize their studies",
+                        "vi": "ưu tiên việc học"
                       },
                       {
-                        "en": "nutritious meal delivery",
-                        "vi": "giao bữa ăn dinh dưỡng"
+                        "en": "strengthen their knowledge",
+                        "vi": "củng cố kiến thức"
                       },
                       {
-                        "en": "on-demand cleaning",
-                        "vi": "dọn dẹp theo yêu cầu"
+                        "en": "examination results",
+                        "vi": "kết quả thi"
                       },
                       {
-                        "en": "domestic workloads",
-                        "vi": "khối lượng việc nhà"
+                        "en": "discover their abilities",
+                        "vi": "khám phá năng lực"
                       },
                       {
-                        "en": "dramatically lighten",
-                        "vi": "giảm mạnh"
+                        "en": "personal interests",
+                        "vi": "sở thích cá nhân"
+                      },
+                      {
+                        "en": "take on responsibilities",
+                        "vi": "đảm nhận trách nhiệm"
+                      },
+                      {
+                        "en": "additional pressure",
+                        "vi": "áp lực thêm"
+                      },
+                      {
+                        "en": "mental well-being",
+                        "vi": "sức khỏe tinh thần"
+                      },
+                      {
+                        "en": "divide responsibilities",
+                        "vi": "phân chia trách nhiệm"
+                      },
+                      {
+                        "en": "appropriately",
+                        "vi": "một cách hợp lý"
+                      },
+                      {
+                        "en": "balance A and B",
+                        "vi": "cân bằng A và B"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 03: TRÁNH ÁP ĐẶT TRÁCH NHIỆM NỘI TRỢ LÊN TRẺ EM GÁI (BREAKING GENDER STEREOTYPES)",
-                    "point_vi": "Loại bỏ kỳ vọng rằng bé gái phải học nấu ăn và việc nhà giúp xóa bỏ định kiến giới và thúc đẩy bình đẳng.",
-                    "point_en": "Removing the expectation that girls must learn cooking and chores helps dismantle gender stereotypes and advance equality.",
+                    "title": "LÝ DO ĐỒNG Ý 03: KHÔNG PHẢI TRẺ NÀO CŨNG YÊU THÍCH NẤU ĂN HAY VIỆC NHÀ",
+                    "point_vi": "Không phải trẻ em nào cũng yêu thích việc nấu ăn hoặc làm việc nhà.",
+                    "point_en": "Not every child is interested in cooking or doing household chores.",
                     "point_collocations": [
                       {
-                        "en": "dismantle gender stereotypes",
-                        "vi": "xóa bỏ định kiến giới"
+                        "en": "be interested in",
+                        "vi": "yêu thích, quan tâm đến"
                       },
                       {
-                        "en": "advance equality",
-                        "vi": "thúc đẩy bình đẳng"
+                        "en": "doing household chores",
+                        "vi": "làm việc nhà"
                       }
                     ],
-                    "evidence_vi": "Xã hội hiện đại cần chấm dứt quan niệm lạc hậu coi việc nội trợ là bổn phận mặc định của riêng phụ nữ và trẻ em gái. Việc không áp đặt vai trò bếp núc lên bé gái giúp tránh định kiến giới và xây dựng tư duy bình đẳng ngay trong gia đình. Khi được giải phóng khỏi khuôn mẫu truyền thống, các em gái có thêm cơ hội theo đuổi sở thích và phát triển sự nghiệp lớn.",
-                    "evidence_en": "Modern society must reject the outdated notion that domestic labor is exclusively the responsibility of women and girls. Refraining from imposing domestic roles on girls prevents harmful gender bias and encourages genuine equality within the family. Freed from traditional constraints, young girls enjoy broader opportunities to explore their passions and pursue ambitious careers.",
+                    "evidence_vi": "Trẻ em có những sở thích và thế mạnh khác nhau, vì vậy không phải tất cả đều muốn dành thời gian cho các hoạt động liên quan đến nấu ăn và dọn dẹp. Việc ép buộc trẻ tham gia những công việc không phù hợp với sở thích có thể khiến các em mất động lực và hình thành thái độ tiêu cực. Cha mẹ nên khuyến khích trẻ khám phá những lĩnh vực khác nhau thay vì yêu cầu tất cả các em phải phát triển cùng một nhóm kỹ năng. Trẻ có thể học những kỹ năng cần thiết khi trưởng thành, nhưng không nhất thiết phải dành quá nhiều thời gian cho chúng trong những năm đi học.",
+                    "evidence_en": "Children have different interests and strengths, so not all of them want to spend time on cooking and cleaning activities. Forcing children to take part in activities that do not match their interests may reduce their motivation and create negative attitudes. Parents should encourage children to explore different areas instead of expecting all of them to develop the same set of skills. Children can learn essential skills as they grow older, but they do not necessarily need to spend too much time on them during their school years.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "outdated notion",
-                          "vi": "quan niệm lạc hậu"
+                          "en": "interests and strengths",
+                          "vi": "sở thích và thế mạnh"
                         },
                         {
-                          "en": "domestic labor",
-                          "vi": "công việc nội trợ"
+                          "en": "activities related to",
+                          "vi": "các hoạt động liên quan đến"
                         }
                       ],
                       [
                         {
-                          "en": "harmful gender bias",
-                          "vi": "định kiến giới có hại"
+                          "en": "force somebody to do something",
+                          "vi": "ép buộc ai làm gì"
                         },
                         {
-                          "en": "genuine equality",
-                          "vi": "bình đẳng thực chất"
+                          "en": "reduce motivation",
+                          "vi": "làm giảm động lực"
+                        },
+                        {
+                          "en": "negative attitudes",
+                          "vi": "thái độ tiêu cực"
                         }
                       ],
                       [
                         {
-                          "en": "traditional constraints",
-                          "vi": "khuôn mẫu truyền thống"
+                          "en": "encourage somebody to do something",
+                          "vi": "khuyến khích ai làm gì"
                         },
                         {
-                          "en": "ambitious careers",
-                          "vi": "sự nghiệp lớn"
+                          "en": "explore different areas",
+                          "vi": "khám phá những lĩnh vực khác nhau"
+                        },
+                        {
+                          "en": "a set of skills",
+                          "vi": "một nhóm kỹ năng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "essential skills",
+                          "vi": "kỹ năng thiết yếu"
+                        },
+                        {
+                          "en": "grow older",
+                          "vi": "trưởng thành hơn"
+                        },
+                        {
+                          "en": "school years",
+                          "vi": "những năm đi học"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "dismantle gender stereotypes",
-                        "vi": "xóa bỏ định kiến giới"
+                        "en": "be interested in",
+                        "vi": "yêu thích, quan tâm đến"
                       },
                       {
-                        "en": "advance equality",
-                        "vi": "thúc đẩy bình đẳng"
+                        "en": "doing household chores",
+                        "vi": "làm việc nhà"
                       },
                       {
-                        "en": "outdated notion",
-                        "vi": "quan niệm lạc hậu"
+                        "en": "interests and strengths",
+                        "vi": "sở thích và thế mạnh"
                       },
                       {
-                        "en": "domestic labor",
-                        "vi": "công việc nội trợ"
+                        "en": "activities related to",
+                        "vi": "các hoạt động liên quan đến"
                       },
                       {
-                        "en": "harmful gender bias",
-                        "vi": "định kiến giới có hại"
+                        "en": "force somebody to do something",
+                        "vi": "ép buộc ai làm gì"
                       },
                       {
-                        "en": "genuine equality",
-                        "vi": "bình đẳng thực chất"
+                        "en": "reduce motivation",
+                        "vi": "làm giảm động lực"
                       },
                       {
-                        "en": "traditional constraints",
-                        "vi": "khuôn mẫu truyền thống"
+                        "en": "negative attitudes",
+                        "vi": "thái độ tiêu cực"
                       },
                       {
-                        "en": "ambitious careers",
-                        "vi": "sự nghiệp lớn"
+                        "en": "encourage somebody to do something",
+                        "vi": "khuyến khích ai làm gì"
+                      },
+                      {
+                        "en": "explore different areas",
+                        "vi": "khám phá những lĩnh vực khác nhau"
+                      },
+                      {
+                        "en": "a set of skills",
+                        "vi": "một nhóm kỹ năng"
+                      },
+                      {
+                        "en": "essential skills",
+                        "vi": "kỹ năng thiết yếu"
+                      },
+                      {
+                        "en": "grow older",
+                        "vi": "trưởng thành hơn"
+                      },
+                      {
+                        "en": "school years",
+                        "vi": "những năm đi học"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 04: GIẢM ÁP LỰC VÀ CĂNG THẲNG (REDUCING DAILY STRESS & BURNOUT)",
-                    "point_vi": "Không phải gánh vác công việc nhà giúp trẻ giảm bớt áp lực hằng ngày và bảo vệ sức khỏe tinh thần.",
-                    "point_en": "Relieving children of housework significantly reduces daily pressure and safeguards their mental well-being.",
+                    "title": "LÝ DO ĐỒNG Ý 04: CÔNG NGHỆ HIỆN ĐẠI GIÚP VIỆC NHÀ ÍT VẤT VẢ HƠN",
+                    "point_vi": "Công nghệ hiện đại có thể giúp các công việc gia đình trở nên ít vất vả hơn.",
+                    "point_en": "Modern technology can make household tasks less difficult.",
                     "point_collocations": [
                       {
-                        "en": "reduces daily pressure",
-                        "vi": "giảm áp lực hằng ngày"
+                        "en": "modern technology",
+                        "vi": "công nghệ hiện đại"
                       },
                       {
-                        "en": "safeguards their mental well-being",
-                        "vi": "bảo vệ sức khỏe tinh thần"
+                        "en": "household tasks",
+                        "vi": "các công việc gia đình"
+                      },
+                      {
+                        "en": "less difficult",
+                        "vi": "ít vất vả hơn"
                       }
                     ],
-                    "evidence_vi": "Học sinh ngày nay vốn đã đối mặt với lịch học dày đặc, nên không phải làm việc nhà giúp giảm gánh nặng thể chất lẫn tinh thần. Các em có thêm thời gian nghỉ ngơi quý giá, ngủ đủ giấc và nạp lại năng lượng sau những giờ học căng thẳng. Nhờ đó, trẻ duy trì được sự cân bằng cuộc sống lành mạnh và giữ tinh thần hứng khởi cho hành trình trưởng thành.",
-                    "evidence_en": "Today's students already face demanding schedules, so avoiding chores eases both physical fatigue and mental strain. They gain much-needed rest, sufficient sleep, and time to recharge after stressful school days. Consequently, children can maintain a healthier life balance and stay emotionally strong as they grow.",
+                    "evidence_vi": "Những thiết bị gia dụng thông minh có thể tự động hóa một số công việc, giúp giảm thời gian và công sức cần thiết để duy trì một ngôi nhà sạch sẽ. Các thiết bị nhà bếp hiện đại cho phép mọi người chuẩn bị những bữa ăn đơn giản mà không cần có kiến thức nấu ăn chuyên sâu. Những tiến bộ công nghệ giúp giảm sự phụ thuộc vào lao động thủ công trong nhiều hoạt động gia đình. Vì nhiều công việc có thể được thực hiện bằng máy móc, trẻ em không cần dành quá nhiều thời gian để học cách xử lý từng công việc theo phương pháp truyền thống.",
+                    "evidence_en": "Smart household appliances can automate certain tasks, and this reduces the time and effort needed to maintain a clean home. Modern kitchen appliances allow people to prepare simple meals without having advanced cooking knowledge. Technological advances reduce the need for manual work in many household activities. Since many tasks can be completed by machines, children do not need to spend excessive time learning how to handle every task in traditional ways.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "face demanding schedules",
-                          "vi": "đối mặt với lịch học dày đặc"
+                          "en": "automate certain tasks",
+                          "vi": "tự động hóa một số công việc"
                         },
                         {
-                          "en": "physical fatigue",
-                          "vi": "mệt mỏi về thể chất"
+                          "en": "time and effort",
+                          "vi": "thời gian và công sức"
                         },
                         {
-                          "en": "mental strain",
-                          "vi": "căng thẳng tinh thần"
+                          "en": "maintain a clean home",
+                          "vi": "duy trì một ngôi nhà sạch sẽ"
                         }
                       ],
                       [
                         {
-                          "en": "much-needed rest",
-                          "vi": "sự nghỉ ngơi rất cần thiết"
+                          "en": "advanced cooking knowledge",
+                          "vi": "kiến thức nấu ăn chuyên sâu"
                         },
                         {
-                          "en": "sufficient sleep",
-                          "vi": "giấc ngủ đầy đủ"
-                        },
-                        {
-                          "en": "stressful school days",
-                          "vi": "những ngày học căng thẳng"
+                          "en": "prepare simple meals",
+                          "vi": "chuẩn bị những bữa ăn đơn giản"
                         }
                       ],
                       [
                         {
-                          "en": "healthier life balance",
-                          "vi": "cân bằng cuộc sống lành mạnh hơn"
+                          "en": "technological advances",
+                          "vi": "những tiến bộ công nghệ"
                         },
                         {
-                          "en": "stay emotionally strong",
-                          "vi": "giữ tinh thần vững vàng"
+                          "en": "manual work",
+                          "vi": "lao động thủ công"
+                        },
+                        {
+                          "en": "reduce the need for",
+                          "vi": "giảm nhu cầu về"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "be completed by machines",
+                          "vi": "được hoàn thành bằng máy móc"
+                        },
+                        {
+                          "en": "handle a task",
+                          "vi": "xử lý một công việc"
+                        },
+                        {
+                          "en": "traditional ways",
+                          "vi": "những phương pháp truyền thống"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "reduces daily pressure",
-                        "vi": "giảm áp lực hằng ngày"
+                        "en": "modern technology",
+                        "vi": "công nghệ hiện đại"
                       },
                       {
-                        "en": "safeguards their mental well-being",
-                        "vi": "bảo vệ sức khỏe tinh thần"
+                        "en": "household tasks",
+                        "vi": "các công việc gia đình"
                       },
                       {
-                        "en": "face demanding schedules",
-                        "vi": "đối mặt với lịch học dày đặc"
+                        "en": "less difficult",
+                        "vi": "ít vất vả hơn"
                       },
                       {
-                        "en": "physical fatigue",
-                        "vi": "mệt mỏi về thể chất"
+                        "en": "automate certain tasks",
+                        "vi": "tự động hóa một số công việc"
                       },
                       {
-                        "en": "mental strain",
-                        "vi": "căng thẳng tinh thần"
+                        "en": "time and effort",
+                        "vi": "thời gian và công sức"
                       },
                       {
-                        "en": "much-needed rest",
-                        "vi": "sự nghỉ ngơi rất cần thiết"
+                        "en": "maintain a clean home",
+                        "vi": "duy trì một ngôi nhà sạch sẽ"
                       },
                       {
-                        "en": "sufficient sleep",
-                        "vi": "giấc ngủ đầy đủ"
+                        "en": "advanced cooking knowledge",
+                        "vi": "kiến thức nấu ăn chuyên sâu"
                       },
                       {
-                        "en": "stressful school days",
-                        "vi": "những ngày học căng thẳng"
+                        "en": "prepare simple meals",
+                        "vi": "chuẩn bị những bữa ăn đơn giản"
                       },
                       {
-                        "en": "healthier life balance",
-                        "vi": "cân bằng cuộc sống lành mạnh hơn"
+                        "en": "technological advances",
+                        "vi": "những tiến bộ công nghệ"
                       },
                       {
-                        "en": "stay emotionally strong",
-                        "vi": "giữ tinh thần vững vàng"
+                        "en": "manual work",
+                        "vi": "lao động thủ công"
+                      },
+                      {
+                        "en": "reduce the need for",
+                        "vi": "giảm nhu cầu về"
+                      },
+                      {
+                        "en": "be completed by machines",
+                        "vi": "được hoàn thành bằng máy móc"
+                      },
+                      {
+                        "en": "handle a task",
+                        "vi": "xử lý một công việc"
+                      },
+                      {
+                        "en": "traditional ways",
+                        "vi": "những phương pháp truyền thống"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 05: PHÁT TRIỂN KỸ NĂNG PHÙ HỢP THỜI ĐẠI (BUILDING FUTURE-READY SKILLS)",
-                    "point_vi": "Thời gian tuổi thơ nên được ưu tiên cho việc trang bị những kỹ năng hiện đại đáp ứng yêu cầu của tương lai.",
-                    "point_en": "Childhood time is better invested in developing future-ready skills demanded by the modern economy.",
+                    "title": "LÝ DO ĐỒNG Ý 05: GIA ĐÌNH ĐƯỢC TỰ DO QUYẾT ĐỊNH CÁCH PHÂN CHIA VIỆC NHÀ",
+                    "point_vi": "Các gia đình nên được tự do quyết định cách tổ chức và phân chia công việc nhà.",
+                    "point_en": "Families should be free to decide how household responsibilities are managed.",
                     "point_collocations": [
                       {
-                        "en": "future-ready skills",
-                        "vi": "kỹ năng sẵn sàng cho tương lai"
+                        "en": "be free to decide",
+                        "vi": "tự do quyết định"
                       },
                       {
-                        "en": "the modern economy",
-                        "vi": "nền kinh tế hiện đại"
+                        "en": "household responsibilities",
+                        "vi": "trách nhiệm việc nhà"
                       }
                     ],
-                    "evidence_vi": "Thế hệ trẻ cần chú trọng kỹ năng số như lập trình, sử dụng công cụ công nghệ và ngoại ngữ để hội nhập toàn cầu. Bên cạnh đó, các em cần không gian rèn luyện tư duy phản biện, sáng tạo và giải quyết vấn đề phức tạp. Đầu tư sớm vào những năng lực cốt lõi này sẽ giúp trẻ sẵn sàng cho tương lai và thích ứng linh hoạt với thị trường lao động.",
-                    "evidence_en": "Young people need to prioritize digital literacy, technological fluency, and foreign languages to succeed in a globalized world. In addition, they require time to sharpen critical thinking, creativity, and complex problem-solving abilities. Investing early in these core competencies leaves children far better prepared for the rapidly evolving future job market.",
+                    "evidence_vi": "Khả năng tài chính, lịch trình làm việc và số lượng thành viên có thể ảnh hưởng đến cách mỗi gia đình tổ chức công việc nhà. Những gia đình có điều kiện thuê người giúp việc có thể lựa chọn hình thức hỗ trợ này để giảm bớt gánh nặng công việc cho các thành viên. Không có một cách phân chia công việc nhà duy nhất phù hợp với mọi gia đình vì mỗi gia đình có những nhu cầu và ưu tiên riêng. Việc tôn trọng sự lựa chọn của mỗi gia đình giúp cha mẹ xây dựng một môi trường sống phù hợp với điều kiện và mong muốn của các thành viên.",
+                    "evidence_en": "Financial resources, work schedules, and the number of family members can influence how each family organizes household tasks. Families that can afford domestic help may choose this form of support to reduce the workload for their members. There is no single way of sharing household responsibilities that suits every family because each family has its own needs and priorities. Respecting each family's choices helps parents create a living environment that suits the members' circumstances and wishes.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "digital literacy",
-                          "vi": "kiến thức kỹ thuật số"
+                          "en": "financial resources",
+                          "vi": "nguồn tài chính"
                         },
                         {
-                          "en": "technological fluency",
-                          "vi": "sự thành thạo công nghệ"
+                          "en": "work schedules",
+                          "vi": "lịch trình làm việc"
                         },
                         {
-                          "en": "globalized world",
-                          "vi": "thế giới toàn cầu hóa"
+                          "en": "organize household tasks",
+                          "vi": "tổ chức công việc nhà"
                         }
                       ],
                       [
                         {
-                          "en": "sharpen critical thinking",
-                          "vi": "rèn luyện tư duy phản biện"
+                          "en": "afford domestic help",
+                          "vi": "có đủ khả năng thuê người giúp việc"
                         },
                         {
-                          "en": "complex problem-solving abilities",
-                          "vi": "năng lực giải quyết vấn đề phức tạp"
+                          "en": "form of support",
+                          "vi": "hình thức hỗ trợ"
+                        },
+                        {
+                          "en": "reduce the workload",
+                          "vi": "giảm khối lượng công việc"
                         }
                       ],
                       [
                         {
-                          "en": "core competencies",
-                          "vi": "năng lực cốt lõi"
+                          "en": "household responsibilities",
+                          "vi": "trách nhiệm gia đình"
                         },
                         {
-                          "en": "future job market",
-                          "vi": "thị trường việc làm tương lai"
+                          "en": "individual needs and priorities",
+                          "vi": "nhu cầu và ưu tiên riêng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "respect somebody's choices",
+                          "vi": "tôn trọng sự lựa chọn của ai"
+                        },
+                        {
+                          "en": "living environment",
+                          "vi": "môi trường sống"
+                        },
+                        {
+                          "en": "circumstances and wishes",
+                          "vi": "hoàn cảnh và mong muốn"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "future-ready skills",
-                        "vi": "kỹ năng sẵn sàng cho tương lai"
+                        "en": "be free to decide",
+                        "vi": "tự do quyết định"
                       },
                       {
-                        "en": "the modern economy",
-                        "vi": "nền kinh tế hiện đại"
+                        "en": "household responsibilities",
+                        "vi": "trách nhiệm việc nhà"
                       },
                       {
-                        "en": "digital literacy",
-                        "vi": "kiến thức kỹ thuật số"
+                        "en": "financial resources",
+                        "vi": "nguồn tài chính"
                       },
                       {
-                        "en": "technological fluency",
-                        "vi": "sự thành thạo công nghệ"
+                        "en": "work schedules",
+                        "vi": "lịch trình làm việc"
                       },
                       {
-                        "en": "globalized world",
-                        "vi": "thế giới toàn cầu hóa"
+                        "en": "organize household tasks",
+                        "vi": "tổ chức công việc nhà"
                       },
                       {
-                        "en": "sharpen critical thinking",
-                        "vi": "rèn luyện tư duy phản biện"
+                        "en": "afford domestic help",
+                        "vi": "có đủ khả năng thuê người giúp việc"
                       },
                       {
-                        "en": "complex problem-solving abilities",
-                        "vi": "năng lực giải quyết vấn đề phức tạp"
+                        "en": "form of support",
+                        "vi": "hình thức hỗ trợ"
                       },
                       {
-                        "en": "core competencies",
-                        "vi": "năng lực cốt lõi"
+                        "en": "reduce the workload",
+                        "vi": "giảm khối lượng công việc"
                       },
                       {
-                        "en": "future job market",
-                        "vi": "thị trường việc làm tương lai"
+                        "en": "household responsibilities",
+                        "vi": "trách nhiệm gia đình"
+                      },
+                      {
+                        "en": "individual needs and priorities",
+                        "vi": "nhu cầu và ưu tiên riêng"
+                      },
+                      {
+                        "en": "respect somebody's choices",
+                        "vi": "tôn trọng sự lựa chọn của ai"
+                      },
+                      {
+                        "en": "living environment",
+                        "vi": "môi trường sống"
+                      },
+                      {
+                        "en": "circumstances and wishes",
+                        "vi": "hoàn cảnh và mong muốn"
                       }
                     ]
                   }
@@ -351802,449 +352242,425 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: RÈN LUYỆN KỸ NĂNG SỐNG TỰ LẬP",
-                    "point_vi": "Học nấu ăn và làm việc nhà giúp trẻ em rèn luyện những kỹ năng sống tự lập rất cần thiết.",
-                    "point_en": "Learning to cook and do housework helps children build essential independent living skills.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: HỌC KỸ NĂNG GIA ĐÌNH ĐỂ SỐNG TỰ LẬP",
+                    "point_vi": "Trẻ em cần học các kỹ năng gia đình để có thể sống tự lập.",
+                    "point_en": "Children need to learn household skills to become independent.",
                     "point_collocations": [
                       {
-                        "en": "do housework",
-                        "vi": "làm việc nhà"
+                        "en": "household skills",
+                        "vi": "các kỹ năng gia đình"
                       },
                       {
-                        "en": "independent living skills",
-                        "vi": "kỹ năng sống tự lập"
+                        "en": "become independent",
+                        "vi": "trở nên tự lập"
                       }
                     ],
-                    "evidence_vi": "Khi biết nấu những món đơn giản và dọn dẹp, trẻ có thể tự chăm sóc bản thân mà không phụ thuộc vào cha mẹ. Các em học cách xử lý các công việc hằng ngày như giặt quần áo, rửa bát và sắp xếp đồ đạc gọn gàng. Những kỹ năng thiết thực này giúp trẻ chuẩn bị vững vàng cho cuộc sống tự lập khi đi học đại học hoặc đi làm xa nhà.",
-                    "evidence_en": "When kids can cook simple meals and clean up, they can take care of themselves without depending on parents. They learn how to handle daily tasks such as washing clothes, doing the dishes, and keeping things tidy. These practical skills prepare children well for adult life when they move away for university or work.",
+                    "evidence_vi": "Khi biết nấu những món ăn đơn giản, trẻ có thể tự chuẩn bị bữa ăn khi cha mẹ không ở nhà. Biết giặt quần áo và dọn dẹp phòng giúp trẻ tự chăm sóc bản thân tốt hơn. Những kỹ năng này rất cần thiết khi trẻ sống xa gia đình để học tập hoặc làm việc.",
+                    "evidence_en": "When children know how to cook simple dishes, they can prepare their own meals when their parents are not at home. Knowing how to wash clothes and clean their rooms helps children take better care of themselves. These skills are very important when children live away from their families to study or work.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "cook simple meals",
-                          "vi": "nấu những bữa ăn đơn giản"
+                          "en": "cook simple dishes",
+                          "vi": "nấu những món ăn đơn giản"
+                        },
+                        {
+                          "en": "prepare their own meals",
+                          "vi": "tự chuẩn bị bữa ăn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "wash clothes",
+                          "vi": "giặt quần áo"
                         },
                         {
                           "en": "take care of themselves",
                           "vi": "tự chăm sóc bản thân"
-                        },
-                        {
-                          "en": "depending on parents",
-                          "vi": "phụ thuộc vào cha mẹ"
                         }
                       ],
                       [
                         {
-                          "en": "handle daily tasks",
-                          "vi": "xử lý các công việc hằng ngày"
+                          "en": "live away from their families",
+                          "vi": "sống xa gia đình"
                         },
                         {
-                          "en": "doing the dishes",
-                          "vi": "rửa bát đĩa"
-                        },
-                        {
-                          "en": "keeping things tidy",
-                          "vi": "giữ đồ đạc gọn gàng"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "practical skills",
-                          "vi": "kỹ năng thực tế"
-                        },
-                        {
-                          "en": "adult life",
-                          "vi": "cuộc sống trưởng thành"
-                        },
-                        {
-                          "en": "move away for university",
-                          "vi": "đi học đại học xa nhà"
+                          "en": "be important for",
+                          "vi": "quan trọng đối với"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "do housework",
-                        "vi": "làm việc nhà"
+                        "en": "household skills",
+                        "vi": "các kỹ năng gia đình"
                       },
                       {
-                        "en": "independent living skills",
-                        "vi": "kỹ năng sống tự lập"
+                        "en": "become independent",
+                        "vi": "trở nên tự lập"
                       },
                       {
-                        "en": "cook simple meals",
-                        "vi": "nấu những bữa ăn đơn giản"
+                        "en": "cook simple dishes",
+                        "vi": "nấu những món ăn đơn giản"
+                      },
+                      {
+                        "en": "prepare their own meals",
+                        "vi": "tự chuẩn bị bữa ăn"
+                      },
+                      {
+                        "en": "wash clothes",
+                        "vi": "giặt quần áo"
                       },
                       {
                         "en": "take care of themselves",
                         "vi": "tự chăm sóc bản thân"
                       },
                       {
-                        "en": "depending on parents",
-                        "vi": "phụ thuộc vào cha mẹ"
+                        "en": "live away from their families",
+                        "vi": "sống xa gia đình"
                       },
                       {
-                        "en": "handle daily tasks",
-                        "vi": "xử lý các công việc hằng ngày"
-                      },
-                      {
-                        "en": "doing the dishes",
-                        "vi": "rửa bát đĩa"
-                      },
-                      {
-                        "en": "keeping things tidy",
-                        "vi": "giữ đồ đạc gọn gàng"
-                      },
-                      {
-                        "en": "practical skills",
-                        "vi": "kỹ năng thực tế"
-                      },
-                      {
-                        "en": "adult life",
-                        "vi": "cuộc sống trưởng thành"
-                      },
-                      {
-                        "en": "move away for university",
-                        "vi": "đi học đại học xa nhà"
+                        "en": "be important for",
+                        "vi": "quan trọng đối với"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: HÌNH THÀNH TINH THẦN TRÁCH NHIỆM",
-                    "point_vi": "Tham gia nấu ăn và dọn dẹp từ sớm giúp trẻ em hình thành tinh thần trách nhiệm với bản thân và gia đình.",
-                    "point_en": "Taking part in cooking and chores early helps children build a strong sense of responsibility.",
+                    "title": "LÝ DO PHẢN ĐỐI 02: LÀM VIỆC NHÀ GIÚP HÌNH THÀNH TINH THẦN TRÁCH NHIỆM",
+                    "point_vi": "Làm việc nhà giúp trẻ hình thành tinh thần trách nhiệm.",
+                    "point_en": "Doing household chores helps children develop a sense of responsibility.",
                     "point_collocations": [
                       {
-                        "en": "taking part in cooking",
-                        "vi": "tham gia nấu ăn"
+                        "en": "doing household chores",
+                        "vi": "làm việc nhà"
                       },
                       {
-                        "en": "strong sense of responsibility",
-                        "vi": "tinh thần trách nhiệm cao"
+                        "en": "a sense of responsibility",
+                        "vi": "tinh thần trách nhiệm"
                       }
                     ],
-                    "evidence_vi": "Khi được giao một vài việc nhà vừa sức, trẻ hiểu rằng mình là thành viên có trách nhiệm với gia đình. Các em hình thành thói quen giữ nhà cửa gọn gàng, ngăn nắp và biết trân trọng công sức lao động của cha mẹ. Hơn nữa, cả bé trai lẫn bé gái đều biết chia sẻ công việc công bằng thay vì ỷ lại vào người khác.",
-                    "evidence_en": "When given suitable chores, children realize that they have an important duty to their family. They build the habit of keeping the house neat and tidy and learn to value their parents' hard work. Moreover, both boys and girls learn to share tasks fairly instead of relying on others.",
+                    "evidence_vi": "Khi được giao những công việc như quét nhà hoặc rửa bát, trẻ học cách hoàn thành nhiệm vụ của mình. Trẻ hiểu rằng mọi thành viên trong gia đình đều cần đóng góp vào công việc chung. Thói quen làm việc nhà giúp trẻ trở nên có kỷ luật hơn trong cuộc sống hằng ngày.",
+                    "evidence_en": "When children are given tasks such as sweeping the floor or washing dishes, they learn to complete their responsibilities. Children understand that every family member needs to contribute to shared household tasks. The habit of doing housework helps children become more disciplined in their daily lives.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "suitable chores",
-                          "vi": "việc nhà phù hợp"
+                          "en": "be given tasks",
+                          "vi": "được giao nhiệm vụ"
                         },
                         {
-                          "en": "important duty",
-                          "vi": "nhiệm vụ quan trọng"
+                          "en": "sweep the floor",
+                          "vi": "quét nhà"
+                        },
+                        {
+                          "en": "wash dishes",
+                          "vi": "rửa bát"
                         }
                       ],
                       [
                         {
-                          "en": "build the habit",
-                          "vi": "hình thành thói quen"
+                          "en": "contribute to",
+                          "vi": "đóng góp vào"
                         },
                         {
-                          "en": "neat and tidy",
-                          "vi": "gọn gàng và ngăn nắp"
-                        },
-                        {
-                          "en": "parents' hard work",
-                          "vi": "công sức vất vả của cha mẹ"
+                          "en": "shared household tasks",
+                          "vi": "công việc chung trong gia đình"
                         }
                       ],
                       [
                         {
-                          "en": "share tasks fairly",
-                          "vi": "chia sẻ công việc công bằng"
+                          "en": "the habit of doing something",
+                          "vi": "thói quen làm việc gì"
                         },
                         {
-                          "en": "relying on others",
-                          "vi": "ỷ lại vào người khác"
+                          "en": "disciplined",
+                          "vi": "có kỷ luật"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "taking part in cooking",
-                        "vi": "tham gia nấu ăn"
+                        "en": "doing household chores",
+                        "vi": "làm việc nhà"
                       },
                       {
-                        "en": "strong sense of responsibility",
-                        "vi": "tinh thần trách nhiệm cao"
+                        "en": "a sense of responsibility",
+                        "vi": "tinh thần trách nhiệm"
                       },
                       {
-                        "en": "suitable chores",
-                        "vi": "việc nhà phù hợp"
+                        "en": "be given tasks",
+                        "vi": "được giao nhiệm vụ"
                       },
                       {
-                        "en": "important duty",
-                        "vi": "nhiệm vụ quan trọng"
+                        "en": "sweep the floor",
+                        "vi": "quét nhà"
                       },
                       {
-                        "en": "build the habit",
-                        "vi": "hình thành thói quen"
+                        "en": "wash dishes",
+                        "vi": "rửa bát"
                       },
                       {
-                        "en": "neat and tidy",
-                        "vi": "gọn gàng và ngăn nắp"
+                        "en": "contribute to",
+                        "vi": "đóng góp vào"
                       },
                       {
-                        "en": "parents' hard work",
-                        "vi": "công sức vất vả của cha mẹ"
+                        "en": "shared household tasks",
+                        "vi": "công việc chung trong gia đình"
                       },
                       {
-                        "en": "share tasks fairly",
-                        "vi": "chia sẻ công việc công bằng"
+                        "en": "the habit of doing something",
+                        "vi": "thói quen làm việc gì"
                       },
                       {
-                        "en": "relying on others",
-                        "vi": "ỷ lại vào người khác"
+                        "en": "disciplined",
+                        "vi": "có kỷ luật"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: TIẾT KIỆM TIỀN BẠC",
-                    "point_vi": "Biết tự nấu ăn và làm việc nhà giúp các bạn trẻ tiết kiệm một khoản tiền bạc đáng kể khi lớn lên.",
-                    "point_en": "Knowing how to cook and do housework helps young people save a large amount of money as they grow up.",
+                    "title": "LÝ DO PHẢN ĐỐI 03: NẤU ĂN VÀ VIỆC NHÀ LÀ KỸ NĂNG SỐNG THIẾT YẾU",
+                    "point_vi": "Nấu ăn và làm việc nhà là những kỹ năng sống thiết yếu đối với tất cả mọi người.",
+                    "point_en": "Cooking and doing housework are essential life skills for everyone.",
                     "point_collocations": [
                       {
-                        "en": "save a large amount of money",
-                        "vi": "tiết kiệm khoản tiền lớn"
+                        "en": "essential life skills",
+                        "vi": "những kỹ năng sống thiết yếu"
                       },
                       {
-                        "en": "grow up",
-                        "vi": "lớn lên"
+                        "en": "for everyone",
+                        "vi": "đối với tất cả mọi người"
                       }
                     ],
-                    "evidence_vi": "Khi biết tự nấu ăn ở nhà, người trẻ có thể chuẩn bị những bữa cơm ngon với nguyên liệu tươi và chi phí rẻ. Điều này giúp giảm đáng kể chi phí ăn ngoài quán, đặt đồ ăn nhanh hay thuê dịch vụ dọn dẹp đắt đỏ. Ngoài ra, việc đi chợ và chuẩn bị bữa ăn còn giúp các em học cách quản lý chi tiêu tốt hơn trong tương lai.",
-                    "evidence_en": "By cooking meals at home, young people can prepare tasty dishes using fresh ingredients at a low cost. This greatly reduces the cost of eating out, ordering fast food, or paying for expensive cleaning services. In addition, buying groceries and planning meals teaches them how to manage their spending better in the future.",
+                    "evidence_vi": "Biết nấu ăn giúp trẻ có thể chuẩn bị những bữa ăn đơn giản và đảm bảo bản thân không bị đói khi ở một mình. Biết dọn dẹp nhà cửa giúp trẻ sống trong một môi trường sạch sẽ và an toàn hơn. Những kỹ năng này có thể giúp trẻ giải quyết các vấn đề thường gặp trong cuộc sống hằng ngày.",
+                    "evidence_en": "Knowing how to cook helps children prepare simple meals and make sure they have something to eat when they are alone. Knowing how to clean the house helps children live in a cleaner and safer environment. These skills can help children deal with common problems in daily life.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "cooking meals at home",
-                          "vi": "tự nấu ăn ở nhà"
+                          "en": "prepare simple meals",
+                          "vi": "chuẩn bị những bữa ăn đơn giản"
                         },
                         {
-                          "en": "at a low cost",
-                          "vi": "với chi phí rẻ"
+                          "en": "when they are alone",
+                          "vi": "khi ở một mình"
                         }
                       ],
                       [
                         {
-                          "en": "eating out",
-                          "vi": "ăn ngoài quán"
+                          "en": "clean the house",
+                          "vi": "dọn dẹp nhà cửa"
                         },
                         {
-                          "en": "cleaning services",
-                          "vi": "dịch vụ dọn dẹp"
+                          "en": "a safe environment",
+                          "vi": "môi trường an toàn"
                         }
                       ],
                       [
                         {
-                          "en": "manage their spending",
-                          "vi": "quản lý chi tiêu"
+                          "en": "deal with problems",
+                          "vi": "giải quyết vấn đề"
                         },
                         {
-                          "en": "buying groceries",
-                          "vi": "đi chợ mua thực phẩm"
+                          "en": "common problems",
+                          "vi": "những vấn đề thường gặp"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "save a large amount of money",
-                        "vi": "tiết kiệm khoản tiền lớn"
+                        "en": "essential life skills",
+                        "vi": "những kỹ năng sống thiết yếu"
                       },
                       {
-                        "en": "grow up",
-                        "vi": "lớn lên"
+                        "en": "for everyone",
+                        "vi": "đối với tất cả mọi người"
                       },
                       {
-                        "en": "cooking meals at home",
-                        "vi": "tự nấu ăn ở nhà"
+                        "en": "prepare simple meals",
+                        "vi": "chuẩn bị những bữa ăn đơn giản"
                       },
                       {
-                        "en": "at a low cost",
-                        "vi": "với chi phí rẻ"
+                        "en": "when they are alone",
+                        "vi": "khi ở một mình"
                       },
                       {
-                        "en": "eating out",
-                        "vi": "ăn ngoài quán"
+                        "en": "clean the house",
+                        "vi": "dọn dẹp nhà cửa"
                       },
                       {
-                        "en": "cleaning services",
-                        "vi": "dịch vụ dọn dẹp"
+                        "en": "a safe environment",
+                        "vi": "môi trường an toàn"
                       },
                       {
-                        "en": "manage their spending",
-                        "vi": "quản lý chi tiêu"
+                        "en": "deal with problems",
+                        "vi": "giải quyết vấn đề"
                       },
                       {
-                        "en": "buying groceries",
-                        "vi": "đi chợ mua thực phẩm"
+                        "en": "common problems",
+                        "vi": "những vấn đề thường gặp"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: GẮN KẾT GIA ĐÌNH",
-                    "point_vi": "Cùng nhau nấu ăn và làm việc nhà là cơ hội tuyệt vời để gắn kết các thành viên trong gia đình.",
-                    "point_en": "Cooking and doing chores together is a wonderful way to bring family members closer together.",
+                    "title": "LÝ DO PHẢN ĐỐI 04: CHIA SẺ VIỆC NHÀ THAY VÌ PHỤ THUỘC HOÀN TOÀN VÀO NGƯỜI GIÚP VIỆC",
+                    "point_vi": "Trẻ em nên học cách chia sẻ công việc gia đình thay vì hoàn toàn phụ thuộc vào người giúp việc.",
+                    "point_en": "Children should learn to share household responsibilities instead of relying entirely on domestic helpers.",
                     "point_collocations": [
                       {
-                        "en": "bring family members closer",
-                        "vi": "gắn kết thành viên gia đình"
+                        "en": "share household responsibilities",
+                        "vi": "chia sẻ công việc gia đình"
                       },
                       {
-                        "en": "together",
-                        "vi": "cùng nhau"
+                        "en": "rely on domestic helpers",
+                        "vi": "phụ thuộc vào người giúp việc"
                       }
                     ],
-                    "evidence_vi": "Cha mẹ và con cái có thể cùng nhau nấu ăn, dọn dẹp cuối tuần và trò chuyện vui vẻ trong lúc làm việc. Hoạt động chung này giúp tăng thời gian bên nhau thay vì mỗi người chỉ nhìn vào điện thoại riêng. Nhờ đó, gia đình xây dựng được tình cảm gia đình ấm áp, thấu hiểu nhau hơn và lưu giữ nhiều kỷ niệm đẹp.",
-                    "evidence_en": "Parents and children can cook meals, clean up on weekends, and chat happily while working side by side. These shared activities increase quality time together instead of everyone staring at separate phone screens. As a result, families build warm family bonds, understand each other better, and keep happy memories.",
+                    "evidence_vi": "Người giúp việc không thể ở bên gia đình mọi lúc để giải quyết tất cả các công việc. Khi mọi thành viên cùng làm việc nhà, công việc sẽ được chia sẻ và không tạo quá nhiều áp lực cho một người. Việc giúp đỡ cha mẹ cũng là cách trẻ thể hiện sự quan tâm đến gia đình.",
+                    "evidence_en": "Domestic helpers cannot be with families all the time to deal with every household task. When all family members do housework together, the tasks are shared and do not put too much pressure on one person. Helping parents is also a way for children to show care for their families.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "working side by side",
-                          "vi": "cùng làm việc bên nhau"
+                          "en": "all the time",
+                          "vi": "mọi lúc"
                         },
                         {
-                          "en": "chat happily",
-                          "vi": "trò chuyện vui vẻ"
+                          "en": "deal with household tasks",
+                          "vi": "giải quyết công việc gia đình"
                         }
                       ],
                       [
                         {
-                          "en": "quality time together",
-                          "vi": "thời gian chất lượng bên nhau"
+                          "en": "share tasks",
+                          "vi": "chia sẻ công việc"
                         },
                         {
-                          "en": "shared activities",
-                          "vi": "hoạt động chung"
+                          "en": "put pressure on",
+                          "vi": "tạo áp lực cho"
                         }
                       ],
                       [
                         {
-                          "en": "warm family bonds",
-                          "vi": "tình cảm gia đình ấm áp"
+                          "en": "show care for",
+                          "vi": "thể hiện sự quan tâm đến"
                         },
                         {
-                          "en": "happy memories",
-                          "vi": "kỷ niệm đẹp"
+                          "en": "help parents",
+                          "vi": "giúp đỡ cha mẹ"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "bring family members closer",
-                        "vi": "gắn kết thành viên gia đình"
+                        "en": "share household responsibilities",
+                        "vi": "chia sẻ công việc gia đình"
                       },
                       {
-                        "en": "together",
-                        "vi": "cùng nhau"
+                        "en": "rely on domestic helpers",
+                        "vi": "phụ thuộc vào người giúp việc"
                       },
                       {
-                        "en": "working side by side",
-                        "vi": "cùng làm việc bên nhau"
+                        "en": "all the time",
+                        "vi": "mọi lúc"
                       },
                       {
-                        "en": "chat happily",
-                        "vi": "trò chuyện vui vẻ"
+                        "en": "deal with household tasks",
+                        "vi": "giải quyết công việc gia đình"
                       },
                       {
-                        "en": "quality time together",
-                        "vi": "thời gian chất lượng bên nhau"
+                        "en": "share tasks",
+                        "vi": "chia sẻ công việc"
                       },
                       {
-                        "en": "shared activities",
-                        "vi": "hoạt động chung"
+                        "en": "put pressure on",
+                        "vi": "tạo áp lực cho"
                       },
                       {
-                        "en": "warm family bonds",
-                        "vi": "tình cảm gia đình ấm áp"
+                        "en": "show care for",
+                        "vi": "thể hiện sự quan tâm đến"
                       },
                       {
-                        "en": "happy memories",
-                        "vi": "kỷ niệm đẹp"
+                        "en": "help parents",
+                        "vi": "giúp đỡ cha mẹ"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: RÈN LUYỆN LỐI SỐNG LÀNH MẠNH",
-                    "point_vi": "Học nấu ăn và giữ gìn nhà cửa giúp trẻ rèn luyện lối sống lành mạnh ngay từ khi còn nhỏ.",
-                    "point_en": "Learning to cook and care for the home helps children build a healthy lifestyle from a young age.",
+                    "title": "LÝ DO PHẢN ĐỐI 05: CẢ BÉ TRAI VÀ BÉ GÁI ĐỀU NÊN HỌC KỸ NĂNG GIA ĐÌNH",
+                    "point_vi": "Cả bé trai và bé gái đều nên học các kỹ năng gia đình vì những trách nhiệm này không nên phụ thuộc vào giới tính.",
+                    "point_en": "Both boys and girls should learn household skills because these responsibilities should not depend on gender.",
                     "point_collocations": [
                       {
-                        "en": "healthy lifestyle",
-                        "vi": "lối sống lành mạnh"
+                        "en": "both boys and girls",
+                        "vi": "cả bé trai và bé gái"
                       },
                       {
-                        "en": "from a young age",
-                        "vi": "từ khi còn nhỏ"
+                        "en": "depend on gender",
+                        "vi": "phụ thuộc vào giới tính"
                       }
                     ],
-                    "evidence_vi": "Khi biết nấu ăn, trẻ hiểu về dinh dưỡng và có thể ăn uống cân bằng hơn thay vì phụ thuộc vào đồ ăn nhanh nhiều dầu mỡ. Thói quen lau dọn thường xuyên cũng giúp giữ môi trường sống sạch sẽ, thoáng mát và hạn chế vi khuẩn gây bệnh. Những việc làm hằng ngày này giúp trẻ hình thành thói quen tốt cho cả sức khỏe thể chất lẫn tinh thần lâu dài.",
-                    "evidence_en": "Knowing how to cook helps children understand nutrition and eat balanced meals instead of oily fast food. Regular cleaning habits also keep the living space clean and fresh while reducing harmful germs. These daily actions help children form good habits for both physical and mental health in the long run.",
+                    "evidence_vi": "Cả nam và nữ đều cần ăn uống, mặc quần áo sạch và sống trong một ngôi nhà gọn gàng. Bé trai cũng cần biết nấu ăn và dọn dẹp để tự chăm sóc bản thân khi trưởng thành. Khi cả con trai và con gái cùng làm việc nhà, các em sẽ học được cách tôn trọng và hỗ trợ lẫn nhau.",
+                    "evidence_en": "Both males and females need to eat, wear clean clothes, and live in a tidy home. Boys also need to know how to cook and clean so they can take care of themselves as adults. When both boys and girls do housework, they learn to respect and support each other.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "eat balanced meals",
-                          "vi": "ăn uống cân bằng"
+                          "en": "wear clean clothes",
+                          "vi": "mặc quần áo sạch"
                         },
                         {
-                          "en": "oily fast food",
-                          "vi": "đồ ăn nhanh nhiều dầu mỡ"
+                          "en": "a tidy home",
+                          "vi": "một ngôi nhà gọn gàng"
                         }
                       ],
                       [
                         {
-                          "en": "living space",
-                          "vi": "môi trường sống"
+                          "en": "take care of themselves",
+                          "vi": "tự chăm sóc bản thân"
                         },
                         {
-                          "en": "clean and fresh",
-                          "vi": "sạch sẽ thoáng mát"
+                          "en": "as adults",
+                          "vi": "khi trưởng thành"
                         }
                       ],
                       [
                         {
-                          "en": "form good habits",
-                          "vi": "hình thành thói quen tốt"
+                          "en": "respect each other",
+                          "vi": "tôn trọng lẫn nhau"
                         },
                         {
-                          "en": "physical and mental health",
-                          "vi": "sức khỏe thể chất và tinh thần"
+                          "en": "support each other",
+                          "vi": "hỗ trợ lẫn nhau"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "healthy lifestyle",
-                        "vi": "lối sống lành mạnh"
+                        "en": "both boys and girls",
+                        "vi": "cả bé trai và bé gái"
                       },
                       {
-                        "en": "from a young age",
-                        "vi": "từ khi còn nhỏ"
+                        "en": "depend on gender",
+                        "vi": "phụ thuộc vào giới tính"
                       },
                       {
-                        "en": "eat balanced meals",
-                        "vi": "ăn uống cân bằng"
+                        "en": "wear clean clothes",
+                        "vi": "mặc quần áo sạch"
                       },
                       {
-                        "en": "oily fast food",
-                        "vi": "đồ ăn nhanh nhiều dầu mỡ"
+                        "en": "a tidy home",
+                        "vi": "một ngôi nhà gọn gàng"
                       },
                       {
-                        "en": "living space",
-                        "vi": "môi trường sống"
+                        "en": "take care of themselves",
+                        "vi": "tự chăm sóc bản thân"
                       },
                       {
-                        "en": "clean and fresh",
-                        "vi": "sạch sẽ thoáng mát"
+                        "en": "as adults",
+                        "vi": "khi trưởng thành"
                       },
                       {
-                        "en": "form good habits",
-                        "vi": "hình thành thói quen tốt"
+                        "en": "respect each other",
+                        "vi": "tôn trọng lẫn nhau"
                       },
                       {
-                        "en": "physical and mental health",
-                        "vi": "sức khỏe thể chất và tinh thần"
+                        "en": "support each other",
+                        "vi": "hỗ trợ lẫn nhau"
                       }
                     ]
                   }
@@ -352254,489 +352670,651 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: RÈN LUYỆN KỸ NĂNG SỐNG TỰ LẬP (CULTIVATING INDEPENDENT LIVING SKILLS)",
-                    "point_vi": "Nấu ăn và làm việc nhà là những kỹ năng sống nền tảng giúp mọi trẻ em tự lập vững vàng khi trưởng thành.",
-                    "point_en": "Cooking and housework are foundational life skills that empower all children to live independently as adults.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: HỌC KỸ NĂNG GIA ĐÌNH ĐỂ SỐNG TỰ LẬP",
+                    "point_vi": "Trẻ em cần học các kỹ năng gia đình để có thể sống tự lập.",
+                    "point_en": "Children need to learn household skills to become independent.",
                     "point_collocations": [
                       {
-                        "en": "foundational life skills",
-                        "vi": "kỹ năng sống nền tảng"
+                        "en": "household skills",
+                        "vi": "các kỹ năng gia đình"
                       },
                       {
-                        "en": "live independently",
-                        "vi": "sống tự lập"
+                        "en": "become independent",
+                        "vi": "trở nên tự lập"
                       }
                     ],
-                    "evidence_vi": "Biết tự chuẩn bị bữa ăn và dọn dẹp giúp trẻ có khả năng tự chăm sóc bản thân mà không bị động phụ thuộc vào gia đình. Thông qua việc thực hành thường xuyên, các em xử lý thành thạo các công việc hằng ngày một cách bình tĩnh và hiệu quả. Sự chuẩn bị sớm này tạo bước đệm quan trọng cho cuộc sống tự chủ khi các em du học, học đại học hay ra ở riêng.",
-                    "evidence_en": "Knowing how to prepare meals and maintain a home enables young people to care for themselves without over-relying on parents. Through regular practice, children learn to handle everyday domestic tasks smoothly and efficiently. This early preparation provides vital readiness for self-sufficient life when moving away for university or work.",
+                    "evidence_vi": "Khi trưởng thành và sống xa cha mẹ, trẻ cần có khả năng tự chuẩn bị bữa ăn và xử lý những công việc gia đình cơ bản. Nếu không biết chăm sóc bản thân, các em có thể phải phụ thuộc vào người khác ngay cả trong những tình huống đơn giản. Việc thành thạo các kỹ năng cơ bản giúp trẻ tự tin hơn khi chuyển đến một thành phố khác để học đại học hoặc bắt đầu cuộc sống riêng. Sự tự lập trong sinh hoạt hằng ngày giúp các em thích nghi tốt hơn với những thay đổi trong cuộc sống mà không cần sự hỗ trợ thường xuyên từ gia đình.",
+                    "evidence_en": "When children grow up and live away from their parents, they need to be able to prepare their own meals and manage basic household tasks. If children cannot take care of themselves, they may have to depend on others even in simple situations. Being familiar with basic skills helps children feel more confident when moving to another city for university or starting an independent life. Independence in daily life helps children adapt better to changes without needing regular support from their families.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "over-relying on",
-                          "vi": "phụ thuộc quá mức vào"
+                          "en": "grow up",
+                          "vi": "trưởng thành"
                         },
                         {
-                          "en": "maintain a home",
-                          "vi": "chăm lo nhà cửa"
+                          "en": "live away from",
+                          "vi": "sống xa"
+                        },
+                        {
+                          "en": "manage household tasks",
+                          "vi": "xử lý công việc gia đình"
                         }
                       ],
                       [
                         {
-                          "en": "everyday domestic tasks",
-                          "vi": "công việc hằng ngày"
+                          "en": "depend on others",
+                          "vi": "phụ thuộc vào người khác"
                         },
                         {
-                          "en": "smoothly and efficiently",
-                          "vi": "thành thạo và hiệu quả"
+                          "en": "simple situations",
+                          "vi": "những tình huống đơn giản"
                         }
                       ],
                       [
                         {
-                          "en": "self-sufficient life",
-                          "vi": "cuộc sống tự chủ"
+                          "en": "be familiar with",
+                          "vi": "thành thạo hoặc quen thuộc với"
                         },
                         {
-                          "en": "vital readiness",
-                          "vi": "sự chuẩn bị thiết yếu"
+                          "en": "move to another city",
+                          "vi": "chuyển đến thành phố khác"
+                        },
+                        {
+                          "en": "independent life",
+                          "vi": "cuộc sống tự lập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "independence in daily life",
+                          "vi": "sự tự lập trong cuộc sống hằng ngày"
+                        },
+                        {
+                          "en": "adapt to changes",
+                          "vi": "thích nghi với những thay đổi"
+                        },
+                        {
+                          "en": "regular support",
+                          "vi": "sự hỗ trợ thường xuyên"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "foundational life skills",
-                        "vi": "kỹ năng sống nền tảng"
+                        "en": "household skills",
+                        "vi": "các kỹ năng gia đình"
                       },
                       {
-                        "en": "live independently",
-                        "vi": "sống tự lập"
+                        "en": "become independent",
+                        "vi": "trở nên tự lập"
                       },
                       {
-                        "en": "over-relying on",
-                        "vi": "phụ thuộc quá mức vào"
+                        "en": "grow up",
+                        "vi": "trưởng thành"
                       },
                       {
-                        "en": "maintain a home",
-                        "vi": "chăm lo nhà cửa"
+                        "en": "live away from",
+                        "vi": "sống xa"
                       },
                       {
-                        "en": "everyday domestic tasks",
-                        "vi": "công việc hằng ngày"
+                        "en": "manage household tasks",
+                        "vi": "xử lý công việc gia đình"
                       },
                       {
-                        "en": "smoothly and efficiently",
-                        "vi": "thành thạo và hiệu quả"
+                        "en": "depend on others",
+                        "vi": "phụ thuộc vào người khác"
                       },
                       {
-                        "en": "self-sufficient life",
-                        "vi": "cuộc sống tự chủ"
+                        "en": "simple situations",
+                        "vi": "những tình huống đơn giản"
                       },
                       {
-                        "en": "vital readiness",
-                        "vi": "sự chuẩn bị thiết yếu"
+                        "en": "be familiar with",
+                        "vi": "thành thạo hoặc quen thuộc với"
+                      },
+                      {
+                        "en": "move to another city",
+                        "vi": "chuyển đến thành phố khác"
+                      },
+                      {
+                        "en": "independent life",
+                        "vi": "cuộc sống tự lập"
+                      },
+                      {
+                        "en": "independence in daily life",
+                        "vi": "sự tự lập trong cuộc sống hằng ngày"
+                      },
+                      {
+                        "en": "adapt to changes",
+                        "vi": "thích nghi với những thay đổi"
+                      },
+                      {
+                        "en": "regular support",
+                        "vi": "sự hỗ trợ thường xuyên"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: HÌNH THÀNH TINH THẦN TRÁCH NHIỆM (FOSTERING A SENSE OF RESPONSIBILITY)",
-                    "point_vi": "Tham gia công việc nhà giúp cả bé trai lẫn bé gái hình thành tinh thần trách nhiệm và ý thức sẻ chia trong gia đình.",
-                    "point_en": "Participating in household chores instills a genuine sense of responsibility and shared duty in both boys and girls.",
+                    "title": "LÝ DO PHẢN ĐỐI 02: LÀM VIỆC NHÀ GIÚP HÌNH THÀNH TINH THẦN TRÁCH NHIỆM",
+                    "point_vi": "Làm việc nhà giúp trẻ hình thành tinh thần trách nhiệm.",
+                    "point_en": "Doing household chores helps children develop a sense of responsibility.",
                     "point_collocations": [
                       {
-                        "en": "household chores",
-                        "vi": "công việc nhà"
+                        "en": "doing household chores",
+                        "vi": "làm việc nhà"
                       },
                       {
-                        "en": "genuine sense of responsibility",
-                        "vi": "tinh thần trách nhiệm thực sự"
-                      },
-                      {
-                        "en": "shared duty",
-                        "vi": "trách nhiệm chung"
+                        "en": "a sense of responsibility",
+                        "vi": "tinh thần trách nhiệm"
                       }
                     ],
-                    "evidence_vi": "Đảm nhận các nhiệm vụ phù hợp lứa tuổi giúp trẻ ý thức rõ vai trò và trách nhiệm đóng góp của mình với gia đình. Việc tự dọn dẹp cũng xây dựng tính kỷ luật, thói quen giữ nhà cửa gọn gàng và lòng biết ơn đối với công sức của cha mẹ. Hơn nữa, việc cả nam và nữ cùng học làm việc nhà thúc đẩy sự bình đẳng và tinh thần biết chia sẻ công việc công bằng.",
-                    "evidence_en": "Taking on age-appropriate chores helps children recognize their personal responsibility to contribute to household life. Tidying up regularly builds self-discipline, keeps the home organized, and deepens appreciation for parents' daily efforts. Furthermore, teaching both boys and girls equally promotes gender fairness and a willingness to share domestic duties.",
+                    "evidence_vi": "Khi thường xuyên đảm nhận những nhiệm vụ phù hợp với độ tuổi, trẻ học cách chịu trách nhiệm về công việc được giao. Việc hoàn thành công việc nhà đúng thời hạn giúp trẻ hiểu tầm quan trọng của tính kỷ luật và sự đáng tin cậy. Khi nhận ra công việc gia đình cần sự đóng góp của tất cả thành viên, trẻ sẽ có ý thức trách nhiệm hơn đối với những người xung quanh. Những bài học về trách nhiệm trong gia đình có thể giúp trẻ hình thành thái độ nghiêm túc hơn đối với nhiệm vụ ở trường học và nơi làm việc trong tương lai.",
+                    "evidence_en": "When children regularly take on age-appropriate tasks, they learn to be responsible for the duties assigned to them. Completing household tasks on time helps children understand the importance of discipline and reliability. When children realize that household tasks require contributions from all family members, they become more responsible towards the people around them. Lessons about responsibility at home can help children develop a more serious attitude towards their duties at school and in the workplace in the future.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "age-appropriate chores",
-                          "vi": "việc nhà phù hợp lứa tuổi"
+                          "en": "take on tasks",
+                          "vi": "đảm nhận nhiệm vụ"
                         },
                         {
-                          "en": "personal responsibility",
-                          "vi": "trách nhiệm cá nhân"
+                          "en": "age-appropriate",
+                          "vi": "phù hợp với độ tuổi"
                         },
                         {
-                          "en": "contribute to household life",
-                          "vi": "đóng góp vào đời sống gia đình"
+                          "en": "duties assigned to them",
+                          "vi": "nhiệm vụ được giao cho các em"
                         }
                       ],
                       [
                         {
-                          "en": "builds self-discipline",
-                          "vi": "xây dựng tính kỷ luật"
+                          "en": "on time",
+                          "vi": "đúng thời hạn"
                         },
                         {
-                          "en": "keeps the home organized",
-                          "vi": "giữ nhà cửa ngăn nắp"
+                          "en": "discipline",
+                          "vi": "tính kỷ luật"
                         },
                         {
-                          "en": "parents' daily efforts",
-                          "vi": "nỗ lực hằng ngày của cha mẹ"
+                          "en": "reliability",
+                          "vi": "sự đáng tin cậy"
                         }
                       ],
                       [
                         {
-                          "en": "promotes gender fairness",
-                          "vi": "thúc đẩy bình đẳng giới"
+                          "en": "require contributions",
+                          "vi": "cần sự đóng góp"
                         },
                         {
-                          "en": "share domestic duties",
+                          "en": "be responsible towards",
+                          "vi": "có trách nhiệm với"
+                        },
+                        {
+                          "en": "the people around them",
+                          "vi": "những người xung quanh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lessons about responsibility",
+                          "vi": "những bài học về trách nhiệm"
+                        },
+                        {
+                          "en": "develop an attitude",
+                          "vi": "hình thành thái độ"
+                        },
+                        {
+                          "en": "duties at school and in the workplace",
+                          "vi": "nhiệm vụ ở trường và nơi làm việc"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "doing household chores",
+                        "vi": "làm việc nhà"
+                      },
+                      {
+                        "en": "a sense of responsibility",
+                        "vi": "tinh thần trách nhiệm"
+                      },
+                      {
+                        "en": "take on tasks",
+                        "vi": "đảm nhận nhiệm vụ"
+                      },
+                      {
+                        "en": "age-appropriate",
+                        "vi": "phù hợp với độ tuổi"
+                      },
+                      {
+                        "en": "duties assigned to them",
+                        "vi": "nhiệm vụ được giao cho các em"
+                      },
+                      {
+                        "en": "on time",
+                        "vi": "đúng thời hạn"
+                      },
+                      {
+                        "en": "discipline",
+                        "vi": "tính kỷ luật"
+                      },
+                      {
+                        "en": "reliability",
+                        "vi": "sự đáng tin cậy"
+                      },
+                      {
+                        "en": "require contributions",
+                        "vi": "cần sự đóng góp"
+                      },
+                      {
+                        "en": "be responsible towards",
+                        "vi": "có trách nhiệm với"
+                      },
+                      {
+                        "en": "the people around them",
+                        "vi": "những người xung quanh"
+                      },
+                      {
+                        "en": "lessons about responsibility",
+                        "vi": "những bài học về trách nhiệm"
+                      },
+                      {
+                        "en": "develop an attitude",
+                        "vi": "hình thành thái độ"
+                      },
+                      {
+                        "en": "duties at school and in the workplace",
+                        "vi": "nhiệm vụ ở trường và nơi làm việc"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: NẤU ĂN VÀ VIỆC NHÀ LÀ KỸ NĂNG SỐNG THIẾT YẾU",
+                    "point_vi": "Nấu ăn và làm việc nhà là những kỹ năng sống thiết yếu đối với tất cả mọi người.",
+                    "point_en": "Cooking and doing housework are essential life skills for everyone.",
+                    "point_collocations": [
+                      {
+                        "en": "essential life skills",
+                        "vi": "những kỹ năng sống thiết yếu"
+                      },
+                      {
+                        "en": "for everyone",
+                        "vi": "đối với tất cả mọi người"
+                      }
+                    ],
+                    "evidence_vi": "Khả năng nấu ăn cơ bản giúp trẻ lựa chọn và chuẩn bị những bữa ăn phù hợp thay vì luôn phụ thuộc vào thức ăn mua sẵn. Việc biết cách vệ sinh nhà cửa và bảo quản thực phẩm đúng cách giúp trẻ duy trì một không gian sống sạch sẽ và hạn chế các vấn đề về vệ sinh. Những kỹ năng thực tế này có thể giúp trẻ xử lý các tình huống bất ngờ, chẳng hạn như khi không thể mua thức ăn hoặc không có người hỗ trợ việc nhà. Không giống như một số kiến thức chỉ được sử dụng trong môi trường học thuật, kỹ năng nấu ăn và làm việc nhà có thể được áp dụng thường xuyên trong cuộc sống cá nhân.",
+                    "evidence_en": "Basic cooking skills allow children to choose and prepare suitable meals instead of always relying on ready-made food. Knowing how to clean the house and store food properly helps children maintain a clean living space and reduce hygiene problems. These practical skills can help children handle unexpected situations, such as when they cannot buy food or have nobody to help with household tasks. Unlike some knowledge that is only used in academic settings, cooking and household skills can be applied regularly in personal life.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "basic cooking skills",
+                          "vi": "kỹ năng nấu ăn cơ bản"
+                        },
+                        {
+                          "en": "rely on",
+                          "vi": "phụ thuộc vào"
+                        },
+                        {
+                          "en": "ready-made food",
+                          "vi": "thức ăn chế biến sẵn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "store food properly",
+                          "vi": "bảo quản thực phẩm đúng cách"
+                        },
+                        {
+                          "en": "maintain a clean living space",
+                          "vi": "duy trì không gian sống sạch sẽ"
+                        },
+                        {
+                          "en": "hygiene problems",
+                          "vi": "các vấn đề về vệ sinh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "practical skills",
+                          "vi": "kỹ năng thực tế"
+                        },
+                        {
+                          "en": "unexpected situations",
+                          "vi": "tình huống bất ngờ"
+                        },
+                        {
+                          "en": "handle a situation",
+                          "vi": "xử lý tình huống"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "academic settings",
+                          "vi": "môi trường học thuật"
+                        },
+                        {
+                          "en": "be applied in",
+                          "vi": "được áp dụng trong"
+                        },
+                        {
+                          "en": "personal life",
+                          "vi": "cuộc sống cá nhân"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "essential life skills",
+                        "vi": "những kỹ năng sống thiết yếu"
+                      },
+                      {
+                        "en": "for everyone",
+                        "vi": "đối với tất cả mọi người"
+                      },
+                      {
+                        "en": "basic cooking skills",
+                        "vi": "kỹ năng nấu ăn cơ bản"
+                      },
+                      {
+                        "en": "rely on",
+                        "vi": "phụ thuộc vào"
+                      },
+                      {
+                        "en": "ready-made food",
+                        "vi": "thức ăn chế biến sẵn"
+                      },
+                      {
+                        "en": "store food properly",
+                        "vi": "bảo quản thực phẩm đúng cách"
+                      },
+                      {
+                        "en": "maintain a clean living space",
+                        "vi": "duy trì không gian sống sạch sẽ"
+                      },
+                      {
+                        "en": "hygiene problems",
+                        "vi": "các vấn đề về vệ sinh"
+                      },
+                      {
+                        "en": "practical skills",
+                        "vi": "kỹ năng thực tế"
+                      },
+                      {
+                        "en": "unexpected situations",
+                        "vi": "tình huống bất ngờ"
+                      },
+                      {
+                        "en": "handle a situation",
+                        "vi": "xử lý tình huống"
+                      },
+                      {
+                        "en": "academic settings",
+                        "vi": "môi trường học thuật"
+                      },
+                      {
+                        "en": "be applied in",
+                        "vi": "được áp dụng trong"
+                      },
+                      {
+                        "en": "personal life",
+                        "vi": "cuộc sống cá nhân"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 04: CHIA SẺ VIỆC NHÀ THAY VÌ PHỤ THUỘC HOÀN TOÀN VÀO NGƯỜI GIÚP VIỆC",
+                    "point_vi": "Trẻ em nên học cách chia sẻ công việc gia đình thay vì hoàn toàn phụ thuộc vào người giúp việc.",
+                    "point_en": "Children should learn to share household responsibilities instead of relying entirely on domestic helpers.",
+                    "point_collocations": [
+                      {
+                        "en": "share household responsibilities",
+                        "vi": "chia sẻ công việc gia đình"
+                      },
+                      {
+                        "en": "rely on domestic helpers",
+                        "vi": "phụ thuộc vào người giúp việc"
+                      }
+                    ],
+                    "evidence_vi": "Người giúp việc có thể nghỉ làm hoặc không thể đến nhà vì những lý do cá nhân, vì vậy các thành viên trong gia đình vẫn cần biết tự xử lý những công việc cơ bản. Khi trẻ tham gia làm việc nhà, cha mẹ không phải đảm nhận toàn bộ trách nhiệm và có thể dành nhiều thời gian hơn cho công việc hoặc nghỉ ngơi. Sự hợp tác giữa các thành viên giúp xây dựng mối quan hệ gia đình tích cực và tạo cảm giác gắn kết. Nếu trẻ luôn được người khác phục vụ, các em có thể hình thành thói quen phụ thuộc và gặp khó khăn khi phải tự giải quyết công việc trong tương lai.",
+                    "evidence_en": "Domestic helpers may take time off or be unable to come to the house for personal reasons, so family members still need to know how to manage basic tasks themselves. When children take part in household chores, parents do not have to handle all the responsibilities and can spend more time working or resting. Cooperation among family members helps build positive family relationships and create a sense of connection. If children are always served by others, they may develop dependent habits and struggle when they have to manage tasks independently in the future.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "take time off",
+                          "vi": "nghỉ làm"
+                        },
+                        {
+                          "en": "personal reasons",
+                          "vi": "lý do cá nhân"
+                        },
+                        {
+                          "en": "manage basic tasks",
+                          "vi": "xử lý những công việc cơ bản"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "take part in",
+                          "vi": "tham gia"
+                        },
+                        {
+                          "en": "handle all the responsibilities",
+                          "vi": "đảm nhận toàn bộ trách nhiệm"
+                        },
+                        {
+                          "en": "spend time doing something",
+                          "vi": "dành thời gian làm gì"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "cooperation",
+                          "vi": "sự hợp tác"
+                        },
+                        {
+                          "en": "positive family relationships",
+                          "vi": "các mối quan hệ gia đình tích cực"
+                        },
+                        {
+                          "en": "a sense of connection",
+                          "vi": "cảm giác gắn kết"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "be served by others",
+                          "vi": "được người khác phục vụ"
+                        },
+                        {
+                          "en": "develop dependent habits",
+                          "vi": "hình thành thói quen phụ thuộc"
+                        },
+                        {
+                          "en": "manage tasks independently",
+                          "vi": "tự giải quyết công việc"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "share household responsibilities",
+                        "vi": "chia sẻ công việc gia đình"
+                      },
+                      {
+                        "en": "rely on domestic helpers",
+                        "vi": "phụ thuộc vào người giúp việc"
+                      },
+                      {
+                        "en": "take time off",
+                        "vi": "nghỉ làm"
+                      },
+                      {
+                        "en": "personal reasons",
+                        "vi": "lý do cá nhân"
+                      },
+                      {
+                        "en": "manage basic tasks",
+                        "vi": "xử lý những công việc cơ bản"
+                      },
+                      {
+                        "en": "take part in",
+                        "vi": "tham gia"
+                      },
+                      {
+                        "en": "handle all the responsibilities",
+                        "vi": "đảm nhận toàn bộ trách nhiệm"
+                      },
+                      {
+                        "en": "spend time doing something",
+                        "vi": "dành thời gian làm gì"
+                      },
+                      {
+                        "en": "cooperation",
+                        "vi": "sự hợp tác"
+                      },
+                      {
+                        "en": "positive family relationships",
+                        "vi": "các mối quan hệ gia đình tích cực"
+                      },
+                      {
+                        "en": "a sense of connection",
+                        "vi": "cảm giác gắn kết"
+                      },
+                      {
+                        "en": "be served by others",
+                        "vi": "được người khác phục vụ"
+                      },
+                      {
+                        "en": "develop dependent habits",
+                        "vi": "hình thành thói quen phụ thuộc"
+                      },
+                      {
+                        "en": "manage tasks independently",
+                        "vi": "tự giải quyết công việc"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 05: CẢ BÉ TRAI VÀ BÉ GÁI ĐỀU NÊN HỌC KỸ NĂNG GIA ĐÌNH",
+                    "point_vi": "Cả bé trai và bé gái đều nên học các kỹ năng gia đình vì những trách nhiệm này không nên phụ thuộc vào giới tính.",
+                    "point_en": "Both boys and girls should learn household skills because these responsibilities should not depend on gender.",
+                    "point_collocations": [
+                      {
+                        "en": "both boys and girls",
+                        "vi": "cả bé trai và bé gái"
+                      },
+                      {
+                        "en": "depend on gender",
+                        "vi": "phụ thuộc vào giới tính"
+                      }
+                    ],
+                    "evidence_vi": "Các công việc như nấu ăn, giặt giũ và dọn dẹp là nhu cầu thiết yếu trong cuộc sống, bất kể một người là nam hay nữ. Nếu chỉ dạy con gái làm việc nhà, cha mẹ có thể vô tình củng cố định kiến rằng trách nhiệm gia đình chủ yếu thuộc về phụ nữ. Việc dạy cả con trai và con gái chia sẻ công việc nhà giúp xây dựng tư duy bình đẳng và sự tôn trọng giữa các giới. Khi trưởng thành, cả nam và nữ đều có thể phải cân bằng giữa công việc và gia đình, vì vậy việc biết chia sẻ trách nhiệm gia đình là điều cần thiết.",
+                    "evidence_en": "Tasks such as cooking, washing clothes, and cleaning are essential parts of life, regardless of whether a person is male or female. If parents only teach girls to do housework, they may unintentionally strengthen the stereotype that household responsibilities mainly belong to women. Teaching both boys and girls to share household chores helps develop an equal mindset and respect between genders. As adults, both men and women may need to balance work and family life, so knowing how to share household responsibilities is essential.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "essential parts of life",
+                          "vi": "những phần thiết yếu của cuộc sống"
+                        },
+                        {
+                          "en": "regardless of",
+                          "vi": "bất kể"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "unintentionally",
+                          "vi": "vô tình"
+                        },
+                        {
+                          "en": "strengthen a stereotype",
+                          "vi": "củng cố định kiến"
+                        },
+                        {
+                          "en": "household responsibilities",
+                          "vi": "trách nhiệm gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "share household chores",
                           "vi": "chia sẻ việc nhà"
+                        },
+                        {
+                          "en": "an equal mindset",
+                          "vi": "tư duy bình đẳng"
+                        },
+                        {
+                          "en": "between genders",
+                          "vi": "giữa các giới"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "balance work and family life",
+                          "vi": "cân bằng công việc và cuộc sống gia đình"
+                        },
+                        {
+                          "en": "share responsibilities",
+                          "vi": "chia sẻ trách nhiệm"
+                        },
+                        {
+                          "en": "as adults",
+                          "vi": "khi trưởng thành"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "household chores",
-                        "vi": "công việc nhà"
+                        "en": "both boys and girls",
+                        "vi": "cả bé trai và bé gái"
                       },
                       {
-                        "en": "genuine sense of responsibility",
-                        "vi": "tinh thần trách nhiệm thực sự"
+                        "en": "depend on gender",
+                        "vi": "phụ thuộc vào giới tính"
                       },
                       {
-                        "en": "shared duty",
-                        "vi": "trách nhiệm chung"
+                        "en": "essential parts of life",
+                        "vi": "những phần thiết yếu của cuộc sống"
                       },
                       {
-                        "en": "age-appropriate chores",
-                        "vi": "việc nhà phù hợp lứa tuổi"
+                        "en": "regardless of",
+                        "vi": "bất kể"
                       },
                       {
-                        "en": "personal responsibility",
-                        "vi": "trách nhiệm cá nhân"
+                        "en": "unintentionally",
+                        "vi": "vô tình"
                       },
                       {
-                        "en": "contribute to household life",
-                        "vi": "đóng góp vào đời sống gia đình"
+                        "en": "strengthen a stereotype",
+                        "vi": "củng cố định kiến"
                       },
                       {
-                        "en": "builds self-discipline",
-                        "vi": "xây dựng tính kỷ luật"
+                        "en": "household responsibilities",
+                        "vi": "trách nhiệm gia đình"
                       },
                       {
-                        "en": "keeps the home organized",
-                        "vi": "giữ nhà cửa ngăn nắp"
-                      },
-                      {
-                        "en": "parents' daily efforts",
-                        "vi": "nỗ lực hằng ngày của cha mẹ"
-                      },
-                      {
-                        "en": "promotes gender fairness",
-                        "vi": "thúc đẩy bình đẳng giới"
-                      },
-                      {
-                        "en": "share domestic duties",
+                        "en": "share household chores",
                         "vi": "chia sẻ việc nhà"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: TIẾT KIỆM TIỀN BẠC (ENCOURAGING FINANCIAL SAVINGS & BUDGETING)",
-                    "point_vi": "Thành thạo việc tự nấu ăn và quản lý việc nhà mang lại lợi ích tài chính thiết thực trong suốt cuộc đời.",
-                    "point_en": "Mastering home cooking and basic household care brings substantial financial savings throughout adult life.",
-                    "point_collocations": [
-                      {
-                        "en": "substantial financial savings",
-                        "vi": "tiết kiệm tài chính đáng kể"
                       },
                       {
-                        "en": "home cooking",
-                        "vi": "tự nấu ăn ở nhà"
-                      }
-                    ],
-                    "evidence_vi": "Khi có khả năng tự nấu ăn ở nhà, người trẻ dễ dàng chuẩn bị những bữa ăn chất lượng với chi phí hợp lý hơn nhiều. Nhờ đó, họ giảm mạnh chi phí ăn ngoài quán, đặt đồ ăn nhanh hay phải phụ thuộc thường xuyên vào dịch vụ thuê ngoài. Ngoài ra, quá trình lên thực đơn và mua sắm thực phẩm còn rèn luyện kỹ năng quản lý chi tiêu cá nhân thông minh hơn.",
-                    "evidence_en": "Being able to cook at home allows young adults to prepare wholesome meals at a fraction of restaurant prices. This substantially cuts spending on dining out, frequent food delivery, and costly housekeeping services. Moreover, planning menus and buying groceries builds practical budgeting habits and wiser money management.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "wholesome meals",
-                          "vi": "bữa ăn chất lượng"
-                        },
-                        {
-                          "en": "at a fraction of",
-                          "vi": "chỉ bằng một phần nhỏ chi phí"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "cuts spending on",
-                          "vi": "giảm mạnh chi tiêu cho"
-                        },
-                        {
-                          "en": "housekeeping services",
-                          "vi": "dịch vụ dọn dẹp"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "budgeting habits",
-                          "vi": "thói quen lập ngân sách"
-                        },
-                        {
-                          "en": "money management",
-                          "vi": "quản lý chi tiêu"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "substantial financial savings",
-                        "vi": "tiết kiệm tài chính đáng kể"
+                        "en": "an equal mindset",
+                        "vi": "tư duy bình đẳng"
                       },
                       {
-                        "en": "home cooking",
-                        "vi": "tự nấu ăn ở nhà"
+                        "en": "between genders",
+                        "vi": "giữa các giới"
                       },
                       {
-                        "en": "wholesome meals",
-                        "vi": "bữa ăn chất lượng"
+                        "en": "balance work and family life",
+                        "vi": "cân bằng công việc và cuộc sống gia đình"
                       },
                       {
-                        "en": "at a fraction of",
-                        "vi": "chỉ bằng một phần nhỏ chi phí"
+                        "en": "share responsibilities",
+                        "vi": "chia sẻ trách nhiệm"
                       },
                       {
-                        "en": "cuts spending on",
-                        "vi": "giảm mạnh chi tiêu cho"
-                      },
-                      {
-                        "en": "housekeeping services",
-                        "vi": "dịch vụ dọn dẹp"
-                      },
-                      {
-                        "en": "budgeting habits",
-                        "vi": "thói quen lập ngân sách"
-                      },
-                      {
-                        "en": "money management",
-                        "vi": "quản lý chi tiêu"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: GẮN KẾT GIA ĐÌNH (STRENGTHENING FAMILY BONDS)",
-                    "point_vi": "Cùng nhau nấu ăn và chăm sóc tổ ấm tạo nên những khoảnh khắc gắn kết quý giá giữa các thế hệ trong gia đình.",
-                    "point_en": "Cooking and doing chores together creates meaningful bonding moments that strengthen family relationships.",
-                    "point_collocations": [
-                      {
-                        "en": "meaningful bonding moments",
-                        "vi": "những khoảnh khắc gắn kết ý nghĩa"
-                      },
-                      {
-                        "en": "strengthen family relationships",
-                        "vi": "củng cố mối quan hệ gia đình"
-                      }
-                    ],
-                    "evidence_vi": "Khi cha mẹ và con cái cùng nhau nấu ăn, dọn dẹp, mọi người có cơ hội phối hợp nhịp nhàng và chia sẻ câu chuyện hằng ngày. Những hoạt động tập thể này giúp tăng thời gian chất lượng bên nhau thay vì mỗi thành viên tách biệt trước màn hình riêng. Qua đó, gia đình xây dựng được tình cảm ấm áp, sự thấu hiểu sâu sắc và những ký ức tuổi thơ đáng trân trọng.",
-                    "evidence_en": "When parents and children cook and tidy up together, they cooperate naturally and share stories from their day. These joint routines increase meaningful time together instead of family members isolating themselves behind digital screens. Over time, this nurtures deep emotional closeness, mutual understanding, and cherished childhood memories.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "tidy up together",
-                          "vi": "cùng nhau dọn dẹp"
-                        },
-                        {
-                          "en": "cooperate naturally",
-                          "vi": "phối hợp một cách tự nhiên"
-                        },
-                        {
-                          "en": "share stories",
-                          "vi": "chia sẻ câu chuyện"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "joint routines",
-                          "vi": "thói quen sinh hoạt chung"
-                        },
-                        {
-                          "en": "meaningful time together",
-                          "vi": "thời gian ý nghĩa bên nhau"
-                        },
-                        {
-                          "en": "digital screens",
-                          "vi": "màn hình kỹ thuật số"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "deep emotional closeness",
-                          "vi": "sự gắn kết tình cảm sâu sắc"
-                        },
-                        {
-                          "en": "mutual understanding",
-                          "vi": "sự thấu hiểu lẫn nhau"
-                        },
-                        {
-                          "en": "cherished childhood memories",
-                          "vi": "những ký ức tuổi thơ đáng trân trọng"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "meaningful bonding moments",
-                        "vi": "những khoảnh khắc gắn kết ý nghĩa"
-                      },
-                      {
-                        "en": "strengthen family relationships",
-                        "vi": "củng cố mối quan hệ gia đình"
-                      },
-                      {
-                        "en": "tidy up together",
-                        "vi": "cùng nhau dọn dẹp"
-                      },
-                      {
-                        "en": "cooperate naturally",
-                        "vi": "phối hợp một cách tự nhiên"
-                      },
-                      {
-                        "en": "share stories",
-                        "vi": "chia sẻ câu chuyện"
-                      },
-                      {
-                        "en": "joint routines",
-                        "vi": "thói quen sinh hoạt chung"
-                      },
-                      {
-                        "en": "meaningful time together",
-                        "vi": "thời gian ý nghĩa bên nhau"
-                      },
-                      {
-                        "en": "digital screens",
-                        "vi": "màn hình kỹ thuật số"
-                      },
-                      {
-                        "en": "deep emotional closeness",
-                        "vi": "sự gắn kết tình cảm sâu sắc"
-                      },
-                      {
-                        "en": "mutual understanding",
-                        "vi": "sự thấu hiểu lẫn nhau"
-                      },
-                      {
-                        "en": "cherished childhood memories",
-                        "vi": "những ký ức tuổi thơ đáng trân trọng"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: RÈN LUYỆN LỐI SỐNG LÀNH MẠNH (PROMOTING A HEALTHY LIFESTYLE)",
-                    "point_vi": "Học nấu ăn và giữ gìn vệ sinh nhà cửa đóng vai trò quan trọng trong việc hình thành lối sống lành mạnh lâu dài.",
-                    "point_en": "Learning to cook and maintain a clean home plays a vital role in establishing a healthy long-term lifestyle.",
-                    "point_collocations": [
-                      {
-                        "en": "maintain a clean home",
-                        "vi": "giữ gìn nhà cửa sạch sẽ"
-                      },
-                      {
-                        "en": "plays a vital role",
-                        "vi": "đóng vai trò thiết yếu"
-                      },
-                      {
-                        "en": "healthy long-term lifestyle",
-                        "vi": "lối sống lành mạnh lâu dài"
-                      }
-                    ],
-                    "evidence_vi": "Trẻ biết nấu ăn sẽ hiểu rõ giá trị dinh dưỡng của nguyên liệu tươi và duy trì chế độ ăn uống cân bằng thay vì thức ăn nhanh. Thói quen vệ sinh thường xuyên giúp giữ môi trường sống sạch sẽ, an toàn và phòng tránh nhiều nguy cơ bệnh tật. Tất cả những thực hành này góp phần hình thành thói quen sống tích cực bảo vệ sức khỏe thể chất lẫn tinh thần về lâu dài.",
-                    "evidence_en": "Children who learn to cook understand fresh ingredients and maintain a balanced diet rather than relying on processed fast food. Consistent cleaning habits keep the living environment hygienic and safe, lowering the risk of preventable illnesses. Together, these practices develop disciplined wellness habits that support both physical and mental health over a lifetime.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "fresh ingredients",
-                          "vi": "nguyên liệu tươi"
-                        },
-                        {
-                          "en": "maintain a balanced diet",
-                          "vi": "duy trì chế độ ăn cân bằng"
-                        },
-                        {
-                          "en": "processed fast food",
-                          "vi": "đồ ăn nhanh chế biến sẵn"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "consistent cleaning habits",
-                          "vi": "thói quen dọn dẹp đều đặn"
-                        },
-                        {
-                          "en": "living environment",
-                          "vi": "môi trường sống"
-                        },
-                        {
-                          "en": "preventable illnesses",
-                          "vi": "các bệnh có thể phòng ngừa"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "disciplined wellness habits",
-                          "vi": "thói quen chăm sóc sức khỏe có kỷ luật"
-                        },
-                        {
-                          "en": "physical and mental health",
-                          "vi": "sức khỏe thể chất và tinh thần"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "maintain a clean home",
-                        "vi": "giữ gìn nhà cửa sạch sẽ"
-                      },
-                      {
-                        "en": "plays a vital role",
-                        "vi": "đóng vai trò thiết yếu"
-                      },
-                      {
-                        "en": "healthy long-term lifestyle",
-                        "vi": "lối sống lành mạnh lâu dài"
-                      },
-                      {
-                        "en": "fresh ingredients",
-                        "vi": "nguyên liệu tươi"
-                      },
-                      {
-                        "en": "maintain a balanced diet",
-                        "vi": "duy trì chế độ ăn cân bằng"
-                      },
-                      {
-                        "en": "processed fast food",
-                        "vi": "đồ ăn nhanh chế biến sẵn"
-                      },
-                      {
-                        "en": "consistent cleaning habits",
-                        "vi": "thói quen dọn dẹp đều đặn"
-                      },
-                      {
-                        "en": "living environment",
-                        "vi": "môi trường sống"
-                      },
-                      {
-                        "en": "preventable illnesses",
-                        "vi": "các bệnh có thể phòng ngừa"
-                      },
-                      {
-                        "en": "disciplined wellness habits",
-                        "vi": "thói quen chăm sóc sức khỏe có kỷ luật"
-                      },
-                      {
-                        "en": "physical and mental health",
-                        "vi": "sức khỏe thể chất và tinh thần"
+                        "en": "as adults",
+                        "vi": "khi trưởng thành"
                       }
                     ]
                   }
