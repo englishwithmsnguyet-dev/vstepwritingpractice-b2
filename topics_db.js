@@ -388487,21 +388487,25 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 01: BẢO VỆ QUYỀN TỰ DO LỰA CHỌN THỰC PHẨM (PROTECTING FREEDOM OF CHOICE)",
-                "point_en": "People should have the freedom to choose their own food instead of having the government ban certain products completely.",
-                "point_vi": "Người dân nên có quyền tự chọn thực phẩm của mình thay vì bị chính phủ cấm hoàn toàn một số sản phẩm.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 01: MỌI NGƯỜI NÊN CÓ QUYỀN TỰ DO LỰA CHỌN THỰC PHẨM",
+                "point_vi": "Mọi người nên có quyền tự do lựa chọn thực phẩm cho bản thân.",
+                "point_en": "People should have the freedom to choose their own food.",
                 "point_collocations": [
                   {
-                    "en": "freedom to choose",
-                    "vi": "quyền tự do lựa chọn"
+                    "en": "have the freedom to",
+                    "vi": "có quyền tự do làm gì"
                   },
                   {
-                    "en": "ban certain products completely",
-                    "vi": "cấm hoàn toàn một số sản phẩm"
+                    "en": "choose their own food",
+                    "vi": "lựa chọn thực phẩm cho bản thân"
+                  },
+                  {
+                    "en": "personal choice",
+                    "vi": "sự lựa chọn cá nhân"
                   }
                 ],
-                "evidence_en": "People have different food preferences and nutritional needs, so they should be free to choose suitable food for themselves.\nSome people only eat fast food occasionally to save time or enjoy different flavours rather than eating it every day.\nIf fast food is completely banned, people will lose a legal and convenient food option.",
-                "evidence_vi": "Mỗi người có sở thích ăn uống và nhu cầu dinh dưỡng khác nhau, nên họ cần được tự do chọn món ăn phù hợp.\nMột số người chỉ ăn thức ăn nhanh thỉnh thoảng để tiết kiệm thời gian hoặc đổi vị chứ không ăn hằng ngày.\nNếu thức ăn nhanh bị cấm hoàn toàn, người dân sẽ mất đi một lựa chọn ăn uống hợp pháp và tiện lợi.",
+                "evidence_vi": "Mỗi người có sở thích ăn uống khác nhau, vì vậy họ nên được tự quyết định mình muốn ăn gì. Một số người chỉ ăn thức ăn nhanh thỉnh thoảng và không tiêu thụ chúng quá nhiều. Cấm hoàn toàn thức ăn nhanh có thể hạn chế quyền lựa chọn cá nhân của người tiêu dùng.",
+                "evidence_en": "People have different food preferences, so they should be allowed to decide what they want to eat. Some people only eat fast food occasionally and do not consume it too much. Completely banning fast food may limit consumers' personal freedom of choice.",
                 "evidence_collocations": [
                   [
                     {
@@ -388509,514 +388513,36 @@ const ESSAY_DATA = [
                       "vi": "sở thích ăn uống"
                     },
                     {
-                      "en": "nutritional needs",
-                      "vi": "nhu cầu dinh dưỡng"
+                      "en": "be allowed to",
+                      "vi": "được phép"
                     },
                     {
-                      "en": "choose suitable food",
-                      "vi": "chọn thực phẩm phù hợp"
+                      "en": "decide what to eat",
+                      "vi": "quyết định ăn gì"
                     }
                   ],
                   [
                     {
-                      "en": "eat fast food occasionally",
-                      "vi": "thỉnh thoảng ăn thức ăn nhanh"
+                      "en": "eat fast food",
+                      "vi": "ăn thức ăn nhanh"
                     },
                     {
-                      "en": "save time",
-                      "vi": "tiết kiệm thời gian"
+                      "en": "occasionally",
+                      "vi": "thỉnh thoảng"
                     },
                     {
-                      "en": "enjoy different flavours",
-                      "vi": "thưởng thức hương vị khác nhau"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "completely banned",
-                      "vi": "bị cấm hoàn toàn"
-                    },
-                    {
-                      "en": "convenient food option",
-                      "vi": "lựa chọn ăn uống tiện lợi"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "freedom to choose",
-                    "vi": "quyền tự do lựa chọn"
-                  },
-                  {
-                    "en": "ban certain products completely",
-                    "vi": "cấm hoàn toàn một số sản phẩm"
-                  },
-                  {
-                    "en": "food preferences",
-                    "vi": "sở thích ăn uống"
-                  },
-                  {
-                    "en": "nutritional needs",
-                    "vi": "nhu cầu dinh dưỡng"
-                  },
-                  {
-                    "en": "choose suitable food",
-                    "vi": "chọn thực phẩm phù hợp"
-                  },
-                  {
-                    "en": "eat fast food occasionally",
-                    "vi": "thỉnh thoảng ăn thức ăn nhanh"
-                  },
-                  {
-                    "en": "save time",
-                    "vi": "tiết kiệm thời gian"
-                  },
-                  {
-                    "en": "enjoy different flavours",
-                    "vi": "thưởng thức hương vị khác nhau"
-                  },
-                  {
-                    "en": "completely banned",
-                    "vi": "bị cấm hoàn toàn"
-                  },
-                  {
-                    "en": "convenient food option",
-                    "vi": "lựa chọn ăn uống tiện lợi"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 02: ĐÁP ỨNG NHU CẦU CỦA NHỮNG NGƯỜI BẬN RỘN (MEETING THE NEEDS OF BUSY PEOPLE)",
-                "point_en": "Fast food provides quick and convenient meals for people with busy schedules.",
-                "point_vi": "Thức ăn nhanh cung cấp những bữa ăn nhanh chóng và thuận tiện cho người có lịch trình bận rộn.",
-                "point_collocations": [
-                  {
-                    "en": "quick and convenient meals",
-                    "vi": "bữa ăn nhanh chóng và thuận tiện"
-                  },
-                  {
-                    "en": "busy schedules",
-                    "vi": "lịch trình bận rộn"
-                  }
-                ],
-                "evidence_en": "Office workers and employees often do not have much time to prepare meals at home.\nThey can buy fast food quickly on their way to work or during lunch breaks.\nIf this type of food is banned, busy people may find it more difficult to get quick and convenient meals.",
-                "evidence_vi": "Nhân viên văn phòng và người lao động thường không có nhiều thời gian nấu ăn tại nhà.\nHọ có thể mua thức ăn nhanh rất tiện trên đường đi làm hoặc trong giờ nghỉ trưa.\nNếu loại thực phẩm này bị cấm, người bận rộn sẽ khó tìm được bữa ăn nhanh gọn hơn.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "office workers",
-                      "vi": "nhân viên văn phòng"
-                    },
-                    {
-                      "en": "prepare meals at home",
-                      "vi": "chuẩn bị bữa ăn tại nhà"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "buy fast food quickly",
-                      "vi": "mua thức ăn nhanh gọn"
-                    },
-                    {
-                      "en": "lunch breaks",
-                      "vi": "giờ nghỉ trưa"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "busy people",
-                      "vi": "những người bận rộn"
-                    },
-                    {
-                      "en": "quick and convenient meals",
-                      "vi": "bữa ăn nhanh chóng và tiện lợi"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "quick and convenient meals",
-                    "vi": "bữa ăn nhanh chóng và thuận tiện"
-                  },
-                  {
-                    "en": "busy schedules",
-                    "vi": "lịch trình bận rộn"
-                  },
-                  {
-                    "en": "office workers",
-                    "vi": "nhân viên văn phòng"
-                  },
-                  {
-                    "en": "prepare meals at home",
-                    "vi": "chuẩn bị bữa ăn tại nhà"
-                  },
-                  {
-                    "en": "buy fast food quickly",
-                    "vi": "mua thức ăn nhanh gọn"
-                  },
-                  {
-                    "en": "lunch breaks",
-                    "vi": "giờ nghỉ trưa"
-                  },
-                  {
-                    "en": "busy people",
-                    "vi": "những người bận rộn"
-                  },
-                  {
-                    "en": "quick and convenient meals",
-                    "vi": "bữa ăn nhanh chóng và tiện lợi"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 03: BẢO VỆ VIỆC LÀM VÀ HOẠT ĐỘNG KINH DOANH (PROTECTING JOBS AND BUSINESSES)",
-                "point_en": "Completely banning fast food may negatively affect workers and businesses in the food industry.",
-                "point_vi": "Cấm hoàn toàn thức ăn nhanh có thể gây tác động tiêu cực đến người lao động và doanh nghiệp trong ngành thực phẩm.",
-                "point_collocations": [
-                  {
-                    "en": "negatively affect workers",
-                    "vi": "tác động tiêu cực đến người lao động"
-                  },
-                  {
-                    "en": "food industry",
-                    "vi": "ngành công nghiệp thực phẩm"
-                  }
-                ],
-                "evidence_en": "Many fast food restaurants and shops provide jobs for cooks, waiters, and delivery workers.\nIf these businesses have to close, many people may lose their jobs and face financial difficulties.\nThis may also reduce the income of families in the food business.",
-                "evidence_vi": "Nhiều nhà hàng và cửa hàng thức ăn nhanh tạo việc làm cho đầu bếp, nhân viên phục vụ và nhân viên giao hàng.\nNếu các cửa hàng này phải đóng cửa, nhiều người có thể mất việc và gặp khó khăn tài chính.\nĐiều này cũng làm giảm thu nhập của các gia đình đang làm việc trong ngành thực phẩm.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "fast food restaurants",
-                      "vi": "nhà hàng thức ăn nhanh"
-                    },
-                    {
-                      "en": "provide jobs",
-                      "vi": "tạo việc làm"
-                    },
-                    {
-                      "en": "delivery workers",
-                      "vi": "nhân viên giao hàng"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "lose their jobs",
-                      "vi": "mất việc làm"
-                    },
-                    {
-                      "en": "face financial difficulties",
-                      "vi": "gặp khó khăn tài chính"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "reduce the income",
-                      "vi": "làm giảm thu nhập"
-                    },
-                    {
-                      "en": "food business",
-                      "vi": "ngành kinh doanh thực phẩm"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "negatively affect workers",
-                    "vi": "tác động tiêu cực đến người lao động"
-                  },
-                  {
-                    "en": "food industry",
-                    "vi": "ngành công nghiệp thực phẩm"
-                  },
-                  {
-                    "en": "fast food restaurants",
-                    "vi": "nhà hàng thức ăn nhanh"
-                  },
-                  {
-                    "en": "provide jobs",
-                    "vi": "tạo việc làm"
-                  },
-                  {
-                    "en": "delivery workers",
-                    "vi": "nhân viên giao hàng"
-                  },
-                  {
-                    "en": "lose their jobs",
-                    "vi": "mất việc làm"
-                  },
-                  {
-                    "en": "face financial difficulties",
-                    "vi": "gặp khó khăn tài chính"
-                  },
-                  {
-                    "en": "reduce the income",
-                    "vi": "làm giảm thu nhập"
-                  },
-                  {
-                    "en": "food business",
-                    "vi": "ngành kinh doanh thực phẩm"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 04: KIỂM SOÁT TÁC HẠI BẰNG BIỆN PHÁP PHÙ HỢP HƠN (USING BETTER REGULATORY MEASURES)",
-                "point_en": "Governments can reduce the harmful effects of fast food by controlling food quality and requiring clear nutritional information.",
-                "point_vi": "Chính phủ có thể giảm tác hại của thức ăn nhanh bằng cách kiểm soát chất lượng thực phẩm và yêu cầu cung cấp thông tin dinh dưỡng rõ ràng.",
-                "point_collocations": [
-                  {
-                    "en": "harmful effects",
-                    "vi": "tác hại"
-                  },
-                  {
-                    "en": "controlling food quality",
-                    "vi": "kiểm soát chất lượng thực phẩm"
-                  },
-                  {
-                    "en": "clear nutritional information",
-                    "vi": "thông tin dinh dưỡng rõ ràng"
-                  }
-                ],
-                "evidence_en": "Governments can require restaurants to use safe ingredients and maintain food hygiene.\nRestaurants can be required to show the amounts of calories, sugar, salt, and fat in each product.\nAs a result, consumers can better understand their chosen food and make healthier decisions.",
-                "evidence_vi": "Chính phủ có thể yêu cầu nhà hàng dùng nguyên liệu an toàn và đảm bảo vệ sinh thực phẩm.\nCác cửa hàng có thể phải ghi rõ lượng calo, đường, muối và chất béo trong mỗi món.\nNhờ đó, người tiêu dùng hiểu rõ món ăn mình chọn hơn và đưa ra quyết định lành mạnh hơn.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "use safe ingredients",
-                      "vi": "sử dụng nguyên liệu an toàn"
-                    },
-                    {
-                      "en": "maintain food hygiene",
-                      "vi": "đảm bảo vệ sinh thực phẩm"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "required to show",
-                      "vi": "bắt buộc hiển thị"
-                    },
-                    {
-                      "en": "amounts of calories",
-                      "vi": "lượng calo"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "chosen food",
-                      "vi": "món ăn đã chọn"
-                    },
-                    {
-                      "en": "make healthier decisions",
-                      "vi": "đưa ra quyết định lành mạnh hơn"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "harmful effects",
-                    "vi": "tác hại"
-                  },
-                  {
-                    "en": "controlling food quality",
-                    "vi": "kiểm soát chất lượng thực phẩm"
-                  },
-                  {
-                    "en": "clear nutritional information",
-                    "vi": "thông tin dinh dưỡng rõ ràng"
-                  },
-                  {
-                    "en": "use safe ingredients",
-                    "vi": "sử dụng nguyên liệu an toàn"
-                  },
-                  {
-                    "en": "maintain food hygiene",
-                    "vi": "đảm bảo vệ sinh thực phẩm"
-                  },
-                  {
-                    "en": "required to show",
-                    "vi": "bắt buộc hiển thị"
-                  },
-                  {
-                    "en": "amounts of calories",
-                    "vi": "lượng calo"
-                  },
-                  {
-                    "en": "chosen food",
-                    "vi": "món ăn đã chọn"
-                  },
-                  {
-                    "en": "make healthier decisions",
-                    "vi": "đưa ra quyết định lành mạnh hơn"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 05: GIÁO DỤC DINH DƯỠNG HIỆU QUẢ HƠN LỆNH CẤM (NUTRITION EDUCATION OVER BANS)",
-                "point_en": "Nutrition education helps people develop healthy eating habits and control their fast food consumption.",
-                "point_vi": "Giáo dục dinh dưỡng giúp mọi người hình thành thói quen ăn uống lành mạnh và tự kiểm soát việc ăn thức ăn nhanh.",
-                "point_collocations": [
-                  {
-                    "en": "nutrition education",
-                    "vi": "giáo dục dinh dưỡng"
-                  },
-                  {
-                    "en": "healthy eating habits",
-                    "vi": "thói quen ăn uống lành mạnh"
-                  },
-                  {
-                    "en": "fast food consumption",
-                    "vi": "việc tiêu thụ thức ăn nhanh"
-                  }
-                ],
-                "evidence_en": "Schools can teach students how to identify healthy and unhealthy foods.\nStudents can understand the harmful effects of eating foods with too much sugar, salt, and fat.\nWith nutritional knowledge, they can choose better food instead of relying only on bans.",
-                "evidence_vi": "Nhà trường có thể dạy học sinh cách nhận biết thực phẩm tốt và không tốt cho sức khỏe.\nHọc sinh hiểu được tác hại của việc ăn thực phẩm chứa quá nhiều đường, muối và chất béo.\nKhi có kiến thức dinh dưỡng, các em có thể tự chọn thức ăn tốt hơn thay vì chỉ dựa vào lệnh cấm.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "teach students",
-                      "vi": "dạy học sinh"
-                    },
-                    {
-                      "en": "healthy and unhealthy foods",
-                      "vi": "thực phẩm lành mạnh và không lành mạnh"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "understand the harmful effects",
-                      "vi": "hiểu được những tác hại"
-                    },
-                    {
-                      "en": "too much sugar",
-                      "vi": "quá nhiều đường"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "nutritional knowledge",
-                      "vi": "kiến thức dinh dưỡng"
-                    },
-                    {
-                      "en": "choose better food",
-                      "vi": "chọn thực phẩm tốt hơn"
-                    },
-                    {
-                      "en": "relying only on bans",
-                      "vi": "chỉ dựa vào lệnh cấm"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "nutrition education",
-                    "vi": "giáo dục dinh dưỡng"
-                  },
-                  {
-                    "en": "healthy eating habits",
-                    "vi": "thói quen ăn uống lành mạnh"
-                  },
-                  {
-                    "en": "fast food consumption",
-                    "vi": "việc tiêu thụ thức ăn nhanh"
-                  },
-                  {
-                    "en": "teach students",
-                    "vi": "dạy học sinh"
-                  },
-                  {
-                    "en": "healthy and unhealthy foods",
-                    "vi": "thực phẩm lành mạnh và không lành mạnh"
-                  },
-                  {
-                    "en": "understand the harmful effects",
-                    "vi": "hiểu được những tác hại"
-                  },
-                  {
-                    "en": "too much sugar",
-                    "vi": "quá nhiều đường"
-                  },
-                  {
-                    "en": "nutritional knowledge",
-                    "vi": "kiến thức dinh dưỡng"
-                  },
-                  {
-                    "en": "choose better food",
-                    "vi": "chọn thực phẩm tốt hơn"
-                  },
-                  {
-                    "en": "relying only on bans",
-                    "vi": "chỉ dựa vào lệnh cấm"
-                  }
-                ]
-              }
-            ],
-            "drawbacks": []
-          },
-          "ideas_b2": {
-            "benefits": [
-              {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 01: BẢO VỆ QUYỀN TỰ DO LỰA CHỌN THỰC PHẨM (PROTECTING FREEDOM OF CHOICE)",
-                "point_en": "Consumers should retain the freedom to choose their own diet rather than facing a total government ban.",
-                "point_vi": "Người tiêu dùng cần được giữ quyền tự do lựa chọn chế độ ăn uống thay vì chịu lệnh cấm toàn diện từ chính phủ.",
-                "point_collocations": [
-                  {
-                    "en": "retain the freedom",
-                    "vi": "giữ quyền tự do"
-                  },
-                  {
-                    "en": "total government ban",
-                    "vi": "lệnh cấm toàn diện từ chính phủ"
-                  }
-                ],
-                "evidence_en": "The freedom to choose food is part of personal freedom, as long as consumers do not harm others.\nNot all fast food products have the same nutritional value, and their effects on health also depend on the type of food and frequency of consumption.\nWhen people control their portions and consume fast food in moderation, they can still maintain a balanced diet.\nTherefore, completely banning this type of food may unnecessarily restrict consumers' freedom of choice.",
-                "evidence_vi": "Quyền lựa chọn thực phẩm là một phần của tự do cá nhân miễn là người tiêu dùng không gây hại cho người khác.\nKhông phải mọi món ăn nhanh đều có cùng giá trị dinh dưỡng, và tác động sức khỏe còn tùy thuộc loại món và tần suất ăn.\nKhi biết kiểm soát khẩu phần và ăn ở mức vừa phải, mọi người vẫn có thể duy trì chế độ ăn cân bằng.\nVì vậy, cấm hoàn toàn loại thực phẩm này có thể hạn chế quyền tự do lựa chọn một cách không cần thiết.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "freedom to choose food",
-                      "vi": "quyền tự do lựa chọn thực phẩm"
-                    },
-                    {
-                      "en": "personal freedom",
-                      "vi": "tự do cá nhân"
-                    },
-                    {
-                      "en": "harm others",
-                      "vi": "gây hại cho người khác"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "nutritional value",
-                      "vi": "giá trị dinh dưỡng"
-                    },
-                    {
-                      "en": "effects on health",
-                      "vi": "tác động đối với sức khỏe"
-                    },
-                    {
-                      "en": "frequency of consumption",
-                      "vi": "tần suất tiêu thụ"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "control their portions",
-                      "vi": "kiểm soát khẩu phần ăn"
-                    },
-                    {
-                      "en": "in moderation",
-                      "vi": "ở mức vừa phải"
-                    },
-                    {
-                      "en": "maintain a balanced diet",
-                      "vi": "duy trì chế độ ăn cân bằng"
+                      "en": "consume too much",
+                      "vi": "tiêu thụ quá nhiều"
                     }
                   ],
                   [
                     {
                       "en": "completely banning",
                       "vi": "cấm hoàn toàn"
+                    },
+                    {
+                      "en": "limit",
+                      "vi": "hạn chế"
                     },
                     {
                       "en": "freedom of choice",
@@ -389026,52 +388552,48 @@ const ESSAY_DATA = [
                 ],
                 "collocations": [
                   {
-                    "en": "retain the freedom",
-                    "vi": "giữ quyền tự do"
+                    "en": "have the freedom to",
+                    "vi": "có quyền tự do làm gì"
                   },
                   {
-                    "en": "total government ban",
-                    "vi": "lệnh cấm toàn diện từ chính phủ"
+                    "en": "choose their own food",
+                    "vi": "lựa chọn thực phẩm cho bản thân"
                   },
                   {
-                    "en": "freedom to choose food",
-                    "vi": "quyền tự do lựa chọn thực phẩm"
+                    "en": "personal choice",
+                    "vi": "sự lựa chọn cá nhân"
                   },
                   {
-                    "en": "personal freedom",
-                    "vi": "tự do cá nhân"
+                    "en": "food preferences",
+                    "vi": "sở thích ăn uống"
                   },
                   {
-                    "en": "harm others",
-                    "vi": "gây hại cho người khác"
+                    "en": "be allowed to",
+                    "vi": "được phép"
                   },
                   {
-                    "en": "nutritional value",
-                    "vi": "giá trị dinh dưỡng"
+                    "en": "decide what to eat",
+                    "vi": "quyết định ăn gì"
                   },
                   {
-                    "en": "effects on health",
-                    "vi": "tác động đối với sức khỏe"
+                    "en": "eat fast food",
+                    "vi": "ăn thức ăn nhanh"
                   },
                   {
-                    "en": "frequency of consumption",
-                    "vi": "tần suất tiêu thụ"
+                    "en": "occasionally",
+                    "vi": "thỉnh thoảng"
                   },
                   {
-                    "en": "control their portions",
-                    "vi": "kiểm soát khẩu phần ăn"
-                  },
-                  {
-                    "en": "in moderation",
-                    "vi": "ở mức vừa phải"
-                  },
-                  {
-                    "en": "maintain a balanced diet",
-                    "vi": "duy trì chế độ ăn cân bằng"
+                    "en": "consume too much",
+                    "vi": "tiêu thụ quá nhiều"
                   },
                   {
                     "en": "completely banning",
                     "vi": "cấm hoàn toàn"
+                  },
+                  {
+                    "en": "limit",
+                    "vi": "hạn chế"
                   },
                   {
                     "en": "freedom of choice",
@@ -389080,283 +388602,945 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 02: ĐÁP ỨNG NHU CẦU CỦA NHỮNG NGƯỜI BẬN RỘN (MEETING THE NEEDS OF BUSY PEOPLE)",
-                "point_en": "Fast food serves a practical role for people with demanding work schedules and limited cooking time.",
-                "point_vi": "Thức ăn nhanh đóng vai trò thực tế đối với những người có lịch làm việc dày đặc và ít thời gian nấu nướng.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 02: THỨC ĂN NHANH TIỆN LỢI CHO NGƯỜI CÓ LỐI SỐNG BẬN RỘN",
+                "point_vi": "Thức ăn nhanh rất tiện lợi đối với những người có lối sống bận rộn.",
+                "point_en": "Fast food is convenient for people with busy lifestyles.",
                 "point_collocations": [
                   {
-                    "en": "practical role",
-                    "vi": "vai trò thực tế"
+                    "en": "fast food",
+                    "vi": "thức ăn nhanh"
                   },
                   {
-                    "en": "demanding work schedules",
-                    "vi": "lịch làm việc dày đặc"
+                    "en": "convenient for",
+                    "vi": "tiện lợi đối với"
                   },
                   {
-                    "en": "limited cooking time",
-                    "vi": "thời gian nấu nướng hạn chế"
+                    "en": "busy lifestyles",
+                    "vi": "lối sống bận rộn"
                   }
                 ],
-                "evidence_en": "In modern life, many people have to spend most of their time on work, studies, and family responsibilities.\nPreparing full meals at home can be time-consuming, especially for single adults and shift workers.\nFast food restaurants often offer quick service and convenient locations and help customers save time when getting meals.\nTherefore, allowing fast food to remain available can meet practical needs without necessarily encouraging excessive consumption.",
-                "evidence_vi": "Trong cuộc sống hiện đại, nhiều người phải dành phần lớn thời gian cho công việc, học tập và trách nhiệm gia đình.\nNấu bữa ăn đầy đủ tại nhà có thể tốn nhiều thời gian, đặc biệt với người sống một mình hoặc làm theo ca.\nCửa hàng thức ăn nhanh thường phục vụ nhanh, vị trí thuận tiện và giúp khách tiết kiệm thời gian ăn uống.\nVì vậy, giữ lại thức ăn nhanh giúp đáp ứng nhu cầu thực tế mà không nhất thiết khuyến khích tiêu thụ quá mức.",
+                "evidence_vi": "Nhiều nhân viên văn phòng và sinh viên có lịch trình bận rộn nên không có nhiều thời gian nấu ăn. Thức ăn nhanh giúp họ tiết kiệm thời gian khi cần ăn uống trong giờ nghỉ ngắn. Các cửa hàng thức ăn nhanh thường có nhiều chi nhánh và dễ tìm thấy ở những khu vực đông dân cư.",
+                "evidence_en": "Many office workers and students have busy schedules, so they do not have much time to cook. Fast food helps them save time when they need to eat during short breaks. Fast-food restaurants often have many branches and are easy to find in crowded areas.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "modern life",
-                      "vi": "cuộc sống hiện đại"
+                      "en": "office workers",
+                      "vi": "nhân viên văn phòng"
                     },
                     {
-                      "en": "family responsibilities",
-                      "vi": "trách nhiệm gia đình"
+                      "en": "busy schedules",
+                      "vi": "lịch trình bận rộn"
+                    },
+                    {
+                      "en": "cook",
+                      "vi": "nấu ăn"
                     }
                   ],
                   [
                     {
-                      "en": "preparing full meals",
-                      "vi": "chuẩn bị bữa ăn đầy đủ"
-                    },
-                    {
-                      "en": "single adults",
-                      "vi": "người trưởng thành độc thân"
-                    },
-                    {
-                      "en": "shift workers",
-                      "vi": "người lao động làm theo ca"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "offer quick service",
-                      "vi": "cung cấp dịch vụ nhanh chóng"
-                    },
-                    {
-                      "en": "convenient locations",
-                      "vi": "vị trí thuận tiện"
+                      "en": "fast food",
+                      "vi": "thức ăn nhanh"
                     },
                     {
                       "en": "save time",
                       "vi": "tiết kiệm thời gian"
+                    },
+                    {
+                      "en": "short breaks",
+                      "vi": "giờ nghỉ ngắn"
                     }
                   ],
                   [
                     {
-                      "en": "meet practical needs",
-                      "vi": "đáp ứng nhu cầu thực tế"
+                      "en": "branches",
+                      "vi": "chi nhánh"
                     },
                     {
-                      "en": "excessive consumption",
-                      "vi": "tiêu thụ quá mức"
+                      "en": "easy to find",
+                      "vi": "dễ tìm thấy"
+                    },
+                    {
+                      "en": "crowded areas",
+                      "vi": "khu vực đông dân cư"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "practical role",
-                    "vi": "vai trò thực tế"
+                    "en": "fast food",
+                    "vi": "thức ăn nhanh"
                   },
                   {
-                    "en": "demanding work schedules",
-                    "vi": "lịch làm việc dày đặc"
+                    "en": "convenient for",
+                    "vi": "tiện lợi đối với"
                   },
                   {
-                    "en": "limited cooking time",
-                    "vi": "thời gian nấu nướng hạn chế"
+                    "en": "busy lifestyles",
+                    "vi": "lối sống bận rộn"
                   },
                   {
-                    "en": "modern life",
-                    "vi": "cuộc sống hiện đại"
+                    "en": "office workers",
+                    "vi": "nhân viên văn phòng"
                   },
                   {
-                    "en": "family responsibilities",
-                    "vi": "trách nhiệm gia đình"
+                    "en": "busy schedules",
+                    "vi": "lịch trình bận rộn"
                   },
                   {
-                    "en": "preparing full meals",
-                    "vi": "chuẩn bị bữa ăn đầy đủ"
+                    "en": "cook",
+                    "vi": "nấu ăn"
                   },
                   {
-                    "en": "single adults",
-                    "vi": "người trưởng thành độc thân"
-                  },
-                  {
-                    "en": "shift workers",
-                    "vi": "người lao động làm theo ca"
-                  },
-                  {
-                    "en": "offer quick service",
-                    "vi": "cung cấp dịch vụ nhanh chóng"
-                  },
-                  {
-                    "en": "convenient locations",
-                    "vi": "vị trí thuận tiện"
+                    "en": "fast food",
+                    "vi": "thức ăn nhanh"
                   },
                   {
                     "en": "save time",
                     "vi": "tiết kiệm thời gian"
                   },
                   {
-                    "en": "meet practical needs",
-                    "vi": "đáp ứng nhu cầu thực tế"
+                    "en": "short breaks",
+                    "vi": "giờ nghỉ ngắn"
                   },
                   {
-                    "en": "excessive consumption",
-                    "vi": "tiêu thụ quá mức"
+                    "en": "branches",
+                    "vi": "chi nhánh"
+                  },
+                  {
+                    "en": "easy to find",
+                    "vi": "dễ tìm thấy"
+                  },
+                  {
+                    "en": "crowded areas",
+                    "vi": "khu vực đông dân cư"
                   }
                 ]
               },
               {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 03: BẢO VỆ VIỆC LÀM VÀ HOẠT ĐỘNG KINH DOANH (PROTECTING JOBS AND BUSINESSES)",
-                "point_en": "A total ban on fast food would threaten millions of jobs and disrupt businesses across the food service sector.",
-                "point_vi": "Lệnh cấm hoàn toàn thức ăn nhanh sẽ đe dọa hàng triệu việc làm và gây xáo trộn cho các doanh nghiệp ngành dịch vụ ăn uống.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 03: CẤM HOÀN TOÀN ẢNH HƯỞNG TIÊU CỰC ĐẾN DOANH NGHIỆP VÀ VIỆC LÀM",
+                "point_vi": "Việc cấm hoàn toàn có thể ảnh hưởng tiêu cực đến doanh nghiệp và việc làm.",
+                "point_en": "A complete ban could negatively affect businesses and employment.",
                 "point_collocations": [
                   {
-                    "en": "threaten millions of jobs",
-                    "vi": "đe dọa hàng triệu việc làm"
+                    "en": "a complete ban",
+                    "vi": "việc cấm hoàn toàn"
                   },
                   {
-                    "en": "disrupt businesses",
-                    "vi": "gây xáo trộn doanh nghiệp"
+                    "en": "negatively affect",
+                    "vi": "ảnh hưởng tiêu cực đến"
                   },
                   {
-                    "en": "food service sector",
-                    "vi": "ngành dịch vụ ăn uống"
+                    "en": "businesses and employment",
+                    "vi": "doanh nghiệp và việc làm"
                   }
                 ],
-                "evidence_en": "The fast food industry provides employment for various groups of workers, from restaurant staff to delivery workers and food suppliers.\nCompletely banning fast food outlets may force many businesses to stop operating or change their business models.\nWorkers with limited qualifications or few alternative employment opportunities may be particularly affected.\nThis may increase unemployment and create serious economic difficulties for local communities in the food service sector.",
-                "evidence_vi": "Ngành thức ăn nhanh tạo việc làm cho nhiều nhóm lao động từ nhân viên nhà hàng đến người giao hàng và nhà cung cấp nguyên liệu.\nCấm hoàn toàn cửa hàng thức ăn nhanh có thể buộc nhiều doanh nghiệp đóng cửa hoặc đổi mô hình kinh doanh.\nNgười lao động có bằng cấp hạn chế hoặc ít cơ hội việc làm thay thế sẽ chịu ảnh hưởng nặng nề nhất.\nĐiều này có thể làm tăng thất nghiệp và gây khó khăn kinh tế cho các cộng đồng gắn với ngành dịch vụ ăn uống.",
+                "evidence_vi": "Nhiều nhà hàng thức ăn nhanh tạo việc làm cho nhân viên, đầu bếp và nhân viên giao hàng. Nếu những nhà hàng này phải đóng cửa, nhiều người có thể mất việc làm. Những doanh nghiệp nhỏ cung cấp thức ăn nhanh cũng có thể gặp khó khăn về tài chính.",
+                "evidence_en": "Many fast-food restaurants provide jobs for workers, cooks, and delivery staff. If these restaurants have to close, many people may lose their jobs. Small fast-food businesses may also face financial difficulties.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "fast food industry",
-                      "vi": "ngành thức ăn nhanh"
-                    },
-                    {
-                      "en": "provides employment",
+                      "en": "provide jobs",
                       "vi": "tạo việc làm"
                     },
                     {
-                      "en": "food suppliers",
-                      "vi": "nhà cung cấp thực phẩm"
+                      "en": "cooks",
+                      "vi": "đầu bếp"
+                    },
+                    {
+                      "en": "delivery staff",
+                      "vi": "nhân viên giao hàng"
                     }
                   ],
                   [
                     {
-                      "en": "fast food outlets",
-                      "vi": "cửa hàng thức ăn nhanh"
+                      "en": "restaurants",
+                      "vi": "các nhà hàng"
                     },
                     {
-                      "en": "stop operating",
-                      "vi": "ngừng hoạt động"
+                      "en": "close down",
+                      "vi": "đóng cửa"
                     },
                     {
-                      "en": "business models",
-                      "vi": "mô hình kinh doanh"
+                      "en": "lose their jobs",
+                      "vi": "mất việc làm"
                     }
                   ],
                   [
                     {
-                      "en": "limited qualifications",
-                      "vi": "bằng cấp hạn chế"
+                      "en": "small businesses",
+                      "vi": "doanh nghiệp nhỏ"
                     },
                     {
-                      "en": "alternative employment opportunities",
-                      "vi": "cơ hội việc làm thay thế"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "increase unemployment",
-                      "vi": "làm tăng tỷ lệ thất nghiệp"
+                      "en": "face difficulties",
+                      "vi": "đối mặt với khó khăn"
                     },
                     {
-                      "en": "serious economic difficulties",
-                      "vi": "khó khăn kinh tế nghiêm trọng"
-                    },
-                    {
-                      "en": "food service sector",
-                      "vi": "ngành dịch vụ ăn uống"
+                      "en": "financial difficulties",
+                      "vi": "khó khăn tài chính"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "threaten millions of jobs",
-                    "vi": "đe dọa hàng triệu việc làm"
+                    "en": "a complete ban",
+                    "vi": "việc cấm hoàn toàn"
                   },
                   {
-                    "en": "disrupt businesses",
-                    "vi": "gây xáo trộn doanh nghiệp"
+                    "en": "negatively affect",
+                    "vi": "ảnh hưởng tiêu cực đến"
                   },
                   {
-                    "en": "food service sector",
-                    "vi": "ngành dịch vụ ăn uống"
+                    "en": "businesses and employment",
+                    "vi": "doanh nghiệp và việc làm"
                   },
                   {
-                    "en": "fast food industry",
-                    "vi": "ngành thức ăn nhanh"
-                  },
-                  {
-                    "en": "provides employment",
+                    "en": "provide jobs",
                     "vi": "tạo việc làm"
                   },
                   {
-                    "en": "food suppliers",
-                    "vi": "nhà cung cấp thực phẩm"
+                    "en": "cooks",
+                    "vi": "đầu bếp"
                   },
                   {
-                    "en": "fast food outlets",
-                    "vi": "cửa hàng thức ăn nhanh"
+                    "en": "delivery staff",
+                    "vi": "nhân viên giao hàng"
                   },
                   {
-                    "en": "stop operating",
-                    "vi": "ngừng hoạt động"
+                    "en": "restaurants",
+                    "vi": "các nhà hàng"
                   },
                   {
-                    "en": "business models",
-                    "vi": "mô hình kinh doanh"
+                    "en": "close down",
+                    "vi": "đóng cửa"
                   },
                   {
-                    "en": "limited qualifications",
-                    "vi": "bằng cấp hạn chế"
+                    "en": "lose their jobs",
+                    "vi": "mất việc làm"
                   },
                   {
-                    "en": "alternative employment opportunities",
-                    "vi": "cơ hội việc làm thay thế"
+                    "en": "small businesses",
+                    "vi": "doanh nghiệp nhỏ"
                   },
                   {
-                    "en": "increase unemployment",
-                    "vi": "làm tăng tỷ lệ thất nghiệp"
+                    "en": "face difficulties",
+                    "vi": "đối mặt với khó khăn"
                   },
                   {
-                    "en": "serious economic difficulties",
-                    "vi": "khó khăn kinh tế nghiêm trọng"
-                  },
-                  {
-                    "en": "food service sector",
-                    "vi": "ngành dịch vụ ăn uống"
+                    "en": "financial difficulties",
+                    "vi": "khó khăn tài chính"
                   }
                 ]
               },
               {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 04: KIỂM SOÁT TÁC HẠI BẰNG BIỆN PHÁP PHÙ HỢP HƠN (USING BETTER REGULATORY MEASURES)",
-                "point_en": "Strict quality regulations and transparent food labelling offer a more balanced solution than an outright ban.",
-                "point_vi": "Các quy định chất lượng chặt chẽ và việc ghi nhãn thực phẩm minh bạch là giải pháp cân bằng hơn lệnh cấm hoàn toàn.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 04: CHÍNH PHỦ CÓ THỂ KIỂM SOÁT CHẤT LƯỢNG THAY VÌ CẤM",
+                "point_vi": "Chính phủ có thể kiểm soát chất lượng thức ăn nhanh thay vì cấm chúng.",
+                "point_en": "Governments can control the quality of fast food instead of banning it.",
                 "point_collocations": [
                   {
-                    "en": "strict quality regulations",
-                    "vi": "quy định chất lượng chặt chẽ"
+                    "en": "control the quality of",
+                    "vi": "kiểm soát chất lượng của"
                   },
                   {
-                    "en": "transparent food labelling",
-                    "vi": "ghi nhãn thực phẩm minh bạch"
+                    "en": "instead of",
+                    "vi": "thay vì"
                   },
                   {
-                    "en": "outright ban",
-                    "vi": "lệnh cấm hoàn toàn"
+                    "en": "banning it",
+                    "vi": "cấm nó"
                   }
                 ],
-                "evidence_en": "Instead of banning fast food, governments can introduce strict regulations on the ingredients and quality of food on the market.\nBusinesses can be required to display clear information about calories, sugar, salt, and fat so customers can compare products more easily.\nAuthorities can also restrict unsafe ingredients and punish restaurants for breaking food safety regulations.\nThese measures can protect public health while allowing businesses to continue operating legally.",
-                "evidence_vi": "Thay vì cấm thức ăn nhanh, chính phủ có thể ban hành quy định nghiêm ngặt về thành phần và chất lượng thực phẩm trên thị trường.\nDoanh nghiệp có thể phải công khai rõ lượng calo, đường, muối và chất béo để khách dễ so sánh.\nCơ quan chức năng cũng có thể hạn chế thành phần kém an toàn và xử phạt cửa hàng vi phạm an toàn thực phẩm.\nNhững biện pháp này vừa bảo vệ sức khỏe cộng đồng vừa cho phép doanh nghiệp hoạt động hợp pháp.",
+                "evidence_vi": "Chính phủ có thể yêu cầu các nhà hàng sử dụng nguyên liệu sạch và an toàn. Các nhà hàng nên cung cấp thông tin về lượng calo, đường và chất béo trong mỗi món ăn. Những doanh nghiệp không tuân thủ quy định về an toàn thực phẩm có thể bị phạt.",
+                "evidence_en": "Governments can require restaurants to use clean and safe ingredients. Restaurants should provide information about the amount of calories, sugar, and fat in each meal. Businesses that do not follow food safety regulations can be fined.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "require",
+                      "vi": "yêu cầu"
+                    },
+                    {
+                      "en": "ingredients",
+                      "vi": "nguyên liệu"
+                    },
+                    {
+                      "en": "safe ingredients",
+                      "vi": "nguyên liệu an toàn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "provide information",
+                      "vi": "cung cấp thông tin"
+                    },
+                    {
+                      "en": "the amount of",
+                      "vi": "lượng"
+                    },
+                    {
+                      "en": "calories",
+                      "vi": "calo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "follow regulations",
+                      "vi": "tuân thủ quy định"
+                    },
+                    {
+                      "en": "food safety",
+                      "vi": "an toàn thực phẩm"
+                    },
+                    {
+                      "en": "be fined",
+                      "vi": "bị phạt"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "control the quality of",
+                    "vi": "kiểm soát chất lượng của"
+                  },
+                  {
+                    "en": "instead of",
+                    "vi": "thay vì"
+                  },
+                  {
+                    "en": "banning it",
+                    "vi": "cấm nó"
+                  },
+                  {
+                    "en": "require",
+                    "vi": "yêu cầu"
+                  },
+                  {
+                    "en": "ingredients",
+                    "vi": "nguyên liệu"
+                  },
+                  {
+                    "en": "safe ingredients",
+                    "vi": "nguyên liệu an toàn"
+                  },
+                  {
+                    "en": "provide information",
+                    "vi": "cung cấp thông tin"
+                  },
+                  {
+                    "en": "the amount of",
+                    "vi": "lượng"
+                  },
+                  {
+                    "en": "calories",
+                    "vi": "calo"
+                  },
+                  {
+                    "en": "follow regulations",
+                    "vi": "tuân thủ quy định"
+                  },
+                  {
+                    "en": "food safety",
+                    "vi": "an toàn thực phẩm"
+                  },
+                  {
+                    "en": "be fined",
+                    "vi": "bị phạt"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 05: GIÁO DỤC LÀ GIẢI PHÁP HIỆU QUẢ HƠN CHO THÓI QUEN ĂN UỐNG",
+                "point_vi": "Giáo dục là giải pháp hiệu quả hơn để cải thiện thói quen ăn uống không lành mạnh.",
+                "point_en": "Education is a more effective solution to unhealthy eating habits.",
+                "point_collocations": [
+                  {
+                    "en": "effective solution",
+                    "vi": "giải pháp hiệu quả"
+                  },
+                  {
+                    "en": "unhealthy eating habits",
+                    "vi": "thói quen ăn uống không lành mạnh"
+                  },
+                  {
+                    "en": "education",
+                    "vi": "giáo dục"
+                  }
+                ],
+                "evidence_vi": "Mọi người cần hiểu rõ những ảnh hưởng tiêu cực của việc ăn quá nhiều thức ăn nhanh. Trường học có thể dạy học sinh cách lựa chọn thực phẩm lành mạnh và xây dựng chế độ ăn uống cân bằng. Khi có kiến thức về dinh dưỡng, mọi người có thể tự đưa ra quyết định tốt hơn cho sức khỏe.",
+                "evidence_en": "People need to understand the negative effects of eating too much fast food. Schools can teach students how to choose healthy food and develop a balanced diet. With knowledge of nutrition, people can make better decisions about their health.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "understand",
+                      "vi": "hiểu rõ"
+                    },
+                    {
+                      "en": "negative effects",
+                      "vi": "ảnh hưởng tiêu cực"
+                    },
+                    {
+                      "en": "eat too much",
+                      "vi": "ăn quá nhiều"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "teach students how to",
+                      "vi": "dạy học sinh cách"
+                    },
+                    {
+                      "en": "choose healthy food",
+                      "vi": "lựa chọn thực phẩm lành mạnh"
+                    },
+                    {
+                      "en": "balanced diet",
+                      "vi": "chế độ ăn uống cân bằng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "knowledge of nutrition",
+                      "vi": "kiến thức về dinh dưỡng"
+                    },
+                    {
+                      "en": "make better decisions",
+                      "vi": "đưa ra quyết định tốt hơn"
+                    },
+                    {
+                      "en": "about their health",
+                      "vi": "cho sức khỏe của họ"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "effective solution",
+                    "vi": "giải pháp hiệu quả"
+                  },
+                  {
+                    "en": "unhealthy eating habits",
+                    "vi": "thói quen ăn uống không lành mạnh"
+                  },
+                  {
+                    "en": "education",
+                    "vi": "giáo dục"
+                  },
+                  {
+                    "en": "understand",
+                    "vi": "hiểu rõ"
+                  },
+                  {
+                    "en": "negative effects",
+                    "vi": "ảnh hưởng tiêu cực"
+                  },
+                  {
+                    "en": "eat too much",
+                    "vi": "ăn quá nhiều"
+                  },
+                  {
+                    "en": "teach students how to",
+                    "vi": "dạy học sinh cách"
+                  },
+                  {
+                    "en": "choose healthy food",
+                    "vi": "lựa chọn thực phẩm lành mạnh"
+                  },
+                  {
+                    "en": "balanced diet",
+                    "vi": "chế độ ăn uống cân bằng"
+                  },
+                  {
+                    "en": "knowledge of nutrition",
+                    "vi": "kiến thức về dinh dưỡng"
+                  },
+                  {
+                    "en": "make better decisions",
+                    "vi": "đưa ra quyết định tốt hơn"
+                  },
+                  {
+                    "en": "about their health",
+                    "vi": "cho sức khỏe của họ"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 01: MỌI NGƯỜI NÊN CÓ QUYỀN TỰ DO LỰA CHỌN THỰC PHẨM",
+                "point_vi": "Mọi người nên có quyền tự do lựa chọn thực phẩm cho bản thân.",
+                "point_en": "People should have the freedom to choose their own food.",
+                "point_collocations": [
+                  {
+                    "en": "have the freedom to",
+                    "vi": "có quyền tự do làm gì"
+                  },
+                  {
+                    "en": "choose their own food",
+                    "vi": "lựa chọn thực phẩm cho bản thân"
+                  },
+                  {
+                    "en": "personal choice",
+                    "vi": "sự lựa chọn cá nhân"
+                  }
+                ],
+                "evidence_vi": "Người trưởng thành nên có quyền tự đưa ra quyết định cá nhân về chế độ ăn miễn là họ hiểu rõ những hậu quả sức khỏe có thể xảy ra. Không phải ai cũng tiêu thụ thức ăn nhanh thường xuyên, vì một số cá nhân chỉ mua loại thực phẩm này thỉnh thoảng. Một lệnh cấm hoàn toàn sẽ hạn chế sự lựa chọn của những người tiêu dùng có trách nhiệm biết kiểm soát thói quen ăn uống của mình. Chính phủ nên cung cấp thông tin dinh dưỡng đáng tin cậy thay vì tước bỏ hoàn toàn quyền tự do lựa chọn bữa ăn của người dân.",
+                "evidence_en": "Adults should have the right to make personal decisions about their diets as long as they understand the possible health consequences. Not everyone consumes fast food frequently, as some individuals only purchase it occasionally. A complete ban would restrict the choices of responsible consumers who can control their eating habits. Governments should provide reliable nutritional information rather than completely removing people's freedom to choose their meals.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "have the right to",
+                      "vi": "có quyền làm gì"
+                    },
+                    {
+                      "en": "make personal decisions",
+                      "vi": "đưa ra quyết định cá nhân"
+                    },
+                    {
+                      "en": "as long as",
+                      "vi": "miễn là"
+                    },
+                    {
+                      "en": "health consequences",
+                      "vi": "hậu quả sức khỏe"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "consume frequently",
+                      "vi": "tiêu thụ thường xuyên"
+                    },
+                    {
+                      "en": "individuals",
+                      "vi": "các cá nhân"
+                    },
+                    {
+                      "en": "purchase occasionally",
+                      "vi": "mua thỉnh thoảng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "restrict the choices",
+                      "vi": "hạn chế sự lựa chọn"
+                    },
+                    {
+                      "en": "responsible consumers",
+                      "vi": "người tiêu dùng có trách nhiệm"
+                    },
+                    {
+                      "en": "control their eating habits",
+                      "vi": "kiểm soát thói quen ăn uống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reliable nutritional information",
+                      "vi": "thông tin dinh dưỡng đáng tin cậy"
+                    },
+                    {
+                      "en": "rather than",
+                      "vi": "thay vì"
+                    },
+                    {
+                      "en": "freedom to choose",
+                      "vi": "quyền tự do lựa chọn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "have the freedom to",
+                    "vi": "có quyền tự do làm gì"
+                  },
+                  {
+                    "en": "choose their own food",
+                    "vi": "lựa chọn thực phẩm cho bản thân"
+                  },
+                  {
+                    "en": "personal choice",
+                    "vi": "sự lựa chọn cá nhân"
+                  },
+                  {
+                    "en": "have the right to",
+                    "vi": "có quyền làm gì"
+                  },
+                  {
+                    "en": "make personal decisions",
+                    "vi": "đưa ra quyết định cá nhân"
+                  },
+                  {
+                    "en": "as long as",
+                    "vi": "miễn là"
+                  },
+                  {
+                    "en": "health consequences",
+                    "vi": "hậu quả sức khỏe"
+                  },
+                  {
+                    "en": "consume frequently",
+                    "vi": "tiêu thụ thường xuyên"
+                  },
+                  {
+                    "en": "individuals",
+                    "vi": "các cá nhân"
+                  },
+                  {
+                    "en": "purchase occasionally",
+                    "vi": "mua thỉnh thoảng"
+                  },
+                  {
+                    "en": "restrict the choices",
+                    "vi": "hạn chế sự lựa chọn"
+                  },
+                  {
+                    "en": "responsible consumers",
+                    "vi": "người tiêu dùng có trách nhiệm"
+                  },
+                  {
+                    "en": "control their eating habits",
+                    "vi": "kiểm soát thói quen ăn uống"
+                  },
+                  {
+                    "en": "reliable nutritional information",
+                    "vi": "thông tin dinh dưỡng đáng tin cậy"
+                  },
+                  {
+                    "en": "rather than",
+                    "vi": "thay vì"
+                  },
+                  {
+                    "en": "freedom to choose",
+                    "vi": "quyền tự do lựa chọn"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 02: THỨC ĂN NHANH TIỆN LỢI CHO NGƯỜI CÓ LỐI SỐNG BẬN RỘN",
+                "point_vi": "Thức ăn nhanh rất tiện lợi đối với những người có lối sống bận rộn.",
+                "point_en": "Fast food is convenient for people with busy lifestyles.",
+                "point_collocations": [
+                  {
+                    "en": "fast food",
+                    "vi": "thức ăn nhanh"
+                  },
+                  {
+                    "en": "convenient for",
+                    "vi": "tiện lợi đối với"
+                  },
+                  {
+                    "en": "busy lifestyles",
+                    "vi": "lối sống bận rộn"
+                  }
+                ],
+                "evidence_vi": "Những người có công việc đòi hỏi cao hoặc nhiều trách nhiệm học tập có thể gặp khó khăn trong việc nấu ăn mỗi ngày. Các nhà hàng thức ăn nhanh cung cấp dịch vụ nhanh chóng, vì vậy khách hàng có thể mua bữa ăn mà không tốn nhiều thời gian nấu nướng. Vị trí thuận tiện của các cửa hàng này cũng biến chúng thành lựa chọn thiết thực cho những người đang đi công tác hoặc làm việc bên ngoài. Thay vì cấm các doanh nghiệp này, chính quyền nên khuyến khích họ cung cấp những lựa chọn lành mạnh và cân bằng hơn.",
+                "evidence_en": "People with demanding jobs or academic responsibilities may struggle to prepare meals every day. Fast-food restaurants offer quick services, so customers can purchase meals without spending much time cooking. Their convenient locations also make them a practical choice for people who are travelling or working outside their homes. Instead of banning these businesses, authorities should encourage them to provide healthier and more balanced options.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "demanding jobs",
+                      "vi": "công việc đòi hỏi cao"
+                    },
+                    {
+                      "en": "academic responsibilities",
+                      "vi": "trách nhiệm học tập"
+                    },
+                    {
+                      "en": "struggle to",
+                      "vi": "gặp khó khăn trong việc"
+                    },
+                    {
+                      "en": "prepare meals",
+                      "vi": "chuẩn bị bữa ăn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "offer quick services",
+                      "vi": "cung cấp dịch vụ nhanh chóng"
+                    },
+                    {
+                      "en": "purchase meals",
+                      "vi": "mua bữa ăn"
+                    },
+                    {
+                      "en": "without spending much time",
+                      "vi": "mà không tốn nhiều thời gian"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "convenient locations",
+                      "vi": "vị trí thuận tiện"
+                    },
+                    {
+                      "en": "practical choice",
+                      "vi": "lựa chọn thiết thực"
+                    },
+                    {
+                      "en": "working outside their homes",
+                      "vi": "làm việc bên ngoài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "instead of banning",
+                      "vi": "thay vì cấm"
+                    },
+                    {
+                      "en": "authorities",
+                      "vi": "chính quyền, cơ quan chức năng"
+                    },
+                    {
+                      "en": "balanced options",
+                      "vi": "những lựa chọn cân bằng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "fast food",
+                    "vi": "thức ăn nhanh"
+                  },
+                  {
+                    "en": "convenient for",
+                    "vi": "tiện lợi đối với"
+                  },
+                  {
+                    "en": "busy lifestyles",
+                    "vi": "lối sống bận rộn"
+                  },
+                  {
+                    "en": "demanding jobs",
+                    "vi": "công việc đòi hỏi cao"
+                  },
+                  {
+                    "en": "academic responsibilities",
+                    "vi": "trách nhiệm học tập"
+                  },
+                  {
+                    "en": "struggle to",
+                    "vi": "gặp khó khăn trong việc"
+                  },
+                  {
+                    "en": "prepare meals",
+                    "vi": "chuẩn bị bữa ăn"
+                  },
+                  {
+                    "en": "offer quick services",
+                    "vi": "cung cấp dịch vụ nhanh chóng"
+                  },
+                  {
+                    "en": "purchase meals",
+                    "vi": "mua bữa ăn"
+                  },
+                  {
+                    "en": "without spending much time",
+                    "vi": "mà không tốn nhiều thời gian"
+                  },
+                  {
+                    "en": "convenient locations",
+                    "vi": "vị trí thuận tiện"
+                  },
+                  {
+                    "en": "practical choice",
+                    "vi": "lựa chọn thiết thực"
+                  },
+                  {
+                    "en": "working outside their homes",
+                    "vi": "làm việc bên ngoài"
+                  },
+                  {
+                    "en": "instead of banning",
+                    "vi": "thay vì cấm"
+                  },
+                  {
+                    "en": "authorities",
+                    "vi": "chính quyền, cơ quan chức năng"
+                  },
+                  {
+                    "en": "balanced options",
+                    "vi": "những lựa chọn cân bằng"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 03: CẤM HOÀN TOÀN ẢNH HƯỞNG TIÊU CỰC ĐẾN DOANH NGHIỆP VÀ VIỆC LÀM",
+                "point_vi": "Việc cấm hoàn toàn có thể ảnh hưởng tiêu cực đến doanh nghiệp và việc làm.",
+                "point_en": "A complete ban could negatively affect businesses and employment.",
+                "point_collocations": [
+                  {
+                    "en": "a complete ban",
+                    "vi": "việc cấm hoàn toàn"
+                  },
+                  {
+                    "en": "negatively affect",
+                    "vi": "ảnh hưởng tiêu cực đến"
+                  },
+                  {
+                    "en": "businesses and employment",
+                    "vi": "doanh nghiệp và việc làm"
+                  }
+                ],
+                "evidence_vi": "Ngành công nghiệp thức ăn nhanh tuyển dụng một lượng lớn nhân lực trong các lĩnh vực như chế biến thực phẩm, chăm sóc khách hàng, vận chuyển và giao hàng. Một lệnh cấm hoàn toàn có thể buộc nhiều doanh nghiệp phải đóng cửa và khiến nhân viên của họ rơi vào cảnh thất nghiệp. Các chủ nhà hàng nhỏ cũng có thể mất đi nguồn thu nhập chính, đặc biệt nếu họ phụ thuộc nhiều vào loại hình kinh doanh này. Áp dụng các tiêu chuẩn an toàn thực phẩm và dinh dưỡng nghiêm ngặt hơn sẽ là cách tiếp cận cân bằng hơn vì nó bảo vệ sức khỏe cộng đồng mà không phá hủy cả một ngành nghề.",
+                "evidence_en": "The fast-food industry employs a large number of people in areas such as food preparation, customer service, transportation, and delivery. A complete ban could force many businesses to close and leave their employees unemployed. Small restaurant owners may also lose their main source of income, especially if they depend heavily on this type of business. Introducing stricter food safety and nutritional standards would be a more balanced approach because it could protect public health without destroying an entire industry.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "the fast-food industry",
+                      "vi": "ngành công nghiệp thức ăn nhanh"
+                    },
+                    {
+                      "en": "employ a large number of people",
+                      "vi": "tuyển dụng lượng lớn người lao động"
+                    },
+                    {
+                      "en": "food preparation",
+                      "vi": "chế biến thực phẩm"
+                    },
+                    {
+                      "en": "customer service",
+                      "vi": "chăm sóc khách hàng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "force somebody to V",
+                      "vi": "buộc ai phải làm gì"
+                    },
+                    {
+                      "en": "close",
+                      "vi": "đóng cửa"
+                    },
+                    {
+                      "en": "leave employees unemployed",
+                      "vi": "khiến nhân viên bị thất nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "small restaurant owners",
+                      "vi": "chủ nhà hàng nhỏ"
+                    },
+                    {
+                      "en": "main source of income",
+                      "vi": "nguồn thu nhập chính"
+                    },
+                    {
+                      "en": "depend heavily on",
+                      "vi": "phụ thuộc nhiều vào"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "food safety and nutritional standards",
+                      "vi": "tiêu chuẩn an toàn thực phẩm và dinh dưỡng"
+                    },
+                    {
+                      "en": "balanced approach",
+                      "vi": "cách tiếp cận cân bằng"
+                    },
+                    {
+                      "en": "protect public health",
+                      "vi": "bảo vệ sức khỏe cộng đồng"
+                    },
+                    {
+                      "en": "entire industry",
+                      "vi": "cả một ngành công nghiệp"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "a complete ban",
+                    "vi": "việc cấm hoàn toàn"
+                  },
+                  {
+                    "en": "negatively affect",
+                    "vi": "ảnh hưởng tiêu cực đến"
+                  },
+                  {
+                    "en": "businesses and employment",
+                    "vi": "doanh nghiệp và việc làm"
+                  },
+                  {
+                    "en": "the fast-food industry",
+                    "vi": "ngành công nghiệp thức ăn nhanh"
+                  },
+                  {
+                    "en": "employ a large number of people",
+                    "vi": "tuyển dụng lượng lớn người lao động"
+                  },
+                  {
+                    "en": "food preparation",
+                    "vi": "chế biến thực phẩm"
+                  },
+                  {
+                    "en": "customer service",
+                    "vi": "chăm sóc khách hàng"
+                  },
+                  {
+                    "en": "force somebody to V",
+                    "vi": "buộc ai phải làm gì"
+                  },
+                  {
+                    "en": "close",
+                    "vi": "đóng cửa"
+                  },
+                  {
+                    "en": "leave employees unemployed",
+                    "vi": "khiến nhân viên bị thất nghiệp"
+                  },
+                  {
+                    "en": "small restaurant owners",
+                    "vi": "chủ nhà hàng nhỏ"
+                  },
+                  {
+                    "en": "main source of income",
+                    "vi": "nguồn thu nhập chính"
+                  },
+                  {
+                    "en": "depend heavily on",
+                    "vi": "phụ thuộc nhiều vào"
+                  },
+                  {
+                    "en": "food safety and nutritional standards",
+                    "vi": "tiêu chuẩn an toàn thực phẩm và dinh dưỡng"
+                  },
+                  {
+                    "en": "balanced approach",
+                    "vi": "cách tiếp cận cân bằng"
+                  },
+                  {
+                    "en": "protect public health",
+                    "vi": "bảo vệ sức khỏe cộng đồng"
+                  },
+                  {
+                    "en": "entire industry",
+                    "vi": "cả một ngành công nghiệp"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 04: CHÍNH PHỦ CÓ THỂ KIỂM SOÁT CHẤT LƯỢNG THAY VÌ CẤM",
+                "point_vi": "Chính phủ có thể kiểm soát chất lượng thức ăn nhanh thay vì cấm chúng.",
+                "point_en": "Governments can control the quality of fast food instead of banning it.",
+                "point_collocations": [
+                  {
+                    "en": "control the quality of",
+                    "vi": "kiểm soát chất lượng của"
+                  },
+                  {
+                    "en": "instead of",
+                    "vi": "thay vì"
+                  },
+                  {
+                    "en": "banning it",
+                    "vi": "cấm nó"
+                  }
+                ],
+                "evidence_vi": "Chính phủ có thể ban hành các quy định nghiêm ngặt để đảm bảo doanh nghiệp thức ăn nhanh tuân thủ đúng tiêu chuẩn an toàn thực phẩm. Các nhà hàng có thể được yêu cầu hiển thị thông tin dinh dưỡng để khách hàng đưa ra quyết định sáng suốt. Các đợt thanh tra định kỳ có thể giúp cơ quan chức năng phát hiện những doanh nghiệp sử dụng nguyên liệu kém chất lượng hoặc vi phạm yêu cầu vệ sinh. Những biện pháp này có thể giảm thiểu rủi ro sức khỏe trong khi vẫn cho phép người tiêu dùng tiếp tục mua thức ăn nhanh một cách có trách nhiệm.",
+                "evidence_en": "Governments can introduce strict regulations to ensure that fast-food businesses follow appropriate food safety standards. Restaurants can be required to display nutritional information so customers can make informed decisions. Regular inspections can help authorities identify businesses that use poor-quality ingredients or violate hygiene requirements. These measures could reduce health risks while allowing consumers to continue purchasing fast food responsibly.",
                 "evidence_collocations": [
                   [
                     {
@@ -389364,194 +389548,258 @@ const ESSAY_DATA = [
                       "vi": "ban hành quy định nghiêm ngặt"
                     },
                     {
-                      "en": "quality of food",
-                      "vi": "chất lượng thực phẩm"
+                      "en": "ensure that",
+                      "vi": "đảm bảo rằng"
+                    },
+                    {
+                      "en": "food safety standards",
+                      "vi": "tiêu chuẩn an toàn thực phẩm"
                     }
                   ],
                   [
                     {
-                      "en": "display clear information",
-                      "vi": "hiển thị thông tin rõ ràng"
+                      "en": "be required to",
+                      "vi": "được yêu cầu"
                     },
                     {
-                      "en": "compare products",
-                      "vi": "so sánh sản phẩm"
+                      "en": "display nutritional information",
+                      "vi": "hiển thị thông tin dinh dưỡng"
+                    },
+                    {
+                      "en": "make informed decisions",
+                      "vi": "đưa ra quyết định sáng suốt"
                     }
                   ],
                   [
                     {
-                      "en": "restrict unsafe ingredients",
-                      "vi": "hạn chế thành phần kém an toàn"
+                      "en": "regular inspections",
+                      "vi": "các đợt thanh tra định kỳ"
                     },
                     {
-                      "en": "food safety regulations",
-                      "vi": "quy định an toàn thực phẩm"
+                      "en": "poor-quality ingredients",
+                      "vi": "nguyên liệu kém chất lượng"
+                    },
+                    {
+                      "en": "violate hygiene requirements",
+                      "vi": "vi phạm yêu cầu vệ sinh"
                     }
                   ],
                   [
                     {
-                      "en": "protect public health",
-                      "vi": "bảo vệ sức khỏe cộng đồng"
+                      "en": "reduce health risks",
+                      "vi": "giảm thiểu rủi ro sức khỏe"
                     },
                     {
-                      "en": "operating legally",
-                      "vi": "hoạt động hợp pháp"
+                      "en": "continue purchasing",
+                      "vi": "tiếp tục mua"
+                    },
+                    {
+                      "en": "responsibly",
+                      "vi": "một cách có trách nhiệm"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "strict quality regulations",
-                    "vi": "quy định chất lượng chặt chẽ"
+                    "en": "control the quality of",
+                    "vi": "kiểm soát chất lượng của"
                   },
                   {
-                    "en": "transparent food labelling",
-                    "vi": "ghi nhãn thực phẩm minh bạch"
+                    "en": "instead of",
+                    "vi": "thay vì"
                   },
                   {
-                    "en": "outright ban",
-                    "vi": "lệnh cấm hoàn toàn"
+                    "en": "banning it",
+                    "vi": "cấm nó"
                   },
                   {
                     "en": "introduce strict regulations",
                     "vi": "ban hành quy định nghiêm ngặt"
                   },
                   {
-                    "en": "quality of food",
-                    "vi": "chất lượng thực phẩm"
+                    "en": "ensure that",
+                    "vi": "đảm bảo rằng"
                   },
                   {
-                    "en": "display clear information",
-                    "vi": "hiển thị thông tin rõ ràng"
+                    "en": "food safety standards",
+                    "vi": "tiêu chuẩn an toàn thực phẩm"
                   },
                   {
-                    "en": "compare products",
-                    "vi": "so sánh sản phẩm"
+                    "en": "be required to",
+                    "vi": "được yêu cầu"
                   },
                   {
-                    "en": "restrict unsafe ingredients",
-                    "vi": "hạn chế thành phần kém an toàn"
+                    "en": "display nutritional information",
+                    "vi": "hiển thị thông tin dinh dưỡng"
                   },
                   {
-                    "en": "food safety regulations",
-                    "vi": "quy định an toàn thực phẩm"
+                    "en": "make informed decisions",
+                    "vi": "đưa ra quyết định sáng suốt"
                   },
                   {
-                    "en": "protect public health",
-                    "vi": "bảo vệ sức khỏe cộng đồng"
+                    "en": "regular inspections",
+                    "vi": "các đợt thanh tra định kỳ"
                   },
                   {
-                    "en": "operating legally",
-                    "vi": "hoạt động hợp pháp"
+                    "en": "poor-quality ingredients",
+                    "vi": "nguyên liệu kém chất lượng"
+                  },
+                  {
+                    "en": "violate hygiene requirements",
+                    "vi": "vi phạm yêu cầu vệ sinh"
+                  },
+                  {
+                    "en": "reduce health risks",
+                    "vi": "giảm thiểu rủi ro sức khỏe"
+                  },
+                  {
+                    "en": "continue purchasing",
+                    "vi": "tiếp tục mua"
+                  },
+                  {
+                    "en": "responsibly",
+                    "vi": "một cách có trách nhiệm"
                   }
                 ]
               },
               {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 05: GIÁO DỤC DINH DƯỠNG HIỆU QUẢ HƠN LỆNH CẤM (NUTRITION EDUCATION OVER BANS)",
-                "point_en": "Nutrition education builds sustainable healthy habits more effectively than strict government bans.",
-                "point_vi": "Giáo dục dinh dưỡng xây dựng thói quen ăn uống lành mạnh bền vững hiệu quả hơn lệnh cấm cứng nhắc.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 05: GIÁO DỤC LÀ GIẢI PHÁP HIỆU QUẢ HƠN CHO THÓI QUEN ĂN UỐNG",
+                "point_vi": "Giáo dục là giải pháp hiệu quả hơn để cải thiện thói quen ăn uống không lành mạnh.",
+                "point_en": "Education is a more effective solution to unhealthy eating habits.",
                 "point_collocations": [
                   {
-                    "en": "nutrition education",
-                    "vi": "giáo dục dinh dưỡng"
+                    "en": "effective solution",
+                    "vi": "giải pháp hiệu quả"
                   },
                   {
-                    "en": "sustainable healthy habits",
-                    "vi": "thói quen lành mạnh bền vững"
+                    "en": "unhealthy eating habits",
+                    "vi": "thói quen ăn uống không lành mạnh"
                   },
                   {
-                    "en": "strict government bans",
-                    "vi": "lệnh cấm cứng nhắc của chính phủ"
+                    "en": "education",
+                    "vi": "giáo dục"
                   }
                 ],
-                "evidence_en": "Nutrition education helps children and adults understand the relationship between diet and long-term health.\nPeople can learn how to read food labels and identify products with too much sugar, salt, or fat.\nWhen they understand the consequences of eating fast food regularly, they can reduce their portions and choose more balanced meals.\nThis knowledge can help develop healthy eating habits in the long term, even without direct government control.",
-                "evidence_vi": "Giáo dục dinh dưỡng giúp trẻ em và người lớn hiểu mối liên hệ giữa chế độ ăn và sức khỏe dài lâu.\nNgười dân có thể học cách đọc nhãn thực phẩm và nhận diện sản phẩm có quá nhiều đường, muối hoặc chất béo.\nKhi hiểu hậu quả của việc ăn thức ăn nhanh thường xuyên, họ có thể giảm khẩu phần và chọn bữa ăn cân bằng hơn.\nKiến thức này giúp hình thành thói quen ăn uống lành mạnh bền vững ngay cả khi không có sự kiểm soát trực tiếp.",
+                "evidence_vi": "Các chiến dịch giáo dục cộng đồng có thể giúp người tiêu dùng hiểu rõ mối liên hệ giữa chế độ ăn không lành mạnh và các vấn đề sức khỏe lâu dài. Trường học có thể đưa vào các bài học dinh dưỡng để giúp trẻ nhận ra tầm quan trọng của những bữa ăn cân bằng. Khi người tiêu dùng hiểu thông tin dinh dưỡng, họ có nhiều khả năng kiểm soát thói quen ăn uống và đưa ra lựa chọn có trách nhiệm hơn. Giáo dục giải quyết gốc rễ vấn đề bằng cách thay đổi hành vi của con người thay vì chỉ loại bỏ một loại thực phẩm khỏi thị trường.",
+                "evidence_en": "Public education campaigns can help consumers understand the relationship between unhealthy diets and long-term health problems. Schools can introduce nutrition lessons to help children recognise the importance of balanced meals. When consumers understand nutritional information, they are more likely to control their eating habits and make responsible choices. Education addresses the root of the problem by changing people's behaviour rather than simply removing one type of food from the market.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "nutrition education",
-                      "vi": "giáo dục dinh dưỡng"
+                      "en": "public education campaigns",
+                      "vi": "chiến dịch giáo dục cộng đồng"
                     },
                     {
-                      "en": "long-term health",
-                      "vi": "sức khỏe lâu dài"
+                      "en": "the relationship between A and B",
+                      "vi": "mối liên hệ giữa A và B"
+                    },
+                    {
+                      "en": "long-term health problems",
+                      "vi": "các vấn đề sức khỏe lâu dài"
                     }
                   ],
                   [
                     {
-                      "en": "read food labels",
-                      "vi": "đọc nhãn thực phẩm"
+                      "en": "nutrition lessons",
+                      "vi": "các bài học về dinh dưỡng"
                     },
                     {
-                      "en": "identify products",
-                      "vi": "nhận diện sản phẩm"
+                      "en": "recognise the importance of",
+                      "vi": "nhận ra tầm quan trọng của"
+                    },
+                    {
+                      "en": "balanced meals",
+                      "vi": "những bữa ăn cân bằng"
                     }
                   ],
                   [
                     {
-                      "en": "reduce their portions",
-                      "vi": "giảm khẩu phần ăn"
+                      "en": "nutritional information",
+                      "vi": "thông tin dinh dưỡng"
                     },
                     {
-                      "en": "more balanced meals",
-                      "vi": "những bữa ăn cân bằng hơn"
+                      "en": "be more likely to",
+                      "vi": "có nhiều khả năng hơn"
+                    },
+                    {
+                      "en": "make responsible choices",
+                      "vi": "đưa ra lựa chọn có trách nhiệm"
                     }
                   ],
                   [
                     {
-                      "en": "healthy eating habits",
-                      "vi": "thói quen ăn uống lành mạnh"
+                      "en": "address the root of the problem",
+                      "vi": "giải quyết gốc rễ vấn đề"
                     },
                     {
-                      "en": "direct government control",
-                      "vi": "sự kiểm soát trực tiếp của chính phủ"
+                      "en": "change people's behaviour",
+                      "vi": "thay đổi hành vi của con người"
+                    },
+                    {
+                      "en": "remove from the market",
+                      "vi": "loại bỏ khỏi thị trường"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "nutrition education",
-                    "vi": "giáo dục dinh dưỡng"
+                    "en": "effective solution",
+                    "vi": "giải pháp hiệu quả"
                   },
                   {
-                    "en": "sustainable healthy habits",
-                    "vi": "thói quen lành mạnh bền vững"
+                    "en": "unhealthy eating habits",
+                    "vi": "thói quen ăn uống không lành mạnh"
                   },
                   {
-                    "en": "strict government bans",
-                    "vi": "lệnh cấm cứng nhắc của chính phủ"
+                    "en": "education",
+                    "vi": "giáo dục"
                   },
                   {
-                    "en": "nutrition education",
-                    "vi": "giáo dục dinh dưỡng"
+                    "en": "public education campaigns",
+                    "vi": "chiến dịch giáo dục cộng đồng"
                   },
                   {
-                    "en": "long-term health",
-                    "vi": "sức khỏe lâu dài"
+                    "en": "the relationship between A and B",
+                    "vi": "mối liên hệ giữa A và B"
                   },
                   {
-                    "en": "read food labels",
-                    "vi": "đọc nhãn thực phẩm"
+                    "en": "long-term health problems",
+                    "vi": "các vấn đề sức khỏe lâu dài"
                   },
                   {
-                    "en": "identify products",
-                    "vi": "nhận diện sản phẩm"
+                    "en": "nutrition lessons",
+                    "vi": "các bài học về dinh dưỡng"
                   },
                   {
-                    "en": "reduce their portions",
-                    "vi": "giảm khẩu phần ăn"
+                    "en": "recognise the importance of",
+                    "vi": "nhận ra tầm quan trọng của"
                   },
                   {
-                    "en": "more balanced meals",
-                    "vi": "những bữa ăn cân bằng hơn"
+                    "en": "balanced meals",
+                    "vi": "những bữa ăn cân bằng"
                   },
                   {
-                    "en": "healthy eating habits",
-                    "vi": "thói quen ăn uống lành mạnh"
+                    "en": "nutritional information",
+                    "vi": "thông tin dinh dưỡng"
                   },
                   {
-                    "en": "direct government control",
-                    "vi": "sự kiểm soát trực tiếp của chính phủ"
+                    "en": "be more likely to",
+                    "vi": "có nhiều khả năng hơn"
+                  },
+                  {
+                    "en": "make responsible choices",
+                    "vi": "đưa ra lựa chọn có trách nhiệm"
+                  },
+                  {
+                    "en": "address the root of the problem",
+                    "vi": "giải quyết gốc rễ vấn đề"
+                  },
+                  {
+                    "en": "change people's behaviour",
+                    "vi": "thay đổi hành vi của con người"
+                  },
+                  {
+                    "en": "remove from the market",
+                    "vi": "loại bỏ khỏi thị trường"
                   }
                 ]
               }
@@ -390092,21 +390340,25 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: BẢO VỆ QUYỀN TỰ DO LỰA CHỌN THỰC PHẨM (PROTECTING FREEDOM OF CHOICE)",
-                    "point_en": "People should have the freedom to choose their own food instead of having the government ban certain products completely.",
-                    "point_vi": "Người dân nên có quyền tự chọn thực phẩm của mình thay vì bị chính phủ cấm hoàn toàn một số sản phẩm.",
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: MỌI NGƯỜI NÊN CÓ QUYỀN TỰ DO LỰA CHỌN THỰC PHẨM",
+                    "point_vi": "Mọi người nên có quyền tự do lựa chọn thực phẩm cho bản thân.",
+                    "point_en": "People should have the freedom to choose their own food.",
                     "point_collocations": [
                       {
-                        "en": "freedom to choose",
-                        "vi": "quyền tự do lựa chọn"
+                        "en": "have the freedom to",
+                        "vi": "có quyền tự do làm gì"
                       },
                       {
-                        "en": "ban certain products completely",
-                        "vi": "cấm hoàn toàn một số sản phẩm"
+                        "en": "choose their own food",
+                        "vi": "lựa chọn thực phẩm cho bản thân"
+                      },
+                      {
+                        "en": "personal choice",
+                        "vi": "sự lựa chọn cá nhân"
                       }
                     ],
-                    "evidence_en": "People have different food preferences and nutritional needs, so they should be free to choose suitable food for themselves.\nSome people only eat fast food occasionally to save time or enjoy different flavours rather than eating it every day.\nIf fast food is completely banned, people will lose a legal and convenient food option.",
-                    "evidence_vi": "Mỗi người có sở thích ăn uống và nhu cầu dinh dưỡng khác nhau, nên họ cần được tự do chọn món ăn phù hợp.\nMột số người chỉ ăn thức ăn nhanh thỉnh thoảng để tiết kiệm thời gian hoặc đổi vị chứ không ăn hằng ngày.\nNếu thức ăn nhanh bị cấm hoàn toàn, người dân sẽ mất đi một lựa chọn ăn uống hợp pháp và tiện lợi.",
+                    "evidence_vi": "Mỗi người có sở thích ăn uống khác nhau, vì vậy họ nên được tự quyết định mình muốn ăn gì. Một số người chỉ ăn thức ăn nhanh thỉnh thoảng và không tiêu thụ chúng quá nhiều. Cấm hoàn toàn thức ăn nhanh có thể hạn chế quyền lựa chọn cá nhân của người tiêu dùng.",
+                    "evidence_en": "People have different food preferences, so they should be allowed to decide what they want to eat. Some people only eat fast food occasionally and do not consume it too much. Completely banning fast food may limit consumers' personal freedom of choice.",
                     "evidence_collocations": [
                       [
                         {
@@ -390114,514 +390366,36 @@ const ESSAY_DATA = [
                           "vi": "sở thích ăn uống"
                         },
                         {
-                          "en": "nutritional needs",
-                          "vi": "nhu cầu dinh dưỡng"
+                          "en": "be allowed to",
+                          "vi": "được phép"
                         },
                         {
-                          "en": "choose suitable food",
-                          "vi": "chọn thực phẩm phù hợp"
+                          "en": "decide what to eat",
+                          "vi": "quyết định ăn gì"
                         }
                       ],
                       [
                         {
-                          "en": "eat fast food occasionally",
-                          "vi": "thỉnh thoảng ăn thức ăn nhanh"
+                          "en": "eat fast food",
+                          "vi": "ăn thức ăn nhanh"
                         },
                         {
-                          "en": "save time",
-                          "vi": "tiết kiệm thời gian"
+                          "en": "occasionally",
+                          "vi": "thỉnh thoảng"
                         },
                         {
-                          "en": "enjoy different flavours",
-                          "vi": "thưởng thức hương vị khác nhau"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "completely banned",
-                          "vi": "bị cấm hoàn toàn"
-                        },
-                        {
-                          "en": "convenient food option",
-                          "vi": "lựa chọn ăn uống tiện lợi"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "freedom to choose",
-                        "vi": "quyền tự do lựa chọn"
-                      },
-                      {
-                        "en": "ban certain products completely",
-                        "vi": "cấm hoàn toàn một số sản phẩm"
-                      },
-                      {
-                        "en": "food preferences",
-                        "vi": "sở thích ăn uống"
-                      },
-                      {
-                        "en": "nutritional needs",
-                        "vi": "nhu cầu dinh dưỡng"
-                      },
-                      {
-                        "en": "choose suitable food",
-                        "vi": "chọn thực phẩm phù hợp"
-                      },
-                      {
-                        "en": "eat fast food occasionally",
-                        "vi": "thỉnh thoảng ăn thức ăn nhanh"
-                      },
-                      {
-                        "en": "save time",
-                        "vi": "tiết kiệm thời gian"
-                      },
-                      {
-                        "en": "enjoy different flavours",
-                        "vi": "thưởng thức hương vị khác nhau"
-                      },
-                      {
-                        "en": "completely banned",
-                        "vi": "bị cấm hoàn toàn"
-                      },
-                      {
-                        "en": "convenient food option",
-                        "vi": "lựa chọn ăn uống tiện lợi"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: ĐÁP ỨNG NHU CẦU CỦA NHỮNG NGƯỜI BẬN RỘN (MEETING THE NEEDS OF BUSY PEOPLE)",
-                    "point_en": "Fast food provides quick and convenient meals for people with busy schedules.",
-                    "point_vi": "Thức ăn nhanh cung cấp những bữa ăn nhanh chóng và thuận tiện cho người có lịch trình bận rộn.",
-                    "point_collocations": [
-                      {
-                        "en": "quick and convenient meals",
-                        "vi": "bữa ăn nhanh chóng và thuận tiện"
-                      },
-                      {
-                        "en": "busy schedules",
-                        "vi": "lịch trình bận rộn"
-                      }
-                    ],
-                    "evidence_en": "Office workers and employees often do not have much time to prepare meals at home.\nThey can buy fast food quickly on their way to work or during lunch breaks.\nIf this type of food is banned, busy people may find it more difficult to get quick and convenient meals.",
-                    "evidence_vi": "Nhân viên văn phòng và người lao động thường không có nhiều thời gian nấu ăn tại nhà.\nHọ có thể mua thức ăn nhanh rất tiện trên đường đi làm hoặc trong giờ nghỉ trưa.\nNếu loại thực phẩm này bị cấm, người bận rộn sẽ khó tìm được bữa ăn nhanh gọn hơn.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "office workers",
-                          "vi": "nhân viên văn phòng"
-                        },
-                        {
-                          "en": "prepare meals at home",
-                          "vi": "chuẩn bị bữa ăn tại nhà"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "buy fast food quickly",
-                          "vi": "mua thức ăn nhanh gọn"
-                        },
-                        {
-                          "en": "lunch breaks",
-                          "vi": "giờ nghỉ trưa"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "busy people",
-                          "vi": "những người bận rộn"
-                        },
-                        {
-                          "en": "quick and convenient meals",
-                          "vi": "bữa ăn nhanh chóng và tiện lợi"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "quick and convenient meals",
-                        "vi": "bữa ăn nhanh chóng và thuận tiện"
-                      },
-                      {
-                        "en": "busy schedules",
-                        "vi": "lịch trình bận rộn"
-                      },
-                      {
-                        "en": "office workers",
-                        "vi": "nhân viên văn phòng"
-                      },
-                      {
-                        "en": "prepare meals at home",
-                        "vi": "chuẩn bị bữa ăn tại nhà"
-                      },
-                      {
-                        "en": "buy fast food quickly",
-                        "vi": "mua thức ăn nhanh gọn"
-                      },
-                      {
-                        "en": "lunch breaks",
-                        "vi": "giờ nghỉ trưa"
-                      },
-                      {
-                        "en": "busy people",
-                        "vi": "những người bận rộn"
-                      },
-                      {
-                        "en": "quick and convenient meals",
-                        "vi": "bữa ăn nhanh chóng và tiện lợi"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: BẢO VỆ VIỆC LÀM VÀ HOẠT ĐỘNG KINH DOANH (PROTECTING JOBS AND BUSINESSES)",
-                    "point_en": "Completely banning fast food may negatively affect workers and businesses in the food industry.",
-                    "point_vi": "Cấm hoàn toàn thức ăn nhanh có thể gây tác động tiêu cực đến người lao động và doanh nghiệp trong ngành thực phẩm.",
-                    "point_collocations": [
-                      {
-                        "en": "negatively affect workers",
-                        "vi": "tác động tiêu cực đến người lao động"
-                      },
-                      {
-                        "en": "food industry",
-                        "vi": "ngành công nghiệp thực phẩm"
-                      }
-                    ],
-                    "evidence_en": "Many fast food restaurants and shops provide jobs for cooks, waiters, and delivery workers.\nIf these businesses have to close, many people may lose their jobs and face financial difficulties.\nThis may also reduce the income of families in the food business.",
-                    "evidence_vi": "Nhiều nhà hàng và cửa hàng thức ăn nhanh tạo việc làm cho đầu bếp, nhân viên phục vụ và nhân viên giao hàng.\nNếu các cửa hàng này phải đóng cửa, nhiều người có thể mất việc và gặp khó khăn tài chính.\nĐiều này cũng làm giảm thu nhập của các gia đình đang làm việc trong ngành thực phẩm.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "fast food restaurants",
-                          "vi": "nhà hàng thức ăn nhanh"
-                        },
-                        {
-                          "en": "provide jobs",
-                          "vi": "tạo việc làm"
-                        },
-                        {
-                          "en": "delivery workers",
-                          "vi": "nhân viên giao hàng"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "lose their jobs",
-                          "vi": "mất việc làm"
-                        },
-                        {
-                          "en": "face financial difficulties",
-                          "vi": "gặp khó khăn tài chính"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "reduce the income",
-                          "vi": "làm giảm thu nhập"
-                        },
-                        {
-                          "en": "food business",
-                          "vi": "ngành kinh doanh thực phẩm"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "negatively affect workers",
-                        "vi": "tác động tiêu cực đến người lao động"
-                      },
-                      {
-                        "en": "food industry",
-                        "vi": "ngành công nghiệp thực phẩm"
-                      },
-                      {
-                        "en": "fast food restaurants",
-                        "vi": "nhà hàng thức ăn nhanh"
-                      },
-                      {
-                        "en": "provide jobs",
-                        "vi": "tạo việc làm"
-                      },
-                      {
-                        "en": "delivery workers",
-                        "vi": "nhân viên giao hàng"
-                      },
-                      {
-                        "en": "lose their jobs",
-                        "vi": "mất việc làm"
-                      },
-                      {
-                        "en": "face financial difficulties",
-                        "vi": "gặp khó khăn tài chính"
-                      },
-                      {
-                        "en": "reduce the income",
-                        "vi": "làm giảm thu nhập"
-                      },
-                      {
-                        "en": "food business",
-                        "vi": "ngành kinh doanh thực phẩm"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: KIỂM SOÁT TÁC HẠI BẰNG BIỆN PHÁP PHÙ HỢP HƠN (USING BETTER REGULATORY MEASURES)",
-                    "point_en": "Governments can reduce the harmful effects of fast food by controlling food quality and requiring clear nutritional information.",
-                    "point_vi": "Chính phủ có thể giảm tác hại của thức ăn nhanh bằng cách kiểm soát chất lượng thực phẩm và yêu cầu cung cấp thông tin dinh dưỡng rõ ràng.",
-                    "point_collocations": [
-                      {
-                        "en": "harmful effects",
-                        "vi": "tác hại"
-                      },
-                      {
-                        "en": "controlling food quality",
-                        "vi": "kiểm soát chất lượng thực phẩm"
-                      },
-                      {
-                        "en": "clear nutritional information",
-                        "vi": "thông tin dinh dưỡng rõ ràng"
-                      }
-                    ],
-                    "evidence_en": "Governments can require restaurants to use safe ingredients and maintain food hygiene.\nRestaurants can be required to show the amounts of calories, sugar, salt, and fat in each product.\nAs a result, consumers can better understand their chosen food and make healthier decisions.",
-                    "evidence_vi": "Chính phủ có thể yêu cầu nhà hàng dùng nguyên liệu an toàn và đảm bảo vệ sinh thực phẩm.\nCác cửa hàng có thể phải ghi rõ lượng calo, đường, muối và chất béo trong mỗi món.\nNhờ đó, người tiêu dùng hiểu rõ món ăn mình chọn hơn và đưa ra quyết định lành mạnh hơn.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "use safe ingredients",
-                          "vi": "sử dụng nguyên liệu an toàn"
-                        },
-                        {
-                          "en": "maintain food hygiene",
-                          "vi": "đảm bảo vệ sinh thực phẩm"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "required to show",
-                          "vi": "bắt buộc hiển thị"
-                        },
-                        {
-                          "en": "amounts of calories",
-                          "vi": "lượng calo"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "chosen food",
-                          "vi": "món ăn đã chọn"
-                        },
-                        {
-                          "en": "make healthier decisions",
-                          "vi": "đưa ra quyết định lành mạnh hơn"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "harmful effects",
-                        "vi": "tác hại"
-                      },
-                      {
-                        "en": "controlling food quality",
-                        "vi": "kiểm soát chất lượng thực phẩm"
-                      },
-                      {
-                        "en": "clear nutritional information",
-                        "vi": "thông tin dinh dưỡng rõ ràng"
-                      },
-                      {
-                        "en": "use safe ingredients",
-                        "vi": "sử dụng nguyên liệu an toàn"
-                      },
-                      {
-                        "en": "maintain food hygiene",
-                        "vi": "đảm bảo vệ sinh thực phẩm"
-                      },
-                      {
-                        "en": "required to show",
-                        "vi": "bắt buộc hiển thị"
-                      },
-                      {
-                        "en": "amounts of calories",
-                        "vi": "lượng calo"
-                      },
-                      {
-                        "en": "chosen food",
-                        "vi": "món ăn đã chọn"
-                      },
-                      {
-                        "en": "make healthier decisions",
-                        "vi": "đưa ra quyết định lành mạnh hơn"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: GIÁO DỤC DINH DƯỠNG HIỆU QUẢ HƠN LỆNH CẤM (NUTRITION EDUCATION OVER BANS)",
-                    "point_en": "Nutrition education helps people develop healthy eating habits and control their fast food consumption.",
-                    "point_vi": "Giáo dục dinh dưỡng giúp mọi người hình thành thói quen ăn uống lành mạnh và tự kiểm soát việc ăn thức ăn nhanh.",
-                    "point_collocations": [
-                      {
-                        "en": "nutrition education",
-                        "vi": "giáo dục dinh dưỡng"
-                      },
-                      {
-                        "en": "healthy eating habits",
-                        "vi": "thói quen ăn uống lành mạnh"
-                      },
-                      {
-                        "en": "fast food consumption",
-                        "vi": "việc tiêu thụ thức ăn nhanh"
-                      }
-                    ],
-                    "evidence_en": "Schools can teach students how to identify healthy and unhealthy foods.\nStudents can understand the harmful effects of eating foods with too much sugar, salt, and fat.\nWith nutritional knowledge, they can choose better food instead of relying only on bans.",
-                    "evidence_vi": "Nhà trường có thể dạy học sinh cách nhận biết thực phẩm tốt và không tốt cho sức khỏe.\nHọc sinh hiểu được tác hại của việc ăn thực phẩm chứa quá nhiều đường, muối và chất béo.\nKhi có kiến thức dinh dưỡng, các em có thể tự chọn thức ăn tốt hơn thay vì chỉ dựa vào lệnh cấm.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "teach students",
-                          "vi": "dạy học sinh"
-                        },
-                        {
-                          "en": "healthy and unhealthy foods",
-                          "vi": "thực phẩm lành mạnh và không lành mạnh"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "understand the harmful effects",
-                          "vi": "hiểu được những tác hại"
-                        },
-                        {
-                          "en": "too much sugar",
-                          "vi": "quá nhiều đường"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "nutritional knowledge",
-                          "vi": "kiến thức dinh dưỡng"
-                        },
-                        {
-                          "en": "choose better food",
-                          "vi": "chọn thực phẩm tốt hơn"
-                        },
-                        {
-                          "en": "relying only on bans",
-                          "vi": "chỉ dựa vào lệnh cấm"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "nutrition education",
-                        "vi": "giáo dục dinh dưỡng"
-                      },
-                      {
-                        "en": "healthy eating habits",
-                        "vi": "thói quen ăn uống lành mạnh"
-                      },
-                      {
-                        "en": "fast food consumption",
-                        "vi": "việc tiêu thụ thức ăn nhanh"
-                      },
-                      {
-                        "en": "teach students",
-                        "vi": "dạy học sinh"
-                      },
-                      {
-                        "en": "healthy and unhealthy foods",
-                        "vi": "thực phẩm lành mạnh và không lành mạnh"
-                      },
-                      {
-                        "en": "understand the harmful effects",
-                        "vi": "hiểu được những tác hại"
-                      },
-                      {
-                        "en": "too much sugar",
-                        "vi": "quá nhiều đường"
-                      },
-                      {
-                        "en": "nutritional knowledge",
-                        "vi": "kiến thức dinh dưỡng"
-                      },
-                      {
-                        "en": "choose better food",
-                        "vi": "chọn thực phẩm tốt hơn"
-                      },
-                      {
-                        "en": "relying only on bans",
-                        "vi": "chỉ dựa vào lệnh cấm"
-                      }
-                    ]
-                  }
-                ],
-                "drawbacks": []
-              },
-              "ideas_b2": {
-                "benefits": [
-                  {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: BẢO VỆ QUYỀN TỰ DO LỰA CHỌN THỰC PHẨM (PROTECTING FREEDOM OF CHOICE)",
-                    "point_en": "Consumers should retain the freedom to choose their own diet rather than facing a total government ban.",
-                    "point_vi": "Người tiêu dùng cần được giữ quyền tự do lựa chọn chế độ ăn uống thay vì chịu lệnh cấm toàn diện từ chính phủ.",
-                    "point_collocations": [
-                      {
-                        "en": "retain the freedom",
-                        "vi": "giữ quyền tự do"
-                      },
-                      {
-                        "en": "total government ban",
-                        "vi": "lệnh cấm toàn diện từ chính phủ"
-                      }
-                    ],
-                    "evidence_en": "The freedom to choose food is part of personal freedom, as long as consumers do not harm others.\nNot all fast food products have the same nutritional value, and their effects on health also depend on the type of food and frequency of consumption.\nWhen people control their portions and consume fast food in moderation, they can still maintain a balanced diet.\nTherefore, completely banning this type of food may unnecessarily restrict consumers' freedom of choice.",
-                    "evidence_vi": "Quyền lựa chọn thực phẩm là một phần của tự do cá nhân miễn là người tiêu dùng không gây hại cho người khác.\nKhông phải mọi món ăn nhanh đều có cùng giá trị dinh dưỡng, và tác động sức khỏe còn tùy thuộc loại món và tần suất ăn.\nKhi biết kiểm soát khẩu phần và ăn ở mức vừa phải, mọi người vẫn có thể duy trì chế độ ăn cân bằng.\nVì vậy, cấm hoàn toàn loại thực phẩm này có thể hạn chế quyền tự do lựa chọn một cách không cần thiết.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "freedom to choose food",
-                          "vi": "quyền tự do lựa chọn thực phẩm"
-                        },
-                        {
-                          "en": "personal freedom",
-                          "vi": "tự do cá nhân"
-                        },
-                        {
-                          "en": "harm others",
-                          "vi": "gây hại cho người khác"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "nutritional value",
-                          "vi": "giá trị dinh dưỡng"
-                        },
-                        {
-                          "en": "effects on health",
-                          "vi": "tác động đối với sức khỏe"
-                        },
-                        {
-                          "en": "frequency of consumption",
-                          "vi": "tần suất tiêu thụ"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "control their portions",
-                          "vi": "kiểm soát khẩu phần ăn"
-                        },
-                        {
-                          "en": "in moderation",
-                          "vi": "ở mức vừa phải"
-                        },
-                        {
-                          "en": "maintain a balanced diet",
-                          "vi": "duy trì chế độ ăn cân bằng"
+                          "en": "consume too much",
+                          "vi": "tiêu thụ quá nhiều"
                         }
                       ],
                       [
                         {
                           "en": "completely banning",
                           "vi": "cấm hoàn toàn"
+                        },
+                        {
+                          "en": "limit",
+                          "vi": "hạn chế"
                         },
                         {
                           "en": "freedom of choice",
@@ -390631,52 +390405,48 @@ const ESSAY_DATA = [
                     ],
                     "collocations": [
                       {
-                        "en": "retain the freedom",
-                        "vi": "giữ quyền tự do"
+                        "en": "have the freedom to",
+                        "vi": "có quyền tự do làm gì"
                       },
                       {
-                        "en": "total government ban",
-                        "vi": "lệnh cấm toàn diện từ chính phủ"
+                        "en": "choose their own food",
+                        "vi": "lựa chọn thực phẩm cho bản thân"
                       },
                       {
-                        "en": "freedom to choose food",
-                        "vi": "quyền tự do lựa chọn thực phẩm"
+                        "en": "personal choice",
+                        "vi": "sự lựa chọn cá nhân"
                       },
                       {
-                        "en": "personal freedom",
-                        "vi": "tự do cá nhân"
+                        "en": "food preferences",
+                        "vi": "sở thích ăn uống"
                       },
                       {
-                        "en": "harm others",
-                        "vi": "gây hại cho người khác"
+                        "en": "be allowed to",
+                        "vi": "được phép"
                       },
                       {
-                        "en": "nutritional value",
-                        "vi": "giá trị dinh dưỡng"
+                        "en": "decide what to eat",
+                        "vi": "quyết định ăn gì"
                       },
                       {
-                        "en": "effects on health",
-                        "vi": "tác động đối với sức khỏe"
+                        "en": "eat fast food",
+                        "vi": "ăn thức ăn nhanh"
                       },
                       {
-                        "en": "frequency of consumption",
-                        "vi": "tần suất tiêu thụ"
+                        "en": "occasionally",
+                        "vi": "thỉnh thoảng"
                       },
                       {
-                        "en": "control their portions",
-                        "vi": "kiểm soát khẩu phần ăn"
-                      },
-                      {
-                        "en": "in moderation",
-                        "vi": "ở mức vừa phải"
-                      },
-                      {
-                        "en": "maintain a balanced diet",
-                        "vi": "duy trì chế độ ăn cân bằng"
+                        "en": "consume too much",
+                        "vi": "tiêu thụ quá nhiều"
                       },
                       {
                         "en": "completely banning",
                         "vi": "cấm hoàn toàn"
+                      },
+                      {
+                        "en": "limit",
+                        "vi": "hạn chế"
                       },
                       {
                         "en": "freedom of choice",
@@ -390685,283 +390455,945 @@ const ESSAY_DATA = [
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: ĐÁP ỨNG NHU CẦU CỦA NHỮNG NGƯỜI BẬN RỘN (MEETING THE NEEDS OF BUSY PEOPLE)",
-                    "point_en": "Fast food serves a practical role for people with demanding work schedules and limited cooking time.",
-                    "point_vi": "Thức ăn nhanh đóng vai trò thực tế đối với những người có lịch làm việc dày đặc và ít thời gian nấu nướng.",
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: THỨC ĂN NHANH TIỆN LỢI CHO NGƯỜI CÓ LỐI SỐNG BẬN RỘN",
+                    "point_vi": "Thức ăn nhanh rất tiện lợi đối với những người có lối sống bận rộn.",
+                    "point_en": "Fast food is convenient for people with busy lifestyles.",
                     "point_collocations": [
                       {
-                        "en": "practical role",
-                        "vi": "vai trò thực tế"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
                       },
                       {
-                        "en": "demanding work schedules",
-                        "vi": "lịch làm việc dày đặc"
+                        "en": "convenient for",
+                        "vi": "tiện lợi đối với"
                       },
                       {
-                        "en": "limited cooking time",
-                        "vi": "thời gian nấu nướng hạn chế"
+                        "en": "busy lifestyles",
+                        "vi": "lối sống bận rộn"
                       }
                     ],
-                    "evidence_en": "In modern life, many people have to spend most of their time on work, studies, and family responsibilities.\nPreparing full meals at home can be time-consuming, especially for single adults and shift workers.\nFast food restaurants often offer quick service and convenient locations and help customers save time when getting meals.\nTherefore, allowing fast food to remain available can meet practical needs without necessarily encouraging excessive consumption.",
-                    "evidence_vi": "Trong cuộc sống hiện đại, nhiều người phải dành phần lớn thời gian cho công việc, học tập và trách nhiệm gia đình.\nNấu bữa ăn đầy đủ tại nhà có thể tốn nhiều thời gian, đặc biệt với người sống một mình hoặc làm theo ca.\nCửa hàng thức ăn nhanh thường phục vụ nhanh, vị trí thuận tiện và giúp khách tiết kiệm thời gian ăn uống.\nVì vậy, giữ lại thức ăn nhanh giúp đáp ứng nhu cầu thực tế mà không nhất thiết khuyến khích tiêu thụ quá mức.",
+                    "evidence_vi": "Nhiều nhân viên văn phòng và sinh viên có lịch trình bận rộn nên không có nhiều thời gian nấu ăn. Thức ăn nhanh giúp họ tiết kiệm thời gian khi cần ăn uống trong giờ nghỉ ngắn. Các cửa hàng thức ăn nhanh thường có nhiều chi nhánh và dễ tìm thấy ở những khu vực đông dân cư.",
+                    "evidence_en": "Many office workers and students have busy schedules, so they do not have much time to cook. Fast food helps them save time when they need to eat during short breaks. Fast-food restaurants often have many branches and are easy to find in crowded areas.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "modern life",
-                          "vi": "cuộc sống hiện đại"
+                          "en": "office workers",
+                          "vi": "nhân viên văn phòng"
                         },
                         {
-                          "en": "family responsibilities",
-                          "vi": "trách nhiệm gia đình"
+                          "en": "busy schedules",
+                          "vi": "lịch trình bận rộn"
+                        },
+                        {
+                          "en": "cook",
+                          "vi": "nấu ăn"
                         }
                       ],
                       [
                         {
-                          "en": "preparing full meals",
-                          "vi": "chuẩn bị bữa ăn đầy đủ"
-                        },
-                        {
-                          "en": "single adults",
-                          "vi": "người trưởng thành độc thân"
-                        },
-                        {
-                          "en": "shift workers",
-                          "vi": "người lao động làm theo ca"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "offer quick service",
-                          "vi": "cung cấp dịch vụ nhanh chóng"
-                        },
-                        {
-                          "en": "convenient locations",
-                          "vi": "vị trí thuận tiện"
+                          "en": "fast food",
+                          "vi": "thức ăn nhanh"
                         },
                         {
                           "en": "save time",
                           "vi": "tiết kiệm thời gian"
+                        },
+                        {
+                          "en": "short breaks",
+                          "vi": "giờ nghỉ ngắn"
                         }
                       ],
                       [
                         {
-                          "en": "meet practical needs",
-                          "vi": "đáp ứng nhu cầu thực tế"
+                          "en": "branches",
+                          "vi": "chi nhánh"
                         },
                         {
-                          "en": "excessive consumption",
-                          "vi": "tiêu thụ quá mức"
+                          "en": "easy to find",
+                          "vi": "dễ tìm thấy"
+                        },
+                        {
+                          "en": "crowded areas",
+                          "vi": "khu vực đông dân cư"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "practical role",
-                        "vi": "vai trò thực tế"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
                       },
                       {
-                        "en": "demanding work schedules",
-                        "vi": "lịch làm việc dày đặc"
+                        "en": "convenient for",
+                        "vi": "tiện lợi đối với"
                       },
                       {
-                        "en": "limited cooking time",
-                        "vi": "thời gian nấu nướng hạn chế"
+                        "en": "busy lifestyles",
+                        "vi": "lối sống bận rộn"
                       },
                       {
-                        "en": "modern life",
-                        "vi": "cuộc sống hiện đại"
+                        "en": "office workers",
+                        "vi": "nhân viên văn phòng"
                       },
                       {
-                        "en": "family responsibilities",
-                        "vi": "trách nhiệm gia đình"
+                        "en": "busy schedules",
+                        "vi": "lịch trình bận rộn"
                       },
                       {
-                        "en": "preparing full meals",
-                        "vi": "chuẩn bị bữa ăn đầy đủ"
+                        "en": "cook",
+                        "vi": "nấu ăn"
                       },
                       {
-                        "en": "single adults",
-                        "vi": "người trưởng thành độc thân"
-                      },
-                      {
-                        "en": "shift workers",
-                        "vi": "người lao động làm theo ca"
-                      },
-                      {
-                        "en": "offer quick service",
-                        "vi": "cung cấp dịch vụ nhanh chóng"
-                      },
-                      {
-                        "en": "convenient locations",
-                        "vi": "vị trí thuận tiện"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
                       },
                       {
                         "en": "save time",
                         "vi": "tiết kiệm thời gian"
                       },
                       {
-                        "en": "meet practical needs",
-                        "vi": "đáp ứng nhu cầu thực tế"
+                        "en": "short breaks",
+                        "vi": "giờ nghỉ ngắn"
                       },
                       {
-                        "en": "excessive consumption",
-                        "vi": "tiêu thụ quá mức"
+                        "en": "branches",
+                        "vi": "chi nhánh"
+                      },
+                      {
+                        "en": "easy to find",
+                        "vi": "dễ tìm thấy"
+                      },
+                      {
+                        "en": "crowded areas",
+                        "vi": "khu vực đông dân cư"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: BẢO VỆ VIỆC LÀM VÀ HOẠT ĐỘNG KINH DOANH (PROTECTING JOBS AND BUSINESSES)",
-                    "point_en": "A total ban on fast food would threaten millions of jobs and disrupt businesses across the food service sector.",
-                    "point_vi": "Lệnh cấm hoàn toàn thức ăn nhanh sẽ đe dọa hàng triệu việc làm và gây xáo trộn cho các doanh nghiệp ngành dịch vụ ăn uống.",
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: CẤM HOÀN TOÀN ẢNH HƯỞNG TIÊU CỰC ĐẾN DOANH NGHIỆP VÀ VIỆC LÀM",
+                    "point_vi": "Việc cấm hoàn toàn có thể ảnh hưởng tiêu cực đến doanh nghiệp và việc làm.",
+                    "point_en": "A complete ban could negatively affect businesses and employment.",
                     "point_collocations": [
                       {
-                        "en": "threaten millions of jobs",
-                        "vi": "đe dọa hàng triệu việc làm"
+                        "en": "a complete ban",
+                        "vi": "việc cấm hoàn toàn"
                       },
                       {
-                        "en": "disrupt businesses",
-                        "vi": "gây xáo trộn doanh nghiệp"
+                        "en": "negatively affect",
+                        "vi": "ảnh hưởng tiêu cực đến"
                       },
                       {
-                        "en": "food service sector",
-                        "vi": "ngành dịch vụ ăn uống"
+                        "en": "businesses and employment",
+                        "vi": "doanh nghiệp và việc làm"
                       }
                     ],
-                    "evidence_en": "The fast food industry provides employment for various groups of workers, from restaurant staff to delivery workers and food suppliers.\nCompletely banning fast food outlets may force many businesses to stop operating or change their business models.\nWorkers with limited qualifications or few alternative employment opportunities may be particularly affected.\nThis may increase unemployment and create serious economic difficulties for local communities in the food service sector.",
-                    "evidence_vi": "Ngành thức ăn nhanh tạo việc làm cho nhiều nhóm lao động từ nhân viên nhà hàng đến người giao hàng và nhà cung cấp nguyên liệu.\nCấm hoàn toàn cửa hàng thức ăn nhanh có thể buộc nhiều doanh nghiệp đóng cửa hoặc đổi mô hình kinh doanh.\nNgười lao động có bằng cấp hạn chế hoặc ít cơ hội việc làm thay thế sẽ chịu ảnh hưởng nặng nề nhất.\nĐiều này có thể làm tăng thất nghiệp và gây khó khăn kinh tế cho các cộng đồng gắn với ngành dịch vụ ăn uống.",
+                    "evidence_vi": "Nhiều nhà hàng thức ăn nhanh tạo việc làm cho nhân viên, đầu bếp và nhân viên giao hàng. Nếu những nhà hàng này phải đóng cửa, nhiều người có thể mất việc làm. Những doanh nghiệp nhỏ cung cấp thức ăn nhanh cũng có thể gặp khó khăn về tài chính.",
+                    "evidence_en": "Many fast-food restaurants provide jobs for workers, cooks, and delivery staff. If these restaurants have to close, many people may lose their jobs. Small fast-food businesses may also face financial difficulties.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "fast food industry",
-                          "vi": "ngành thức ăn nhanh"
-                        },
-                        {
-                          "en": "provides employment",
+                          "en": "provide jobs",
                           "vi": "tạo việc làm"
                         },
                         {
-                          "en": "food suppliers",
-                          "vi": "nhà cung cấp thực phẩm"
+                          "en": "cooks",
+                          "vi": "đầu bếp"
+                        },
+                        {
+                          "en": "delivery staff",
+                          "vi": "nhân viên giao hàng"
                         }
                       ],
                       [
                         {
-                          "en": "fast food outlets",
-                          "vi": "cửa hàng thức ăn nhanh"
+                          "en": "restaurants",
+                          "vi": "các nhà hàng"
                         },
                         {
-                          "en": "stop operating",
-                          "vi": "ngừng hoạt động"
+                          "en": "close down",
+                          "vi": "đóng cửa"
                         },
                         {
-                          "en": "business models",
-                          "vi": "mô hình kinh doanh"
+                          "en": "lose their jobs",
+                          "vi": "mất việc làm"
                         }
                       ],
                       [
                         {
-                          "en": "limited qualifications",
-                          "vi": "bằng cấp hạn chế"
+                          "en": "small businesses",
+                          "vi": "doanh nghiệp nhỏ"
                         },
                         {
-                          "en": "alternative employment opportunities",
-                          "vi": "cơ hội việc làm thay thế"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "increase unemployment",
-                          "vi": "làm tăng tỷ lệ thất nghiệp"
+                          "en": "face difficulties",
+                          "vi": "đối mặt với khó khăn"
                         },
                         {
-                          "en": "serious economic difficulties",
-                          "vi": "khó khăn kinh tế nghiêm trọng"
-                        },
-                        {
-                          "en": "food service sector",
-                          "vi": "ngành dịch vụ ăn uống"
+                          "en": "financial difficulties",
+                          "vi": "khó khăn tài chính"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "threaten millions of jobs",
-                        "vi": "đe dọa hàng triệu việc làm"
+                        "en": "a complete ban",
+                        "vi": "việc cấm hoàn toàn"
                       },
                       {
-                        "en": "disrupt businesses",
-                        "vi": "gây xáo trộn doanh nghiệp"
+                        "en": "negatively affect",
+                        "vi": "ảnh hưởng tiêu cực đến"
                       },
                       {
-                        "en": "food service sector",
-                        "vi": "ngành dịch vụ ăn uống"
+                        "en": "businesses and employment",
+                        "vi": "doanh nghiệp và việc làm"
                       },
                       {
-                        "en": "fast food industry",
-                        "vi": "ngành thức ăn nhanh"
-                      },
-                      {
-                        "en": "provides employment",
+                        "en": "provide jobs",
                         "vi": "tạo việc làm"
                       },
                       {
-                        "en": "food suppliers",
-                        "vi": "nhà cung cấp thực phẩm"
+                        "en": "cooks",
+                        "vi": "đầu bếp"
                       },
                       {
-                        "en": "fast food outlets",
-                        "vi": "cửa hàng thức ăn nhanh"
+                        "en": "delivery staff",
+                        "vi": "nhân viên giao hàng"
                       },
                       {
-                        "en": "stop operating",
-                        "vi": "ngừng hoạt động"
+                        "en": "restaurants",
+                        "vi": "các nhà hàng"
                       },
                       {
-                        "en": "business models",
-                        "vi": "mô hình kinh doanh"
+                        "en": "close down",
+                        "vi": "đóng cửa"
                       },
                       {
-                        "en": "limited qualifications",
-                        "vi": "bằng cấp hạn chế"
+                        "en": "lose their jobs",
+                        "vi": "mất việc làm"
                       },
                       {
-                        "en": "alternative employment opportunities",
-                        "vi": "cơ hội việc làm thay thế"
+                        "en": "small businesses",
+                        "vi": "doanh nghiệp nhỏ"
                       },
                       {
-                        "en": "increase unemployment",
-                        "vi": "làm tăng tỷ lệ thất nghiệp"
+                        "en": "face difficulties",
+                        "vi": "đối mặt với khó khăn"
                       },
                       {
-                        "en": "serious economic difficulties",
-                        "vi": "khó khăn kinh tế nghiêm trọng"
-                      },
-                      {
-                        "en": "food service sector",
-                        "vi": "ngành dịch vụ ăn uống"
+                        "en": "financial difficulties",
+                        "vi": "khó khăn tài chính"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: KIỂM SOÁT TÁC HẠI BẰNG BIỆN PHÁP PHÙ HỢP HƠN (USING BETTER REGULATORY MEASURES)",
-                    "point_en": "Strict quality regulations and transparent food labelling offer a more balanced solution than an outright ban.",
-                    "point_vi": "Các quy định chất lượng chặt chẽ và việc ghi nhãn thực phẩm minh bạch là giải pháp cân bằng hơn lệnh cấm hoàn toàn.",
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: CHÍNH PHỦ CÓ THỂ KIỂM SOÁT CHẤT LƯỢNG THAY VÌ CẤM",
+                    "point_vi": "Chính phủ có thể kiểm soát chất lượng thức ăn nhanh thay vì cấm chúng.",
+                    "point_en": "Governments can control the quality of fast food instead of banning it.",
                     "point_collocations": [
                       {
-                        "en": "strict quality regulations",
-                        "vi": "quy định chất lượng chặt chẽ"
+                        "en": "control the quality of",
+                        "vi": "kiểm soát chất lượng của"
                       },
                       {
-                        "en": "transparent food labelling",
-                        "vi": "ghi nhãn thực phẩm minh bạch"
+                        "en": "instead of",
+                        "vi": "thay vì"
                       },
                       {
-                        "en": "outright ban",
-                        "vi": "lệnh cấm hoàn toàn"
+                        "en": "banning it",
+                        "vi": "cấm nó"
                       }
                     ],
-                    "evidence_en": "Instead of banning fast food, governments can introduce strict regulations on the ingredients and quality of food on the market.\nBusinesses can be required to display clear information about calories, sugar, salt, and fat so customers can compare products more easily.\nAuthorities can also restrict unsafe ingredients and punish restaurants for breaking food safety regulations.\nThese measures can protect public health while allowing businesses to continue operating legally.",
-                    "evidence_vi": "Thay vì cấm thức ăn nhanh, chính phủ có thể ban hành quy định nghiêm ngặt về thành phần và chất lượng thực phẩm trên thị trường.\nDoanh nghiệp có thể phải công khai rõ lượng calo, đường, muối và chất béo để khách dễ so sánh.\nCơ quan chức năng cũng có thể hạn chế thành phần kém an toàn và xử phạt cửa hàng vi phạm an toàn thực phẩm.\nNhững biện pháp này vừa bảo vệ sức khỏe cộng đồng vừa cho phép doanh nghiệp hoạt động hợp pháp.",
+                    "evidence_vi": "Chính phủ có thể yêu cầu các nhà hàng sử dụng nguyên liệu sạch và an toàn. Các nhà hàng nên cung cấp thông tin về lượng calo, đường và chất béo trong mỗi món ăn. Những doanh nghiệp không tuân thủ quy định về an toàn thực phẩm có thể bị phạt.",
+                    "evidence_en": "Governments can require restaurants to use clean and safe ingredients. Restaurants should provide information about the amount of calories, sugar, and fat in each meal. Businesses that do not follow food safety regulations can be fined.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "require",
+                          "vi": "yêu cầu"
+                        },
+                        {
+                          "en": "ingredients",
+                          "vi": "nguyên liệu"
+                        },
+                        {
+                          "en": "safe ingredients",
+                          "vi": "nguyên liệu an toàn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "provide information",
+                          "vi": "cung cấp thông tin"
+                        },
+                        {
+                          "en": "the amount of",
+                          "vi": "lượng"
+                        },
+                        {
+                          "en": "calories",
+                          "vi": "calo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "follow regulations",
+                          "vi": "tuân thủ quy định"
+                        },
+                        {
+                          "en": "food safety",
+                          "vi": "an toàn thực phẩm"
+                        },
+                        {
+                          "en": "be fined",
+                          "vi": "bị phạt"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "control the quality of",
+                        "vi": "kiểm soát chất lượng của"
+                      },
+                      {
+                        "en": "instead of",
+                        "vi": "thay vì"
+                      },
+                      {
+                        "en": "banning it",
+                        "vi": "cấm nó"
+                      },
+                      {
+                        "en": "require",
+                        "vi": "yêu cầu"
+                      },
+                      {
+                        "en": "ingredients",
+                        "vi": "nguyên liệu"
+                      },
+                      {
+                        "en": "safe ingredients",
+                        "vi": "nguyên liệu an toàn"
+                      },
+                      {
+                        "en": "provide information",
+                        "vi": "cung cấp thông tin"
+                      },
+                      {
+                        "en": "the amount of",
+                        "vi": "lượng"
+                      },
+                      {
+                        "en": "calories",
+                        "vi": "calo"
+                      },
+                      {
+                        "en": "follow regulations",
+                        "vi": "tuân thủ quy định"
+                      },
+                      {
+                        "en": "food safety",
+                        "vi": "an toàn thực phẩm"
+                      },
+                      {
+                        "en": "be fined",
+                        "vi": "bị phạt"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: GIÁO DỤC LÀ GIẢI PHÁP HIỆU QUẢ HƠN CHO THÓI QUEN ĂN UỐNG",
+                    "point_vi": "Giáo dục là giải pháp hiệu quả hơn để cải thiện thói quen ăn uống không lành mạnh.",
+                    "point_en": "Education is a more effective solution to unhealthy eating habits.",
+                    "point_collocations": [
+                      {
+                        "en": "effective solution",
+                        "vi": "giải pháp hiệu quả"
+                      },
+                      {
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh"
+                      },
+                      {
+                        "en": "education",
+                        "vi": "giáo dục"
+                      }
+                    ],
+                    "evidence_vi": "Mọi người cần hiểu rõ những ảnh hưởng tiêu cực của việc ăn quá nhiều thức ăn nhanh. Trường học có thể dạy học sinh cách lựa chọn thực phẩm lành mạnh và xây dựng chế độ ăn uống cân bằng. Khi có kiến thức về dinh dưỡng, mọi người có thể tự đưa ra quyết định tốt hơn cho sức khỏe.",
+                    "evidence_en": "People need to understand the negative effects of eating too much fast food. Schools can teach students how to choose healthy food and develop a balanced diet. With knowledge of nutrition, people can make better decisions about their health.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "understand",
+                          "vi": "hiểu rõ"
+                        },
+                        {
+                          "en": "negative effects",
+                          "vi": "ảnh hưởng tiêu cực"
+                        },
+                        {
+                          "en": "eat too much",
+                          "vi": "ăn quá nhiều"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "teach students how to",
+                          "vi": "dạy học sinh cách"
+                        },
+                        {
+                          "en": "choose healthy food",
+                          "vi": "lựa chọn thực phẩm lành mạnh"
+                        },
+                        {
+                          "en": "balanced diet",
+                          "vi": "chế độ ăn uống cân bằng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "knowledge of nutrition",
+                          "vi": "kiến thức về dinh dưỡng"
+                        },
+                        {
+                          "en": "make better decisions",
+                          "vi": "đưa ra quyết định tốt hơn"
+                        },
+                        {
+                          "en": "about their health",
+                          "vi": "cho sức khỏe của họ"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "effective solution",
+                        "vi": "giải pháp hiệu quả"
+                      },
+                      {
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh"
+                      },
+                      {
+                        "en": "education",
+                        "vi": "giáo dục"
+                      },
+                      {
+                        "en": "understand",
+                        "vi": "hiểu rõ"
+                      },
+                      {
+                        "en": "negative effects",
+                        "vi": "ảnh hưởng tiêu cực"
+                      },
+                      {
+                        "en": "eat too much",
+                        "vi": "ăn quá nhiều"
+                      },
+                      {
+                        "en": "teach students how to",
+                        "vi": "dạy học sinh cách"
+                      },
+                      {
+                        "en": "choose healthy food",
+                        "vi": "lựa chọn thực phẩm lành mạnh"
+                      },
+                      {
+                        "en": "balanced diet",
+                        "vi": "chế độ ăn uống cân bằng"
+                      },
+                      {
+                        "en": "knowledge of nutrition",
+                        "vi": "kiến thức về dinh dưỡng"
+                      },
+                      {
+                        "en": "make better decisions",
+                        "vi": "đưa ra quyết định tốt hơn"
+                      },
+                      {
+                        "en": "about their health",
+                        "vi": "cho sức khỏe của họ"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: MỌI NGƯỜI NÊN CÓ QUYỀN TỰ DO LỰA CHỌN THỰC PHẨM",
+                    "point_vi": "Mọi người nên có quyền tự do lựa chọn thực phẩm cho bản thân.",
+                    "point_en": "People should have the freedom to choose their own food.",
+                    "point_collocations": [
+                      {
+                        "en": "have the freedom to",
+                        "vi": "có quyền tự do làm gì"
+                      },
+                      {
+                        "en": "choose their own food",
+                        "vi": "lựa chọn thực phẩm cho bản thân"
+                      },
+                      {
+                        "en": "personal choice",
+                        "vi": "sự lựa chọn cá nhân"
+                      }
+                    ],
+                    "evidence_vi": "Người trưởng thành nên có quyền tự đưa ra quyết định cá nhân về chế độ ăn miễn là họ hiểu rõ những hậu quả sức khỏe có thể xảy ra. Không phải ai cũng tiêu thụ thức ăn nhanh thường xuyên, vì một số cá nhân chỉ mua loại thực phẩm này thỉnh thoảng. Một lệnh cấm hoàn toàn sẽ hạn chế sự lựa chọn của những người tiêu dùng có trách nhiệm biết kiểm soát thói quen ăn uống của mình. Chính phủ nên cung cấp thông tin dinh dưỡng đáng tin cậy thay vì tước bỏ hoàn toàn quyền tự do lựa chọn bữa ăn của người dân.",
+                    "evidence_en": "Adults should have the right to make personal decisions about their diets as long as they understand the possible health consequences. Not everyone consumes fast food frequently, as some individuals only purchase it occasionally. A complete ban would restrict the choices of responsible consumers who can control their eating habits. Governments should provide reliable nutritional information rather than completely removing people's freedom to choose their meals.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "have the right to",
+                          "vi": "có quyền làm gì"
+                        },
+                        {
+                          "en": "make personal decisions",
+                          "vi": "đưa ra quyết định cá nhân"
+                        },
+                        {
+                          "en": "as long as",
+                          "vi": "miễn là"
+                        },
+                        {
+                          "en": "health consequences",
+                          "vi": "hậu quả sức khỏe"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "consume frequently",
+                          "vi": "tiêu thụ thường xuyên"
+                        },
+                        {
+                          "en": "individuals",
+                          "vi": "các cá nhân"
+                        },
+                        {
+                          "en": "purchase occasionally",
+                          "vi": "mua thỉnh thoảng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "restrict the choices",
+                          "vi": "hạn chế sự lựa chọn"
+                        },
+                        {
+                          "en": "responsible consumers",
+                          "vi": "người tiêu dùng có trách nhiệm"
+                        },
+                        {
+                          "en": "control their eating habits",
+                          "vi": "kiểm soát thói quen ăn uống"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "reliable nutritional information",
+                          "vi": "thông tin dinh dưỡng đáng tin cậy"
+                        },
+                        {
+                          "en": "rather than",
+                          "vi": "thay vì"
+                        },
+                        {
+                          "en": "freedom to choose",
+                          "vi": "quyền tự do lựa chọn"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "have the freedom to",
+                        "vi": "có quyền tự do làm gì"
+                      },
+                      {
+                        "en": "choose their own food",
+                        "vi": "lựa chọn thực phẩm cho bản thân"
+                      },
+                      {
+                        "en": "personal choice",
+                        "vi": "sự lựa chọn cá nhân"
+                      },
+                      {
+                        "en": "have the right to",
+                        "vi": "có quyền làm gì"
+                      },
+                      {
+                        "en": "make personal decisions",
+                        "vi": "đưa ra quyết định cá nhân"
+                      },
+                      {
+                        "en": "as long as",
+                        "vi": "miễn là"
+                      },
+                      {
+                        "en": "health consequences",
+                        "vi": "hậu quả sức khỏe"
+                      },
+                      {
+                        "en": "consume frequently",
+                        "vi": "tiêu thụ thường xuyên"
+                      },
+                      {
+                        "en": "individuals",
+                        "vi": "các cá nhân"
+                      },
+                      {
+                        "en": "purchase occasionally",
+                        "vi": "mua thỉnh thoảng"
+                      },
+                      {
+                        "en": "restrict the choices",
+                        "vi": "hạn chế sự lựa chọn"
+                      },
+                      {
+                        "en": "responsible consumers",
+                        "vi": "người tiêu dùng có trách nhiệm"
+                      },
+                      {
+                        "en": "control their eating habits",
+                        "vi": "kiểm soát thói quen ăn uống"
+                      },
+                      {
+                        "en": "reliable nutritional information",
+                        "vi": "thông tin dinh dưỡng đáng tin cậy"
+                      },
+                      {
+                        "en": "rather than",
+                        "vi": "thay vì"
+                      },
+                      {
+                        "en": "freedom to choose",
+                        "vi": "quyền tự do lựa chọn"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: THỨC ĂN NHANH TIỆN LỢI CHO NGƯỜI CÓ LỐI SỐNG BẬN RỘN",
+                    "point_vi": "Thức ăn nhanh rất tiện lợi đối với những người có lối sống bận rộn.",
+                    "point_en": "Fast food is convenient for people with busy lifestyles.",
+                    "point_collocations": [
+                      {
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
+                      },
+                      {
+                        "en": "convenient for",
+                        "vi": "tiện lợi đối với"
+                      },
+                      {
+                        "en": "busy lifestyles",
+                        "vi": "lối sống bận rộn"
+                      }
+                    ],
+                    "evidence_vi": "Những người có công việc đòi hỏi cao hoặc nhiều trách nhiệm học tập có thể gặp khó khăn trong việc nấu ăn mỗi ngày. Các nhà hàng thức ăn nhanh cung cấp dịch vụ nhanh chóng, vì vậy khách hàng có thể mua bữa ăn mà không tốn nhiều thời gian nấu nướng. Vị trí thuận tiện của các cửa hàng này cũng biến chúng thành lựa chọn thiết thực cho những người đang đi công tác hoặc làm việc bên ngoài. Thay vì cấm các doanh nghiệp này, chính quyền nên khuyến khích họ cung cấp những lựa chọn lành mạnh và cân bằng hơn.",
+                    "evidence_en": "People with demanding jobs or academic responsibilities may struggle to prepare meals every day. Fast-food restaurants offer quick services, so customers can purchase meals without spending much time cooking. Their convenient locations also make them a practical choice for people who are travelling or working outside their homes. Instead of banning these businesses, authorities should encourage them to provide healthier and more balanced options.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "demanding jobs",
+                          "vi": "công việc đòi hỏi cao"
+                        },
+                        {
+                          "en": "academic responsibilities",
+                          "vi": "trách nhiệm học tập"
+                        },
+                        {
+                          "en": "struggle to",
+                          "vi": "gặp khó khăn trong việc"
+                        },
+                        {
+                          "en": "prepare meals",
+                          "vi": "chuẩn bị bữa ăn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "offer quick services",
+                          "vi": "cung cấp dịch vụ nhanh chóng"
+                        },
+                        {
+                          "en": "purchase meals",
+                          "vi": "mua bữa ăn"
+                        },
+                        {
+                          "en": "without spending much time",
+                          "vi": "mà không tốn nhiều thời gian"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "convenient locations",
+                          "vi": "vị trí thuận tiện"
+                        },
+                        {
+                          "en": "practical choice",
+                          "vi": "lựa chọn thiết thực"
+                        },
+                        {
+                          "en": "working outside their homes",
+                          "vi": "làm việc bên ngoài"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "instead of banning",
+                          "vi": "thay vì cấm"
+                        },
+                        {
+                          "en": "authorities",
+                          "vi": "chính quyền, cơ quan chức năng"
+                        },
+                        {
+                          "en": "balanced options",
+                          "vi": "những lựa chọn cân bằng"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
+                      },
+                      {
+                        "en": "convenient for",
+                        "vi": "tiện lợi đối với"
+                      },
+                      {
+                        "en": "busy lifestyles",
+                        "vi": "lối sống bận rộn"
+                      },
+                      {
+                        "en": "demanding jobs",
+                        "vi": "công việc đòi hỏi cao"
+                      },
+                      {
+                        "en": "academic responsibilities",
+                        "vi": "trách nhiệm học tập"
+                      },
+                      {
+                        "en": "struggle to",
+                        "vi": "gặp khó khăn trong việc"
+                      },
+                      {
+                        "en": "prepare meals",
+                        "vi": "chuẩn bị bữa ăn"
+                      },
+                      {
+                        "en": "offer quick services",
+                        "vi": "cung cấp dịch vụ nhanh chóng"
+                      },
+                      {
+                        "en": "purchase meals",
+                        "vi": "mua bữa ăn"
+                      },
+                      {
+                        "en": "without spending much time",
+                        "vi": "mà không tốn nhiều thời gian"
+                      },
+                      {
+                        "en": "convenient locations",
+                        "vi": "vị trí thuận tiện"
+                      },
+                      {
+                        "en": "practical choice",
+                        "vi": "lựa chọn thiết thực"
+                      },
+                      {
+                        "en": "working outside their homes",
+                        "vi": "làm việc bên ngoài"
+                      },
+                      {
+                        "en": "instead of banning",
+                        "vi": "thay vì cấm"
+                      },
+                      {
+                        "en": "authorities",
+                        "vi": "chính quyền, cơ quan chức năng"
+                      },
+                      {
+                        "en": "balanced options",
+                        "vi": "những lựa chọn cân bằng"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: CẤM HOÀN TOÀN ẢNH HƯỞNG TIÊU CỰC ĐẾN DOANH NGHIỆP VÀ VIỆC LÀM",
+                    "point_vi": "Việc cấm hoàn toàn có thể ảnh hưởng tiêu cực đến doanh nghiệp và việc làm.",
+                    "point_en": "A complete ban could negatively affect businesses and employment.",
+                    "point_collocations": [
+                      {
+                        "en": "a complete ban",
+                        "vi": "việc cấm hoàn toàn"
+                      },
+                      {
+                        "en": "negatively affect",
+                        "vi": "ảnh hưởng tiêu cực đến"
+                      },
+                      {
+                        "en": "businesses and employment",
+                        "vi": "doanh nghiệp và việc làm"
+                      }
+                    ],
+                    "evidence_vi": "Ngành công nghiệp thức ăn nhanh tuyển dụng một lượng lớn nhân lực trong các lĩnh vực như chế biến thực phẩm, chăm sóc khách hàng, vận chuyển và giao hàng. Một lệnh cấm hoàn toàn có thể buộc nhiều doanh nghiệp phải đóng cửa và khiến nhân viên của họ rơi vào cảnh thất nghiệp. Các chủ nhà hàng nhỏ cũng có thể mất đi nguồn thu nhập chính, đặc biệt nếu họ phụ thuộc nhiều vào loại hình kinh doanh này. Áp dụng các tiêu chuẩn an toàn thực phẩm và dinh dưỡng nghiêm ngặt hơn sẽ là cách tiếp cận cân bằng hơn vì nó bảo vệ sức khỏe cộng đồng mà không phá hủy cả một ngành nghề.",
+                    "evidence_en": "The fast-food industry employs a large number of people in areas such as food preparation, customer service, transportation, and delivery. A complete ban could force many businesses to close and leave their employees unemployed. Small restaurant owners may also lose their main source of income, especially if they depend heavily on this type of business. Introducing stricter food safety and nutritional standards would be a more balanced approach because it could protect public health without destroying an entire industry.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "the fast-food industry",
+                          "vi": "ngành công nghiệp thức ăn nhanh"
+                        },
+                        {
+                          "en": "employ a large number of people",
+                          "vi": "tuyển dụng lượng lớn người lao động"
+                        },
+                        {
+                          "en": "food preparation",
+                          "vi": "chế biến thực phẩm"
+                        },
+                        {
+                          "en": "customer service",
+                          "vi": "chăm sóc khách hàng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "force somebody to V",
+                          "vi": "buộc ai phải làm gì"
+                        },
+                        {
+                          "en": "close",
+                          "vi": "đóng cửa"
+                        },
+                        {
+                          "en": "leave employees unemployed",
+                          "vi": "khiến nhân viên bị thất nghiệp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "small restaurant owners",
+                          "vi": "chủ nhà hàng nhỏ"
+                        },
+                        {
+                          "en": "main source of income",
+                          "vi": "nguồn thu nhập chính"
+                        },
+                        {
+                          "en": "depend heavily on",
+                          "vi": "phụ thuộc nhiều vào"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "food safety and nutritional standards",
+                          "vi": "tiêu chuẩn an toàn thực phẩm và dinh dưỡng"
+                        },
+                        {
+                          "en": "balanced approach",
+                          "vi": "cách tiếp cận cân bằng"
+                        },
+                        {
+                          "en": "protect public health",
+                          "vi": "bảo vệ sức khỏe cộng đồng"
+                        },
+                        {
+                          "en": "entire industry",
+                          "vi": "cả một ngành công nghiệp"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "a complete ban",
+                        "vi": "việc cấm hoàn toàn"
+                      },
+                      {
+                        "en": "negatively affect",
+                        "vi": "ảnh hưởng tiêu cực đến"
+                      },
+                      {
+                        "en": "businesses and employment",
+                        "vi": "doanh nghiệp và việc làm"
+                      },
+                      {
+                        "en": "the fast-food industry",
+                        "vi": "ngành công nghiệp thức ăn nhanh"
+                      },
+                      {
+                        "en": "employ a large number of people",
+                        "vi": "tuyển dụng lượng lớn người lao động"
+                      },
+                      {
+                        "en": "food preparation",
+                        "vi": "chế biến thực phẩm"
+                      },
+                      {
+                        "en": "customer service",
+                        "vi": "chăm sóc khách hàng"
+                      },
+                      {
+                        "en": "force somebody to V",
+                        "vi": "buộc ai phải làm gì"
+                      },
+                      {
+                        "en": "close",
+                        "vi": "đóng cửa"
+                      },
+                      {
+                        "en": "leave employees unemployed",
+                        "vi": "khiến nhân viên bị thất nghiệp"
+                      },
+                      {
+                        "en": "small restaurant owners",
+                        "vi": "chủ nhà hàng nhỏ"
+                      },
+                      {
+                        "en": "main source of income",
+                        "vi": "nguồn thu nhập chính"
+                      },
+                      {
+                        "en": "depend heavily on",
+                        "vi": "phụ thuộc nhiều vào"
+                      },
+                      {
+                        "en": "food safety and nutritional standards",
+                        "vi": "tiêu chuẩn an toàn thực phẩm và dinh dưỡng"
+                      },
+                      {
+                        "en": "balanced approach",
+                        "vi": "cách tiếp cận cân bằng"
+                      },
+                      {
+                        "en": "protect public health",
+                        "vi": "bảo vệ sức khỏe cộng đồng"
+                      },
+                      {
+                        "en": "entire industry",
+                        "vi": "cả một ngành công nghiệp"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: CHÍNH PHỦ CÓ THỂ KIỂM SOÁT CHẤT LƯỢNG THAY VÌ CẤM",
+                    "point_vi": "Chính phủ có thể kiểm soát chất lượng thức ăn nhanh thay vì cấm chúng.",
+                    "point_en": "Governments can control the quality of fast food instead of banning it.",
+                    "point_collocations": [
+                      {
+                        "en": "control the quality of",
+                        "vi": "kiểm soát chất lượng của"
+                      },
+                      {
+                        "en": "instead of",
+                        "vi": "thay vì"
+                      },
+                      {
+                        "en": "banning it",
+                        "vi": "cấm nó"
+                      }
+                    ],
+                    "evidence_vi": "Chính phủ có thể ban hành các quy định nghiêm ngặt để đảm bảo doanh nghiệp thức ăn nhanh tuân thủ đúng tiêu chuẩn an toàn thực phẩm. Các nhà hàng có thể được yêu cầu hiển thị thông tin dinh dưỡng để khách hàng đưa ra quyết định sáng suốt. Các đợt thanh tra định kỳ có thể giúp cơ quan chức năng phát hiện những doanh nghiệp sử dụng nguyên liệu kém chất lượng hoặc vi phạm yêu cầu vệ sinh. Những biện pháp này có thể giảm thiểu rủi ro sức khỏe trong khi vẫn cho phép người tiêu dùng tiếp tục mua thức ăn nhanh một cách có trách nhiệm.",
+                    "evidence_en": "Governments can introduce strict regulations to ensure that fast-food businesses follow appropriate food safety standards. Restaurants can be required to display nutritional information so customers can make informed decisions. Regular inspections can help authorities identify businesses that use poor-quality ingredients or violate hygiene requirements. These measures could reduce health risks while allowing consumers to continue purchasing fast food responsibly.",
                     "evidence_collocations": [
                       [
                         {
@@ -390969,194 +391401,258 @@ const ESSAY_DATA = [
                           "vi": "ban hành quy định nghiêm ngặt"
                         },
                         {
-                          "en": "quality of food",
-                          "vi": "chất lượng thực phẩm"
+                          "en": "ensure that",
+                          "vi": "đảm bảo rằng"
+                        },
+                        {
+                          "en": "food safety standards",
+                          "vi": "tiêu chuẩn an toàn thực phẩm"
                         }
                       ],
                       [
                         {
-                          "en": "display clear information",
-                          "vi": "hiển thị thông tin rõ ràng"
+                          "en": "be required to",
+                          "vi": "được yêu cầu"
                         },
                         {
-                          "en": "compare products",
-                          "vi": "so sánh sản phẩm"
+                          "en": "display nutritional information",
+                          "vi": "hiển thị thông tin dinh dưỡng"
+                        },
+                        {
+                          "en": "make informed decisions",
+                          "vi": "đưa ra quyết định sáng suốt"
                         }
                       ],
                       [
                         {
-                          "en": "restrict unsafe ingredients",
-                          "vi": "hạn chế thành phần kém an toàn"
+                          "en": "regular inspections",
+                          "vi": "các đợt thanh tra định kỳ"
                         },
                         {
-                          "en": "food safety regulations",
-                          "vi": "quy định an toàn thực phẩm"
+                          "en": "poor-quality ingredients",
+                          "vi": "nguyên liệu kém chất lượng"
+                        },
+                        {
+                          "en": "violate hygiene requirements",
+                          "vi": "vi phạm yêu cầu vệ sinh"
                         }
                       ],
                       [
                         {
-                          "en": "protect public health",
-                          "vi": "bảo vệ sức khỏe cộng đồng"
+                          "en": "reduce health risks",
+                          "vi": "giảm thiểu rủi ro sức khỏe"
                         },
                         {
-                          "en": "operating legally",
-                          "vi": "hoạt động hợp pháp"
+                          "en": "continue purchasing",
+                          "vi": "tiếp tục mua"
+                        },
+                        {
+                          "en": "responsibly",
+                          "vi": "một cách có trách nhiệm"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "strict quality regulations",
-                        "vi": "quy định chất lượng chặt chẽ"
+                        "en": "control the quality of",
+                        "vi": "kiểm soát chất lượng của"
                       },
                       {
-                        "en": "transparent food labelling",
-                        "vi": "ghi nhãn thực phẩm minh bạch"
+                        "en": "instead of",
+                        "vi": "thay vì"
                       },
                       {
-                        "en": "outright ban",
-                        "vi": "lệnh cấm hoàn toàn"
+                        "en": "banning it",
+                        "vi": "cấm nó"
                       },
                       {
                         "en": "introduce strict regulations",
                         "vi": "ban hành quy định nghiêm ngặt"
                       },
                       {
-                        "en": "quality of food",
-                        "vi": "chất lượng thực phẩm"
+                        "en": "ensure that",
+                        "vi": "đảm bảo rằng"
                       },
                       {
-                        "en": "display clear information",
-                        "vi": "hiển thị thông tin rõ ràng"
+                        "en": "food safety standards",
+                        "vi": "tiêu chuẩn an toàn thực phẩm"
                       },
                       {
-                        "en": "compare products",
-                        "vi": "so sánh sản phẩm"
+                        "en": "be required to",
+                        "vi": "được yêu cầu"
                       },
                       {
-                        "en": "restrict unsafe ingredients",
-                        "vi": "hạn chế thành phần kém an toàn"
+                        "en": "display nutritional information",
+                        "vi": "hiển thị thông tin dinh dưỡng"
                       },
                       {
-                        "en": "food safety regulations",
-                        "vi": "quy định an toàn thực phẩm"
+                        "en": "make informed decisions",
+                        "vi": "đưa ra quyết định sáng suốt"
                       },
                       {
-                        "en": "protect public health",
-                        "vi": "bảo vệ sức khỏe cộng đồng"
+                        "en": "regular inspections",
+                        "vi": "các đợt thanh tra định kỳ"
                       },
                       {
-                        "en": "operating legally",
-                        "vi": "hoạt động hợp pháp"
+                        "en": "poor-quality ingredients",
+                        "vi": "nguyên liệu kém chất lượng"
+                      },
+                      {
+                        "en": "violate hygiene requirements",
+                        "vi": "vi phạm yêu cầu vệ sinh"
+                      },
+                      {
+                        "en": "reduce health risks",
+                        "vi": "giảm thiểu rủi ro sức khỏe"
+                      },
+                      {
+                        "en": "continue purchasing",
+                        "vi": "tiếp tục mua"
+                      },
+                      {
+                        "en": "responsibly",
+                        "vi": "một cách có trách nhiệm"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: GIÁO DỤC DINH DƯỠNG HIỆU QUẢ HƠN LỆNH CẤM (NUTRITION EDUCATION OVER BANS)",
-                    "point_en": "Nutrition education builds sustainable healthy habits more effectively than strict government bans.",
-                    "point_vi": "Giáo dục dinh dưỡng xây dựng thói quen ăn uống lành mạnh bền vững hiệu quả hơn lệnh cấm cứng nhắc.",
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: GIÁO DỤC LÀ GIẢI PHÁP HIỆU QUẢ HƠN CHO THÓI QUEN ĂN UỐNG",
+                    "point_vi": "Giáo dục là giải pháp hiệu quả hơn để cải thiện thói quen ăn uống không lành mạnh.",
+                    "point_en": "Education is a more effective solution to unhealthy eating habits.",
                     "point_collocations": [
                       {
-                        "en": "nutrition education",
-                        "vi": "giáo dục dinh dưỡng"
+                        "en": "effective solution",
+                        "vi": "giải pháp hiệu quả"
                       },
                       {
-                        "en": "sustainable healthy habits",
-                        "vi": "thói quen lành mạnh bền vững"
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh"
                       },
                       {
-                        "en": "strict government bans",
-                        "vi": "lệnh cấm cứng nhắc của chính phủ"
+                        "en": "education",
+                        "vi": "giáo dục"
                       }
                     ],
-                    "evidence_en": "Nutrition education helps children and adults understand the relationship between diet and long-term health.\nPeople can learn how to read food labels and identify products with too much sugar, salt, or fat.\nWhen they understand the consequences of eating fast food regularly, they can reduce their portions and choose more balanced meals.\nThis knowledge can help develop healthy eating habits in the long term, even without direct government control.",
-                    "evidence_vi": "Giáo dục dinh dưỡng giúp trẻ em và người lớn hiểu mối liên hệ giữa chế độ ăn và sức khỏe dài lâu.\nNgười dân có thể học cách đọc nhãn thực phẩm và nhận diện sản phẩm có quá nhiều đường, muối hoặc chất béo.\nKhi hiểu hậu quả của việc ăn thức ăn nhanh thường xuyên, họ có thể giảm khẩu phần và chọn bữa ăn cân bằng hơn.\nKiến thức này giúp hình thành thói quen ăn uống lành mạnh bền vững ngay cả khi không có sự kiểm soát trực tiếp.",
+                    "evidence_vi": "Các chiến dịch giáo dục cộng đồng có thể giúp người tiêu dùng hiểu rõ mối liên hệ giữa chế độ ăn không lành mạnh và các vấn đề sức khỏe lâu dài. Trường học có thể đưa vào các bài học dinh dưỡng để giúp trẻ nhận ra tầm quan trọng của những bữa ăn cân bằng. Khi người tiêu dùng hiểu thông tin dinh dưỡng, họ có nhiều khả năng kiểm soát thói quen ăn uống và đưa ra lựa chọn có trách nhiệm hơn. Giáo dục giải quyết gốc rễ vấn đề bằng cách thay đổi hành vi của con người thay vì chỉ loại bỏ một loại thực phẩm khỏi thị trường.",
+                    "evidence_en": "Public education campaigns can help consumers understand the relationship between unhealthy diets and long-term health problems. Schools can introduce nutrition lessons to help children recognise the importance of balanced meals. When consumers understand nutritional information, they are more likely to control their eating habits and make responsible choices. Education addresses the root of the problem by changing people's behaviour rather than simply removing one type of food from the market.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "nutrition education",
-                          "vi": "giáo dục dinh dưỡng"
+                          "en": "public education campaigns",
+                          "vi": "chiến dịch giáo dục cộng đồng"
                         },
                         {
-                          "en": "long-term health",
-                          "vi": "sức khỏe lâu dài"
+                          "en": "the relationship between A and B",
+                          "vi": "mối liên hệ giữa A và B"
+                        },
+                        {
+                          "en": "long-term health problems",
+                          "vi": "các vấn đề sức khỏe lâu dài"
                         }
                       ],
                       [
                         {
-                          "en": "read food labels",
-                          "vi": "đọc nhãn thực phẩm"
+                          "en": "nutrition lessons",
+                          "vi": "các bài học về dinh dưỡng"
                         },
                         {
-                          "en": "identify products",
-                          "vi": "nhận diện sản phẩm"
+                          "en": "recognise the importance of",
+                          "vi": "nhận ra tầm quan trọng của"
+                        },
+                        {
+                          "en": "balanced meals",
+                          "vi": "những bữa ăn cân bằng"
                         }
                       ],
                       [
                         {
-                          "en": "reduce their portions",
-                          "vi": "giảm khẩu phần ăn"
+                          "en": "nutritional information",
+                          "vi": "thông tin dinh dưỡng"
                         },
                         {
-                          "en": "more balanced meals",
-                          "vi": "những bữa ăn cân bằng hơn"
+                          "en": "be more likely to",
+                          "vi": "có nhiều khả năng hơn"
+                        },
+                        {
+                          "en": "make responsible choices",
+                          "vi": "đưa ra lựa chọn có trách nhiệm"
                         }
                       ],
                       [
                         {
-                          "en": "healthy eating habits",
-                          "vi": "thói quen ăn uống lành mạnh"
+                          "en": "address the root of the problem",
+                          "vi": "giải quyết gốc rễ vấn đề"
                         },
                         {
-                          "en": "direct government control",
-                          "vi": "sự kiểm soát trực tiếp của chính phủ"
+                          "en": "change people's behaviour",
+                          "vi": "thay đổi hành vi của con người"
+                        },
+                        {
+                          "en": "remove from the market",
+                          "vi": "loại bỏ khỏi thị trường"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "nutrition education",
-                        "vi": "giáo dục dinh dưỡng"
+                        "en": "effective solution",
+                        "vi": "giải pháp hiệu quả"
                       },
                       {
-                        "en": "sustainable healthy habits",
-                        "vi": "thói quen lành mạnh bền vững"
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh"
                       },
                       {
-                        "en": "strict government bans",
-                        "vi": "lệnh cấm cứng nhắc của chính phủ"
+                        "en": "education",
+                        "vi": "giáo dục"
                       },
                       {
-                        "en": "nutrition education",
-                        "vi": "giáo dục dinh dưỡng"
+                        "en": "public education campaigns",
+                        "vi": "chiến dịch giáo dục cộng đồng"
                       },
                       {
-                        "en": "long-term health",
-                        "vi": "sức khỏe lâu dài"
+                        "en": "the relationship between A and B",
+                        "vi": "mối liên hệ giữa A và B"
                       },
                       {
-                        "en": "read food labels",
-                        "vi": "đọc nhãn thực phẩm"
+                        "en": "long-term health problems",
+                        "vi": "các vấn đề sức khỏe lâu dài"
                       },
                       {
-                        "en": "identify products",
-                        "vi": "nhận diện sản phẩm"
+                        "en": "nutrition lessons",
+                        "vi": "các bài học về dinh dưỡng"
                       },
                       {
-                        "en": "reduce their portions",
-                        "vi": "giảm khẩu phần ăn"
+                        "en": "recognise the importance of",
+                        "vi": "nhận ra tầm quan trọng của"
                       },
                       {
-                        "en": "more balanced meals",
-                        "vi": "những bữa ăn cân bằng hơn"
+                        "en": "balanced meals",
+                        "vi": "những bữa ăn cân bằng"
                       },
                       {
-                        "en": "healthy eating habits",
-                        "vi": "thói quen ăn uống lành mạnh"
+                        "en": "nutritional information",
+                        "vi": "thông tin dinh dưỡng"
                       },
                       {
-                        "en": "direct government control",
-                        "vi": "sự kiểm soát trực tiếp của chính phủ"
+                        "en": "be more likely to",
+                        "vi": "có nhiều khả năng hơn"
+                      },
+                      {
+                        "en": "make responsible choices",
+                        "vi": "đưa ra lựa chọn có trách nhiệm"
+                      },
+                      {
+                        "en": "address the root of the problem",
+                        "vi": "giải quyết gốc rễ vấn đề"
+                      },
+                      {
+                        "en": "change people's behaviour",
+                        "vi": "thay đổi hành vi của con người"
+                      },
+                      {
+                        "en": "remove from the market",
+                        "vi": "loại bỏ khỏi thị trường"
                       }
                     ]
                   }
@@ -391697,37 +392193,45 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: GÂY RA CÁC VẤN ĐỀ SỨC KHỎE NGHIÊM TRỌNG (SERIOUS HEALTH PROBLEMS)",
-                    "point_en": "Regular consumption of fast food can increase the risk of serious health problems such as obesity, diabetes, and heart disease.",
-                    "point_vi": "Tiêu thụ thức ăn nhanh thường xuyên có thể làm tăng nguy cơ mắc các bệnh nghiêm trọng như béo phì, tiểu đường và bệnh tim.",
+                    "title": "LÝ DO ĐỒNG Ý 01: THỨC ĂN NHANH GÂY RA CÁC VẤN ĐỀ SỨC KHỎE NGHIÊM TRỌNG",
+                    "point_vi": "Thức ăn nhanh có thể gây ra những vấn đề sức khỏe nghiêm trọng.",
+                    "point_en": "Fast food can cause serious health problems.",
                     "point_collocations": [
                       {
-                        "en": "regular consumption",
-                        "vi": "tiêu thụ thường xuyên"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
+                      },
+                      {
+                        "en": "cause",
+                        "vi": "gây ra"
                       },
                       {
                         "en": "serious health problems",
-                        "vi": "vấn đề sức khỏe nghiêm trọng"
-                      },
-                      {
-                        "en": "heart disease",
-                        "vi": "bệnh tim"
+                        "vi": "những vấn đề sức khỏe nghiêm trọng"
                       }
                     ],
-                    "evidence_en": "Many types of fast food contain high amounts of fat, salt, and sugar but lack essential nutrients.\nEating this food too often can cause people to gain weight and develop obesity.\nIn the long term, these health problems can increase the risk of heart disease and diabetes.",
-                    "evidence_vi": "Nhiều loại thức ăn nhanh chứa lượng lớn chất béo, muối và đường nhưng lại thiếu các chất dinh dưỡng thiết yếu.\nĂn quá thường xuyên có thể khiến mọi người tăng cân và mắc bệnh béo phì.\nVề lâu dài, những vấn đề này làm tăng nguy cơ bệnh tim mạch và tiểu đường.",
+                    "evidence_vi": "Thức ăn nhanh thường chứa nhiều chất béo, muối và đường, vì vậy ăn quá nhiều có thể gây hại cho cơ thể. Việc tiêu thụ thức ăn nhanh thường xuyên có thể khiến mọi người tăng cân và mắc bệnh béo phì. Một số vấn đề sức khỏe như bệnh tim và tiểu đường có thể xuất hiện khi mọi người có chế độ ăn uống không lành mạnh trong thời gian dài.",
+                    "evidence_en": "Fast food often contains high levels of fat, salt, and sugar, so eating too much of it can harm people's health. Eating fast food regularly can make people gain weight and develop obesity. Some health problems, such as heart disease and diabetes, can develop when people follow an unhealthy diet for a long time.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "high amounts of fat",
-                          "vi": "lượng lớn chất béo"
+                          "en": "contain high levels of",
+                          "vi": "chứa hàm lượng cao"
                         },
                         {
-                          "en": "lack essential nutrients",
-                          "vi": "thiếu các dưỡng chất thiết yếu"
+                          "en": "fat",
+                          "vi": "chất béo"
+                        },
+                        {
+                          "en": "harm people's health",
+                          "vi": "gây hại cho sức khỏe"
                         }
                       ],
                       [
+                        {
+                          "en": "consume regularly",
+                          "vi": "tiêu thụ thường xuyên"
+                        },
                         {
                           "en": "gain weight",
                           "vi": "tăng cân"
@@ -391739,35 +392243,47 @@ const ESSAY_DATA = [
                       ],
                       [
                         {
-                          "en": "increase the risk",
-                          "vi": "làm tăng nguy cơ"
+                          "en": "health problems",
+                          "vi": "các vấn đề sức khỏe"
                         },
                         {
                           "en": "heart disease",
-                          "vi": "bệnh tim mạch"
+                          "vi": "bệnh tim"
+                        },
+                        {
+                          "en": "unhealthy diet",
+                          "vi": "chế độ ăn uống không lành mạnh"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "regular consumption",
-                        "vi": "tiêu thụ thường xuyên"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
+                      },
+                      {
+                        "en": "cause",
+                        "vi": "gây ra"
                       },
                       {
                         "en": "serious health problems",
-                        "vi": "vấn đề sức khỏe nghiêm trọng"
+                        "vi": "những vấn đề sức khỏe nghiêm trọng"
                       },
                       {
-                        "en": "heart disease",
-                        "vi": "bệnh tim"
+                        "en": "contain high levels of",
+                        "vi": "chứa hàm lượng cao"
                       },
                       {
-                        "en": "high amounts of fat",
-                        "vi": "lượng lớn chất béo"
+                        "en": "fat",
+                        "vi": "chất béo"
                       },
                       {
-                        "en": "lack essential nutrients",
-                        "vi": "thiếu các dưỡng chất thiết yếu"
+                        "en": "harm people's health",
+                        "vi": "gây hại cho sức khỏe"
+                      },
+                      {
+                        "en": "consume regularly",
+                        "vi": "tiêu thụ thường xuyên"
                       },
                       {
                         "en": "gain weight",
@@ -391778,384 +392294,476 @@ const ESSAY_DATA = [
                         "vi": "mắc bệnh béo phì"
                       },
                       {
-                        "en": "increase the risk",
-                        "vi": "làm tăng nguy cơ"
-                      },
-                      {
-                        "en": "heart disease",
-                        "vi": "bệnh tim mạch"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 02: GÂY RA GÁNH NẶNG CHO HỆ THỐNG Y TẾ (BURDEN ON THE HEALTHCARE SYSTEM)",
-                    "point_en": "Health problems from regular fast food consumption can increase healthcare costs and put pressure on the healthcare system.",
-                    "point_vi": "Các vấn đề sức khỏe từ việc ăn thức ăn nhanh thường xuyên làm tăng chi phí y tế và tạo áp lực lên hệ thống chăm sóc sức khỏe.",
-                    "point_collocations": [
-                      {
-                        "en": "increase healthcare costs",
-                        "vi": "làm tăng chi phí y tế"
-                      },
-                      {
-                        "en": "put pressure on",
-                        "vi": "tạo áp lực lên"
-                      },
-                      {
-                        "en": "healthcare system",
-                        "vi": "hệ thống chăm sóc sức khỏe"
-                      }
-                    ],
-                    "evidence_en": "People with obesity, diabetes, or heart disease may need long-term treatment.\nThey have to spend more money on medicine, medical check-ups, and healthcare.\nHospitals may also have to treat more patients and use additional medical resources.",
-                    "evidence_vi": "Người mắc béo phì, tiểu đường hoặc bệnh tim có thể cần điều trị dài hạn.\nHọ phải chi nhiều tiền hơn cho thuốc men, khám định kỳ và chăm sóc y tế.\nCác bệnh viện cũng phải tiếp nhận nhiều bệnh nhân hơn và tiêu tốn thêm nguồn lực y tế.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "heart disease",
-                          "vi": "bệnh tim"
-                        },
-                        {
-                          "en": "long-term treatment",
-                          "vi": "điều trị dài hạn"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "spend more money",
-                          "vi": "chi nhiều tiền hơn"
-                        },
-                        {
-                          "en": "medical check-ups",
-                          "vi": "khám sức khỏe định kỳ"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "treat more patients",
-                          "vi": "điều trị nhiều bệnh nhân hơn"
-                        },
-                        {
-                          "en": "additional medical resources",
-                          "vi": "thêm nguồn lực y tế"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "increase healthcare costs",
-                        "vi": "làm tăng chi phí y tế"
-                      },
-                      {
-                        "en": "put pressure on",
-                        "vi": "tạo áp lực lên"
-                      },
-                      {
-                        "en": "healthcare system",
-                        "vi": "hệ thống chăm sóc sức khỏe"
+                        "en": "health problems",
+                        "vi": "các vấn đề sức khỏe"
                       },
                       {
                         "en": "heart disease",
                         "vi": "bệnh tim"
                       },
                       {
-                        "en": "long-term treatment",
-                        "vi": "điều trị dài hạn"
-                      },
-                      {
-                        "en": "spend more money",
-                        "vi": "chi nhiều tiền hơn"
-                      },
-                      {
-                        "en": "medical check-ups",
-                        "vi": "khám sức khỏe định kỳ"
-                      },
-                      {
-                        "en": "treat more patients",
-                        "vi": "điều trị nhiều bệnh nhân hơn"
-                      },
-                      {
-                        "en": "additional medical resources",
-                        "vi": "thêm nguồn lực y tế"
+                        "en": "unhealthy diet",
+                        "vi": "chế độ ăn uống không lành mạnh"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 03: ẢNH HƯỞNG TIÊU CỰC ĐẾN TRẺ EM (NEGATIVE EFFECTS ON CHILDREN)",
-                    "point_en": "Regular fast food consumption can negatively affect children's physical development and eating habits.",
-                    "point_vi": "Ăn thức ăn nhanh thường xuyên có thể ảnh hưởng xấu đến sự phát triển thể chất và thói quen ăn uống của trẻ em.",
+                    "title": "LÝ DO ĐỒNG Ý 02: ẢNH HƯỞNG TIÊU CỰC ĐẾN SỨC KHỎE TRẺ EM",
+                    "point_vi": "Thức ăn nhanh có thể ảnh hưởng tiêu cực đến sức khỏe của trẻ em.",
+                    "point_en": "Fast food can negatively affect children's health.",
                     "point_collocations": [
                       {
-                        "en": "regular fast food consumption",
-                        "vi": "ăn thức ăn nhanh thường xuyên"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
                       },
                       {
-                        "en": "children's physical development",
-                        "vi": "sự phát triển thể chất của trẻ em"
+                        "en": "negatively affect",
+                        "vi": "ảnh hưởng tiêu cực đến"
                       },
                       {
-                        "en": "eating habits",
-                        "vi": "thói quen ăn uống"
+                        "en": "children's health",
+                        "vi": "sức khỏe của trẻ em"
                       }
                     ],
-                    "evidence_en": "Children need many nutrients to grow healthily, but fast food often does not provide enough essential nutrients.\nEating too much fast food can make children gain weight and develop health problems at an early age.\nIf children develop unhealthy eating habits at an early age, they may continue these habits when they become adults.",
-                    "evidence_vi": "Trẻ em cần nhiều dưỡng chất để lớn khỏe, nhưng thức ăn nhanh thường không cung cấp đủ chất dinh dưỡng thiết yếu.\nĂn quá nhiều thức ăn nhanh khiến trẻ tăng cân và gặp vấn đề sức khỏe từ sớm.\nNếu hình thành thói quen ăn uống không lành mạnh từ nhỏ, trẻ có thể giữ thói quen này đến khi trưởng thành.",
+                    "evidence_vi": "Trẻ em thường thích thức ăn nhanh vì chúng có hương vị hấp dẫn và được quảng cáo rộng rãi. Nếu trẻ ăn quá nhiều thức ăn nhanh, các em có thể tăng cân quá mức và gặp vấn đề về sức khỏe. Một chế độ ăn uống không lành mạnh trong thời thơ ấu có thể ảnh hưởng đến sự phát triển thể chất của trẻ.",
+                    "evidence_en": "Children often enjoy fast food because it has attractive flavours and is widely advertised. If children eat too much fast food, they may gain excessive weight and experience health problems. An unhealthy diet during childhood can affect children's physical development.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "grow healthily",
-                          "vi": "phát triển khỏe mạnh"
+                          "en": "enjoy fast food",
+                          "vi": "thích thức ăn nhanh"
                         },
-                        {
-                          "en": "essential nutrients",
-                          "vi": "chất dinh dưỡng thiết yếu"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "gain weight",
-                          "vi": "tăng cân"
-                        },
-                        {
-                          "en": "develop health problems",
-                          "vi": "gặp vấn đề sức khỏe"
-                        },
-                        {
-                          "en": "at an early age",
-                          "vi": "từ sớm"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "unhealthy eating habits",
-                          "vi": "thói quen ăn uống không lành mạnh"
-                        },
-                        {
-                          "en": "become adults",
-                          "vi": "khi trưởng thành"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "regular fast food consumption",
-                        "vi": "ăn thức ăn nhanh thường xuyên"
-                      },
-                      {
-                        "en": "children's physical development",
-                        "vi": "sự phát triển thể chất của trẻ em"
-                      },
-                      {
-                        "en": "eating habits",
-                        "vi": "thói quen ăn uống"
-                      },
-                      {
-                        "en": "grow healthily",
-                        "vi": "phát triển khỏe mạnh"
-                      },
-                      {
-                        "en": "essential nutrients",
-                        "vi": "chất dinh dưỡng thiết yếu"
-                      },
-                      {
-                        "en": "gain weight",
-                        "vi": "tăng cân"
-                      },
-                      {
-                        "en": "develop health problems",
-                        "vi": "gặp vấn đề sức khỏe"
-                      },
-                      {
-                        "en": "at an early age",
-                        "vi": "từ sớm"
-                      },
-                      {
-                        "en": "unhealthy eating habits",
-                        "vi": "thói quen ăn uống không lành mạnh"
-                      },
-                      {
-                        "en": "become adults",
-                        "vi": "khi trưởng thành"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 04: KHUYẾN KHÍCH THÓI QUEN ĂN UỐNG KHÔNG LÀNH MẠNH (ENCOURAGING UNHEALTHY EATING HABITS)",
-                    "point_en": "The widespread availability of fast food can encourage people to develop unhealthy eating habits and depend on processed food.",
-                    "point_vi": "Sự phổ biến rộng rãi của thức ăn nhanh khiến mọi người dễ hình thành thói quen ăn uống thiếu lành mạnh và phụ thuộc thực phẩm chế biến sẵn.",
-                    "point_collocations": [
-                      {
-                        "en": "widespread availability",
-                        "vi": "sự phổ biến rộng rãi"
-                      },
-                      {
-                        "en": "unhealthy eating habits",
-                        "vi": "thói quen ăn uống thiếu lành mạnh"
-                      },
-                      {
-                        "en": "processed food",
-                        "vi": "thực phẩm chế biến sẵn"
-                      }
-                    ],
-                    "evidence_en": "Fast food often has attractive flavours and is sold in many convenient locations.\nTherefore, some people may choose this type of food instead of preparing healthy meals at home.\nIf this habit continues, they may eat fewer vegetables, fruits, and other nutritious foods.",
-                    "evidence_vi": "Thức ăn nhanh thường có hương vị hấp dẫn và được bán ở nhiều địa điểm thuận tiện.\nVì vậy, một số người chọn loại đồ ăn này thay vì tự nấu bữa ăn lành mạnh tại nhà.\nNếu thói quen này kéo dài, họ sẽ ăn ít rau xanh, trái cây và thực phẩm bổ dưỡng hơn.",
-                    "evidence_collocations": [
-                      [
                         {
                           "en": "attractive flavours",
                           "vi": "hương vị hấp dẫn"
                         },
                         {
-                          "en": "convenient locations",
-                          "vi": "địa điểm thuận tiện"
+                          "en": "be widely advertised",
+                          "vi": "được quảng cáo rộng rãi"
                         }
                       ],
                       [
                         {
-                          "en": "choose this type of food",
-                          "vi": "chọn loại đồ ăn này"
+                          "en": "eat too much",
+                          "vi": "ăn quá nhiều"
                         },
                         {
-                          "en": "preparing healthy meals",
-                          "vi": "tự nấu bữa ăn lành mạnh"
+                          "en": "excessive weight",
+                          "vi": "cân nặng quá mức"
+                        },
+                        {
+                          "en": "experience health problems",
+                          "vi": "gặp vấn đề sức khỏe"
                         }
                       ],
                       [
                         {
-                          "en": "eat fewer vegetables",
-                          "vi": "ăn ít rau xanh hơn"
+                          "en": "unhealthy diet",
+                          "vi": "chế độ ăn uống không lành mạnh"
                         },
                         {
-                          "en": "nutritious foods",
-                          "vi": "thực phẩm bổ dưỡng"
+                          "en": "during childhood",
+                          "vi": "trong thời thơ ấu"
+                        },
+                        {
+                          "en": "physical development",
+                          "vi": "sự phát triển thể chất"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "widespread availability",
-                        "vi": "sự phổ biến rộng rãi"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
                       },
                       {
-                        "en": "unhealthy eating habits",
-                        "vi": "thói quen ăn uống thiếu lành mạnh"
+                        "en": "negatively affect",
+                        "vi": "ảnh hưởng tiêu cực đến"
                       },
                       {
-                        "en": "processed food",
-                        "vi": "thực phẩm chế biến sẵn"
+                        "en": "children's health",
+                        "vi": "sức khỏe của trẻ em"
+                      },
+                      {
+                        "en": "enjoy fast food",
+                        "vi": "thích thức ăn nhanh"
                       },
                       {
                         "en": "attractive flavours",
                         "vi": "hương vị hấp dẫn"
                       },
                       {
-                        "en": "convenient locations",
-                        "vi": "địa điểm thuận tiện"
+                        "en": "be widely advertised",
+                        "vi": "được quảng cáo rộng rãi"
                       },
                       {
-                        "en": "choose this type of food",
-                        "vi": "chọn loại đồ ăn này"
+                        "en": "eat too much",
+                        "vi": "ăn quá nhiều"
                       },
                       {
-                        "en": "preparing healthy meals",
-                        "vi": "tự nấu bữa ăn lành mạnh"
+                        "en": "excessive weight",
+                        "vi": "cân nặng quá mức"
                       },
                       {
-                        "en": "eat fewer vegetables",
-                        "vi": "ăn ít rau xanh hơn"
+                        "en": "experience health problems",
+                        "vi": "gặp vấn đề sức khỏe"
                       },
                       {
-                        "en": "nutritious foods",
-                        "vi": "thực phẩm bổ dưỡng"
+                        "en": "unhealthy diet",
+                        "vi": "chế độ ăn uống không lành mạnh"
+                      },
+                      {
+                        "en": "during childhood",
+                        "vi": "trong thời thơ ấu"
+                      },
+                      {
+                        "en": "physical development",
+                        "vi": "sự phát triển thể chất"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 05: ẢNH HƯỞNG ĐẾN NĂNG SUẤT LAO ĐỘNG VÀ CHẤT LƯỢNG CUỘC SỐNG (REDUCED PRODUCTIVITY AND QUALITY OF LIFE)",
-                    "point_en": "Health problems from regular fast food consumption can reduce people's work performance and quality of life.",
-                    "point_vi": "Các vấn đề sức khỏe từ việc ăn thức ăn nhanh thường xuyên làm giảm hiệu quả công việc và chất lượng cuộc sống.",
+                    "title": "LÝ DO ĐỒNG Ý 03: HÌNH THÀNH THÓI QUEN ĂN UỐNG KHÔNG LÀNH MẠNH",
+                    "point_vi": "Thức ăn nhanh có thể hình thành thói quen ăn uống không lành mạnh.",
+                    "point_en": "Fast food can create unhealthy eating habits.",
                     "point_collocations": [
                       {
-                        "en": "fast food consumption",
-                        "vi": "việc tiêu thụ thức ăn nhanh"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
                       },
                       {
-                        "en": "work performance",
-                        "vi": "hiệu quả công việc"
+                        "en": "create habits",
+                        "vi": "hình thành thói quen"
                       },
                       {
-                        "en": "quality of life",
-                        "vi": "chất lượng cuộc sống"
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh"
                       }
                     ],
-                    "evidence_en": "People with weight or health problems may feel tired and lack energy during the day.\nThey may find it difficult to concentrate on work or take part in physical activities.\nThis can affect their work productivity and daily lives.",
-                    "evidence_vi": "Người gặp vấn đề về cân nặng hoặc sức khỏe dễ cảm thấy mệt mỏi và thiếu năng lượng trong ngày.\nHọ có thể khó tập trung làm việc hoặc tham gia các hoạt động thể chất.\nĐiều này ảnh hưởng trực tiếp đến năng suất lao động và đời sống hằng ngày.",
+                    "evidence_vi": "Vì thức ăn nhanh dễ mua và dễ ăn, nhiều người lựa chọn chúng thay vì tự chuẩn bị những bữa ăn lành mạnh. Một số người có thể quen với việc ăn thức ăn nhanh nhiều lần trong tuần. Thói quen này có thể khiến mọi người ít quan tâm đến việc lựa chọn thực phẩm bổ dưỡng.",
+                    "evidence_en": "Since fast food is easy to buy and eat, many people choose it instead of preparing healthy meals themselves. Some people may get used to eating fast food several times a week. This habit can make people pay less attention to choosing nutritious food.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "feel tired",
-                          "vi": "cảm thấy mệt mỏi"
+                          "en": "easy to buy and eat",
+                          "vi": "dễ mua và dễ ăn"
                         },
                         {
-                          "en": "lack energy",
-                          "vi": "thiếu năng lượng"
+                          "en": "instead of",
+                          "vi": "thay vì"
+                        },
+                        {
+                          "en": "prepare healthy meals",
+                          "vi": "chuẩn bị những bữa ăn lành mạnh"
                         }
                       ],
                       [
                         {
-                          "en": "concentrate on work",
-                          "vi": "tập trung làm việc"
+                          "en": "get used to V-ing",
+                          "vi": "trở nên quen với việc làm gì"
                         },
                         {
-                          "en": "physical activities",
-                          "vi": "hoạt động thể chất"
+                          "en": "eat fast food",
+                          "vi": "ăn thức ăn nhanh"
+                        },
+                        {
+                          "en": "several times a week",
+                          "vi": "vài lần mỗi tuần"
                         }
                       ],
                       [
                         {
-                          "en": "work productivity",
-                          "vi": "năng suất lao động"
+                          "en": "this habit",
+                          "vi": "thói quen này"
                         },
                         {
-                          "en": "daily lives",
-                          "vi": "đời sống hằng ngày"
+                          "en": "pay attention to",
+                          "vi": "chú ý đến"
+                        },
+                        {
+                          "en": "nutritious food",
+                          "vi": "thực phẩm bổ dưỡng"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "fast food consumption",
-                        "vi": "việc tiêu thụ thức ăn nhanh"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
                       },
                       {
-                        "en": "work performance",
-                        "vi": "hiệu quả công việc"
+                        "en": "create habits",
+                        "vi": "hình thành thói quen"
                       },
                       {
-                        "en": "quality of life",
-                        "vi": "chất lượng cuộc sống"
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh"
                       },
                       {
-                        "en": "feel tired",
-                        "vi": "cảm thấy mệt mỏi"
+                        "en": "easy to buy and eat",
+                        "vi": "dễ mua và dễ ăn"
                       },
                       {
-                        "en": "lack energy",
-                        "vi": "thiếu năng lượng"
+                        "en": "instead of",
+                        "vi": "thay vì"
                       },
                       {
-                        "en": "concentrate on work",
-                        "vi": "tập trung làm việc"
+                        "en": "prepare healthy meals",
+                        "vi": "chuẩn bị những bữa ăn lành mạnh"
                       },
                       {
-                        "en": "physical activities",
-                        "vi": "hoạt động thể chất"
+                        "en": "get used to V-ing",
+                        "vi": "trở nên quen với việc làm gì"
                       },
                       {
-                        "en": "work productivity",
-                        "vi": "năng suất lao động"
+                        "en": "eat fast food",
+                        "vi": "ăn thức ăn nhanh"
                       },
                       {
-                        "en": "daily lives",
-                        "vi": "đời sống hằng ngày"
+                        "en": "several times a week",
+                        "vi": "vài lần mỗi tuần"
+                      },
+                      {
+                        "en": "this habit",
+                        "vi": "thói quen này"
+                      },
+                      {
+                        "en": "pay attention to",
+                        "vi": "chú ý đến"
+                      },
+                      {
+                        "en": "nutritious food",
+                        "vi": "thực phẩm bổ dưỡng"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: LÀM GIA TĂNG CHI PHÍ CHĂM SÓC SỨC KHỎE",
+                    "point_vi": "Thức ăn nhanh có thể làm gia tăng chi phí chăm sóc sức khỏe.",
+                    "point_en": "Fast food can increase healthcare costs.",
+                    "point_collocations": [
+                      {
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
+                      },
+                      {
+                        "en": "increase",
+                        "vi": "làm gia tăng"
+                      },
+                      {
+                        "en": "healthcare costs",
+                        "vi": "chi phí chăm sóc sức khỏe"
+                      }
+                    ],
+                    "evidence_vi": "Những người mắc bệnh liên quan đến chế độ ăn uống không lành mạnh có thể cần điều trị y tế trong thời gian dài. Việc điều trị các bệnh mãn tính có thể khiến bệnh nhân phải chi nhiều tiền. Chính phủ cũng phải dành thêm ngân sách cho các dịch vụ y tế và chăm sóc sức khỏe cộng đồng.",
+                    "evidence_en": "People with diseases related to unhealthy diets may need medical treatment for a long time. Treating chronic diseases can require patients to spend a lot of money. Governments also have to spend more money on medical services and public healthcare.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "be related to",
+                          "vi": "có liên quan đến"
+                        },
+                        {
+                          "en": "unhealthy diets",
+                          "vi": "chế độ ăn không lành mạnh"
+                        },
+                        {
+                          "en": "medical treatment",
+                          "vi": "điều trị y tế"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "chronic diseases",
+                          "vi": "bệnh mãn tính"
+                        },
+                        {
+                          "en": "patients",
+                          "vi": "bệnh nhân"
+                        },
+                        {
+                          "en": "spend a lot of money",
+                          "vi": "tiêu tốn nhiều tiền"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "government budget",
+                          "vi": "ngân sách chính phủ"
+                        },
+                        {
+                          "en": "medical services",
+                          "vi": "các dịch vụ y tế"
+                        },
+                        {
+                          "en": "public healthcare",
+                          "vi": "dịch vụ chăm sóc sức khỏe cộng đồng"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
+                      },
+                      {
+                        "en": "increase",
+                        "vi": "làm gia tăng"
+                      },
+                      {
+                        "en": "healthcare costs",
+                        "vi": "chi phí chăm sóc sức khỏe"
+                      },
+                      {
+                        "en": "be related to",
+                        "vi": "có liên quan đến"
+                      },
+                      {
+                        "en": "unhealthy diets",
+                        "vi": "chế độ ăn không lành mạnh"
+                      },
+                      {
+                        "en": "medical treatment",
+                        "vi": "điều trị y tế"
+                      },
+                      {
+                        "en": "chronic diseases",
+                        "vi": "bệnh mãn tính"
+                      },
+                      {
+                        "en": "patients",
+                        "vi": "bệnh nhân"
+                      },
+                      {
+                        "en": "spend a lot of money",
+                        "vi": "tiêu tốn nhiều tiền"
+                      },
+                      {
+                        "en": "government budget",
+                        "vi": "ngân sách chính phủ"
+                      },
+                      {
+                        "en": "medical services",
+                        "vi": "các dịch vụ y tế"
+                      },
+                      {
+                        "en": "public healthcare",
+                        "vi": "dịch vụ chăm sóc sức khỏe cộng đồng"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: LÀM GIẢM VIỆC TIÊU THỤ THỰC PHẨM BỔ DƯỠNG",
+                    "point_vi": "Thức ăn nhanh có thể làm giảm việc tiêu thụ thực phẩm bổ dưỡng.",
+                    "point_en": "Fast food may reduce the consumption of nutritious food.",
+                    "point_collocations": [
+                      {
+                        "en": "reduce",
+                        "vi": "làm giảm"
+                      },
+                      {
+                        "en": "the consumption of",
+                        "vi": "việc tiêu thụ"
+                      },
+                      {
+                        "en": "nutritious food",
+                        "vi": "thực phẩm bổ dưỡng"
+                      }
+                    ],
+                    "evidence_vi": "Khi mọi người thường xuyên ăn thức ăn nhanh, họ có thể ít ăn rau xanh và trái cây hơn. Điều này có thể khiến cơ thể không nhận đủ vitamin và khoáng chất cần thiết. Thiếu chất dinh dưỡng có thể ảnh hưởng đến sức khỏe và khả năng hoạt động hằng ngày.",
+                    "evidence_en": "When people eat fast food regularly, they may eat fewer vegetables and fruits. This can prevent the body from getting enough essential vitamins and minerals. A lack of nutrients can affect people's health and their ability to perform daily activities.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "eat fast food regularly",
+                          "vi": "ăn thức ăn nhanh thường xuyên"
+                        },
+                        {
+                          "en": "leafy vegetables",
+                          "vi": "rau xanh"
+                        },
+                        {
+                          "en": "eat fewer",
+                          "vi": "ăn ít hơn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "prevent ... from",
+                          "vi": "ngăn không cho ... làm gì"
+                        },
+                        {
+                          "en": "essential vitamins",
+                          "vi": "vitamin thiết yếu"
+                        },
+                        {
+                          "en": "minerals",
+                          "vi": "khoáng chất"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "a lack of nutrients",
+                          "vi": "sự thiếu hụt chất dinh dưỡng"
+                        },
+                        {
+                          "en": "affect people's health",
+                          "vi": "ảnh hưởng đến sức khỏe"
+                        },
+                        {
+                          "en": "perform daily activities",
+                          "vi": "thực hiện các hoạt động hằng ngày"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "reduce",
+                        "vi": "làm giảm"
+                      },
+                      {
+                        "en": "the consumption of",
+                        "vi": "việc tiêu thụ"
+                      },
+                      {
+                        "en": "nutritious food",
+                        "vi": "thực phẩm bổ dưỡng"
+                      },
+                      {
+                        "en": "eat fast food regularly",
+                        "vi": "ăn thức ăn nhanh thường xuyên"
+                      },
+                      {
+                        "en": "leafy vegetables",
+                        "vi": "rau xanh"
+                      },
+                      {
+                        "en": "eat fewer",
+                        "vi": "ăn ít hơn"
+                      },
+                      {
+                        "en": "prevent ... from",
+                        "vi": "ngăn không cho ... làm gì"
+                      },
+                      {
+                        "en": "essential vitamins",
+                        "vi": "vitamin thiết yếu"
+                      },
+                      {
+                        "en": "minerals",
+                        "vi": "khoáng chất"
+                      },
+                      {
+                        "en": "a lack of nutrients",
+                        "vi": "sự thiếu hụt chất dinh dưỡng"
+                      },
+                      {
+                        "en": "affect people's health",
+                        "vi": "ảnh hưởng đến sức khỏe"
+                      },
+                      {
+                        "en": "perform daily activities",
+                        "vi": "thực hiện các hoạt động hằng ngày"
                       }
                     ]
                   }
@@ -392165,27 +392773,31 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: GÂY RA CÁC VẤN ĐỀ SỨC KHỎE NGHIÊM TRỌNG (SERIOUS HEALTH PROBLEMS)",
-                    "point_en": "Frequent consumption of fast food raises the risk of obesity, high blood pressure, and heart disease.",
-                    "point_vi": "Tiêu thụ thức ăn nhanh thường xuyên làm tăng nguy cơ béo phì, cao huyết áp và bệnh tim mạch.",
+                    "title": "LÝ DO ĐỒNG Ý 01: THỨC ĂN NHANH GÂY RA CÁC VẤN ĐỀ SỨC KHỎE NGHIÊM TRỌNG",
+                    "point_vi": "Thức ăn nhanh có thể gây ra những vấn đề sức khỏe nghiêm trọng.",
+                    "point_en": "Fast food can cause serious health problems.",
                     "point_collocations": [
                       {
-                        "en": "frequent consumption",
-                        "vi": "tiêu thụ thường xuyên"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
                       },
                       {
-                        "en": "high blood pressure",
-                        "vi": "cao huyết áp"
+                        "en": "cause",
+                        "vi": "gây ra"
                       },
                       {
-                        "en": "heart disease",
-                        "vi": "bệnh tim mạch"
+                        "en": "serious health problems",
+                        "vi": "những vấn đề sức khỏe nghiêm trọng"
                       }
                     ],
-                    "evidence_en": "Fast food often contains high amounts of saturated fat, salt, and added sugar, especially in fried foods and sugary drinks.\nRegular consumption of these foods can lead to excessive weight gain and increase the risk of obesity.\nA diet high in salt and unhealthy fats can also raise the risk of high blood pressure and heart disease.\nIf these problems become widespread, people's quality of life may decline and the healthcare system may face additional pressure.",
-                    "evidence_vi": "Thức ăn nhanh thường chứa nhiều chất béo bão hòa, muối và đường bổ sung, nhất là đồ chiên và nước ngọt.\nĂn những món này thường xuyên có thể dẫn đến tăng cân quá mức và tăng nguy cơ béo phì.\nChế độ ăn nhiều muối và chất béo xấu cũng làm tăng nguy cơ cao huyết áp và bệnh tim mạch.\nNếu những vấn đề này lan rộng, chất lượng sống sẽ suy giảm và hệ thống y tế phải chịu thêm áp lực.",
+                    "evidence_vi": "Thức ăn nhanh thường chứa lượng lớn chất béo bão hòa, natri và đường bổ sung, tất cả đều có thể ảnh hưởng tiêu cực đến cơ thể con người. Việc tiêu thụ thường xuyên những sản phẩm này có thể làm tăng nguy cơ béo phì và các bệnh mãn tính khác. Béo phì có thể dẫn đến nhiều biến chứng sức khỏe hơn nữa, bao gồm huyết áp cao và các vấn đề tim mạch. Cấm thức ăn nhanh có thể giảm mức độ tiếp xúc của mọi người với lựa chọn thực phẩm kém lành mạnh và khuyến khích thói quen ăn uống tốt hơn.",
+                    "evidence_en": "Fast food often contains excessive amounts of saturated fat, sodium, and added sugar, all of which can negatively affect the human body. Regular consumption of these products can increase the risk of obesity and other chronic diseases. Obesity can lead to further health complications, including high blood pressure and heart problems. Banning fast food could reduce people's exposure to unhealthy food choices and encourage healthier eating habits.",
                     "evidence_collocations": [
                       [
+                        {
+                          "en": "excessive amounts of",
+                          "vi": "lượng quá mức"
+                        },
                         {
                           "en": "saturated fat",
                           "vi": "chất béo bão hòa"
@@ -392195,57 +392807,69 @@ const ESSAY_DATA = [
                           "vi": "đường bổ sung"
                         },
                         {
-                          "en": "sugary drinks",
-                          "vi": "đồ uống có đường"
+                          "en": "negatively affect",
+                          "vi": "ảnh hưởng tiêu cực đến"
                         }
                       ],
                       [
                         {
-                          "en": "excessive weight gain",
-                          "vi": "tăng cân quá mức"
+                          "en": "regular consumption",
+                          "vi": "sự tiêu thụ thường xuyên"
                         },
                         {
-                          "en": "risk of obesity",
-                          "vi": "nguy cơ béo phì"
+                          "en": "increase the risk of",
+                          "vi": "làm tăng nguy cơ"
+                        },
+                        {
+                          "en": "chronic diseases",
+                          "vi": "các bệnh mãn tính"
                         }
                       ],
                       [
                         {
-                          "en": "unhealthy fats",
-                          "vi": "chất béo xấu"
+                          "en": "health complications",
+                          "vi": "biến chứng sức khỏe"
                         },
                         {
                           "en": "high blood pressure",
-                          "vi": "cao huyết áp"
+                          "vi": "huyết áp cao"
                         },
                         {
-                          "en": "heart disease",
-                          "vi": "bệnh tim mạch"
+                          "en": "heart problems",
+                          "vi": "các vấn đề tim mạch"
                         }
                       ],
                       [
                         {
-                          "en": "quality of life",
-                          "vi": "chất lượng cuộc sống"
+                          "en": "reduce exposure to",
+                          "vi": "giảm mức độ tiếp xúc với"
                         },
                         {
-                          "en": "face additional pressure",
-                          "vi": "chịu thêm áp lực"
+                          "en": "unhealthy food choices",
+                          "vi": "lựa chọn thực phẩm không lành mạnh"
+                        },
+                        {
+                          "en": "healthier eating habits",
+                          "vi": "thói quen ăn uống lành mạnh hơn"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "frequent consumption",
-                        "vi": "tiêu thụ thường xuyên"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
                       },
                       {
-                        "en": "high blood pressure",
-                        "vi": "cao huyết áp"
+                        "en": "cause",
+                        "vi": "gây ra"
                       },
                       {
-                        "en": "heart disease",
-                        "vi": "bệnh tim mạch"
+                        "en": "serious health problems",
+                        "vi": "những vấn đề sức khỏe nghiêm trọng"
+                      },
+                      {
+                        "en": "excessive amounts of",
+                        "vi": "lượng quá mức"
                       },
                       {
                         "en": "saturated fat",
@@ -392256,512 +392880,616 @@ const ESSAY_DATA = [
                         "vi": "đường bổ sung"
                       },
                       {
-                        "en": "sugary drinks",
-                        "vi": "đồ uống có đường"
+                        "en": "negatively affect",
+                        "vi": "ảnh hưởng tiêu cực đến"
                       },
                       {
-                        "en": "excessive weight gain",
-                        "vi": "tăng cân quá mức"
+                        "en": "regular consumption",
+                        "vi": "sự tiêu thụ thường xuyên"
                       },
                       {
-                        "en": "risk of obesity",
-                        "vi": "nguy cơ béo phì"
+                        "en": "increase the risk of",
+                        "vi": "làm tăng nguy cơ"
                       },
                       {
-                        "en": "unhealthy fats",
-                        "vi": "chất béo xấu"
+                        "en": "chronic diseases",
+                        "vi": "các bệnh mãn tính"
+                      },
+                      {
+                        "en": "health complications",
+                        "vi": "biến chứng sức khỏe"
                       },
                       {
                         "en": "high blood pressure",
-                        "vi": "cao huyết áp"
+                        "vi": "huyết áp cao"
                       },
                       {
-                        "en": "heart disease",
-                        "vi": "bệnh tim mạch"
+                        "en": "heart problems",
+                        "vi": "các vấn đề tim mạch"
                       },
                       {
-                        "en": "quality of life",
-                        "vi": "chất lượng cuộc sống"
+                        "en": "reduce exposure to",
+                        "vi": "giảm mức độ tiếp xúc với"
                       },
                       {
-                        "en": "face additional pressure",
-                        "vi": "chịu thêm áp lực"
+                        "en": "unhealthy food choices",
+                        "vi": "lựa chọn thực phẩm không lành mạnh"
+                      },
+                      {
+                        "en": "healthier eating habits",
+                        "vi": "thói quen ăn uống lành mạnh hơn"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 02: GÂY RA GÁNH NẶNG CHO HỆ THỐNG Y TẾ (BURDEN ON THE HEALTHCARE SYSTEM)",
-                    "point_en": "Diet-related illnesses linked to fast food raise public healthcare costs and strain medical services.",
-                    "point_vi": "Các bệnh liên quan đến chế độ ăn từ thức ăn nhanh làm tăng chi phí y tế công và gây quá tải dịch vụ chăm sóc sức khỏe.",
+                    "title": "LÝ DO ĐỒNG Ý 02: ẢNH HƯỞNG TIÊU CỰC ĐẾN SỨC KHỎE TRẺ EM",
+                    "point_vi": "Thức ăn nhanh có thể ảnh hưởng tiêu cực đến sức khỏe của trẻ em.",
+                    "point_en": "Fast food can negatively affect children's health.",
                     "point_collocations": [
                       {
-                        "en": "diet-related illnesses",
-                        "vi": "bệnh liên quan đến chế độ ăn"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
                       },
                       {
-                        "en": "public healthcare costs",
-                        "vi": "chi phí y tế công"
+                        "en": "negatively affect",
+                        "vi": "ảnh hưởng tiêu cực đến"
                       },
                       {
-                        "en": "strain medical services",
-                        "vi": "gây quá tải dịch vụ y tế"
+                        "en": "children's health",
+                        "vi": "sức khỏe của trẻ em"
                       }
                     ],
-                    "evidence_en": "Regular fast food consumption can contribute to an increase in diet-related long-term illnesses.\nThese illnesses often require patients to receive treatment, take medication, and attend medical check-ups for long periods.\nWhen patient numbers rise, governments may have to allocate more money to hospitals, healthcare workers, and treatment programmes.\nSpending large medical budgets on preventable diet-related illnesses may leave fewer funds for other healthcare services.",
-                    "evidence_vi": "Tiêu thụ thức ăn nhanh thường xuyên góp phần làm gia tăng các bệnh lý dài hạn liên quan đến chế độ ăn.\nNhững bệnh này thường đòi hỏi bệnh nhân điều trị, uống thuốc và tái khám trong thời gian dài.\nKhi số bệnh nhân tăng, chính phủ phải phân bổ thêm ngân sách cho bệnh viện, nhân viên y tế và chương trình điều trị.\nChi quá nhiều ngân sách cho các bệnh có thể phòng ngừa sẽ làm giảm kinh phí cho các dịch vụ y tế khác.",
+                    "evidence_vi": "Trẻ em đặc biệt dễ bị ảnh hưởng bởi thói quen ăn uống không lành mạnh vì các em chưa hiểu đầy đủ hậu quả lâu dài từ lựa chọn thực phẩm của mình. Quảng cáo thức ăn nhanh có thể tác động đến người tiêu dùng nhỏ tuổi và khuyến khích các em chọn những bữa ăn ít giá trị dinh dưỡng. Việc tiêu thụ quá mức thức ăn nhanh có thể góp phần gây béo phì ở trẻ em và tăng nguy cơ gặp vấn đề sức khỏe sau này trong cuộc sống. Một lệnh cấm hoàn toàn có thể bảo vệ người trẻ khỏi những sản phẩm không lành mạnh này trong giai đoạn phát triển quan trọng.",
+                    "evidence_en": "Children are particularly vulnerable to unhealthy eating habits because they may not fully understand the long-term consequences of their food choices. Fast-food advertisements can influence young consumers and encourage them to choose meals with little nutritional value. Excessive consumption of fast food may contribute to childhood obesity and increase the risk of health problems later in life. A complete ban could protect young people from these unhealthy products during an important stage of their development.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "fast food consumption",
-                          "vi": "tiêu thụ thức ăn nhanh"
+                          "en": "be vulnerable to",
+                          "vi": "dễ bị ảnh hưởng bởi"
                         },
                         {
-                          "en": "diet-related long-term illnesses",
-                          "vi": "bệnh lý dài hạn liên quan đến chế độ ăn"
+                          "en": "long-term consequences",
+                          "vi": "hậu quả lâu dài"
+                        },
+                        {
+                          "en": "food choices",
+                          "vi": "lựa chọn thực phẩm"
                         }
                       ],
                       [
                         {
-                          "en": "receive treatment",
-                          "vi": "điều trị bệnh"
+                          "en": "fast-food advertisements",
+                          "vi": "quảng cáo thức ăn nhanh"
                         },
                         {
-                          "en": "take medication",
-                          "vi": "uống thuốc"
+                          "en": "young consumers",
+                          "vi": "người tiêu dùng nhỏ tuổi"
                         },
                         {
-                          "en": "attend medical check-ups",
-                          "vi": "đi khám sức khỏe định kỳ"
+                          "en": "little nutritional value",
+                          "vi": "ít giá trị dinh dưỡng"
                         }
                       ],
                       [
                         {
-                          "en": "allocate more money",
-                          "vi": "phân bổ thêm ngân sách"
+                          "en": "excessive consumption",
+                          "vi": "sự tiêu thụ quá mức"
                         },
                         {
-                          "en": "healthcare workers",
-                          "vi": "nhân viên y tế"
+                          "en": "childhood obesity",
+                          "vi": "béo phì ở trẻ em"
                         },
                         {
-                          "en": "treatment programmes",
-                          "vi": "chương trình điều trị"
+                          "en": "later in life",
+                          "vi": "sau này trong cuộc sống"
                         }
                       ],
                       [
                         {
-                          "en": "large medical budgets",
-                          "vi": "ngân sách y tế lớn"
+                          "en": "a complete ban",
+                          "vi": "một lệnh cấm hoàn toàn"
                         },
                         {
-                          "en": "preventable diet-related illnesses",
-                          "vi": "bệnh do chế độ ăn có thể phòng ngừa"
+                          "en": "protect somebody from",
+                          "vi": "bảo vệ ai khỏi"
                         },
                         {
-                          "en": "healthcare services",
-                          "vi": "dịch vụ y tế"
+                          "en": "stage of development",
+                          "vi": "giai đoạn phát triển"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "diet-related illnesses",
-                        "vi": "bệnh liên quan đến chế độ ăn"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
                       },
                       {
-                        "en": "public healthcare costs",
-                        "vi": "chi phí y tế công"
+                        "en": "negatively affect",
+                        "vi": "ảnh hưởng tiêu cực đến"
                       },
                       {
-                        "en": "strain medical services",
-                        "vi": "gây quá tải dịch vụ y tế"
+                        "en": "children's health",
+                        "vi": "sức khỏe của trẻ em"
                       },
                       {
-                        "en": "fast food consumption",
-                        "vi": "tiêu thụ thức ăn nhanh"
+                        "en": "be vulnerable to",
+                        "vi": "dễ bị ảnh hưởng bởi"
                       },
                       {
-                        "en": "diet-related long-term illnesses",
-                        "vi": "bệnh lý dài hạn liên quan đến chế độ ăn"
+                        "en": "long-term consequences",
+                        "vi": "hậu quả lâu dài"
                       },
                       {
-                        "en": "receive treatment",
-                        "vi": "điều trị bệnh"
+                        "en": "food choices",
+                        "vi": "lựa chọn thực phẩm"
                       },
                       {
-                        "en": "take medication",
-                        "vi": "uống thuốc"
+                        "en": "fast-food advertisements",
+                        "vi": "quảng cáo thức ăn nhanh"
                       },
                       {
-                        "en": "attend medical check-ups",
-                        "vi": "đi khám sức khỏe định kỳ"
+                        "en": "young consumers",
+                        "vi": "người tiêu dùng nhỏ tuổi"
                       },
                       {
-                        "en": "allocate more money",
-                        "vi": "phân bổ thêm ngân sách"
+                        "en": "little nutritional value",
+                        "vi": "ít giá trị dinh dưỡng"
                       },
                       {
-                        "en": "healthcare workers",
-                        "vi": "nhân viên y tế"
+                        "en": "excessive consumption",
+                        "vi": "sự tiêu thụ quá mức"
                       },
                       {
-                        "en": "treatment programmes",
-                        "vi": "chương trình điều trị"
+                        "en": "childhood obesity",
+                        "vi": "béo phì ở trẻ em"
                       },
                       {
-                        "en": "large medical budgets",
-                        "vi": "ngân sách y tế lớn"
+                        "en": "later in life",
+                        "vi": "sau này trong cuộc sống"
                       },
                       {
-                        "en": "preventable diet-related illnesses",
-                        "vi": "bệnh do chế độ ăn có thể phòng ngừa"
+                        "en": "a complete ban",
+                        "vi": "một lệnh cấm hoàn toàn"
                       },
                       {
-                        "en": "healthcare services",
-                        "vi": "dịch vụ y tế"
+                        "en": "protect somebody from",
+                        "vi": "bảo vệ ai khỏi"
+                      },
+                      {
+                        "en": "stage of development",
+                        "vi": "giai đoạn phát triển"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 03: ẢNH HƯỞNG TIÊU CỰC ĐẾN TRẺ EM (NEGATIVE EFFECTS ON CHILDREN)",
-                    "point_en": "Frequent fast food intake harms children's physical growth and establishes unhealthy lifelong habits.",
-                    "point_vi": "Thường xuyên ăn thức ăn nhanh gây hại cho sự phát triển thể chất của trẻ em và tạo nên thói quen xấu kéo dài suốt đời.",
+                    "title": "LÝ DO ĐỒNG Ý 03: HÌNH THÀNH THÓI QUEN ĂN UỐNG KHÔNG LÀNH MẠNH",
+                    "point_vi": "Thức ăn nhanh có thể hình thành thói quen ăn uống không lành mạnh.",
+                    "point_en": "Fast food can create unhealthy eating habits.",
                     "point_collocations": [
                       {
-                        "en": "fast food intake",
-                        "vi": "lượng thức ăn nhanh tiêu thụ"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
                       },
                       {
-                        "en": "children's physical growth",
-                        "vi": "sự phát triển thể chất của trẻ em"
+                        "en": "create habits",
+                        "vi": "hình thành thói quen"
                       },
                       {
-                        "en": "unhealthy lifelong habits",
-                        "vi": "thói quen xấu kéo dài suốt đời"
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh"
                       }
                     ],
-                    "evidence_en": "Children are still developing, so they need a varied diet with enough vitamins, minerals, and essential nutrients.\nRegularly eating fast food instead of balanced meals may prevent them from getting important nutrients.\nHigh amounts of sugar and fat in many fast food products can also contribute to excessive weight gain in children.\nChildhood eating habits often continue into adulthood and increase the risk of diet-related diseases.",
-                    "evidence_vi": "Trẻ em đang trong giai đoạn phát triển nên cần chế độ ăn đa dạng đủ vitamin, khoáng chất và dưỡng chất thiết yếu.\nThường xuyên ăn thức ăn nhanh thay cho bữa ăn cân bằng có thể khiến trẻ thiếu nhiều chất quan trọng.\nLượng đường và chất béo cao trong đồ ăn nhanh cũng dễ gây tăng cân quá mức ở trẻ nhỏ.\nThói quen ăn uống thời thơ ấu thường kéo dài đến tuổi trưởng thành và tăng nguy cơ bệnh do chế độ ăn.",
+                    "evidence_vi": "Sự tiện lợi của thức ăn nhanh có thể khuyến khích mọi người phụ thuộc vào bữa ăn chế biến sẵn thay vì tự nấu các món cân bằng tại nhà. Theo thời gian, việc ăn thường xuyên có thể trở thành thói quen hằng ngày và khiến cá nhân khó duy trì chế độ ăn lành mạnh. Những người thường xuyên chọn thức ăn nhanh có thể tiêu thụ ít rau củ, trái cây và các nguyên liệu bổ dưỡng khác hơn. Loại bỏ các sản phẩm này khỏi thị trường có thể khuyến khích người tiêu dùng xây dựng thói quen ăn uống lành mạnh hơn.",
+                    "evidence_en": "The convenience of fast food can encourage people to rely on ready-made meals rather than preparing balanced dishes at home. Over time, frequent consumption may become a routine and make it difficult for individuals to maintain a healthy diet. People who regularly choose fast food may consume fewer vegetables, fruits, and other nutritious ingredients. Removing these products from the market could encourage consumers to develop healthier eating patterns.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "varied diet",
-                          "vi": "chế độ ăn đa dạng"
+                          "en": "the convenience of",
+                          "vi": "sự tiện lợi của"
                         },
                         {
-                          "en": "essential nutrients",
-                          "vi": "dưỡng chất thiết yếu"
+                          "en": "rely on ready-made meals",
+                          "vi": "phụ thuộc vào bữa ăn chế biến sẵn"
+                        },
+                        {
+                          "en": "balanced dishes",
+                          "vi": "các món ăn cân bằng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "over time",
+                          "vi": "theo thời gian"
+                        },
+                        {
+                          "en": "become a routine",
+                          "vi": "trở thành thói quen hằng ngày"
+                        },
+                        {
+                          "en": "maintain a healthy diet",
+                          "vi": "duy trì chế độ ăn lành mạnh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "regularly choose",
+                          "vi": "thường xuyên lựa chọn"
+                        },
+                        {
+                          "en": "consume fewer",
+                          "vi": "tiêu thụ ít hơn"
+                        },
+                        {
+                          "en": "nutritious ingredients",
+                          "vi": "nguyên liệu bổ dưỡng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "remove from the market",
+                          "vi": "loại bỏ khỏi thị trường"
+                        },
+                        {
+                          "en": "encourage consumers",
+                          "vi": "khuyến khích người tiêu dùng"
+                        },
+                        {
+                          "en": "eating patterns",
+                          "vi": "thói quen ăn uống"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
+                      },
+                      {
+                        "en": "create habits",
+                        "vi": "hình thành thói quen"
+                      },
+                      {
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh"
+                      },
+                      {
+                        "en": "the convenience of",
+                        "vi": "sự tiện lợi của"
+                      },
+                      {
+                        "en": "rely on ready-made meals",
+                        "vi": "phụ thuộc vào bữa ăn chế biến sẵn"
+                      },
+                      {
+                        "en": "balanced dishes",
+                        "vi": "các món ăn cân bằng"
+                      },
+                      {
+                        "en": "over time",
+                        "vi": "theo thời gian"
+                      },
+                      {
+                        "en": "become a routine",
+                        "vi": "trở thành thói quen hằng ngày"
+                      },
+                      {
+                        "en": "maintain a healthy diet",
+                        "vi": "duy trì chế độ ăn lành mạnh"
+                      },
+                      {
+                        "en": "regularly choose",
+                        "vi": "thường xuyên lựa chọn"
+                      },
+                      {
+                        "en": "consume fewer",
+                        "vi": "tiêu thụ ít hơn"
+                      },
+                      {
+                        "en": "nutritious ingredients",
+                        "vi": "nguyên liệu bổ dưỡng"
+                      },
+                      {
+                        "en": "remove from the market",
+                        "vi": "loại bỏ khỏi thị trường"
+                      },
+                      {
+                        "en": "encourage consumers",
+                        "vi": "khuyến khích người tiêu dùng"
+                      },
+                      {
+                        "en": "eating patterns",
+                        "vi": "thói quen ăn uống"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: LÀM GIA TĂNG CHI PHÍ CHĂM SÓC SỨC KHỎE",
+                    "point_vi": "Thức ăn nhanh có thể làm gia tăng chi phí chăm sóc sức khỏe.",
+                    "point_en": "Fast food can increase healthcare costs.",
+                    "point_collocations": [
+                      {
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
+                      },
+                      {
+                        "en": "increase",
+                        "vi": "làm gia tăng"
+                      },
+                      {
+                        "en": "healthcare costs",
+                        "vi": "chi phí chăm sóc sức khỏe"
+                      }
+                    ],
+                    "evidence_vi": "Các bệnh liên quan đến chế độ ăn uống có thể đòi hỏi sự chăm sóc y tế dài hạn, thuốc men và các đợt kiểm tra sức khỏe định kỳ. Những chi phí này có thể đặt ra gánh nặng tài chính cho cá nhân và gia đình của họ. Chính phủ cũng có thể phải phân bổ thêm ngân sách công cho các bệnh viện và chương trình chăm sóc sức khỏe. Giảm tiêu thụ thực phẩm không lành mạnh có thể giúp giảm áp lực tài chính lên hệ thống y tế.",
+                    "evidence_en": "Diet-related diseases can require long-term medical care, medication, and regular health examinations. These expenses can place a financial burden on individuals and their families. Governments may also need to allocate more public funds to hospitals and healthcare programmes. Reducing the consumption of unhealthy food could help lower the financial pressure on healthcare systems.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "diet-related diseases",
+                          "vi": "các bệnh liên quan đến chế độ ăn"
+                        },
+                        {
+                          "en": "long-term medical care",
+                          "vi": "chăm sóc y tế dài hạn"
+                        },
+                        {
+                          "en": "health examinations",
+                          "vi": "kiểm tra sức khỏe"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "these expenses",
+                          "vi": "những chi phí này"
+                        },
+                        {
+                          "en": "place a financial burden on",
+                          "vi": "đặt gánh nặng tài chính lên"
+                        },
+                        {
+                          "en": "individuals and their families",
+                          "vi": "cá nhân và gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "allocate public funds",
+                          "vi": "phân bổ ngân sách công"
+                        },
+                        {
+                          "en": "hospitals",
+                          "vi": "các bệnh viện"
+                        },
+                        {
+                          "en": "healthcare programmes",
+                          "vi": "chương trình chăm sóc sức khỏe"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "reduce the consumption of",
+                          "vi": "giảm tiêu thụ"
+                        },
+                        {
+                          "en": "lower financial pressure",
+                          "vi": "giảm áp lực tài chính"
+                        },
+                        {
+                          "en": "healthcare systems",
+                          "vi": "hệ thống y tế"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
+                      },
+                      {
+                        "en": "increase",
+                        "vi": "làm gia tăng"
+                      },
+                      {
+                        "en": "healthcare costs",
+                        "vi": "chi phí chăm sóc sức khỏe"
+                      },
+                      {
+                        "en": "diet-related diseases",
+                        "vi": "các bệnh liên quan đến chế độ ăn"
+                      },
+                      {
+                        "en": "long-term medical care",
+                        "vi": "chăm sóc y tế dài hạn"
+                      },
+                      {
+                        "en": "health examinations",
+                        "vi": "kiểm tra sức khỏe"
+                      },
+                      {
+                        "en": "these expenses",
+                        "vi": "những chi phí này"
+                      },
+                      {
+                        "en": "place a financial burden on",
+                        "vi": "đặt gánh nặng tài chính lên"
+                      },
+                      {
+                        "en": "individuals and their families",
+                        "vi": "cá nhân và gia đình"
+                      },
+                      {
+                        "en": "allocate public funds",
+                        "vi": "phân bổ ngân sách công"
+                      },
+                      {
+                        "en": "hospitals",
+                        "vi": "các bệnh viện"
+                      },
+                      {
+                        "en": "healthcare programmes",
+                        "vi": "chương trình chăm sóc sức khỏe"
+                      },
+                      {
+                        "en": "reduce the consumption of",
+                        "vi": "giảm tiêu thụ"
+                      },
+                      {
+                        "en": "lower financial pressure",
+                        "vi": "giảm áp lực tài chính"
+                      },
+                      {
+                        "en": "healthcare systems",
+                        "vi": "hệ thống y tế"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: LÀM GIẢM VIỆC TIÊU THỤ THỰC PHẨM BỔ DƯỠNG",
+                    "point_vi": "Thức ăn nhanh có thể làm giảm việc tiêu thụ thực phẩm bổ dưỡng.",
+                    "point_en": "Fast food may reduce the consumption of nutritious food.",
+                    "point_collocations": [
+                      {
+                        "en": "reduce",
+                        "vi": "làm giảm"
+                      },
+                      {
+                        "en": "the consumption of",
+                        "vi": "việc tiêu thụ"
+                      },
+                      {
+                        "en": "nutritious food",
+                        "vi": "thực phẩm bổ dưỡng"
+                      }
+                    ],
+                    "evidence_vi": "Việc ăn thức ăn nhanh thường xuyên có thể thay thế những bữa ăn lành mạnh chứa rau củ, trái cây, ngũ cốc nguyên hạt và đạm ít béo. Kết quả là người tiêu dùng có thể không nhận đủ vitamin, khoáng chất và chất xơ cần thiết. Chế độ dinh dưỡng kém có thể ảnh hưởng đến mức năng lượng, hệ miễn dịch và sức khỏe thể chất nói chung. Một lệnh cấm có thể khuyến khích mọi người chọn những bữa ăn cân bằng hơn và chú ý hơn đến giá trị dinh dưỡng.",
+                    "evidence_en": "Frequent consumption of fast food may replace healthier meals containing vegetables, fruits, whole grains, and lean protein. As a result, consumers may fail to obtain sufficient vitamins, minerals, and dietary fibre. Poor nutrition can affect energy levels, immune function, and overall physical well-being. A ban could encourage people to choose more balanced meals and pay greater attention to nutritional value.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "replace healthier meals",
+                          "vi": "thay thế bữa ăn lành mạnh hơn"
+                        },
+                        {
+                          "en": "whole grains",
+                          "vi": "ngũ cốc nguyên hạt"
+                        },
+                        {
+                          "en": "lean protein",
+                          "vi": "đạm ít béo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "fail to obtain",
+                          "vi": "không nhận được"
+                        },
+                        {
+                          "en": "sufficient vitamins and minerals",
+                          "vi": "đủ vitamin và khoáng chất"
+                        },
+                        {
+                          "en": "dietary fibre",
+                          "vi": "chất xơ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "poor nutrition",
+                          "vi": "dinh dưỡng kém"
+                        },
+                        {
+                          "en": "energy levels",
+                          "vi": "mức năng lượng"
+                        },
+                        {
+                          "en": "immune function",
+                          "vi": "chức năng miễn dịch"
+                        },
+                        {
+                          "en": "physical well-being",
+                          "vi": "sức khỏe thể chất"
                         }
                       ],
                       [
                         {
                           "en": "balanced meals",
-                          "vi": "bữa ăn cân bằng"
+                          "vi": "những bữa ăn cân bằng"
                         },
                         {
-                          "en": "important nutrients",
-                          "vi": "các chất dinh dưỡng quan trọng"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "fast food products",
-                          "vi": "sản phẩm thức ăn nhanh"
+                          "en": "pay greater attention to",
+                          "vi": "chú ý nhiều hơn đến"
                         },
                         {
-                          "en": "excessive weight gain",
-                          "vi": "tăng cân quá mức"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "childhood eating habits",
-                          "vi": "thói quen ăn uống thời thơ ấu"
-                        },
-                        {
-                          "en": "diet-related diseases",
-                          "vi": "bệnh liên quan đến chế độ ăn"
+                          "en": "nutritional value",
+                          "vi": "giá trị dinh dưỡng"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "fast food intake",
-                        "vi": "lượng thức ăn nhanh tiêu thụ"
+                        "en": "reduce",
+                        "vi": "làm giảm"
                       },
                       {
-                        "en": "children's physical growth",
-                        "vi": "sự phát triển thể chất của trẻ em"
+                        "en": "the consumption of",
+                        "vi": "việc tiêu thụ"
                       },
                       {
-                        "en": "unhealthy lifelong habits",
-                        "vi": "thói quen xấu kéo dài suốt đời"
+                        "en": "nutritious food",
+                        "vi": "thực phẩm bổ dưỡng"
                       },
                       {
-                        "en": "varied diet",
-                        "vi": "chế độ ăn đa dạng"
+                        "en": "replace healthier meals",
+                        "vi": "thay thế bữa ăn lành mạnh hơn"
                       },
                       {
-                        "en": "essential nutrients",
-                        "vi": "dưỡng chất thiết yếu"
+                        "en": "whole grains",
+                        "vi": "ngũ cốc nguyên hạt"
+                      },
+                      {
+                        "en": "lean protein",
+                        "vi": "đạm ít béo"
+                      },
+                      {
+                        "en": "fail to obtain",
+                        "vi": "không nhận được"
+                      },
+                      {
+                        "en": "sufficient vitamins and minerals",
+                        "vi": "đủ vitamin và khoáng chất"
+                      },
+                      {
+                        "en": "dietary fibre",
+                        "vi": "chất xơ"
+                      },
+                      {
+                        "en": "poor nutrition",
+                        "vi": "dinh dưỡng kém"
+                      },
+                      {
+                        "en": "energy levels",
+                        "vi": "mức năng lượng"
+                      },
+                      {
+                        "en": "immune function",
+                        "vi": "chức năng miễn dịch"
+                      },
+                      {
+                        "en": "physical well-being",
+                        "vi": "sức khỏe thể chất"
                       },
                       {
                         "en": "balanced meals",
-                        "vi": "bữa ăn cân bằng"
+                        "vi": "những bữa ăn cân bằng"
                       },
                       {
-                        "en": "important nutrients",
-                        "vi": "các chất dinh dưỡng quan trọng"
+                        "en": "pay greater attention to",
+                        "vi": "chú ý nhiều hơn đến"
                       },
                       {
-                        "en": "fast food products",
-                        "vi": "sản phẩm thức ăn nhanh"
-                      },
-                      {
-                        "en": "excessive weight gain",
-                        "vi": "tăng cân quá mức"
-                      },
-                      {
-                        "en": "childhood eating habits",
-                        "vi": "thói quen ăn uống thời thơ ấu"
-                      },
-                      {
-                        "en": "diet-related diseases",
-                        "vi": "bệnh liên quan đến chế độ ăn"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 04: KHUYẾN KHÍCH THÓI QUEN ĂN UỐNG KHÔNG LÀNH MẠNH (ENCOURAGING UNHEALTHY EATING HABITS)",
-                    "point_en": "Easy access to fast food promotes unbalanced diets and over-reliance on processed meals.",
-                    "point_vi": "Khả năng tiếp cận quá dễ dàng với thức ăn nhanh thúc đẩy chế độ ăn mất cân bằng và sự lệ thuộc vào thực phẩm chế biến sẵn.",
-                    "point_collocations": [
-                      {
-                        "en": "unbalanced diets",
-                        "vi": "chế độ ăn mất cân bằng"
-                      },
-                      {
-                        "en": "over-reliance on processed meals",
-                        "vi": "sự lệ thuộc vào thực phẩm chế biến sẵn"
-                      }
-                    ],
-                    "evidence_en": "Fast food outlets are often located in crowded areas and provide meals quickly.\nThis convenience may encourage people to choose quick meals instead of spending time preparing fresh and nutritious food.\nWhen fast food becomes a regular choice, consumers may reduce the amount of vegetables, fruits, and fibre-rich foods in their diets.\nIn the long term, an unbalanced diet can damage health and increase the risk of serious long-term illnesses.",
-                    "evidence_vi": "Các cửa hàng thức ăn nhanh thường nằm ở nơi đông dân cư và phục vụ rất nhanh.\nSự tiện lợi này dễ khiến mọi người chọn bữa ăn nhanh thay vì dành thời gian nấu thực phẩm tươi giàu dinh dưỡng.\nKhi thức ăn nhanh trở thành lựa chọn thường xuyên, người dùng sẽ ăn ít rau xanh, trái cây và thực phẩm giàu chất xơ hơn.\nVề lâu dài, chế độ ăn mất cân bằng sẽ gây hại sức khỏe và tăng nguy cơ bệnh lý nghiêm trọng.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "fast food outlets",
-                          "vi": "cửa hàng thức ăn nhanh"
-                        },
-                        {
-                          "en": "crowded areas",
-                          "vi": "khu vực đông dân cư"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "choose quick meals",
-                          "vi": "chọn bữa ăn nhanh"
-                        },
-                        {
-                          "en": "fresh and nutritious food",
-                          "vi": "thực phẩm tươi giàu dinh dưỡng"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "regular choice",
-                          "vi": "lựa chọn thường xuyên"
-                        },
-                        {
-                          "en": "fibre-rich foods",
-                          "vi": "thực phẩm giàu chất xơ"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "unbalanced diet",
-                          "vi": "chế độ ăn mất cân bằng"
-                        },
-                        {
-                          "en": "damage health",
-                          "vi": "gây hại sức khỏe"
-                        },
-                        {
-                          "en": "serious long-term illnesses",
-                          "vi": "bệnh lý nghiêm trọng kéo dài"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "unbalanced diets",
-                        "vi": "chế độ ăn mất cân bằng"
-                      },
-                      {
-                        "en": "over-reliance on processed meals",
-                        "vi": "sự lệ thuộc vào thực phẩm chế biến sẵn"
-                      },
-                      {
-                        "en": "fast food outlets",
-                        "vi": "cửa hàng thức ăn nhanh"
-                      },
-                      {
-                        "en": "crowded areas",
-                        "vi": "khu vực đông dân cư"
-                      },
-                      {
-                        "en": "choose quick meals",
-                        "vi": "chọn bữa ăn nhanh"
-                      },
-                      {
-                        "en": "fresh and nutritious food",
-                        "vi": "thực phẩm tươi giàu dinh dưỡng"
-                      },
-                      {
-                        "en": "regular choice",
-                        "vi": "lựa chọn thường xuyên"
-                      },
-                      {
-                        "en": "fibre-rich foods",
-                        "vi": "thực phẩm giàu chất xơ"
-                      },
-                      {
-                        "en": "unbalanced diet",
-                        "vi": "chế độ ăn mất cân bằng"
-                      },
-                      {
-                        "en": "damage health",
-                        "vi": "gây hại sức khỏe"
-                      },
-                      {
-                        "en": "serious long-term illnesses",
-                        "vi": "bệnh lý nghiêm trọng kéo dài"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 05: ẢNH HƯỞNG ĐẾN NĂNG SUẤT LAO ĐỘNG VÀ CHẤT LƯỢNG CUỘC SỐNG (REDUCED PRODUCTIVITY AND QUALITY OF LIFE)",
-                    "point_en": "Fast-food-related health conditions lower daily energy, work productivity, and overall quality of life.",
-                    "point_vi": "Các vấn đề sức khỏe do thức ăn nhanh làm giảm năng lượng hằng ngày, năng suất lao động và chất lượng sống nói chung.",
-                    "point_collocations": [
-                      {
-                        "en": "fast-food-related health conditions",
-                        "vi": "vấn đề sức khỏe do thức ăn nhanh"
-                      },
-                      {
-                        "en": "work productivity",
-                        "vi": "năng suất lao động"
-                      },
-                      {
-                        "en": "overall quality of life",
-                        "vi": "chất lượng sống nói chung"
-                      }
-                    ],
-                    "evidence_en": "An unhealthy diet over a long period can increase the risk of serious health problems in daily life.\nPeople with diet-related illnesses often feel tired and need to spend valuable time receiving treatment.\nThis can reduce concentration, limit physical activities, and affect work performance.\nWhen their health declines, people may face more difficulties in their personal lives and take part less fully in social activities.",
-                    "evidence_vi": "Chế độ ăn không lành mạnh kéo dài làm tăng nguy cơ gặp các vấn đề sức khỏe nghiêm trọng trong sinh hoạt hằng ngày.\nNgười mắc bệnh liên quan đến chế độ ăn thường mệt mỏi và tốn nhiều thời gian điều trị.\nĐiều này làm giảm sự tập trung, hạn chế vận động thể chất và ảnh hưởng hiệu suất làm việc.\nKhi sức khỏe suy giảm, mọi người gặp nhiều khó khăn hơn trong cuộc sống cá nhân và khó tham gia trọn vẹn các hoạt động xã hội.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "unhealthy diet",
-                          "vi": "chế độ ăn không lành mạnh"
-                        },
-                        {
-                          "en": "serious health problems",
-                          "vi": "vấn đề sức khỏe nghiêm trọng"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "diet-related illnesses",
-                          "vi": "bệnh liên quan đến chế độ ăn"
-                        },
-                        {
-                          "en": "receiving treatment",
-                          "vi": "điều trị bệnh"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "reduce concentration",
-                          "vi": "làm giảm sự tập trung"
-                        },
-                        {
-                          "en": "limit physical activities",
-                          "vi": "hạn chế vận động thể chất"
-                        },
-                        {
-                          "en": "work performance",
-                          "vi": "hiệu suất làm việc"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "health declines",
-                          "vi": "sức khỏe suy giảm"
-                        },
-                        {
-                          "en": "personal lives",
-                          "vi": "cuộc sống cá nhân"
-                        },
-                        {
-                          "en": "social activities",
-                          "vi": "hoạt động xã hội"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "fast-food-related health conditions",
-                        "vi": "vấn đề sức khỏe do thức ăn nhanh"
-                      },
-                      {
-                        "en": "work productivity",
-                        "vi": "năng suất lao động"
-                      },
-                      {
-                        "en": "overall quality of life",
-                        "vi": "chất lượng sống nói chung"
-                      },
-                      {
-                        "en": "unhealthy diet",
-                        "vi": "chế độ ăn không lành mạnh"
-                      },
-                      {
-                        "en": "serious health problems",
-                        "vi": "vấn đề sức khỏe nghiêm trọng"
-                      },
-                      {
-                        "en": "diet-related illnesses",
-                        "vi": "bệnh liên quan đến chế độ ăn"
-                      },
-                      {
-                        "en": "receiving treatment",
-                        "vi": "điều trị bệnh"
-                      },
-                      {
-                        "en": "reduce concentration",
-                        "vi": "làm giảm sự tập trung"
-                      },
-                      {
-                        "en": "limit physical activities",
-                        "vi": "hạn chế vận động thể chất"
-                      },
-                      {
-                        "en": "work performance",
-                        "vi": "hiệu suất làm việc"
-                      },
-                      {
-                        "en": "health declines",
-                        "vi": "sức khỏe suy giảm"
-                      },
-                      {
-                        "en": "personal lives",
-                        "vi": "cuộc sống cá nhân"
-                      },
-                      {
-                        "en": "social activities",
-                        "vi": "hoạt động xã hội"
+                        "en": "nutritional value",
+                        "vi": "giá trị dinh dưỡng"
                       }
                     ]
                   }
