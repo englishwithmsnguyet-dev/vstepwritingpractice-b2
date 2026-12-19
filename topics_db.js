@@ -328242,6 +328242,10 @@ const ESSAY_DATA = [
                   {
                     "en": "academic performance",
                     "vi": "kết quả học tập"
+                  },
+                  {
+                    "en": "affect students' ...",
+                    "vi": "ảnh hưởng đến ... của học sinh"
                   }
                 ],
                 "evidence_vi": "Các ứng dụng giải trí như trò chơi và mạng xã hội có thể thu hút sự chú ý của học sinh, khiến các em khó tập trung vào bài học. Việc thường xuyên kiểm tra điện thoại có thể phá vỡ khả năng tập trung liên tục của trẻ trong quá trình tiếp thu kiến thức. Khi bị phân tâm, học sinh có thể không theo kịp hướng dẫn của giáo viên và không hiểu đầy đủ nội dung bài học. Nếu tình trạng này diễn ra thường xuyên, kết quả học tập của các em có thể bị ảnh hưởng tiêu cực.",
@@ -328324,6 +328328,10 @@ const ESSAY_DATA = [
                   {
                     "en": "academic performance",
                     "vi": "kết quả học tập"
+                  },
+                  {
+                    "en": "affect students' ...",
+                    "vi": "ảnh hưởng đến ... của học sinh"
                   },
                   {
                     "en": "entertainment applications",
@@ -328564,6 +328572,10 @@ const ESSAY_DATA = [
                   {
                     "en": "communication and social skills",
                     "vi": "kỹ năng giao tiếp và kỹ năng xã hội"
+                  },
+                  {
+                    "en": "mobile phone use",
+                    "vi": "việc sử dụng điện thoại di động"
                   }
                 ],
                 "evidence_vi": "Khi quá chú trọng vào màn hình, học sinh có thể ít tham gia các cuộc trò chuyện trực tiếp với bạn bè và giáo viên. Những tương tác trực tiếp giúp trẻ học cách lắng nghe, chia sẻ ý kiến và phản hồi phù hợp trong các tình huống giao tiếp. Nếu thiếu những cơ hội giao tiếp này, trẻ có thể gặp khó khăn khi làm việc nhóm hoặc giải quyết những bất đồng với bạn bè. Do đó, trường học nên khuyến khích các hoạt động tương tác trực tiếp thay vì để học sinh dành quá nhiều thời gian cho thiết bị cá nhân.",
@@ -328648,6 +328660,10 @@ const ESSAY_DATA = [
                     "vi": "kỹ năng giao tiếp và kỹ năng xã hội"
                   },
                   {
+                    "en": "mobile phone use",
+                    "vi": "việc sử dụng điện thoại di động"
+                  },
+                  {
                     "en": "focus on",
                     "vi": "tập trung vào"
                   },
@@ -328721,6 +328737,10 @@ const ESSAY_DATA = [
                   {
                     "en": "use mobile phones safely",
                     "vi": "sử dụng điện thoại an toàn"
+                  },
+                  {
+                    "en": "primary school students",
+                    "vi": "học sinh tiểu học"
                   }
                 ],
                 "evidence_vi": "Ở độ tuổi này, trẻ vẫn đang phát triển khả năng kiểm soát hành vi và đánh giá hậu quả từ những lựa chọn của mình. Vì vậy, các em có thể dễ dàng tiếp cận những nội dung bạo lực, sai lệch hoặc không phù hợp với lứa tuổi trên Internet. Trẻ cũng có thể chia sẻ thông tin cá nhân hoặc hình ảnh mà không nhận thức được những nguy cơ về quyền riêng tư. Việc hạn chế điện thoại tại trường có thể giúp giảm nguy cơ trẻ gặp phải những vấn đề trực tuyến trong môi trường học đường.",
@@ -328809,6 +328829,10 @@ const ESSAY_DATA = [
                     "vi": "sử dụng điện thoại an toàn"
                   },
                   {
+                    "en": "primary school students",
+                    "vi": "học sinh tiểu học"
+                  },
+                  {
                     "en": "self-control",
                     "vi": "khả năng tự kiểm soát"
                   },
@@ -328886,6 +328910,14 @@ const ESSAY_DATA = [
                   {
                     "en": "improve teaching effectiveness",
                     "vi": "nâng cao hiệu quả giảng dạy"
+                  },
+                  {
+                    "en": "ban mobile phones",
+                    "vi": "cấm điện thoại di động"
+                  },
+                  {
+                    "en": "help schools + V",
+                    "vi": "giúp nhà trường làm gì"
                   }
                 ],
                 "evidence_vi": "Khi học sinh không sử dụng điện thoại tùy ý, giáo viên có thể kiểm soát lớp học và duy trì sự chú ý của các em tốt hơn. Giáo viên sẽ không phải dành quá nhiều thời gian xử lý các trường hợp học sinh chơi trò chơi hoặc nhắn tin trong giờ học. Nhờ giảm bớt những gián đoạn không cần thiết, giáo viên có thể tập trung hơn vào việc truyền đạt kiến thức và hỗ trợ từng học sinh. Một môi trường học tập có kỷ luật sẽ giúp các hoạt động trên lớp diễn ra hiệu quả và có tổ chức hơn.",
@@ -328972,6 +329004,14 @@ const ESSAY_DATA = [
                   {
                     "en": "improve teaching effectiveness",
                     "vi": "nâng cao hiệu quả giảng dạy"
+                  },
+                  {
+                    "en": "ban mobile phones",
+                    "vi": "cấm điện thoại di động"
+                  },
+                  {
+                    "en": "help schools + V",
+                    "vi": "giúp nhà trường làm gì"
                   },
                   {
                     "en": "be allowed to do something",
@@ -330864,6 +330904,10 @@ const ESSAY_DATA = [
                       {
                         "en": "academic performance",
                         "vi": "kết quả học tập"
+                      },
+                      {
+                        "en": "affect students' ...",
+                        "vi": "ảnh hưởng đến ... của học sinh"
                       }
                     ],
                     "evidence_vi": "Các ứng dụng giải trí như trò chơi và mạng xã hội có thể thu hút sự chú ý của học sinh, khiến các em khó tập trung vào bài học. Việc thường xuyên kiểm tra điện thoại có thể phá vỡ khả năng tập trung liên tục của trẻ trong quá trình tiếp thu kiến thức. Khi bị phân tâm, học sinh có thể không theo kịp hướng dẫn của giáo viên và không hiểu đầy đủ nội dung bài học. Nếu tình trạng này diễn ra thường xuyên, kết quả học tập của các em có thể bị ảnh hưởng tiêu cực.",
@@ -330946,6 +330990,10 @@ const ESSAY_DATA = [
                       {
                         "en": "academic performance",
                         "vi": "kết quả học tập"
+                      },
+                      {
+                        "en": "affect students' ...",
+                        "vi": "ảnh hưởng đến ... của học sinh"
                       },
                       {
                         "en": "entertainment applications",
@@ -331186,6 +331234,10 @@ const ESSAY_DATA = [
                       {
                         "en": "communication and social skills",
                         "vi": "kỹ năng giao tiếp và kỹ năng xã hội"
+                      },
+                      {
+                        "en": "mobile phone use",
+                        "vi": "việc sử dụng điện thoại di động"
                       }
                     ],
                     "evidence_vi": "Khi quá chú trọng vào màn hình, học sinh có thể ít tham gia các cuộc trò chuyện trực tiếp với bạn bè và giáo viên. Những tương tác trực tiếp giúp trẻ học cách lắng nghe, chia sẻ ý kiến và phản hồi phù hợp trong các tình huống giao tiếp. Nếu thiếu những cơ hội giao tiếp này, trẻ có thể gặp khó khăn khi làm việc nhóm hoặc giải quyết những bất đồng với bạn bè. Do đó, trường học nên khuyến khích các hoạt động tương tác trực tiếp thay vì để học sinh dành quá nhiều thời gian cho thiết bị cá nhân.",
@@ -331270,6 +331322,10 @@ const ESSAY_DATA = [
                         "vi": "kỹ năng giao tiếp và kỹ năng xã hội"
                       },
                       {
+                        "en": "mobile phone use",
+                        "vi": "việc sử dụng điện thoại di động"
+                      },
+                      {
                         "en": "focus on",
                         "vi": "tập trung vào"
                       },
@@ -331343,6 +331399,10 @@ const ESSAY_DATA = [
                       {
                         "en": "use mobile phones safely",
                         "vi": "sử dụng điện thoại an toàn"
+                      },
+                      {
+                        "en": "primary school students",
+                        "vi": "học sinh tiểu học"
                       }
                     ],
                     "evidence_vi": "Ở độ tuổi này, trẻ vẫn đang phát triển khả năng kiểm soát hành vi và đánh giá hậu quả từ những lựa chọn của mình. Vì vậy, các em có thể dễ dàng tiếp cận những nội dung bạo lực, sai lệch hoặc không phù hợp với lứa tuổi trên Internet. Trẻ cũng có thể chia sẻ thông tin cá nhân hoặc hình ảnh mà không nhận thức được những nguy cơ về quyền riêng tư. Việc hạn chế điện thoại tại trường có thể giúp giảm nguy cơ trẻ gặp phải những vấn đề trực tuyến trong môi trường học đường.",
@@ -331431,6 +331491,10 @@ const ESSAY_DATA = [
                         "vi": "sử dụng điện thoại an toàn"
                       },
                       {
+                        "en": "primary school students",
+                        "vi": "học sinh tiểu học"
+                      },
+                      {
                         "en": "self-control",
                         "vi": "khả năng tự kiểm soát"
                       },
@@ -331508,6 +331572,14 @@ const ESSAY_DATA = [
                       {
                         "en": "improve teaching effectiveness",
                         "vi": "nâng cao hiệu quả giảng dạy"
+                      },
+                      {
+                        "en": "ban mobile phones",
+                        "vi": "cấm điện thoại di động"
+                      },
+                      {
+                        "en": "help schools + V",
+                        "vi": "giúp nhà trường làm gì"
                       }
                     ],
                     "evidence_vi": "Khi học sinh không sử dụng điện thoại tùy ý, giáo viên có thể kiểm soát lớp học và duy trì sự chú ý của các em tốt hơn. Giáo viên sẽ không phải dành quá nhiều thời gian xử lý các trường hợp học sinh chơi trò chơi hoặc nhắn tin trong giờ học. Nhờ giảm bớt những gián đoạn không cần thiết, giáo viên có thể tập trung hơn vào việc truyền đạt kiến thức và hỗ trợ từng học sinh. Một môi trường học tập có kỷ luật sẽ giúp các hoạt động trên lớp diễn ra hiệu quả và có tổ chức hơn.",
@@ -331594,6 +331666,14 @@ const ESSAY_DATA = [
                       {
                         "en": "improve teaching effectiveness",
                         "vi": "nâng cao hiệu quả giảng dạy"
+                      },
+                      {
+                        "en": "ban mobile phones",
+                        "vi": "cấm điện thoại di động"
+                      },
+                      {
+                        "en": "help schools + V",
+                        "vi": "giúp nhà trường làm gì"
                       },
                       {
                         "en": "be allowed to do something",
@@ -332868,6 +332948,10 @@ const ESSAY_DATA = [
                       {
                         "en": "in their learning",
                         "vi": "trong việc học của họ"
+                      },
+                      {
+                        "en": "mobile phones",
+                        "vi": "điện thoại di động"
                       }
                     ],
                     "evidence_vi": "Học sinh có thể sử dụng các ứng dụng giáo dục để học từ vựng và luyện phát âm tiếng Anh. Các em có thể tìm kiếm thông tin nhanh chóng khi cần tìm hiểu một chủ đề mới. Nếu được giáo viên hướng dẫn, học sinh có thể sử dụng điện thoại để hoàn thành các hoạt động học tập hiệu quả hơn.",
@@ -332934,6 +333018,10 @@ const ESSAY_DATA = [
                         "vi": "trong việc học của họ"
                       },
                       {
+                        "en": "mobile phones",
+                        "vi": "điện thoại di động"
+                      },
+                      {
                         "en": "educational apps",
                         "vi": "ứng dụng giáo dục"
                       },
@@ -332991,6 +333079,10 @@ const ESSAY_DATA = [
                       {
                         "en": "when necessary",
                         "vi": "khi cần thiết"
+                      },
+                      {
+                        "en": "help sb + V",
+                        "vi": "giúp ai làm gì"
                       }
                     ],
                     "evidence_vi": "Học sinh có thể gọi cho cha mẹ nếu các em bị ốm hoặc gặp tình huống khẩn cấp ở trường. Cha mẹ cũng có thể liên lạc với con khi có sự thay đổi về thời gian đón con hoặc kế hoạch gia đình. Điều này giúp cả phụ huynh và học sinh cảm thấy an tâm hơn.",
@@ -333036,6 +333128,10 @@ const ESSAY_DATA = [
                         {
                           "en": "feel secure",
                           "vi": "cảm thấy an tâm"
+                        },
+                        {
+                          "en": "help sb + V",
+                          "vi": "giúp ai làm gì"
                         }
                       ]
                     ],
@@ -333047,6 +333143,10 @@ const ESSAY_DATA = [
                       {
                         "en": "when necessary",
                         "vi": "khi cần thiết"
+                      },
+                      {
+                        "en": "help sb + V",
+                        "vi": "giúp ai làm gì"
                       },
                       {
                         "en": "call their parents",
@@ -333083,6 +333183,10 @@ const ESSAY_DATA = [
                       {
                         "en": "feel secure",
                         "vi": "cảm thấy an tâm"
+                      },
+                      {
+                        "en": "help sb + V",
+                        "vi": "giúp ai làm gì"
                       }
                     ]
                   },
@@ -333098,6 +333202,10 @@ const ESSAY_DATA = [
                       {
                         "en": "develop technology skills",
                         "vi": "phát triển kỹ năng công nghệ"
+                      },
+                      {
+                        "en": "help children + V",
+                        "vi": "giúp trẻ làm gì"
                       }
                     ],
                     "evidence_vi": "Học sinh có thể học cách sử dụng các thiết bị và ứng dụng cơ bản. Những kỹ năng này sẽ hữu ích khi các em học ở những cấp học cao hơn. Giáo viên có thể hướng dẫn học sinh sử dụng công nghệ một cách an toàn và phù hợp.",
@@ -333156,6 +333264,10 @@ const ESSAY_DATA = [
                         "vi": "phát triển kỹ năng công nghệ"
                       },
                       {
+                        "en": "help children + V",
+                        "vi": "giúp trẻ làm gì"
+                      },
+                      {
                         "en": "learn how to",
                         "vi": "học cách"
                       },
@@ -333205,6 +333317,10 @@ const ESSAY_DATA = [
                       {
                         "en": "special personal needs",
                         "vi": "những nhu cầu cá nhân đặc biệt"
+                      },
+                      {
+                        "en": "need sth to V",
+                        "vi": "cần cái gì để làm gì"
                       }
                     ],
                     "evidence_vi": "Những học sinh có vấn đề về sức khỏe có thể cần liên lạc với cha mẹ khi cảm thấy không khỏe. Một số ứng dụng hỗ trợ có thể giúp học sinh gặp khó khăn trong giao tiếp hoặc học tập. Vì vậy, việc cấm hoàn toàn điện thoại có thể gây bất tiện cho những học sinh này.",
@@ -333246,6 +333362,14 @@ const ESSAY_DATA = [
                         {
                           "en": "cause inconvenience",
                           "vi": "gây bất tiện"
+                        },
+                        {
+                          "en": "a ban on sth",
+                          "vi": "lệnh cấm đối với cái gì"
+                        },
+                        {
+                          "en": "therefore",
+                          "vi": "vì vậy"
                         }
                       ]
                     ],
@@ -333257,6 +333381,10 @@ const ESSAY_DATA = [
                       {
                         "en": "special personal needs",
                         "vi": "những nhu cầu cá nhân đặc biệt"
+                      },
+                      {
+                        "en": "need sth to V",
+                        "vi": "cần cái gì để làm gì"
                       },
                       {
                         "en": "health problems",
@@ -333289,6 +333417,14 @@ const ESSAY_DATA = [
                       {
                         "en": "cause inconvenience",
                         "vi": "gây bất tiện"
+                      },
+                      {
+                        "en": "a ban on sth",
+                        "vi": "lệnh cấm đối với cái gì"
+                      },
+                      {
+                        "en": "therefore",
+                        "vi": "vì vậy"
                       }
                     ]
                   },
@@ -333304,6 +333440,10 @@ const ESSAY_DATA = [
                       {
                         "en": "instead of banning it completely",
                         "vi": "thay vì cấm hoàn toàn"
+                      },
+                      {
+                        "en": "instead of + V-ing",
+                        "vi": "thay vì làm gì"
                       }
                     ],
                     "evidence_vi": "Học sinh có thể cất điện thoại trong giờ học và chỉ sử dụng khi được giáo viên cho phép. Nhà trường có thể đặt ra những quy định rõ ràng về thời gian và mục đích sử dụng điện thoại. Những quy định này giúp hạn chế tác động tiêu cực nhưng vẫn giữ lại những lợi ích của điện thoại.",
@@ -333362,6 +333502,10 @@ const ESSAY_DATA = [
                         "vi": "thay vì cấm hoàn toàn"
                       },
                       {
+                        "en": "instead of + V-ing",
+                        "vi": "thay vì làm gì"
+                      },
+                      {
                         "en": "keep something away",
                         "vi": "cất một thứ sang một bên"
                       },
@@ -333416,6 +333560,10 @@ const ESSAY_DATA = [
                       {
                         "en": "be used appropriately",
                         "vi": "được sử dụng đúng cách"
+                      },
+                      {
+                        "en": "become + N",
+                        "vi": "trở thành"
                       }
                     ],
                     "evidence_vi": "Các ứng dụng giáo dục cung cấp những bài tập tương tác và trò chơi học tập, giúp học sinh tiếp thu kiến thức một cách thú vị hơn. Học sinh có thể sử dụng từ điển điện tử, video và các tài liệu trực tuyến để hiểu rõ hơn những nội dung được dạy trên lớp. Những công cụ này tạo thêm cơ hội để học sinh ôn tập kiến thức và luyện tập theo tốc độ học tập của riêng mình. Vì vậy, thay vì cấm hoàn toàn, nhà trường có thể cho phép sử dụng điện thoại trong những hoạt động học tập có sự giám sát của giáo viên.",
@@ -333504,6 +333652,10 @@ const ESSAY_DATA = [
                         "vi": "được sử dụng đúng cách"
                       },
                       {
+                        "en": "become + N",
+                        "vi": "trở thành"
+                      },
+                      {
                         "en": "educational applications",
                         "vi": "các ứng dụng giáo dục"
                       },
@@ -333581,6 +333733,14 @@ const ESSAY_DATA = [
                       {
                         "en": "when communication is necessary",
                         "vi": "khi việc liên lạc cần thiết"
+                      },
+                      {
+                        "en": "allow sb to V",
+                        "vi": "cho phép/giúp ai làm gì"
+                      },
+                      {
+                        "en": "in situations when ...",
+                        "vi": "trong những tình huống khi ..."
                       }
                     ],
                     "evidence_vi": "Trong những trường hợp bất ngờ như bị ốm hoặc xảy ra sự cố, học sinh có thể nhanh chóng liên lạc với cha mẹ để nhận được sự hỗ trợ. Điện thoại cũng giúp phụ huynh thông báo kịp thời về những thay đổi trong lịch đón con hoặc các kế hoạch gia đình. Điều này đặc biệt hữu ích đối với những gia đình có cha mẹ bận rộn hoặc không thể trực tiếp đến trường thường xuyên. Do đó, việc cho phép học sinh mang điện thoại trong những trường hợp phù hợp có thể đáp ứng nhu cầu liên lạc của gia đình.",
@@ -333669,6 +333829,14 @@ const ESSAY_DATA = [
                         "vi": "khi việc liên lạc cần thiết"
                       },
                       {
+                        "en": "allow sb to V",
+                        "vi": "cho phép/giúp ai làm gì"
+                      },
+                      {
+                        "en": "in situations when ...",
+                        "vi": "trong những tình huống khi ..."
+                      },
+                      {
                         "en": "unexpected situations",
                         "vi": "những tình huống bất ngờ"
                       },
@@ -333746,6 +333914,10 @@ const ESSAY_DATA = [
                       {
                         "en": "develop essential digital skills",
                         "vi": "hình thành kỹ năng số cần thiết"
+                      },
+                      {
+                        "en": "help students + V",
+                        "vi": "giúp học sinh làm gì"
                       }
                     ],
                     "evidence_vi": "Khi sử dụng thiết bị dưới sự hướng dẫn của giáo viên, học sinh có thể học cách tìm kiếm thông tin và sử dụng các ứng dụng cơ bản. Những trải nghiệm này giúp các em làm quen với các công cụ kỹ thuật số được sử dụng phổ biến trong giáo dục hiện đại. Kỹ năng số sẽ hỗ trợ học sinh khi thực hiện các nhiệm vụ học tập và tiếp tục học tập ở những cấp học cao hơn. Nếu trường học chỉ áp dụng lệnh cấm tuyệt đối, học sinh có thể mất đi cơ hội học cách sử dụng công nghệ một cách an toàn và có trách nhiệm.",
@@ -333830,6 +334002,10 @@ const ESSAY_DATA = [
                         "vi": "hình thành kỹ năng số cần thiết"
                       },
                       {
+                        "en": "help students + V",
+                        "vi": "giúp học sinh làm gì"
+                      },
+                      {
                         "en": "controlled exposure",
                         "vi": "sự tiếp xúc có kiểm soát"
                       },
@@ -333903,6 +334079,10 @@ const ESSAY_DATA = [
                       {
                         "en": "assistive devices",
                         "vi": "các thiết bị hỗ trợ"
+                      },
+                      {
+                        "en": "require access to",
+                        "vi": "cần được tiếp cận/sử dụng"
                       }
                     ],
                     "evidence_vi": "Những học sinh có vấn đề sức khỏe nhất định có thể cần sử dụng điện thoại để liên lạc với gia đình hoặc nhận sự hỗ trợ khi cần thiết. Một số ứng dụng hỗ trợ có thể giúp trẻ gặp khó khăn trong giao tiếp hiểu hướng dẫn hoặc tham gia các hoạt động học tập. Một lệnh cấm áp dụng cho tất cả học sinh có thể không đáp ứng được những nhu cầu riêng biệt này. Vì vậy, nhà trường nên có những ngoại lệ hợp lý để đảm bảo mọi học sinh đều nhận được sự hỗ trợ cần thiết.",
@@ -333985,6 +334165,10 @@ const ESSAY_DATA = [
                       {
                         "en": "assistive devices",
                         "vi": "các thiết bị hỗ trợ"
+                      },
+                      {
+                        "en": "require access to",
+                        "vi": "cần được tiếp cận/sử dụng"
                       },
                       {
                         "en": "health conditions",
@@ -335388,6 +335572,10 @@ const ESSAY_DATA = [
                   {
                     "en": "at any age",
                     "vi": "ở bất kỳ độ tuổi nào"
+                  },
+                  {
+                    "en": "help people + V",
+                    "vi": "giúp mọi người làm gì"
                   }
                 ],
                 "evidence_vi": "Mọi người có thể học những kiến thức mới để hiểu rõ hơn về thế giới xung quanh. Họ cũng có thể phát triển những kỹ năng hữu ích cho công việc và cuộc sống hằng ngày. Vì vậy, việc học tập giúp con người trở nên hiểu biết và tự tin hơn dù họ đã lớn tuổi.",
@@ -335446,6 +335634,10 @@ const ESSAY_DATA = [
                     "vi": "ở bất kỳ độ tuổi nào"
                   },
                   {
+                    "en": "help people + V",
+                    "vi": "giúp mọi người làm gì"
+                  },
+                  {
                     "en": "learn new things",
                     "vi": "học những điều mới"
                   },
@@ -335495,6 +335687,14 @@ const ESSAY_DATA = [
                   {
                     "en": "improve their careers",
                     "vi": "cải thiện sự nghiệp"
+                  },
+                  {
+                    "en": "older people",
+                    "vi": "người lớn tuổi"
+                  },
+                  {
+                    "en": "give sb sth",
+                    "vi": "mang lại cho ai cái gì"
                   }
                 ],
                 "evidence_vi": "Một số người có thể học thêm kỹ năng mới để tìm kiếm một công việc tốt hơn. Những người muốn thay đổi nghề nghiệp có thể tham gia các khóa học để chuẩn bị cho công việc mới. Nhờ đó, họ có thể cải thiện thu nhập và có một cuộc sống ổn định hơn.",
@@ -335553,6 +335753,14 @@ const ESSAY_DATA = [
                     "vi": "cải thiện sự nghiệp"
                   },
                   {
+                    "en": "older people",
+                    "vi": "người lớn tuổi"
+                  },
+                  {
+                    "en": "give sb sth",
+                    "vi": "mang lại cho ai cái gì"
+                  },
+                  {
                     "en": "learn new skills",
                     "vi": "học kỹ năng mới"
                   },
@@ -335598,6 +335806,14 @@ const ESSAY_DATA = [
                   {
                     "en": "keep their minds healthy and active",
                     "vi": "duy trì trí óc khỏe mạnh và năng động"
+                  },
+                  {
+                    "en": "keep sth + adj",
+                    "vi": "giữ cho cái gì ở trạng thái nào"
+                  },
+                  {
+                    "en": "help people + V",
+                    "vi": "giúp mọi người làm gì"
                   }
                 ],
                 "evidence_vi": "Việc đọc sách hoặc học một ngôn ngữ mới giúp não bộ thường xuyên hoạt động. Những hoạt động này giúp người lớn tuổi rèn luyện trí nhớ và khả năng tư duy. Điều này giúp họ cảm thấy minh mẫn và tích cực hơn trong cuộc sống.",
@@ -335652,6 +335868,14 @@ const ESSAY_DATA = [
                     "vi": "duy trì trí óc khỏe mạnh và năng động"
                   },
                   {
+                    "en": "keep sth + adj",
+                    "vi": "giữ cho cái gì ở trạng thái nào"
+                  },
+                  {
+                    "en": "help people + V",
+                    "vi": "giúp mọi người làm gì"
+                  },
+                  {
                     "en": "read books",
                     "vi": "đọc sách"
                   },
@@ -335701,6 +335925,10 @@ const ESSAY_DATA = [
                   {
                     "en": "achieve personal dreams",
                     "vi": "thực hiện những ước mơ cá nhân"
+                  },
+                  {
+                    "en": "help people + V",
+                    "vi": "giúp mọi người làm gì"
                   }
                 ],
                 "evidence_vi": "Một số người có thể học chơi nhạc cụ hoặc vẽ tranh dù họ chưa từng có cơ hội làm điều đó khi còn trẻ. Họ có thể tham gia các lớp học để khám phá những khả năng mới của bản thân. Những trải nghiệm này giúp họ tận hưởng cuộc sống và cảm thấy hài lòng hơn với bản thân.",
@@ -335763,6 +335991,10 @@ const ESSAY_DATA = [
                     "vi": "thực hiện những ước mơ cá nhân"
                   },
                   {
+                    "en": "help people + V",
+                    "vi": "giúp mọi người làm gì"
+                  },
+                  {
                     "en": "play musical instruments",
                     "vi": "chơi nhạc cụ"
                   },
@@ -335816,6 +336048,10 @@ const ESSAY_DATA = [
                   {
                     "en": "modern society",
                     "vi": "xã hội hiện đại"
+                  },
+                  {
+                    "en": "help people + V",
+                    "vi": "giúp mọi người làm gì"
                   }
                 ],
                 "evidence_vi": "Công nghệ phát triển nhanh chóng nên mọi người cần học cách sử dụng những thiết bị và ứng dụng mới. Người lớn tuổi có thể học cách sử dụng Internet để liên lạc với gia đình và tìm kiếm thông tin. Nhờ học hỏi những điều mới, họ có thể tự tin hơn khi sống trong một xã hội hiện đại.",
@@ -335876,6 +336112,10 @@ const ESSAY_DATA = [
                   {
                     "en": "modern society",
                     "vi": "xã hội hiện đại"
+                  },
+                  {
+                    "en": "help people + V",
+                    "vi": "giúp mọi người làm gì"
                   },
                   {
                     "en": "develop quickly",
@@ -337871,6 +338111,10 @@ const ESSAY_DATA = [
                       {
                         "en": "at any age",
                         "vi": "ở bất kỳ độ tuổi nào"
+                      },
+                      {
+                        "en": "help people + V",
+                        "vi": "giúp mọi người làm gì"
                       }
                     ],
                     "evidence_vi": "Mọi người có thể học những kiến thức mới để hiểu rõ hơn về thế giới xung quanh. Họ cũng có thể phát triển những kỹ năng hữu ích cho công việc và cuộc sống hằng ngày. Vì vậy, việc học tập giúp con người trở nên hiểu biết và tự tin hơn dù họ đã lớn tuổi.",
@@ -337929,6 +338173,10 @@ const ESSAY_DATA = [
                         "vi": "ở bất kỳ độ tuổi nào"
                       },
                       {
+                        "en": "help people + V",
+                        "vi": "giúp mọi người làm gì"
+                      },
+                      {
                         "en": "learn new things",
                         "vi": "học những điều mới"
                       },
@@ -337978,6 +338226,14 @@ const ESSAY_DATA = [
                       {
                         "en": "improve their careers",
                         "vi": "cải thiện sự nghiệp"
+                      },
+                      {
+                        "en": "older people",
+                        "vi": "người lớn tuổi"
+                      },
+                      {
+                        "en": "give sb sth",
+                        "vi": "mang lại cho ai cái gì"
                       }
                     ],
                     "evidence_vi": "Một số người có thể học thêm kỹ năng mới để tìm kiếm một công việc tốt hơn. Những người muốn thay đổi nghề nghiệp có thể tham gia các khóa học để chuẩn bị cho công việc mới. Nhờ đó, họ có thể cải thiện thu nhập và có một cuộc sống ổn định hơn.",
@@ -338036,6 +338292,14 @@ const ESSAY_DATA = [
                         "vi": "cải thiện sự nghiệp"
                       },
                       {
+                        "en": "older people",
+                        "vi": "người lớn tuổi"
+                      },
+                      {
+                        "en": "give sb sth",
+                        "vi": "mang lại cho ai cái gì"
+                      },
+                      {
                         "en": "learn new skills",
                         "vi": "học kỹ năng mới"
                       },
@@ -338081,6 +338345,14 @@ const ESSAY_DATA = [
                       {
                         "en": "keep their minds healthy and active",
                         "vi": "duy trì trí óc khỏe mạnh và năng động"
+                      },
+                      {
+                        "en": "keep sth + adj",
+                        "vi": "giữ cho cái gì ở trạng thái nào"
+                      },
+                      {
+                        "en": "help people + V",
+                        "vi": "giúp mọi người làm gì"
                       }
                     ],
                     "evidence_vi": "Việc đọc sách hoặc học một ngôn ngữ mới giúp não bộ thường xuyên hoạt động. Những hoạt động này giúp người lớn tuổi rèn luyện trí nhớ và khả năng tư duy. Điều này giúp họ cảm thấy minh mẫn và tích cực hơn trong cuộc sống.",
@@ -338135,6 +338407,14 @@ const ESSAY_DATA = [
                         "vi": "duy trì trí óc khỏe mạnh và năng động"
                       },
                       {
+                        "en": "keep sth + adj",
+                        "vi": "giữ cho cái gì ở trạng thái nào"
+                      },
+                      {
+                        "en": "help people + V",
+                        "vi": "giúp mọi người làm gì"
+                      },
+                      {
                         "en": "read books",
                         "vi": "đọc sách"
                       },
@@ -338184,6 +338464,10 @@ const ESSAY_DATA = [
                       {
                         "en": "achieve personal dreams",
                         "vi": "thực hiện những ước mơ cá nhân"
+                      },
+                      {
+                        "en": "help people + V",
+                        "vi": "giúp mọi người làm gì"
                       }
                     ],
                     "evidence_vi": "Một số người có thể học chơi nhạc cụ hoặc vẽ tranh dù họ chưa từng có cơ hội làm điều đó khi còn trẻ. Họ có thể tham gia các lớp học để khám phá những khả năng mới của bản thân. Những trải nghiệm này giúp họ tận hưởng cuộc sống và cảm thấy hài lòng hơn với bản thân.",
@@ -338246,6 +338530,10 @@ const ESSAY_DATA = [
                         "vi": "thực hiện những ước mơ cá nhân"
                       },
                       {
+                        "en": "help people + V",
+                        "vi": "giúp mọi người làm gì"
+                      },
+                      {
                         "en": "play musical instruments",
                         "vi": "chơi nhạc cụ"
                       },
@@ -338299,6 +338587,10 @@ const ESSAY_DATA = [
                       {
                         "en": "modern society",
                         "vi": "xã hội hiện đại"
+                      },
+                      {
+                        "en": "help people + V",
+                        "vi": "giúp mọi người làm gì"
                       }
                     ],
                     "evidence_vi": "Công nghệ phát triển nhanh chóng nên mọi người cần học cách sử dụng những thiết bị và ứng dụng mới. Người lớn tuổi có thể học cách sử dụng Internet để liên lạc với gia đình và tìm kiếm thông tin. Nhờ học hỏi những điều mới, họ có thể tự tin hơn khi sống trong một xã hội hiện đại.",
@@ -338359,6 +338651,10 @@ const ESSAY_DATA = [
                       {
                         "en": "modern society",
                         "vi": "xã hội hiện đại"
+                      },
+                      {
+                        "en": "help people + V",
+                        "vi": "giúp mọi người làm gì"
                       },
                       {
                         "en": "develop quickly",
@@ -340464,6 +340760,10 @@ const ESSAY_DATA = [
                       {
                         "en": "less time to study",
                         "vi": "ít thời gian học tập hơn"
+                      },
+                      {
+                        "en": "leave sb with sth",
+                        "vi": "khiến ai chỉ còn lại cái gì"
                       }
                     ],
                     "evidence_vi": "Nhiều người phải dành phần lớn thời gian cho công việc để kiếm thu nhập. Họ cũng cần chăm sóc con cái và thực hiện những công việc gia đình. Do đó, họ có thể không đủ thời gian và năng lượng để tham gia các khóa học thường xuyên.",
@@ -340520,6 +340820,10 @@ const ESSAY_DATA = [
                       {
                         "en": "less time to study",
                         "vi": "ít thời gian học tập hơn"
+                      },
+                      {
+                        "en": "leave sb with sth",
+                        "vi": "khiến ai chỉ còn lại cái gì"
                       },
                       {
                         "en": "spend time doing something",
@@ -340694,6 +340998,10 @@ const ESSAY_DATA = [
                       {
                         "en": "make learning difficult",
                         "vi": "khiến việc học trở nên khó khăn"
+                      },
+                      {
+                        "en": "older people",
+                        "vi": "người lớn tuổi"
                       }
                     ],
                     "evidence_vi": "Các vấn đề về thị lực hoặc thính lực có thể khiến họ khó đọc tài liệu và nghe giảng. Những người mắc bệnh mãn tính có thể cần dành nhiều thời gian hơn cho việc nghỉ ngơi và điều trị. Vì thế, họ có thể không đủ sức khỏe để tham gia các chương trình học tập kéo dài.",
@@ -340760,6 +341068,10 @@ const ESSAY_DATA = [
                         "vi": "khiến việc học trở nên khó khăn"
                       },
                       {
+                        "en": "older people",
+                        "vi": "người lớn tuổi"
+                      },
+                      {
                         "en": "eyesight",
                         "vi": "thị lực"
                       },
@@ -340817,6 +341129,10 @@ const ESSAY_DATA = [
                       {
                         "en": "achieve the best results",
                         "vi": "đạt kết quả tốt nhất"
+                      },
+                      {
+                        "en": "need to be + V3",
+                        "vi": "cần được làm gì"
                       }
                     ],
                     "evidence_vi": "Trẻ em thường có nhiều thời gian và cơ hội để phát triển những kỹ năng cơ bản như đọc, viết và ngoại ngữ. Một số kỹ năng như phát âm hoặc chơi nhạc cụ có thể cần nhiều năm luyện tập để đạt trình độ cao. Nếu bắt đầu quá muộn, một số người có thể không đủ thời gian để đạt được mục tiêu mong muốn.",
@@ -340885,6 +341201,10 @@ const ESSAY_DATA = [
                       {
                         "en": "achieve the best results",
                         "vi": "đạt kết quả tốt nhất"
+                      },
+                      {
+                        "en": "need to be + V3",
+                        "vi": "cần được làm gì"
                       },
                       {
                         "en": "opportunities",
@@ -341464,6 +341784,10 @@ const ESSAY_DATA = [
                       {
                         "en": "limit someone's ability to learn",
                         "vi": "hạn chế khả năng học tập của ai"
+                      },
+                      {
+                        "en": "older people's ability",
+                        "vi": "khả năng của người lớn tuổi"
                       }
                     ],
                     "evidence_vi": "Một số bệnh lý liên quan đến tuổi tác có thể ảnh hưởng đến thị lực, thính lực hoặc khả năng ghi nhớ của người học. Những hạn chế này có thể khiến họ gặp khó khăn khi tham gia các lớp học truyền thống hoặc sử dụng tài liệu học tập trực tuyến. Những người mắc bệnh mãn tính cũng có thể cần ưu tiên việc điều trị và nghỉ ngơi thay vì dành thời gian cho các chương trình học tập căng thẳng. Vì vậy, khả năng tiếp tục học tập của mỗi người còn phụ thuộc vào tình trạng sức khỏe và điều kiện cá nhân.",
@@ -341552,6 +341876,10 @@ const ESSAY_DATA = [
                         "vi": "hạn chế khả năng học tập của ai"
                       },
                       {
+                        "en": "older people's ability",
+                        "vi": "khả năng của người lớn tuổi"
+                      },
+                      {
                         "en": "age-related health conditions",
                         "vi": "các vấn đề sức khỏe liên quan đến tuổi tác"
                       },
@@ -341629,6 +341957,14 @@ const ESSAY_DATA = [
                       {
                         "en": "years of intensive practice",
                         "vi": "nhiều năm rèn luyện chuyên sâu"
+                      },
+                      {
+                        "en": "require learners to V",
+                        "vi": "đòi hỏi người học phải làm gì"
+                      },
+                      {
+                        "en": "undergo practice",
+                        "vi": "trải qua quá trình rèn luyện"
                       }
                     ],
                     "evidence_vi": "Những lĩnh vực như thể thao chuyên nghiệp, âm nhạc và nghệ thuật biểu diễn thường đòi hỏi quá trình rèn luyện kéo dài từ khi còn trẻ. Việc bắt đầu sớm giúp người học có thêm thời gian để xây dựng nền tảng kỹ thuật và cải thiện năng lực chuyên môn. Nếu bắt đầu ở độ tuổi quá cao, một số người có thể không đủ thời gian để đạt đến trình độ chuyên nghiệp. Điều này cho thấy mặc dù con người có thể học ở bất kỳ giai đoạn nào, thời điểm bắt đầu vẫn có thể ảnh hưởng đến kết quả cuối cùng.",
@@ -341711,6 +342047,14 @@ const ESSAY_DATA = [
                       {
                         "en": "years of intensive practice",
                         "vi": "nhiều năm rèn luyện chuyên sâu"
+                      },
+                      {
+                        "en": "require learners to V",
+                        "vi": "đòi hỏi người học phải làm gì"
+                      },
+                      {
+                        "en": "undergo practice",
+                        "vi": "trải qua quá trình rèn luyện"
                       },
                       {
                         "en": "professional sports",
@@ -342651,6 +342995,10 @@ const ESSAY_DATA = [
                   {
                     "en": "in cities",
                     "vi": "ở các thành phố"
+                  },
+                  {
+                    "en": "help + V",
+                    "vi": "giúp làm gì"
                   }
                 ],
                 "evidence_vi": "Một chiếc xe buýt có thể chở nhiều hành khách cùng lúc, vì vậy cần ít phương tiện cá nhân hơn trên đường. Khi nhiều người chọn xe buýt thay vì xe máy hoặc ô tô, số lượng phương tiện lưu thông sẽ giảm. Nhờ đó, người dân có thể tiết kiệm thời gian di chuyển và giảm căng thẳng khi tham gia giao thông.",
@@ -342721,6 +343069,10 @@ const ESSAY_DATA = [
                     "vi": "ở các thành phố"
                   },
                   {
+                    "en": "help + V",
+                    "vi": "giúp làm gì"
+                  },
+                  {
                     "en": "carry passengers",
                     "vi": "chở hành khách"
                   },
@@ -342778,6 +343130,14 @@ const ESSAY_DATA = [
                   {
                     "en": "save transportation costs",
                     "vi": "tiết kiệm chi phí đi lại"
+                  },
+                  {
+                    "en": "buses",
+                    "vi": "xe buýt"
+                  },
+                  {
+                    "en": "help people + V",
+                    "vi": "giúp người dân làm gì"
                   }
                 ],
                 "evidence_vi": "Giá vé xe buýt thường thấp hơn chi phí sử dụng xe máy hoặc ô tô cá nhân. Hành khách không cần phải trả tiền xăng, phí gửi xe hoặc chi phí bảo dưỡng phương tiện cá nhân. Điều này đặc biệt có lợi cho sinh viên và người lao động có thu nhập thấp.",
@@ -342840,6 +343200,14 @@ const ESSAY_DATA = [
                     "vi": "tiết kiệm chi phí đi lại"
                   },
                   {
+                    "en": "buses",
+                    "vi": "xe buýt"
+                  },
+                  {
+                    "en": "help people + V",
+                    "vi": "giúp người dân làm gì"
+                  },
+                  {
                     "en": "bus fares",
                     "vi": "giá vé xe buýt"
                   },
@@ -342893,6 +343261,14 @@ const ESSAY_DATA = [
                   {
                     "en": "reduce environmental pollution",
                     "vi": "giảm ô nhiễm môi trường"
+                  },
+                  {
+                    "en": "buses",
+                    "vi": "xe buýt"
+                  },
+                  {
+                    "en": "help reduce",
+                    "vi": "góp phần/giúp giảm"
                   }
                 ],
                 "evidence_vi": "Khi nhiều người cùng sử dụng một chiếc xe buýt, lượng khí thải từ các phương tiện cá nhân có thể giảm. Điều này giúp cải thiện chất lượng không khí ở những thành phố đông dân. Người dân có thể sống trong một môi trường sạch hơn và có sức khỏe tốt hơn.",
@@ -342938,6 +343314,10 @@ const ESSAY_DATA = [
                     {
                       "en": "enjoy better health",
                       "vi": "có sức khỏe tốt hơn"
+                    },
+                    {
+                      "en": "live in a cleaner environment",
+                      "vi": "sống trong một môi trường sạch hơn"
                     }
                   ]
                 ],
@@ -342945,6 +343325,14 @@ const ESSAY_DATA = [
                   {
                     "en": "reduce environmental pollution",
                     "vi": "giảm ô nhiễm môi trường"
+                  },
+                  {
+                    "en": "buses",
+                    "vi": "xe buýt"
+                  },
+                  {
+                    "en": "help reduce",
+                    "vi": "góp phần/giúp giảm"
                   },
                   {
                     "en": "share a bus",
@@ -342981,6 +343369,10 @@ const ESSAY_DATA = [
                   {
                     "en": "enjoy better health",
                     "vi": "có sức khỏe tốt hơn"
+                  },
+                  {
+                    "en": "live in a cleaner environment",
+                    "vi": "sống trong một môi trường sạch hơn"
                   }
                 ]
               },
@@ -342996,6 +343388,10 @@ const ESSAY_DATA = [
                   {
                     "en": "people without private vehicles",
                     "vi": "những người không có phương tiện cá nhân"
+                  },
+                  {
+                    "en": "provide sth for sb",
+                    "vi": "cung cấp cái gì cho ai"
                   }
                 ],
                 "evidence_vi": "Những người không có xe máy hoặc ô tô vẫn có thể sử dụng xe buýt để đi học và đi làm. Xe buýt giúp người cao tuổi và những người không thể tự lái xe di chuyển dễ dàng hơn. Vì vậy, xe buýt giúp nhiều người tiếp cận các dịch vụ và địa điểm quan trọng trong thành phố.",
@@ -343054,6 +343450,10 @@ const ESSAY_DATA = [
                     "vi": "những người không có phương tiện cá nhân"
                   },
                   {
+                    "en": "provide sth for sb",
+                    "vi": "cung cấp cái gì cho ai"
+                  },
+                  {
                     "en": "without private vehicles",
                     "vi": "không có phương tiện cá nhân"
                   },
@@ -343103,6 +343503,10 @@ const ESSAY_DATA = [
                   {
                     "en": "public transportation system",
                     "vi": "hệ thống giao thông công cộng"
+                  },
+                  {
+                    "en": "more effective",
+                    "vi": "hiệu quả hơn"
                   }
                 ],
                 "evidence_vi": "Chính quyền có thể tổ chức nhiều tuyến xe buýt để kết nối các khu vực trong thành phố. Người dân có thể sử dụng xe buýt để đến trường học, bệnh viện và trung tâm mua sắm. Một hệ thống xe buýt tốt giúp việc đi lại trong thành phố trở nên thuận tiện và có tổ chức hơn.",
@@ -343165,6 +343569,10 @@ const ESSAY_DATA = [
                     "vi": "hệ thống giao thông công cộng"
                   },
                   {
+                    "en": "more effective",
+                    "vi": "hiệu quả hơn"
+                  },
+                  {
                     "en": "local governments",
                     "vi": "chính quyền địa phương"
                   },
@@ -343223,6 +343631,10 @@ const ESSAY_DATA = [
                   {
                     "en": "improve urban mobility",
                     "vi": "nâng cao hiệu quả di chuyển trong đô thị"
+                  },
+                  {
+                    "en": "help + V",
+                    "vi": "giúp làm gì"
                   }
                 ],
                 "evidence_vi": "Một chiếc xe buýt có sức chứa lớn, cho phép nhiều hành khách di chuyển trên cùng một phương tiện thay vì sử dụng nhiều xe cá nhân. Khi xe buýt trở thành lựa chọn phổ biến, số lượng xe máy và ô tô cá nhân lưu thông trên đường có thể giảm đáng kể. Điều này giúp hạn chế tình trạng ùn tắc, đặc biệt tại các tuyến đường đông đúc và vào giờ cao điểm. Nhờ giao thông thông thoáng hơn, người dân có thể di chuyển thuận lợi và dành ít thời gian hơn cho việc đi lại.",
@@ -343311,6 +343723,10 @@ const ESSAY_DATA = [
                     "vi": "nâng cao hiệu quả di chuyển trong đô thị"
                   },
                   {
+                    "en": "help + V",
+                    "vi": "giúp làm gì"
+                  },
+                  {
                     "en": "passenger capacity",
                     "vi": "sức chứa hành khách"
                   },
@@ -343388,6 +343804,10 @@ const ESSAY_DATA = [
                   {
                     "en": "individuals and families",
                     "vi": "cá nhân và gia đình"
+                  },
+                  {
+                    "en": "financial burden on sb",
+                    "vi": "gánh nặng tài chính đối với ai"
                   }
                 ],
                 "evidence_vi": "So với việc sở hữu và vận hành phương tiện cá nhân, sử dụng xe buýt thường đòi hỏi khoản chi phí đi lại thấp hơn. Hành khách không phải thường xuyên chi trả cho nhiên liệu, bảo dưỡng, sửa chữa và phí đỗ xe. Những khoản tiết kiệm này có thể giúp các gia đình phân bổ ngân sách cho những nhu cầu thiết yếu khác như giáo dục và chăm sóc sức khỏe. Điều này đặc biệt có ý nghĩa đối với sinh viên và người lao động có thu nhập thấp, vì chi phí đi lại ảnh hưởng trực tiếp đến ngân sách hằng tháng của họ.",
@@ -343478,6 +343898,10 @@ const ESSAY_DATA = [
                   {
                     "en": "individuals and families",
                     "vi": "cá nhân và gia đình"
+                  },
+                  {
+                    "en": "financial burden on sb",
+                    "vi": "gánh nặng tài chính đối với ai"
                   },
                   {
                     "en": "compared with",
@@ -343734,6 +344158,10 @@ const ESSAY_DATA = [
                   {
                     "en": "different groups in society",
                     "vi": "nhiều nhóm người trong xã hội"
+                  },
+                  {
+                    "en": "transportation access for",
+                    "vi": "khả năng tiếp cận giao thông cho"
                   }
                 ],
                 "evidence_vi": "Không phải ai cũng đủ khả năng tài chính để sở hữu ô tô hoặc xe máy, đặc biệt là sinh viên và những người có thu nhập thấp. Một mạng lưới xe buýt rộng khắp có thể kết nối khu dân cư với trường học, bệnh viện, khu công nghiệp và các trung tâm thương mại. Điều này giúp những người không có phương tiện cá nhân tiếp cận các dịch vụ thiết yếu và có thêm cơ hội học tập, làm việc. Một hệ thống xe buýt dễ tiếp cận cũng góp phần xây dựng môi trường giao thông công bằng và hòa nhập hơn.",
@@ -343822,6 +344250,10 @@ const ESSAY_DATA = [
                     "vi": "nhiều nhóm người trong xã hội"
                   },
                   {
+                    "en": "transportation access for",
+                    "vi": "khả năng tiếp cận giao thông cho"
+                  },
+                  {
                     "en": "afford to do something",
                     "vi": "có đủ khả năng tài chính để làm gì"
                   },
@@ -343899,6 +344331,10 @@ const ESSAY_DATA = [
                   {
                     "en": "sustainable urban transportation system",
                     "vi": "hệ thống giao thông đô thị bền vững"
+                  },
+                  {
+                    "en": "sustainable",
+                    "vi": "bền vững"
                   }
                 ],
                 "evidence_vi": "Chính quyền có thể mở rộng mạng lưới xe buýt và kết nối các tuyến với những phương tiện công cộng khác như tàu điện và xe buýt nhanh. Sự kết nối này giúp hành khách dễ dàng chuyển tuyến và tiếp cận nhiều khu vực khác nhau trong thành phố. Khi dịch vụ xe buýt đáng tin cậy và thuận tiện, nhiều người có thể giảm sự phụ thuộc vào phương tiện cá nhân. Về lâu dài, điều này giúp các thành phố sử dụng không gian đường bộ hiệu quả hơn và phát triển theo hướng bền vững.",
@@ -343981,6 +344417,10 @@ const ESSAY_DATA = [
                   {
                     "en": "sustainable urban transportation system",
                     "vi": "hệ thống giao thông đô thị bền vững"
+                  },
+                  {
+                    "en": "sustainable",
+                    "vi": "bền vững"
                   },
                   {
                     "en": "expand bus networks",
@@ -344568,6 +345008,10 @@ const ESSAY_DATA = [
                       {
                         "en": "in cities",
                         "vi": "ở các thành phố"
+                      },
+                      {
+                        "en": "help + V",
+                        "vi": "giúp làm gì"
                       }
                     ],
                     "evidence_vi": "Một chiếc xe buýt có thể chở nhiều hành khách cùng lúc, vì vậy cần ít phương tiện cá nhân hơn trên đường. Khi nhiều người chọn xe buýt thay vì xe máy hoặc ô tô, số lượng phương tiện lưu thông sẽ giảm. Nhờ đó, người dân có thể tiết kiệm thời gian di chuyển và giảm căng thẳng khi tham gia giao thông.",
@@ -344638,6 +345082,10 @@ const ESSAY_DATA = [
                         "vi": "ở các thành phố"
                       },
                       {
+                        "en": "help + V",
+                        "vi": "giúp làm gì"
+                      },
+                      {
                         "en": "carry passengers",
                         "vi": "chở hành khách"
                       },
@@ -344695,6 +345143,14 @@ const ESSAY_DATA = [
                       {
                         "en": "save transportation costs",
                         "vi": "tiết kiệm chi phí đi lại"
+                      },
+                      {
+                        "en": "buses",
+                        "vi": "xe buýt"
+                      },
+                      {
+                        "en": "help people + V",
+                        "vi": "giúp người dân làm gì"
                       }
                     ],
                     "evidence_vi": "Giá vé xe buýt thường thấp hơn chi phí sử dụng xe máy hoặc ô tô cá nhân. Hành khách không cần phải trả tiền xăng, phí gửi xe hoặc chi phí bảo dưỡng phương tiện cá nhân. Điều này đặc biệt có lợi cho sinh viên và người lao động có thu nhập thấp.",
@@ -344757,6 +345213,14 @@ const ESSAY_DATA = [
                         "vi": "tiết kiệm chi phí đi lại"
                       },
                       {
+                        "en": "buses",
+                        "vi": "xe buýt"
+                      },
+                      {
+                        "en": "help people + V",
+                        "vi": "giúp người dân làm gì"
+                      },
+                      {
                         "en": "bus fares",
                         "vi": "giá vé xe buýt"
                       },
@@ -344810,6 +345274,14 @@ const ESSAY_DATA = [
                       {
                         "en": "reduce environmental pollution",
                         "vi": "giảm ô nhiễm môi trường"
+                      },
+                      {
+                        "en": "buses",
+                        "vi": "xe buýt"
+                      },
+                      {
+                        "en": "help reduce",
+                        "vi": "góp phần/giúp giảm"
                       }
                     ],
                     "evidence_vi": "Khi nhiều người cùng sử dụng một chiếc xe buýt, lượng khí thải từ các phương tiện cá nhân có thể giảm. Điều này giúp cải thiện chất lượng không khí ở những thành phố đông dân. Người dân có thể sống trong một môi trường sạch hơn và có sức khỏe tốt hơn.",
@@ -344855,6 +345327,10 @@ const ESSAY_DATA = [
                         {
                           "en": "enjoy better health",
                           "vi": "có sức khỏe tốt hơn"
+                        },
+                        {
+                          "en": "live in a cleaner environment",
+                          "vi": "sống trong một môi trường sạch hơn"
                         }
                       ]
                     ],
@@ -344862,6 +345338,14 @@ const ESSAY_DATA = [
                       {
                         "en": "reduce environmental pollution",
                         "vi": "giảm ô nhiễm môi trường"
+                      },
+                      {
+                        "en": "buses",
+                        "vi": "xe buýt"
+                      },
+                      {
+                        "en": "help reduce",
+                        "vi": "góp phần/giúp giảm"
                       },
                       {
                         "en": "share a bus",
@@ -344898,6 +345382,10 @@ const ESSAY_DATA = [
                       {
                         "en": "enjoy better health",
                         "vi": "có sức khỏe tốt hơn"
+                      },
+                      {
+                        "en": "live in a cleaner environment",
+                        "vi": "sống trong một môi trường sạch hơn"
                       }
                     ]
                   },
@@ -344913,6 +345401,10 @@ const ESSAY_DATA = [
                       {
                         "en": "people without private vehicles",
                         "vi": "những người không có phương tiện cá nhân"
+                      },
+                      {
+                        "en": "provide sth for sb",
+                        "vi": "cung cấp cái gì cho ai"
                       }
                     ],
                     "evidence_vi": "Những người không có xe máy hoặc ô tô vẫn có thể sử dụng xe buýt để đi học và đi làm. Xe buýt giúp người cao tuổi và những người không thể tự lái xe di chuyển dễ dàng hơn. Vì vậy, xe buýt giúp nhiều người tiếp cận các dịch vụ và địa điểm quan trọng trong thành phố.",
@@ -344971,6 +345463,10 @@ const ESSAY_DATA = [
                         "vi": "những người không có phương tiện cá nhân"
                       },
                       {
+                        "en": "provide sth for sb",
+                        "vi": "cung cấp cái gì cho ai"
+                      },
+                      {
                         "en": "without private vehicles",
                         "vi": "không có phương tiện cá nhân"
                       },
@@ -345020,6 +345516,10 @@ const ESSAY_DATA = [
                       {
                         "en": "public transportation system",
                         "vi": "hệ thống giao thông công cộng"
+                      },
+                      {
+                        "en": "more effective",
+                        "vi": "hiệu quả hơn"
                       }
                     ],
                     "evidence_vi": "Chính quyền có thể tổ chức nhiều tuyến xe buýt để kết nối các khu vực trong thành phố. Người dân có thể sử dụng xe buýt để đến trường học, bệnh viện và trung tâm mua sắm. Một hệ thống xe buýt tốt giúp việc đi lại trong thành phố trở nên thuận tiện và có tổ chức hơn.",
@@ -345082,6 +345582,10 @@ const ESSAY_DATA = [
                         "vi": "hệ thống giao thông công cộng"
                       },
                       {
+                        "en": "more effective",
+                        "vi": "hiệu quả hơn"
+                      },
+                      {
                         "en": "local governments",
                         "vi": "chính quyền địa phương"
                       },
@@ -345140,6 +345644,10 @@ const ESSAY_DATA = [
                       {
                         "en": "improve urban mobility",
                         "vi": "nâng cao hiệu quả di chuyển trong đô thị"
+                      },
+                      {
+                        "en": "help + V",
+                        "vi": "giúp làm gì"
                       }
                     ],
                     "evidence_vi": "Một chiếc xe buýt có sức chứa lớn, cho phép nhiều hành khách di chuyển trên cùng một phương tiện thay vì sử dụng nhiều xe cá nhân. Khi xe buýt trở thành lựa chọn phổ biến, số lượng xe máy và ô tô cá nhân lưu thông trên đường có thể giảm đáng kể. Điều này giúp hạn chế tình trạng ùn tắc, đặc biệt tại các tuyến đường đông đúc và vào giờ cao điểm. Nhờ giao thông thông thoáng hơn, người dân có thể di chuyển thuận lợi và dành ít thời gian hơn cho việc đi lại.",
@@ -345228,6 +345736,10 @@ const ESSAY_DATA = [
                         "vi": "nâng cao hiệu quả di chuyển trong đô thị"
                       },
                       {
+                        "en": "help + V",
+                        "vi": "giúp làm gì"
+                      },
+                      {
                         "en": "passenger capacity",
                         "vi": "sức chứa hành khách"
                       },
@@ -345305,6 +345817,10 @@ const ESSAY_DATA = [
                       {
                         "en": "individuals and families",
                         "vi": "cá nhân và gia đình"
+                      },
+                      {
+                        "en": "financial burden on sb",
+                        "vi": "gánh nặng tài chính đối với ai"
                       }
                     ],
                     "evidence_vi": "So với việc sở hữu và vận hành phương tiện cá nhân, sử dụng xe buýt thường đòi hỏi khoản chi phí đi lại thấp hơn. Hành khách không phải thường xuyên chi trả cho nhiên liệu, bảo dưỡng, sửa chữa và phí đỗ xe. Những khoản tiết kiệm này có thể giúp các gia đình phân bổ ngân sách cho những nhu cầu thiết yếu khác như giáo dục và chăm sóc sức khỏe. Điều này đặc biệt có ý nghĩa đối với sinh viên và người lao động có thu nhập thấp, vì chi phí đi lại ảnh hưởng trực tiếp đến ngân sách hằng tháng của họ.",
@@ -345395,6 +345911,10 @@ const ESSAY_DATA = [
                       {
                         "en": "individuals and families",
                         "vi": "cá nhân và gia đình"
+                      },
+                      {
+                        "en": "financial burden on sb",
+                        "vi": "gánh nặng tài chính đối với ai"
                       },
                       {
                         "en": "compared with",
@@ -345651,6 +346171,10 @@ const ESSAY_DATA = [
                       {
                         "en": "different groups in society",
                         "vi": "nhiều nhóm người trong xã hội"
+                      },
+                      {
+                        "en": "transportation access for",
+                        "vi": "khả năng tiếp cận giao thông cho"
                       }
                     ],
                     "evidence_vi": "Không phải ai cũng đủ khả năng tài chính để sở hữu ô tô hoặc xe máy, đặc biệt là sinh viên và những người có thu nhập thấp. Một mạng lưới xe buýt rộng khắp có thể kết nối khu dân cư với trường học, bệnh viện, khu công nghiệp và các trung tâm thương mại. Điều này giúp những người không có phương tiện cá nhân tiếp cận các dịch vụ thiết yếu và có thêm cơ hội học tập, làm việc. Một hệ thống xe buýt dễ tiếp cận cũng góp phần xây dựng môi trường giao thông công bằng và hòa nhập hơn.",
@@ -345739,6 +346263,10 @@ const ESSAY_DATA = [
                         "vi": "nhiều nhóm người trong xã hội"
                       },
                       {
+                        "en": "transportation access for",
+                        "vi": "khả năng tiếp cận giao thông cho"
+                      },
+                      {
                         "en": "afford to do something",
                         "vi": "có đủ khả năng tài chính để làm gì"
                       },
@@ -345816,6 +346344,10 @@ const ESSAY_DATA = [
                       {
                         "en": "sustainable urban transportation system",
                         "vi": "hệ thống giao thông đô thị bền vững"
+                      },
+                      {
+                        "en": "sustainable",
+                        "vi": "bền vững"
                       }
                     ],
                     "evidence_vi": "Chính quyền có thể mở rộng mạng lưới xe buýt và kết nối các tuyến với những phương tiện công cộng khác như tàu điện và xe buýt nhanh. Sự kết nối này giúp hành khách dễ dàng chuyển tuyến và tiếp cận nhiều khu vực khác nhau trong thành phố. Khi dịch vụ xe buýt đáng tin cậy và thuận tiện, nhiều người có thể giảm sự phụ thuộc vào phương tiện cá nhân. Về lâu dài, điều này giúp các thành phố sử dụng không gian đường bộ hiệu quả hơn và phát triển theo hướng bền vững.",
@@ -345898,6 +346430,10 @@ const ESSAY_DATA = [
                       {
                         "en": "sustainable urban transportation system",
                         "vi": "hệ thống giao thông đô thị bền vững"
+                      },
+                      {
+                        "en": "sustainable",
+                        "vi": "bền vững"
                       },
                       {
                         "en": "expand bus networks",
@@ -346485,6 +347021,10 @@ const ESSAY_DATA = [
                       {
                         "en": "far from city centres",
                         "vi": "xa trung tâm thành phố"
+                      },
+                      {
+                        "en": "people living far from",
+                        "vi": "những người sống xa"
                       }
                     ],
                     "evidence_vi": "Một số khu vực ngoại ô hoặc nông thôn có rất ít tuyến xe buýt. Người dân có thể phải đi bộ một quãng đường dài để đến trạm xe buýt gần nhất. Vì vậy, xe máy hoặc ô tô cá nhân có thể là lựa chọn thuận tiện hơn đối với họ.",
@@ -346530,6 +347070,14 @@ const ESSAY_DATA = [
                         {
                           "en": "convenient choices",
                           "vi": "lựa chọn thuận tiện"
+                        },
+                        {
+                          "en": "therefore",
+                          "vi": "vì vậy"
+                        },
+                        {
+                          "en": "more convenient choices for them",
+                          "vi": "lựa chọn thuận tiện hơn đối với họ"
                         }
                       ]
                     ],
@@ -346541,6 +347089,10 @@ const ESSAY_DATA = [
                       {
                         "en": "far from city centres",
                         "vi": "xa trung tâm thành phố"
+                      },
+                      {
+                        "en": "people living far from",
+                        "vi": "những người sống xa"
                       },
                       {
                         "en": "suburban areas",
@@ -346577,6 +347129,14 @@ const ESSAY_DATA = [
                       {
                         "en": "convenient choices",
                         "vi": "lựa chọn thuận tiện"
+                      },
+                      {
+                        "en": "therefore",
+                        "vi": "vì vậy"
+                      },
+                      {
+                        "en": "more convenient choices for them",
+                        "vi": "lựa chọn thuận tiện hơn đối với họ"
                       }
                     ]
                   },
@@ -346588,6 +347148,14 @@ const ESSAY_DATA = [
                       {
                         "en": "take a long time to travel",
                         "vi": "mất nhiều thời gian để di chuyển"
+                      },
+                      {
+                        "en": "take sb a long time to V",
+                        "vi": "khiến ai mất nhiều thời gian để làm gì"
+                      },
+                      {
+                        "en": "passengers",
+                        "vi": "hành khách"
                       }
                     ],
                     "evidence_vi": "Xe buýt thường phải dừng tại nhiều trạm để đón và trả khách. Hành khách có thể phải chờ xe khá lâu, đặc biệt vào những thời điểm xe chạy không thường xuyên. Điều này gây bất tiện cho những người có lịch trình bận rộn.",
@@ -346629,6 +347197,10 @@ const ESSAY_DATA = [
                         {
                           "en": "busy schedules",
                           "vi": "lịch trình bận rộn"
+                        },
+                        {
+                          "en": "be inconvenient for sb",
+                          "vi": "gây bất tiện cho ai"
                         }
                       ]
                     ],
@@ -346636,6 +347208,14 @@ const ESSAY_DATA = [
                       {
                         "en": "take a long time to travel",
                         "vi": "mất nhiều thời gian để di chuyển"
+                      },
+                      {
+                        "en": "take sb a long time to V",
+                        "vi": "khiến ai mất nhiều thời gian để làm gì"
+                      },
+                      {
+                        "en": "passengers",
+                        "vi": "hành khách"
                       },
                       {
                         "en": "stop at stations",
@@ -346668,6 +347248,10 @@ const ESSAY_DATA = [
                       {
                         "en": "busy schedules",
                         "vi": "lịch trình bận rộn"
+                      },
+                      {
+                        "en": "be inconvenient for sb",
+                        "vi": "gây bất tiện cho ai"
                       }
                     ]
                   },
@@ -346683,6 +347267,10 @@ const ESSAY_DATA = [
                       {
                         "en": "during rush hours",
                         "vi": "vào giờ cao điểm"
+                      },
+                      {
+                        "en": "can be + adj",
+                        "vi": "có thể trở nên ..."
                       }
                     ],
                     "evidence_vi": "Nhiều người phải đứng trong xe vì không có đủ chỗ ngồi. Hành khách có thể cảm thấy mệt mỏi khi phải di chuyển trong một không gian đông người. Điều này có thể khiến một số người không muốn sử dụng xe buýt thường xuyên.",
@@ -346710,6 +347298,14 @@ const ESSAY_DATA = [
                         {
                           "en": "crowded space",
                           "vi": "không gian đông người"
+                        },
+                        {
+                          "en": "passengers",
+                          "vi": "hành khách"
+                        },
+                        {
+                          "en": "when travelling in",
+                          "vi": "khi di chuyển trong"
                         }
                       ],
                       [
@@ -346720,6 +347316,10 @@ const ESSAY_DATA = [
                         {
                           "en": "regularly",
                           "vi": "thường xuyên"
+                        },
+                        {
+                          "en": "use buses regularly",
+                          "vi": "sử dụng xe buýt thường xuyên"
                         }
                       ]
                     ],
@@ -346731,6 +347331,10 @@ const ESSAY_DATA = [
                       {
                         "en": "during rush hours",
                         "vi": "vào giờ cao điểm"
+                      },
+                      {
+                        "en": "can be + adj",
+                        "vi": "có thể trở nên ..."
                       },
                       {
                         "en": "stand",
@@ -346753,12 +347357,24 @@ const ESSAY_DATA = [
                         "vi": "không gian đông người"
                       },
                       {
+                        "en": "passengers",
+                        "vi": "hành khách"
+                      },
+                      {
+                        "en": "when travelling in",
+                        "vi": "khi di chuyển trong"
+                      },
+                      {
                         "en": "make someone unwilling to",
                         "vi": "khiến ai không muốn"
                       },
                       {
                         "en": "regularly",
                         "vi": "thường xuyên"
+                      },
+                      {
+                        "en": "use buses regularly",
+                        "vi": "sử dụng xe buýt thường xuyên"
                       }
                     ]
                   },
@@ -346774,6 +347390,10 @@ const ESSAY_DATA = [
                       {
                         "en": "personal transportation needs",
                         "vi": "nhu cầu di chuyển cá nhân"
+                      },
+                      {
+                        "en": "cannot meet all ...",
+                        "vi": "không thể đáp ứng mọi ..."
                       }
                     ],
                     "evidence_vi": "Một số người cần phương tiện riêng để đưa đón con cái hoặc chở nhiều đồ đạc. Những người làm việc vào ban đêm có thể không có xe buýt phù hợp để về nhà. Vì vậy, phương tiện cá nhân vẫn cần thiết đối với một số nhóm người.",
@@ -346815,6 +347435,14 @@ const ESSAY_DATA = [
                         {
                           "en": "groups of people",
                           "vi": "các nhóm người"
+                        },
+                        {
+                          "en": "private vehicles",
+                          "vi": "phương tiện cá nhân"
+                        },
+                        {
+                          "en": "still necessary for",
+                          "vi": "vẫn cần thiết đối với"
                         }
                       ]
                     ],
@@ -346826,6 +347454,10 @@ const ESSAY_DATA = [
                       {
                         "en": "personal transportation needs",
                         "vi": "nhu cầu di chuyển cá nhân"
+                      },
+                      {
+                        "en": "cannot meet all ...",
+                        "vi": "không thể đáp ứng mọi ..."
                       },
                       {
                         "en": "private vehicles",
@@ -346858,6 +347490,14 @@ const ESSAY_DATA = [
                       {
                         "en": "groups of people",
                         "vi": "các nhóm người"
+                      },
+                      {
+                        "en": "private vehicles",
+                        "vi": "phương tiện cá nhân"
+                      },
+                      {
+                        "en": "still necessary for",
+                        "vi": "vẫn cần thiết đối với"
                       }
                     ]
                   },
@@ -346873,6 +347513,10 @@ const ESSAY_DATA = [
                       {
                         "en": "good enough",
                         "vi": "đủ tốt"
+                      },
+                      {
+                        "en": "in some cities",
+                        "vi": "ở một số thành phố"
                       }
                     ],
                     "evidence_vi": "Một số xe buýt cũ có thể không sạch sẽ và thiếu tiện nghi. Xe buýt đôi khi đến muộn hoặc không chạy đúng lịch trình. Những vấn đề này khiến người dân mất niềm tin vào dịch vụ xe buýt.",
@@ -346904,6 +347548,10 @@ const ESSAY_DATA = [
                         {
                           "en": "follow a schedule",
                           "vi": "chạy theo lịch trình"
+                        },
+                        {
+                          "en": "sometimes",
+                          "vi": "đôi khi"
                         }
                       ],
                       [
@@ -346914,6 +347562,10 @@ const ESSAY_DATA = [
                         {
                           "en": "bus services",
                           "vi": "dịch vụ xe buýt"
+                        },
+                        {
+                          "en": "make people + V",
+                          "vi": "khiến người dân làm gì"
                         }
                       ]
                     ],
@@ -346925,6 +347577,10 @@ const ESSAY_DATA = [
                       {
                         "en": "good enough",
                         "vi": "đủ tốt"
+                      },
+                      {
+                        "en": "in some cities",
+                        "vi": "ở một số thành phố"
                       },
                       {
                         "en": "old buses",
@@ -346951,12 +347607,20 @@ const ESSAY_DATA = [
                         "vi": "chạy theo lịch trình"
                       },
                       {
+                        "en": "sometimes",
+                        "vi": "đôi khi"
+                      },
+                      {
                         "en": "lose trust in",
                         "vi": "mất niềm tin vào"
                       },
                       {
                         "en": "bus services",
                         "vi": "dịch vụ xe buýt"
+                      },
+                      {
+                        "en": "make people + V",
+                        "vi": "khiến người dân làm gì"
                       }
                     ]
                   }
@@ -346977,6 +347641,14 @@ const ESSAY_DATA = [
                       {
                         "en": "limited public transport networks",
                         "vi": "mạng lưới giao thông công cộng hạn chế"
+                      },
+                      {
+                        "en": "bus systems",
+                        "vi": "hệ thống xe buýt"
+                      },
+                      {
+                        "en": "in areas with ...",
+                        "vi": "ở những khu vực có ..."
                       }
                     ],
                     "evidence_vi": "Ở nhiều khu vực ngoại ô và nông thôn, mật độ dân cư thấp khiến việc xây dựng mạng lưới xe buýt rộng khắp trở nên tốn kém và khó duy trì. Một số người phải di chuyển quãng đường dài đến trạm xe buýt hoặc chuyển nhiều tuyến mới đến được địa điểm mong muốn. Trong những trường hợp này, phương tiện cá nhân có thể tiết kiệm thời gian và đáp ứng nhu cầu di chuyển linh hoạt hơn. Vì vậy, việc xem xe buýt là phương tiện chủ yếu ở mọi khu vực có thể không phù hợp với điều kiện giao thông và nhu cầu thực tế của người dân.",
@@ -347065,6 +347737,14 @@ const ESSAY_DATA = [
                         "vi": "mạng lưới giao thông công cộng hạn chế"
                       },
                       {
+                        "en": "bus systems",
+                        "vi": "hệ thống xe buýt"
+                      },
+                      {
+                        "en": "in areas with ...",
+                        "vi": "ở những khu vực có ..."
+                      },
+                      {
                         "en": "suburban and rural areas",
                         "vi": "khu vực ngoại ô và nông thôn"
                       },
@@ -347142,6 +347822,10 @@ const ESSAY_DATA = [
                       {
                         "en": "interfere with personal schedules",
                         "vi": "ảnh hưởng đến lịch trình cá nhân"
+                      },
+                      {
+                        "en": "using buses",
+                        "vi": "việc sử dụng xe buýt"
                       }
                     ],
                     "evidence_vi": "Do phải dừng tại nhiều trạm và tuân theo các tuyến đường cố định, xe buýt thường mất nhiều thời gian hơn so với phương tiện cá nhân trên một số hành trình. Hành khách cũng phải tính đến thời gian chờ xe và thời gian chuyển tuyến, đặc biệt khi mạng lưới giao thông công cộng chưa được kết nối tốt. Điều này có thể gây khó khăn cho những người phải đến nơi làm việc đúng giờ hoặc có nhiều cuộc hẹn trong ngày. Đối với những người có lịch trình đòi hỏi tính linh hoạt cao, phương tiện cá nhân có thể là lựa chọn phù hợp hơn.",
@@ -347224,6 +347908,10 @@ const ESSAY_DATA = [
                       {
                         "en": "interfere with personal schedules",
                         "vi": "ảnh hưởng đến lịch trình cá nhân"
+                      },
+                      {
+                        "en": "using buses",
+                        "vi": "việc sử dụng xe buýt"
                       },
                       {
                         "en": "multiple stations",
@@ -347480,6 +348168,10 @@ const ESSAY_DATA = [
                       {
                         "en": "specific transportation needs",
                         "vi": "nhu cầu di chuyển đặc thù"
+                      },
+                      {
+                        "en": "certain + N",
+                        "vi": "một số ... nhất định"
                       }
                     ],
                     "evidence_vi": "Những gia đình có trẻ nhỏ hoặc người thân cần chăm sóc đặc biệt có thể cần phương tiện riêng để chủ động hơn trong việc đưa đón và di chuyển. Những người làm việc theo ca hoặc thường xuyên kết thúc công việc muộn có thể không tìm được chuyến xe phù hợp với thời gian của họ. Một số công việc cũng đòi hỏi người lao động phải vận chuyển thiết bị hoặc hàng hóa, điều này khó thực hiện bằng xe buýt thông thường. Do đó, một hệ thống giao thông hiệu quả cần kết hợp xe buýt với các phương tiện khác để đáp ứng những nhu cầu khác nhau.",
@@ -347564,6 +348256,10 @@ const ESSAY_DATA = [
                         "vi": "nhu cầu di chuyển đặc thù"
                       },
                       {
+                        "en": "certain + N",
+                        "vi": "một số ... nhất định"
+                      },
+                      {
                         "en": "young children",
                         "vi": "trẻ nhỏ"
                       },
@@ -347637,6 +348333,10 @@ const ESSAY_DATA = [
                       {
                         "en": "lose confidence in",
                         "vi": "mất niềm tin vào"
+                      },
+                      {
+                        "en": "this form of transportation",
+                        "vi": "loại hình phương tiện này"
                       }
                     ],
                     "evidence_vi": "Ở một số thành phố, xe buýt có thể cũ kỹ, thiếu tiện nghi và chưa được bảo dưỡng thường xuyên. Tình trạng xe đến muộn, hủy chuyến hoặc thay đổi lịch trình có thể gây bất tiện cho hành khách. Nếu những vấn đề này xảy ra thường xuyên, hành khách sẽ khó dự đoán thời gian di chuyển và lên kế hoạch cho các hoạt động cá nhân. Vì vậy, chính quyền cần cải thiện chất lượng dịch vụ trước khi khuyến khích người dân phụ thuộc nhiều hơn vào xe buýt.",
@@ -347719,6 +348419,10 @@ const ESSAY_DATA = [
                       {
                         "en": "lose confidence in",
                         "vi": "mất niềm tin vào"
+                      },
+                      {
+                        "en": "this form of transportation",
+                        "vi": "loại hình phương tiện này"
                       },
                       {
                         "en": "outdated",
@@ -348304,6 +349008,14 @@ const ESSAY_DATA = [
                     {
                       "en": "spend time doing something",
                       "vi": "dành thời gian làm việc gì"
+                    },
+                    {
+                      "en": "have meals",
+                      "vi": "có bữa ăn"
+                    },
+                    {
+                      "en": "without + V-ing",
+                      "vi": "mà không cần làm gì"
                     }
                   ],
                   [
@@ -348314,6 +349026,14 @@ const ESSAY_DATA = [
                     {
                       "en": "clean the house",
                       "vi": "dọn dẹp nhà cửa"
+                    },
+                    {
+                      "en": "modern household appliances",
+                      "vi": "các thiết bị gia dụng hiện đại"
+                    },
+                    {
+                      "en": "make sth easier and faster",
+                      "vi": "khiến việc gì dễ dàng và nhanh chóng hơn"
                     }
                   ],
                   [
@@ -348324,6 +349044,14 @@ const ESSAY_DATA = [
                     {
                       "en": "time-consuming tasks",
                       "vi": "những công việc tốn thời gian"
+                    },
+                    {
+                      "en": "deal with",
+                      "vi": "xử lý, giải quyết"
+                    },
+                    {
+                      "en": "household tasks",
+                      "vi": "công việc gia đình"
                     }
                   ]
                 ],
@@ -348349,6 +349077,14 @@ const ESSAY_DATA = [
                     "vi": "dành thời gian làm việc gì"
                   },
                   {
+                    "en": "have meals",
+                    "vi": "có bữa ăn"
+                  },
+                  {
+                    "en": "without + V-ing",
+                    "vi": "mà không cần làm gì"
+                  },
+                  {
                     "en": "household appliances",
                     "vi": "thiết bị gia dụng"
                   },
@@ -348357,12 +349093,28 @@ const ESSAY_DATA = [
                     "vi": "dọn dẹp nhà cửa"
                   },
                   {
+                    "en": "modern household appliances",
+                    "vi": "các thiết bị gia dụng hiện đại"
+                  },
+                  {
+                    "en": "make sth easier and faster",
+                    "vi": "khiến việc gì dễ dàng và nhanh chóng hơn"
+                  },
+                  {
                     "en": "hire domestic helpers",
                     "vi": "thuê người giúp việc"
                   },
                   {
                     "en": "time-consuming tasks",
                     "vi": "những công việc tốn thời gian"
+                  },
+                  {
+                    "en": "deal with",
+                    "vi": "xử lý, giải quyết"
+                  },
+                  {
+                    "en": "household tasks",
+                    "vi": "công việc gia đình"
                   }
                 ]
               },
@@ -348395,6 +349147,10 @@ const ESSAY_DATA = [
                     {
                       "en": "prepare for exams",
                       "vi": "chuẩn bị cho các kỳ thi"
+                    },
+                    {
+                      "en": "enough time to V",
+                      "vi": "đủ thời gian để làm gì"
                     }
                   ],
                   [
@@ -348405,6 +349161,10 @@ const ESSAY_DATA = [
                     {
                       "en": "develop useful skills",
                       "vi": "phát triển những kỹ năng hữu ích"
+                    },
+                    {
+                      "en": "extracurricular activities",
+                      "vi": "hoạt động ngoại khóa"
                     }
                   ],
                   [
@@ -348415,6 +349175,14 @@ const ESSAY_DATA = [
                     {
                       "en": "not have enough time",
                       "vi": "không có đủ thời gian"
+                    },
+                    {
+                      "en": "feel tired",
+                      "vi": "cảm thấy mệt mỏi"
+                    },
+                    {
+                      "en": "time to rest",
+                      "vi": "thời gian nghỉ ngơi"
                     }
                   ]
                 ],
@@ -348440,6 +349208,10 @@ const ESSAY_DATA = [
                     "vi": "chuẩn bị cho các kỳ thi"
                   },
                   {
+                    "en": "enough time to V",
+                    "vi": "đủ thời gian để làm gì"
+                  },
+                  {
                     "en": "take part in",
                     "vi": "tham gia"
                   },
@@ -348448,12 +349220,24 @@ const ESSAY_DATA = [
                     "vi": "phát triển những kỹ năng hữu ích"
                   },
                   {
+                    "en": "extracurricular activities",
+                    "vi": "hoạt động ngoại khóa"
+                  },
+                  {
                     "en": "do housework",
                     "vi": "làm việc nhà"
                   },
                   {
                     "en": "not have enough time",
                     "vi": "không có đủ thời gian"
+                  },
+                  {
+                    "en": "feel tired",
+                    "vi": "cảm thấy mệt mỏi"
+                  },
+                  {
+                    "en": "time to rest",
+                    "vi": "thời gian nghỉ ngơi"
                   }
                 ]
               },
@@ -348469,6 +349253,10 @@ const ESSAY_DATA = [
                   {
                     "en": "doing household chores",
                     "vi": "làm việc nhà"
+                  },
+                  {
+                    "en": "not every child",
+                    "vi": "không phải trẻ em nào cũng"
                   }
                 ],
                 "evidence_vi": "Một số trẻ thích dành thời gian cho thể thao, âm nhạc hoặc những sở thích khác hơn là nấu ăn. Việc bắt trẻ làm những công việc mà chúng không yêu thích có thể khiến chúng cảm thấy không thoải mái. Trẻ em có thể học những kỹ năng khác phù hợp hơn với sở thích và năng lực của mình.",
@@ -348482,6 +349270,14 @@ const ESSAY_DATA = [
                     {
                       "en": "rather than",
                       "vi": "thay vì"
+                    },
+                    {
+                      "en": "spend time on sth",
+                      "vi": "dành thời gian cho việc gì"
+                    },
+                    {
+                      "en": "other interests",
+                      "vi": "những sở thích khác"
                     }
                   ],
                   [
@@ -348492,6 +349288,10 @@ const ESSAY_DATA = [
                     {
                       "en": "feel uncomfortable",
                       "vi": "cảm thấy không thoải mái"
+                    },
+                    {
+                      "en": "make children do tasks",
+                      "vi": "bắt trẻ làm các công việc"
                     }
                   ],
                   [
@@ -348502,6 +349302,14 @@ const ESSAY_DATA = [
                     {
                       "en": "abilities",
                       "vi": "năng lực"
+                    },
+                    {
+                      "en": "learn other skills",
+                      "vi": "học những kỹ năng khác"
+                    },
+                    {
+                      "en": "interests and abilities",
+                      "vi": "sở thích và năng lực"
                     }
                   ]
                 ],
@@ -348515,12 +349323,24 @@ const ESSAY_DATA = [
                     "vi": "làm việc nhà"
                   },
                   {
+                    "en": "not every child",
+                    "vi": "không phải trẻ em nào cũng"
+                  },
+                  {
                     "en": "prefer doing something",
                     "vi": "thích làm việc gì hơn"
                   },
                   {
                     "en": "rather than",
                     "vi": "thay vì"
+                  },
+                  {
+                    "en": "spend time on sth",
+                    "vi": "dành thời gian cho việc gì"
+                  },
+                  {
+                    "en": "other interests",
+                    "vi": "những sở thích khác"
                   },
                   {
                     "en": "dislike doing something",
@@ -348531,12 +349351,24 @@ const ESSAY_DATA = [
                     "vi": "cảm thấy không thoải mái"
                   },
                   {
+                    "en": "make children do tasks",
+                    "vi": "bắt trẻ làm các công việc"
+                  },
+                  {
                     "en": "be suitable for",
                     "vi": "phù hợp với"
                   },
                   {
                     "en": "abilities",
                     "vi": "năng lực"
+                  },
+                  {
+                    "en": "learn other skills",
+                    "vi": "học những kỹ năng khác"
+                  },
+                  {
+                    "en": "interests and abilities",
+                    "vi": "sở thích và năng lực"
                   }
                 ]
               },
@@ -348583,6 +349415,10 @@ const ESSAY_DATA = [
                     {
                       "en": "prepare food",
                       "vi": "chuẩn bị thức ăn"
+                    },
+                    {
+                      "en": "more quickly",
+                      "vi": "nhanh chóng hơn"
                     }
                   ],
                   [
@@ -348593,6 +349429,14 @@ const ESSAY_DATA = [
                     {
                       "en": "cooking skills",
                       "vi": "kỹ năng nấu ăn"
+                    },
+                    {
+                      "en": "without learning too many ...",
+                      "vi": "mà không cần học quá nhiều ..."
+                    },
+                    {
+                      "en": "help their families",
+                      "vi": "hỗ trợ gia đình của chúng"
                     }
                   ]
                 ],
@@ -348630,12 +349474,24 @@ const ESSAY_DATA = [
                     "vi": "chuẩn bị thức ăn"
                   },
                   {
+                    "en": "more quickly",
+                    "vi": "nhanh chóng hơn"
+                  },
+                  {
                     "en": "simple devices",
                     "vi": "thiết bị đơn giản"
                   },
                   {
                     "en": "cooking skills",
                     "vi": "kỹ năng nấu ăn"
+                  },
+                  {
+                    "en": "without learning too many ...",
+                    "vi": "mà không cần học quá nhiều ..."
+                  },
+                  {
+                    "en": "help their families",
+                    "vi": "hỗ trợ gia đình của chúng"
                   }
                 ]
               },
@@ -348651,6 +349507,10 @@ const ESSAY_DATA = [
                   {
                     "en": "household responsibilities",
                     "vi": "trách nhiệm việc nhà"
+                  },
+                  {
+                    "en": "be managed",
+                    "vi": "được tổ chức/quản lý"
                   }
                 ],
                 "evidence_vi": "Mỗi gia đình có hoàn cảnh tài chính và lối sống khác nhau. Một số gia đình có thể thuê người giúp việc, trong khi những gia đình khác tự làm việc nhà. Cha mẹ nên lựa chọn cách phân chia công việc phù hợp với hoàn cảnh của gia đình mình.",
@@ -348664,6 +349524,10 @@ const ESSAY_DATA = [
                     {
                       "en": "lifestyles",
                       "vi": "lối sống"
+                    },
+                    {
+                      "en": "every family",
+                      "vi": "mỗi gia đình"
                     }
                   ],
                   [
@@ -348674,6 +349538,10 @@ const ESSAY_DATA = [
                     {
                       "en": "do the housework",
                       "vi": "làm việc nhà"
+                    },
+                    {
+                      "en": "some ..., while others ...",
+                      "vi": "một số ..., trong khi những người khác ..."
                     }
                   ],
                   [
@@ -348684,6 +349552,14 @@ const ESSAY_DATA = [
                     {
                       "en": "family situation",
                       "vi": "hoàn cảnh gia đình"
+                    },
+                    {
+                      "en": "a way of + V-ing",
+                      "vi": "cách làm việc gì"
+                    },
+                    {
+                      "en": "suit sth",
+                      "vi": "phù hợp với cái gì"
                     }
                   ]
                 ],
@@ -348697,12 +349573,20 @@ const ESSAY_DATA = [
                     "vi": "trách nhiệm việc nhà"
                   },
                   {
+                    "en": "be managed",
+                    "vi": "được tổ chức/quản lý"
+                  },
+                  {
                     "en": "financial conditions",
                     "vi": "điều kiện tài chính"
                   },
                   {
                     "en": "lifestyles",
                     "vi": "lối sống"
+                  },
+                  {
+                    "en": "every family",
+                    "vi": "mỗi gia đình"
                   },
                   {
                     "en": "hire domestic helpers",
@@ -348713,12 +349597,24 @@ const ESSAY_DATA = [
                     "vi": "làm việc nhà"
                   },
                   {
+                    "en": "some ..., while others ...",
+                    "vi": "một số ..., trong khi những người khác ..."
+                  },
+                  {
                     "en": "share household tasks",
                     "vi": "chia sẻ công việc nhà"
                   },
                   {
                     "en": "family situation",
                     "vi": "hoàn cảnh gia đình"
+                  },
+                  {
+                    "en": "a way of + V-ing",
+                    "vi": "cách làm việc gì"
+                  },
+                  {
+                    "en": "suit sth",
+                    "vi": "phù hợp với cái gì"
                   }
                 ]
               }
@@ -348756,6 +349652,14 @@ const ESSAY_DATA = [
                     {
                       "en": "spend excessive time on something",
                       "vi": "dành quá nhiều thời gian cho việc gì"
+                    },
+                    {
+                      "en": "allow families to V",
+                      "vi": "cho phép gia đình làm gì"
+                    },
+                    {
+                      "en": "prepare meals",
+                      "vi": "chuẩn bị bữa ăn"
                     }
                   ],
                   [
@@ -348821,6 +349725,14 @@ const ESSAY_DATA = [
                   {
                     "en": "spend excessive time on something",
                     "vi": "dành quá nhiều thời gian cho việc gì"
+                  },
+                  {
+                    "en": "allow families to V",
+                    "vi": "cho phép gia đình làm gì"
+                  },
+                  {
+                    "en": "prepare meals",
+                    "vi": "chuẩn bị bữa ăn"
                   },
                   {
                     "en": "significantly reduce",
@@ -348903,6 +349815,14 @@ const ESSAY_DATA = [
                     {
                       "en": "personal interests",
                       "vi": "sở thích cá nhân"
+                    },
+                    {
+                      "en": "join clubs",
+                      "vi": "tham gia câu lạc bộ"
+                    },
+                    {
+                      "en": "activities such as ...",
+                      "vi": "các hoạt động như ..."
                     }
                   ],
                   [
@@ -348968,6 +349888,14 @@ const ESSAY_DATA = [
                     "vi": "sở thích cá nhân"
                   },
                   {
+                    "en": "join clubs",
+                    "vi": "tham gia câu lạc bộ"
+                  },
+                  {
+                    "en": "activities such as ...",
+                    "vi": "các hoạt động như ..."
+                  },
+                  {
                     "en": "take on responsibilities",
                     "vi": "đảm nhận trách nhiệm"
                   },
@@ -349005,6 +349933,10 @@ const ESSAY_DATA = [
                   {
                     "en": "doing household chores",
                     "vi": "làm việc nhà"
+                  },
+                  {
+                    "en": "not every child",
+                    "vi": "không phải trẻ em nào cũng"
                   }
                 ],
                 "evidence_vi": "Trẻ em có những sở thích và thế mạnh khác nhau, vì vậy không phải tất cả đều muốn dành thời gian cho các hoạt động liên quan đến nấu ăn và dọn dẹp. Việc ép buộc trẻ tham gia những công việc không phù hợp với sở thích có thể khiến các em mất động lực và hình thành thái độ tiêu cực. Cha mẹ nên khuyến khích trẻ khám phá những lĩnh vực khác nhau thay vì yêu cầu tất cả các em phải phát triển cùng một nhóm kỹ năng. Trẻ có thể học những kỹ năng cần thiết khi trưởng thành, nhưng không nhất thiết phải dành quá nhiều thời gian cho chúng trong những năm đi học.",
@@ -349018,6 +349950,14 @@ const ESSAY_DATA = [
                     {
                       "en": "activities related to",
                       "vi": "các hoạt động liên quan đến"
+                    },
+                    {
+                      "en": "spend time on",
+                      "vi": "dành thời gian cho"
+                    },
+                    {
+                      "en": "not all of them",
+                      "vi": "không phải tất cả đều"
                     }
                   ],
                   [
@@ -349073,12 +350013,24 @@ const ESSAY_DATA = [
                     "vi": "làm việc nhà"
                   },
                   {
+                    "en": "not every child",
+                    "vi": "không phải trẻ em nào cũng"
+                  },
+                  {
                     "en": "interests and strengths",
                     "vi": "sở thích và thế mạnh"
                   },
                   {
                     "en": "activities related to",
                     "vi": "các hoạt động liên quan đến"
+                  },
+                  {
+                    "en": "spend time on",
+                    "vi": "dành thời gian cho"
+                  },
+                  {
+                    "en": "not all of them",
+                    "vi": "không phải tất cả đều"
                   },
                   {
                     "en": "force somebody to do something",
@@ -349161,6 +350113,14 @@ const ESSAY_DATA = [
                     {
                       "en": "prepare simple meals",
                       "vi": "chuẩn bị những bữa ăn đơn giản"
+                    },
+                    {
+                      "en": "modern kitchen appliances",
+                      "vi": "các thiết bị nhà bếp hiện đại"
+                    },
+                    {
+                      "en": "allow people to V",
+                      "vi": "cho phép mọi người làm gì"
                     }
                   ],
                   [
@@ -349226,6 +350186,14 @@ const ESSAY_DATA = [
                     "vi": "chuẩn bị những bữa ăn đơn giản"
                   },
                   {
+                    "en": "modern kitchen appliances",
+                    "vi": "các thiết bị nhà bếp hiện đại"
+                  },
+                  {
+                    "en": "allow people to V",
+                    "vi": "cho phép mọi người làm gì"
+                  },
+                  {
                     "en": "technological advances",
                     "vi": "những tiến bộ công nghệ"
                   },
@@ -349263,6 +350231,10 @@ const ESSAY_DATA = [
                   {
                     "en": "household responsibilities",
                     "vi": "trách nhiệm việc nhà"
+                  },
+                  {
+                    "en": "be managed",
+                    "vi": "được tổ chức/quản lý"
                   }
                 ],
                 "evidence_vi": "Khả năng tài chính, lịch trình làm việc và số lượng thành viên có thể ảnh hưởng đến cách mỗi gia đình tổ chức công việc nhà. Những gia đình có điều kiện thuê người giúp việc có thể lựa chọn hình thức hỗ trợ này để giảm bớt gánh nặng công việc cho các thành viên. Không có một cách phân chia công việc nhà duy nhất phù hợp với mọi gia đình vì mỗi gia đình có những nhu cầu và ưu tiên riêng. Việc tôn trọng sự lựa chọn của mỗi gia đình giúp cha mẹ xây dựng một môi trường sống phù hợp với điều kiện và mong muốn của các thành viên.",
@@ -349304,6 +350276,14 @@ const ESSAY_DATA = [
                     {
                       "en": "individual needs and priorities",
                       "vi": "nhu cầu và ưu tiên riêng"
+                    },
+                    {
+                      "en": "there is no single way of",
+                      "vi": "không có một cách duy nhất để"
+                    },
+                    {
+                      "en": "suit every family",
+                      "vi": "phù hợp với mọi gia đình"
                     }
                   ],
                   [
@@ -349329,6 +350309,10 @@ const ESSAY_DATA = [
                   {
                     "en": "household responsibilities",
                     "vi": "trách nhiệm việc nhà"
+                  },
+                  {
+                    "en": "be managed",
+                    "vi": "được tổ chức/quản lý"
                   },
                   {
                     "en": "financial resources",
@@ -349361,6 +350345,14 @@ const ESSAY_DATA = [
                   {
                     "en": "individual needs and priorities",
                     "vi": "nhu cầu và ưu tiên riêng"
+                  },
+                  {
+                    "en": "there is no single way of",
+                    "vi": "không có một cách duy nhất để"
+                  },
+                  {
+                    "en": "suit every family",
+                    "vi": "phù hợp với mọi gia đình"
                   },
                   {
                     "en": "respect somebody's choices",
@@ -350287,6 +351279,14 @@ const ESSAY_DATA = [
                         {
                           "en": "spend time doing something",
                           "vi": "dành thời gian làm việc gì"
+                        },
+                        {
+                          "en": "have meals",
+                          "vi": "có bữa ăn"
+                        },
+                        {
+                          "en": "without + V-ing",
+                          "vi": "mà không cần làm gì"
                         }
                       ],
                       [
@@ -350297,6 +351297,14 @@ const ESSAY_DATA = [
                         {
                           "en": "clean the house",
                           "vi": "dọn dẹp nhà cửa"
+                        },
+                        {
+                          "en": "modern household appliances",
+                          "vi": "các thiết bị gia dụng hiện đại"
+                        },
+                        {
+                          "en": "make sth easier and faster",
+                          "vi": "khiến việc gì dễ dàng và nhanh chóng hơn"
                         }
                       ],
                       [
@@ -350307,6 +351315,14 @@ const ESSAY_DATA = [
                         {
                           "en": "time-consuming tasks",
                           "vi": "những công việc tốn thời gian"
+                        },
+                        {
+                          "en": "deal with",
+                          "vi": "xử lý, giải quyết"
+                        },
+                        {
+                          "en": "household tasks",
+                          "vi": "công việc gia đình"
                         }
                       ]
                     ],
@@ -350332,6 +351348,14 @@ const ESSAY_DATA = [
                         "vi": "dành thời gian làm việc gì"
                       },
                       {
+                        "en": "have meals",
+                        "vi": "có bữa ăn"
+                      },
+                      {
+                        "en": "without + V-ing",
+                        "vi": "mà không cần làm gì"
+                      },
+                      {
                         "en": "household appliances",
                         "vi": "thiết bị gia dụng"
                       },
@@ -350340,12 +351364,28 @@ const ESSAY_DATA = [
                         "vi": "dọn dẹp nhà cửa"
                       },
                       {
+                        "en": "modern household appliances",
+                        "vi": "các thiết bị gia dụng hiện đại"
+                      },
+                      {
+                        "en": "make sth easier and faster",
+                        "vi": "khiến việc gì dễ dàng và nhanh chóng hơn"
+                      },
+                      {
                         "en": "hire domestic helpers",
                         "vi": "thuê người giúp việc"
                       },
                       {
                         "en": "time-consuming tasks",
                         "vi": "những công việc tốn thời gian"
+                      },
+                      {
+                        "en": "deal with",
+                        "vi": "xử lý, giải quyết"
+                      },
+                      {
+                        "en": "household tasks",
+                        "vi": "công việc gia đình"
                       }
                     ]
                   },
@@ -350378,6 +351418,10 @@ const ESSAY_DATA = [
                         {
                           "en": "prepare for exams",
                           "vi": "chuẩn bị cho các kỳ thi"
+                        },
+                        {
+                          "en": "enough time to V",
+                          "vi": "đủ thời gian để làm gì"
                         }
                       ],
                       [
@@ -350388,6 +351432,10 @@ const ESSAY_DATA = [
                         {
                           "en": "develop useful skills",
                           "vi": "phát triển những kỹ năng hữu ích"
+                        },
+                        {
+                          "en": "extracurricular activities",
+                          "vi": "hoạt động ngoại khóa"
                         }
                       ],
                       [
@@ -350398,6 +351446,14 @@ const ESSAY_DATA = [
                         {
                           "en": "not have enough time",
                           "vi": "không có đủ thời gian"
+                        },
+                        {
+                          "en": "feel tired",
+                          "vi": "cảm thấy mệt mỏi"
+                        },
+                        {
+                          "en": "time to rest",
+                          "vi": "thời gian nghỉ ngơi"
                         }
                       ]
                     ],
@@ -350423,6 +351479,10 @@ const ESSAY_DATA = [
                         "vi": "chuẩn bị cho các kỳ thi"
                       },
                       {
+                        "en": "enough time to V",
+                        "vi": "đủ thời gian để làm gì"
+                      },
+                      {
                         "en": "take part in",
                         "vi": "tham gia"
                       },
@@ -350431,12 +351491,24 @@ const ESSAY_DATA = [
                         "vi": "phát triển những kỹ năng hữu ích"
                       },
                       {
+                        "en": "extracurricular activities",
+                        "vi": "hoạt động ngoại khóa"
+                      },
+                      {
                         "en": "do housework",
                         "vi": "làm việc nhà"
                       },
                       {
                         "en": "not have enough time",
                         "vi": "không có đủ thời gian"
+                      },
+                      {
+                        "en": "feel tired",
+                        "vi": "cảm thấy mệt mỏi"
+                      },
+                      {
+                        "en": "time to rest",
+                        "vi": "thời gian nghỉ ngơi"
                       }
                     ]
                   },
@@ -350452,6 +351524,10 @@ const ESSAY_DATA = [
                       {
                         "en": "doing household chores",
                         "vi": "làm việc nhà"
+                      },
+                      {
+                        "en": "not every child",
+                        "vi": "không phải trẻ em nào cũng"
                       }
                     ],
                     "evidence_vi": "Một số trẻ thích dành thời gian cho thể thao, âm nhạc hoặc những sở thích khác hơn là nấu ăn. Việc bắt trẻ làm những công việc mà chúng không yêu thích có thể khiến chúng cảm thấy không thoải mái. Trẻ em có thể học những kỹ năng khác phù hợp hơn với sở thích và năng lực của mình.",
@@ -350465,6 +351541,14 @@ const ESSAY_DATA = [
                         {
                           "en": "rather than",
                           "vi": "thay vì"
+                        },
+                        {
+                          "en": "spend time on sth",
+                          "vi": "dành thời gian cho việc gì"
+                        },
+                        {
+                          "en": "other interests",
+                          "vi": "những sở thích khác"
                         }
                       ],
                       [
@@ -350475,6 +351559,10 @@ const ESSAY_DATA = [
                         {
                           "en": "feel uncomfortable",
                           "vi": "cảm thấy không thoải mái"
+                        },
+                        {
+                          "en": "make children do tasks",
+                          "vi": "bắt trẻ làm các công việc"
                         }
                       ],
                       [
@@ -350485,6 +351573,14 @@ const ESSAY_DATA = [
                         {
                           "en": "abilities",
                           "vi": "năng lực"
+                        },
+                        {
+                          "en": "learn other skills",
+                          "vi": "học những kỹ năng khác"
+                        },
+                        {
+                          "en": "interests and abilities",
+                          "vi": "sở thích và năng lực"
                         }
                       ]
                     ],
@@ -350498,12 +351594,24 @@ const ESSAY_DATA = [
                         "vi": "làm việc nhà"
                       },
                       {
+                        "en": "not every child",
+                        "vi": "không phải trẻ em nào cũng"
+                      },
+                      {
                         "en": "prefer doing something",
                         "vi": "thích làm việc gì hơn"
                       },
                       {
                         "en": "rather than",
                         "vi": "thay vì"
+                      },
+                      {
+                        "en": "spend time on sth",
+                        "vi": "dành thời gian cho việc gì"
+                      },
+                      {
+                        "en": "other interests",
+                        "vi": "những sở thích khác"
                       },
                       {
                         "en": "dislike doing something",
@@ -350514,12 +351622,24 @@ const ESSAY_DATA = [
                         "vi": "cảm thấy không thoải mái"
                       },
                       {
+                        "en": "make children do tasks",
+                        "vi": "bắt trẻ làm các công việc"
+                      },
+                      {
                         "en": "be suitable for",
                         "vi": "phù hợp với"
                       },
                       {
                         "en": "abilities",
                         "vi": "năng lực"
+                      },
+                      {
+                        "en": "learn other skills",
+                        "vi": "học những kỹ năng khác"
+                      },
+                      {
+                        "en": "interests and abilities",
+                        "vi": "sở thích và năng lực"
                       }
                     ]
                   },
@@ -350566,6 +351686,10 @@ const ESSAY_DATA = [
                         {
                           "en": "prepare food",
                           "vi": "chuẩn bị thức ăn"
+                        },
+                        {
+                          "en": "more quickly",
+                          "vi": "nhanh chóng hơn"
                         }
                       ],
                       [
@@ -350576,6 +351700,14 @@ const ESSAY_DATA = [
                         {
                           "en": "cooking skills",
                           "vi": "kỹ năng nấu ăn"
+                        },
+                        {
+                          "en": "without learning too many ...",
+                          "vi": "mà không cần học quá nhiều ..."
+                        },
+                        {
+                          "en": "help their families",
+                          "vi": "hỗ trợ gia đình của chúng"
                         }
                       ]
                     ],
@@ -350613,12 +351745,24 @@ const ESSAY_DATA = [
                         "vi": "chuẩn bị thức ăn"
                       },
                       {
+                        "en": "more quickly",
+                        "vi": "nhanh chóng hơn"
+                      },
+                      {
                         "en": "simple devices",
                         "vi": "thiết bị đơn giản"
                       },
                       {
                         "en": "cooking skills",
                         "vi": "kỹ năng nấu ăn"
+                      },
+                      {
+                        "en": "without learning too many ...",
+                        "vi": "mà không cần học quá nhiều ..."
+                      },
+                      {
+                        "en": "help their families",
+                        "vi": "hỗ trợ gia đình của chúng"
                       }
                     ]
                   },
@@ -350634,6 +351778,10 @@ const ESSAY_DATA = [
                       {
                         "en": "household responsibilities",
                         "vi": "trách nhiệm việc nhà"
+                      },
+                      {
+                        "en": "be managed",
+                        "vi": "được tổ chức/quản lý"
                       }
                     ],
                     "evidence_vi": "Mỗi gia đình có hoàn cảnh tài chính và lối sống khác nhau. Một số gia đình có thể thuê người giúp việc, trong khi những gia đình khác tự làm việc nhà. Cha mẹ nên lựa chọn cách phân chia công việc phù hợp với hoàn cảnh của gia đình mình.",
@@ -350647,6 +351795,10 @@ const ESSAY_DATA = [
                         {
                           "en": "lifestyles",
                           "vi": "lối sống"
+                        },
+                        {
+                          "en": "every family",
+                          "vi": "mỗi gia đình"
                         }
                       ],
                       [
@@ -350657,6 +351809,10 @@ const ESSAY_DATA = [
                         {
                           "en": "do the housework",
                           "vi": "làm việc nhà"
+                        },
+                        {
+                          "en": "some ..., while others ...",
+                          "vi": "một số ..., trong khi những người khác ..."
                         }
                       ],
                       [
@@ -350667,6 +351823,14 @@ const ESSAY_DATA = [
                         {
                           "en": "family situation",
                           "vi": "hoàn cảnh gia đình"
+                        },
+                        {
+                          "en": "a way of + V-ing",
+                          "vi": "cách làm việc gì"
+                        },
+                        {
+                          "en": "suit sth",
+                          "vi": "phù hợp với cái gì"
                         }
                       ]
                     ],
@@ -350680,12 +351844,20 @@ const ESSAY_DATA = [
                         "vi": "trách nhiệm việc nhà"
                       },
                       {
+                        "en": "be managed",
+                        "vi": "được tổ chức/quản lý"
+                      },
+                      {
                         "en": "financial conditions",
                         "vi": "điều kiện tài chính"
                       },
                       {
                         "en": "lifestyles",
                         "vi": "lối sống"
+                      },
+                      {
+                        "en": "every family",
+                        "vi": "mỗi gia đình"
                       },
                       {
                         "en": "hire domestic helpers",
@@ -350696,12 +351868,24 @@ const ESSAY_DATA = [
                         "vi": "làm việc nhà"
                       },
                       {
+                        "en": "some ..., while others ...",
+                        "vi": "một số ..., trong khi những người khác ..."
+                      },
+                      {
                         "en": "share household tasks",
                         "vi": "chia sẻ công việc nhà"
                       },
                       {
                         "en": "family situation",
                         "vi": "hoàn cảnh gia đình"
+                      },
+                      {
+                        "en": "a way of + V-ing",
+                        "vi": "cách làm việc gì"
+                      },
+                      {
+                        "en": "suit sth",
+                        "vi": "phù hợp với cái gì"
                       }
                     ]
                   }
@@ -350739,6 +351923,14 @@ const ESSAY_DATA = [
                         {
                           "en": "spend excessive time on something",
                           "vi": "dành quá nhiều thời gian cho việc gì"
+                        },
+                        {
+                          "en": "allow families to V",
+                          "vi": "cho phép gia đình làm gì"
+                        },
+                        {
+                          "en": "prepare meals",
+                          "vi": "chuẩn bị bữa ăn"
                         }
                       ],
                       [
@@ -350804,6 +351996,14 @@ const ESSAY_DATA = [
                       {
                         "en": "spend excessive time on something",
                         "vi": "dành quá nhiều thời gian cho việc gì"
+                      },
+                      {
+                        "en": "allow families to V",
+                        "vi": "cho phép gia đình làm gì"
+                      },
+                      {
+                        "en": "prepare meals",
+                        "vi": "chuẩn bị bữa ăn"
                       },
                       {
                         "en": "significantly reduce",
@@ -350886,6 +352086,14 @@ const ESSAY_DATA = [
                         {
                           "en": "personal interests",
                           "vi": "sở thích cá nhân"
+                        },
+                        {
+                          "en": "join clubs",
+                          "vi": "tham gia câu lạc bộ"
+                        },
+                        {
+                          "en": "activities such as ...",
+                          "vi": "các hoạt động như ..."
                         }
                       ],
                       [
@@ -350951,6 +352159,14 @@ const ESSAY_DATA = [
                         "vi": "sở thích cá nhân"
                       },
                       {
+                        "en": "join clubs",
+                        "vi": "tham gia câu lạc bộ"
+                      },
+                      {
+                        "en": "activities such as ...",
+                        "vi": "các hoạt động như ..."
+                      },
+                      {
                         "en": "take on responsibilities",
                         "vi": "đảm nhận trách nhiệm"
                       },
@@ -350988,6 +352204,10 @@ const ESSAY_DATA = [
                       {
                         "en": "doing household chores",
                         "vi": "làm việc nhà"
+                      },
+                      {
+                        "en": "not every child",
+                        "vi": "không phải trẻ em nào cũng"
                       }
                     ],
                     "evidence_vi": "Trẻ em có những sở thích và thế mạnh khác nhau, vì vậy không phải tất cả đều muốn dành thời gian cho các hoạt động liên quan đến nấu ăn và dọn dẹp. Việc ép buộc trẻ tham gia những công việc không phù hợp với sở thích có thể khiến các em mất động lực và hình thành thái độ tiêu cực. Cha mẹ nên khuyến khích trẻ khám phá những lĩnh vực khác nhau thay vì yêu cầu tất cả các em phải phát triển cùng một nhóm kỹ năng. Trẻ có thể học những kỹ năng cần thiết khi trưởng thành, nhưng không nhất thiết phải dành quá nhiều thời gian cho chúng trong những năm đi học.",
@@ -351001,6 +352221,14 @@ const ESSAY_DATA = [
                         {
                           "en": "activities related to",
                           "vi": "các hoạt động liên quan đến"
+                        },
+                        {
+                          "en": "spend time on",
+                          "vi": "dành thời gian cho"
+                        },
+                        {
+                          "en": "not all of them",
+                          "vi": "không phải tất cả đều"
                         }
                       ],
                       [
@@ -351056,12 +352284,24 @@ const ESSAY_DATA = [
                         "vi": "làm việc nhà"
                       },
                       {
+                        "en": "not every child",
+                        "vi": "không phải trẻ em nào cũng"
+                      },
+                      {
                         "en": "interests and strengths",
                         "vi": "sở thích và thế mạnh"
                       },
                       {
                         "en": "activities related to",
                         "vi": "các hoạt động liên quan đến"
+                      },
+                      {
+                        "en": "spend time on",
+                        "vi": "dành thời gian cho"
+                      },
+                      {
+                        "en": "not all of them",
+                        "vi": "không phải tất cả đều"
                       },
                       {
                         "en": "force somebody to do something",
@@ -351144,6 +352384,14 @@ const ESSAY_DATA = [
                         {
                           "en": "prepare simple meals",
                           "vi": "chuẩn bị những bữa ăn đơn giản"
+                        },
+                        {
+                          "en": "modern kitchen appliances",
+                          "vi": "các thiết bị nhà bếp hiện đại"
+                        },
+                        {
+                          "en": "allow people to V",
+                          "vi": "cho phép mọi người làm gì"
                         }
                       ],
                       [
@@ -351209,6 +352457,14 @@ const ESSAY_DATA = [
                         "vi": "chuẩn bị những bữa ăn đơn giản"
                       },
                       {
+                        "en": "modern kitchen appliances",
+                        "vi": "các thiết bị nhà bếp hiện đại"
+                      },
+                      {
+                        "en": "allow people to V",
+                        "vi": "cho phép mọi người làm gì"
+                      },
+                      {
                         "en": "technological advances",
                         "vi": "những tiến bộ công nghệ"
                       },
@@ -351246,6 +352502,10 @@ const ESSAY_DATA = [
                       {
                         "en": "household responsibilities",
                         "vi": "trách nhiệm việc nhà"
+                      },
+                      {
+                        "en": "be managed",
+                        "vi": "được tổ chức/quản lý"
                       }
                     ],
                     "evidence_vi": "Khả năng tài chính, lịch trình làm việc và số lượng thành viên có thể ảnh hưởng đến cách mỗi gia đình tổ chức công việc nhà. Những gia đình có điều kiện thuê người giúp việc có thể lựa chọn hình thức hỗ trợ này để giảm bớt gánh nặng công việc cho các thành viên. Không có một cách phân chia công việc nhà duy nhất phù hợp với mọi gia đình vì mỗi gia đình có những nhu cầu và ưu tiên riêng. Việc tôn trọng sự lựa chọn của mỗi gia đình giúp cha mẹ xây dựng một môi trường sống phù hợp với điều kiện và mong muốn của các thành viên.",
@@ -351287,6 +352547,14 @@ const ESSAY_DATA = [
                         {
                           "en": "individual needs and priorities",
                           "vi": "nhu cầu và ưu tiên riêng"
+                        },
+                        {
+                          "en": "there is no single way of",
+                          "vi": "không có một cách duy nhất để"
+                        },
+                        {
+                          "en": "suit every family",
+                          "vi": "phù hợp với mọi gia đình"
                         }
                       ],
                       [
@@ -351312,6 +352580,10 @@ const ESSAY_DATA = [
                       {
                         "en": "household responsibilities",
                         "vi": "trách nhiệm việc nhà"
+                      },
+                      {
+                        "en": "be managed",
+                        "vi": "được tổ chức/quản lý"
                       },
                       {
                         "en": "financial resources",
@@ -351344,6 +352616,14 @@ const ESSAY_DATA = [
                       {
                         "en": "individual needs and priorities",
                         "vi": "nhu cầu và ưu tiên riêng"
+                      },
+                      {
+                        "en": "there is no single way of",
+                        "vi": "không có một cách duy nhất để"
+                      },
+                      {
+                        "en": "suit every family",
+                        "vi": "phù hợp với mọi gia đình"
                       },
                       {
                         "en": "respect somebody's choices",
@@ -352253,6 +353533,10 @@ const ESSAY_DATA = [
                       {
                         "en": "become independent",
                         "vi": "trở nên tự lập"
+                      },
+                      {
+                        "en": "need to learn",
+                        "vi": "cần học"
                       }
                     ],
                     "evidence_vi": "Khi biết nấu những món ăn đơn giản, trẻ có thể tự chuẩn bị bữa ăn khi cha mẹ không ở nhà. Biết giặt quần áo và dọn dẹp phòng giúp trẻ tự chăm sóc bản thân tốt hơn. Những kỹ năng này rất cần thiết khi trẻ sống xa gia đình để học tập hoặc làm việc.",
@@ -352266,6 +353550,14 @@ const ESSAY_DATA = [
                         {
                           "en": "prepare their own meals",
                           "vi": "tự chuẩn bị bữa ăn"
+                        },
+                        {
+                          "en": "know how to V",
+                          "vi": "biết cách làm gì"
+                        },
+                        {
+                          "en": "be not at home",
+                          "vi": "không ở nhà"
                         }
                       ],
                       [
@@ -352276,6 +353568,14 @@ const ESSAY_DATA = [
                         {
                           "en": "take care of themselves",
                           "vi": "tự chăm sóc bản thân"
+                        },
+                        {
+                          "en": "clean their rooms",
+                          "vi": "dọn dẹp phòng"
+                        },
+                        {
+                          "en": "knowing how to V",
+                          "vi": "việc biết cách làm gì"
                         }
                       ],
                       [
@@ -352286,6 +353586,10 @@ const ESSAY_DATA = [
                         {
                           "en": "be important for",
                           "vi": "quan trọng đối với"
+                        },
+                        {
+                          "en": "to study or work",
+                          "vi": "để học tập hoặc làm việc"
                         }
                       ]
                     ],
@@ -352299,12 +353603,24 @@ const ESSAY_DATA = [
                         "vi": "trở nên tự lập"
                       },
                       {
+                        "en": "need to learn",
+                        "vi": "cần học"
+                      },
+                      {
                         "en": "cook simple dishes",
                         "vi": "nấu những món ăn đơn giản"
                       },
                       {
                         "en": "prepare their own meals",
                         "vi": "tự chuẩn bị bữa ăn"
+                      },
+                      {
+                        "en": "know how to V",
+                        "vi": "biết cách làm gì"
+                      },
+                      {
+                        "en": "be not at home",
+                        "vi": "không ở nhà"
                       },
                       {
                         "en": "wash clothes",
@@ -352315,12 +353631,24 @@ const ESSAY_DATA = [
                         "vi": "tự chăm sóc bản thân"
                       },
                       {
+                        "en": "clean their rooms",
+                        "vi": "dọn dẹp phòng"
+                      },
+                      {
+                        "en": "knowing how to V",
+                        "vi": "việc biết cách làm gì"
+                      },
+                      {
                         "en": "live away from their families",
                         "vi": "sống xa gia đình"
                       },
                       {
                         "en": "be important for",
                         "vi": "quan trọng đối với"
+                      },
+                      {
+                        "en": "to study or work",
+                        "vi": "để học tập hoặc làm việc"
                       }
                     ]
                   },
@@ -352336,6 +353664,10 @@ const ESSAY_DATA = [
                       {
                         "en": "a sense of responsibility",
                         "vi": "tinh thần trách nhiệm"
+                      },
+                      {
+                        "en": "develop a sense of",
+                        "vi": "hình thành tinh thần/ý thức về"
                       }
                     ],
                     "evidence_vi": "Khi được giao những công việc như quét nhà hoặc rửa bát, trẻ học cách hoàn thành nhiệm vụ của mình. Trẻ hiểu rằng mọi thành viên trong gia đình đều cần đóng góp vào công việc chung. Thói quen làm việc nhà giúp trẻ trở nên có kỷ luật hơn trong cuộc sống hằng ngày.",
@@ -352363,6 +353695,10 @@ const ESSAY_DATA = [
                         {
                           "en": "shared household tasks",
                           "vi": "công việc chung trong gia đình"
+                        },
+                        {
+                          "en": "every family member",
+                          "vi": "mọi thành viên trong gia đình"
                         }
                       ],
                       [
@@ -352373,6 +353709,10 @@ const ESSAY_DATA = [
                         {
                           "en": "disciplined",
                           "vi": "có kỷ luật"
+                        },
+                        {
+                          "en": "in their daily lives",
+                          "vi": "trong cuộc sống hằng ngày"
                         }
                       ]
                     ],
@@ -352384,6 +353724,10 @@ const ESSAY_DATA = [
                       {
                         "en": "a sense of responsibility",
                         "vi": "tinh thần trách nhiệm"
+                      },
+                      {
+                        "en": "develop a sense of",
+                        "vi": "hình thành tinh thần/ý thức về"
                       },
                       {
                         "en": "be given tasks",
@@ -352406,12 +353750,20 @@ const ESSAY_DATA = [
                         "vi": "công việc chung trong gia đình"
                       },
                       {
+                        "en": "every family member",
+                        "vi": "mọi thành viên trong gia đình"
+                      },
+                      {
                         "en": "the habit of doing something",
                         "vi": "thói quen làm việc gì"
                       },
                       {
                         "en": "disciplined",
                         "vi": "có kỷ luật"
+                      },
+                      {
+                        "en": "in their daily lives",
+                        "vi": "trong cuộc sống hằng ngày"
                       }
                     ]
                   },
@@ -352427,6 +353779,10 @@ const ESSAY_DATA = [
                       {
                         "en": "for everyone",
                         "vi": "đối với tất cả mọi người"
+                      },
+                      {
+                        "en": "cooking and doing housework",
+                        "vi": "nấu ăn và làm việc nhà"
                       }
                     ],
                     "evidence_vi": "Biết nấu ăn giúp trẻ có thể chuẩn bị những bữa ăn đơn giản và đảm bảo bản thân không bị đói khi ở một mình. Biết dọn dẹp nhà cửa giúp trẻ sống trong một môi trường sạch sẽ và an toàn hơn. Những kỹ năng này có thể giúp trẻ giải quyết các vấn đề thường gặp trong cuộc sống hằng ngày.",
@@ -352440,6 +353796,14 @@ const ESSAY_DATA = [
                         {
                           "en": "when they are alone",
                           "vi": "khi ở một mình"
+                        },
+                        {
+                          "en": "make sure (that)",
+                          "vi": "đảm bảo rằng"
+                        },
+                        {
+                          "en": "have something to eat",
+                          "vi": "có đồ ăn / không bị đói"
                         }
                       ],
                       [
@@ -352450,6 +353814,10 @@ const ESSAY_DATA = [
                         {
                           "en": "a safe environment",
                           "vi": "môi trường an toàn"
+                        },
+                        {
+                          "en": "a cleaner and safer environment",
+                          "vi": "môi trường sạch sẽ và an toàn hơn"
                         }
                       ],
                       [
@@ -352460,6 +353828,10 @@ const ESSAY_DATA = [
                         {
                           "en": "common problems",
                           "vi": "những vấn đề thường gặp"
+                        },
+                        {
+                          "en": "in daily life",
+                          "vi": "trong cuộc sống hằng ngày"
                         }
                       ]
                     ],
@@ -352473,12 +353845,24 @@ const ESSAY_DATA = [
                         "vi": "đối với tất cả mọi người"
                       },
                       {
+                        "en": "cooking and doing housework",
+                        "vi": "nấu ăn và làm việc nhà"
+                      },
+                      {
                         "en": "prepare simple meals",
                         "vi": "chuẩn bị những bữa ăn đơn giản"
                       },
                       {
                         "en": "when they are alone",
                         "vi": "khi ở một mình"
+                      },
+                      {
+                        "en": "make sure (that)",
+                        "vi": "đảm bảo rằng"
+                      },
+                      {
+                        "en": "have something to eat",
+                        "vi": "có đồ ăn / không bị đói"
                       },
                       {
                         "en": "clean the house",
@@ -352489,12 +353873,20 @@ const ESSAY_DATA = [
                         "vi": "môi trường an toàn"
                       },
                       {
+                        "en": "a cleaner and safer environment",
+                        "vi": "môi trường sạch sẽ và an toàn hơn"
+                      },
+                      {
                         "en": "deal with problems",
                         "vi": "giải quyết vấn đề"
                       },
                       {
                         "en": "common problems",
                         "vi": "những vấn đề thường gặp"
+                      },
+                      {
+                        "en": "in daily life",
+                        "vi": "trong cuộc sống hằng ngày"
                       }
                     ]
                   },
@@ -352510,6 +353902,10 @@ const ESSAY_DATA = [
                       {
                         "en": "rely on domestic helpers",
                         "vi": "phụ thuộc vào người giúp việc"
+                      },
+                      {
+                        "en": "instead of relying entirely on",
+                        "vi": "thay vì hoàn toàn phụ thuộc vào"
                       }
                     ],
                     "evidence_vi": "Người giúp việc không thể ở bên gia đình mọi lúc để giải quyết tất cả các công việc. Khi mọi thành viên cùng làm việc nhà, công việc sẽ được chia sẻ và không tạo quá nhiều áp lực cho một người. Việc giúp đỡ cha mẹ cũng là cách trẻ thể hiện sự quan tâm đến gia đình.",
@@ -352523,6 +353919,10 @@ const ESSAY_DATA = [
                         {
                           "en": "deal with household tasks",
                           "vi": "giải quyết công việc gia đình"
+                        },
+                        {
+                          "en": "domestic helpers",
+                          "vi": "người giúp việc"
                         }
                       ],
                       [
@@ -352533,6 +353933,14 @@ const ESSAY_DATA = [
                         {
                           "en": "put pressure on",
                           "vi": "tạo áp lực cho"
+                        },
+                        {
+                          "en": "all family members",
+                          "vi": "mọi thành viên trong gia đình"
+                        },
+                        {
+                          "en": "do housework together",
+                          "vi": "cùng làm việc nhà"
                         }
                       ],
                       [
@@ -352543,6 +353951,10 @@ const ESSAY_DATA = [
                         {
                           "en": "help parents",
                           "vi": "giúp đỡ cha mẹ"
+                        },
+                        {
+                          "en": "a way for sb to V",
+                          "vi": "một cách để ai làm gì"
                         }
                       ]
                     ],
@@ -352556,12 +353968,20 @@ const ESSAY_DATA = [
                         "vi": "phụ thuộc vào người giúp việc"
                       },
                       {
+                        "en": "instead of relying entirely on",
+                        "vi": "thay vì hoàn toàn phụ thuộc vào"
+                      },
+                      {
                         "en": "all the time",
                         "vi": "mọi lúc"
                       },
                       {
                         "en": "deal with household tasks",
                         "vi": "giải quyết công việc gia đình"
+                      },
+                      {
+                        "en": "domestic helpers",
+                        "vi": "người giúp việc"
                       },
                       {
                         "en": "share tasks",
@@ -352572,12 +353992,24 @@ const ESSAY_DATA = [
                         "vi": "tạo áp lực cho"
                       },
                       {
+                        "en": "all family members",
+                        "vi": "mọi thành viên trong gia đình"
+                      },
+                      {
+                        "en": "do housework together",
+                        "vi": "cùng làm việc nhà"
+                      },
+                      {
                         "en": "show care for",
                         "vi": "thể hiện sự quan tâm đến"
                       },
                       {
                         "en": "help parents",
                         "vi": "giúp đỡ cha mẹ"
+                      },
+                      {
+                        "en": "a way for sb to V",
+                        "vi": "một cách để ai làm gì"
                       }
                     ]
                   },
@@ -352593,6 +354025,14 @@ const ESSAY_DATA = [
                       {
                         "en": "depend on gender",
                         "vi": "phụ thuộc vào giới tính"
+                      },
+                      {
+                        "en": "learn household skills",
+                        "vi": "học các kỹ năng gia đình"
+                      },
+                      {
+                        "en": "these responsibilities",
+                        "vi": "những trách nhiệm này"
                       }
                     ],
                     "evidence_vi": "Cả nam và nữ đều cần ăn uống, mặc quần áo sạch và sống trong một ngôi nhà gọn gàng. Bé trai cũng cần biết nấu ăn và dọn dẹp để tự chăm sóc bản thân khi trưởng thành. Khi cả con trai và con gái cùng làm việc nhà, các em sẽ học được cách tôn trọng và hỗ trợ lẫn nhau.",
@@ -352606,6 +354046,10 @@ const ESSAY_DATA = [
                         {
                           "en": "a tidy home",
                           "vi": "một ngôi nhà gọn gàng"
+                        },
+                        {
+                          "en": "both males and females",
+                          "vi": "cả nam và nữ"
                         }
                       ],
                       [
@@ -352616,6 +354060,10 @@ const ESSAY_DATA = [
                         {
                           "en": "as adults",
                           "vi": "khi trưởng thành"
+                        },
+                        {
+                          "en": "know how to cook and clean",
+                          "vi": "biết cách nấu ăn và dọn dẹp"
                         }
                       ],
                       [
@@ -352626,6 +354074,10 @@ const ESSAY_DATA = [
                         {
                           "en": "support each other",
                           "vi": "hỗ trợ lẫn nhau"
+                        },
+                        {
+                          "en": "learn to + V",
+                          "vi": "học cách làm gì"
                         }
                       ]
                     ],
@@ -352639,12 +354091,24 @@ const ESSAY_DATA = [
                         "vi": "phụ thuộc vào giới tính"
                       },
                       {
+                        "en": "learn household skills",
+                        "vi": "học các kỹ năng gia đình"
+                      },
+                      {
+                        "en": "these responsibilities",
+                        "vi": "những trách nhiệm này"
+                      },
+                      {
                         "en": "wear clean clothes",
                         "vi": "mặc quần áo sạch"
                       },
                       {
                         "en": "a tidy home",
                         "vi": "một ngôi nhà gọn gàng"
+                      },
+                      {
+                        "en": "both males and females",
+                        "vi": "cả nam và nữ"
                       },
                       {
                         "en": "take care of themselves",
@@ -352655,12 +354119,20 @@ const ESSAY_DATA = [
                         "vi": "khi trưởng thành"
                       },
                       {
+                        "en": "know how to cook and clean",
+                        "vi": "biết cách nấu ăn và dọn dẹp"
+                      },
+                      {
                         "en": "respect each other",
                         "vi": "tôn trọng lẫn nhau"
                       },
                       {
                         "en": "support each other",
                         "vi": "hỗ trợ lẫn nhau"
+                      },
+                      {
+                        "en": "learn to + V",
+                        "vi": "học cách làm gì"
                       }
                     ]
                   }
@@ -352681,6 +354153,10 @@ const ESSAY_DATA = [
                       {
                         "en": "become independent",
                         "vi": "trở nên tự lập"
+                      },
+                      {
+                        "en": "need to learn",
+                        "vi": "cần học"
                       }
                     ],
                     "evidence_vi": "Khi trưởng thành và sống xa cha mẹ, trẻ cần có khả năng tự chuẩn bị bữa ăn và xử lý những công việc gia đình cơ bản. Nếu không biết chăm sóc bản thân, các em có thể phải phụ thuộc vào người khác ngay cả trong những tình huống đơn giản. Việc thành thạo các kỹ năng cơ bản giúp trẻ tự tin hơn khi chuyển đến một thành phố khác để học đại học hoặc bắt đầu cuộc sống riêng. Sự tự lập trong sinh hoạt hằng ngày giúp các em thích nghi tốt hơn với những thay đổi trong cuộc sống mà không cần sự hỗ trợ thường xuyên từ gia đình.",
@@ -352708,6 +354184,14 @@ const ESSAY_DATA = [
                         {
                           "en": "simple situations",
                           "vi": "những tình huống đơn giản"
+                        },
+                        {
+                          "en": "take care of themselves",
+                          "vi": "tự chăm sóc bản thân"
+                        },
+                        {
+                          "en": "even in ...",
+                          "vi": "ngay cả trong ..."
                         }
                       ],
                       [
@@ -352749,6 +354233,10 @@ const ESSAY_DATA = [
                         "vi": "trở nên tự lập"
                       },
                       {
+                        "en": "need to learn",
+                        "vi": "cần học"
+                      },
+                      {
                         "en": "grow up",
                         "vi": "trưởng thành"
                       },
@@ -352767,6 +354255,14 @@ const ESSAY_DATA = [
                       {
                         "en": "simple situations",
                         "vi": "những tình huống đơn giản"
+                      },
+                      {
+                        "en": "take care of themselves",
+                        "vi": "tự chăm sóc bản thân"
+                      },
+                      {
+                        "en": "even in ...",
+                        "vi": "ngay cả trong ..."
                       },
                       {
                         "en": "be familiar with",
@@ -352806,6 +354302,10 @@ const ESSAY_DATA = [
                       {
                         "en": "a sense of responsibility",
                         "vi": "tinh thần trách nhiệm"
+                      },
+                      {
+                        "en": "develop a sense of",
+                        "vi": "hình thành tinh thần/ý thức về"
                       }
                     ],
                     "evidence_vi": "Khi thường xuyên đảm nhận những nhiệm vụ phù hợp với độ tuổi, trẻ học cách chịu trách nhiệm về công việc được giao. Việc hoàn thành công việc nhà đúng thời hạn giúp trẻ hiểu tầm quan trọng của tính kỷ luật và sự đáng tin cậy. Khi nhận ra công việc gia đình cần sự đóng góp của tất cả thành viên, trẻ sẽ có ý thức trách nhiệm hơn đối với những người xung quanh. Những bài học về trách nhiệm trong gia đình có thể giúp trẻ hình thành thái độ nghiêm túc hơn đối với nhiệm vụ ở trường học và nơi làm việc trong tương lai.",
@@ -352878,6 +354378,10 @@ const ESSAY_DATA = [
                         "vi": "tinh thần trách nhiệm"
                       },
                       {
+                        "en": "develop a sense of",
+                        "vi": "hình thành tinh thần/ý thức về"
+                      },
+                      {
                         "en": "take on tasks",
                         "vi": "đảm nhận nhiệm vụ"
                       },
@@ -352939,6 +354443,10 @@ const ESSAY_DATA = [
                       {
                         "en": "for everyone",
                         "vi": "đối với tất cả mọi người"
+                      },
+                      {
+                        "en": "cooking and doing housework",
+                        "vi": "nấu ăn và làm việc nhà"
                       }
                     ],
                     "evidence_vi": "Khả năng nấu ăn cơ bản giúp trẻ lựa chọn và chuẩn bị những bữa ăn phù hợp thay vì luôn phụ thuộc vào thức ăn mua sẵn. Việc biết cách vệ sinh nhà cửa và bảo quản thực phẩm đúng cách giúp trẻ duy trì một không gian sống sạch sẽ và hạn chế các vấn đề về vệ sinh. Những kỹ năng thực tế này có thể giúp trẻ xử lý các tình huống bất ngờ, chẳng hạn như khi không thể mua thức ăn hoặc không có người hỗ trợ việc nhà. Không giống như một số kiến thức chỉ được sử dụng trong môi trường học thuật, kỹ năng nấu ăn và làm việc nhà có thể được áp dụng thường xuyên trong cuộc sống cá nhân.",
@@ -353011,6 +354519,10 @@ const ESSAY_DATA = [
                         "vi": "đối với tất cả mọi người"
                       },
                       {
+                        "en": "cooking and doing housework",
+                        "vi": "nấu ăn và làm việc nhà"
+                      },
+                      {
                         "en": "basic cooking skills",
                         "vi": "kỹ năng nấu ăn cơ bản"
                       },
@@ -353072,6 +354584,10 @@ const ESSAY_DATA = [
                       {
                         "en": "rely on domestic helpers",
                         "vi": "phụ thuộc vào người giúp việc"
+                      },
+                      {
+                        "en": "instead of relying entirely on",
+                        "vi": "thay vì hoàn toàn phụ thuộc vào"
                       }
                     ],
                     "evidence_vi": "Người giúp việc có thể nghỉ làm hoặc không thể đến nhà vì những lý do cá nhân, vì vậy các thành viên trong gia đình vẫn cần biết tự xử lý những công việc cơ bản. Khi trẻ tham gia làm việc nhà, cha mẹ không phải đảm nhận toàn bộ trách nhiệm và có thể dành nhiều thời gian hơn cho công việc hoặc nghỉ ngơi. Sự hợp tác giữa các thành viên giúp xây dựng mối quan hệ gia đình tích cực và tạo cảm giác gắn kết. Nếu trẻ luôn được người khác phục vụ, các em có thể hình thành thói quen phụ thuộc và gặp khó khăn khi phải tự giải quyết công việc trong tương lai.",
@@ -353144,6 +354660,10 @@ const ESSAY_DATA = [
                         "vi": "phụ thuộc vào người giúp việc"
                       },
                       {
+                        "en": "instead of relying entirely on",
+                        "vi": "thay vì hoàn toàn phụ thuộc vào"
+                      },
+                      {
                         "en": "take time off",
                         "vi": "nghỉ làm"
                       },
@@ -353205,6 +354725,14 @@ const ESSAY_DATA = [
                       {
                         "en": "depend on gender",
                         "vi": "phụ thuộc vào giới tính"
+                      },
+                      {
+                        "en": "learn household skills",
+                        "vi": "học các kỹ năng gia đình"
+                      },
+                      {
+                        "en": "these responsibilities",
+                        "vi": "những trách nhiệm này"
                       }
                     ],
                     "evidence_vi": "Các công việc như nấu ăn, giặt giũ và dọn dẹp là nhu cầu thiết yếu trong cuộc sống, bất kể một người là nam hay nữ. Nếu chỉ dạy con gái làm việc nhà, cha mẹ có thể vô tình củng cố định kiến rằng trách nhiệm gia đình chủ yếu thuộc về phụ nữ. Việc dạy cả con trai và con gái chia sẻ công việc nhà giúp xây dựng tư duy bình đẳng và sự tôn trọng giữa các giới. Khi trưởng thành, cả nam và nữ đều có thể phải cân bằng giữa công việc và gia đình, vì vậy việc biết chia sẻ trách nhiệm gia đình là điều cần thiết.",
@@ -353218,6 +354746,14 @@ const ESSAY_DATA = [
                         {
                           "en": "regardless of",
                           "vi": "bất kể"
+                        },
+                        {
+                          "en": "tasks such as ...",
+                          "vi": "các công việc như ..."
+                        },
+                        {
+                          "en": "male or female",
+                          "vi": "nam hay nữ"
                         }
                       ],
                       [
@@ -353273,12 +354809,28 @@ const ESSAY_DATA = [
                         "vi": "phụ thuộc vào giới tính"
                       },
                       {
+                        "en": "learn household skills",
+                        "vi": "học các kỹ năng gia đình"
+                      },
+                      {
+                        "en": "these responsibilities",
+                        "vi": "những trách nhiệm này"
+                      },
+                      {
                         "en": "essential parts of life",
                         "vi": "những phần thiết yếu của cuộc sống"
                       },
                       {
                         "en": "regardless of",
                         "vi": "bất kể"
+                      },
+                      {
+                        "en": "tasks such as ...",
+                        "vi": "các công việc như ..."
+                      },
+                      {
+                        "en": "male or female",
+                        "vi": "nam hay nữ"
                       },
                       {
                         "en": "unintentionally",
@@ -354230,6 +355782,10 @@ const ESSAY_DATA = [
                   {
                     "en": "better than other people",
                     "vi": "hơn những người khác"
+                  },
+                  {
+                    "en": "parents",
+                    "vi": "cha mẹ"
                   }
                 ],
                 "evidence_vi": "Cha mẹ sống cùng con mỗi ngày nên họ hiểu rõ tính cách và sở thích của con. Cha mẹ có thể nhận ra những điểm mạnh và điểm yếu của con từ khi các em còn nhỏ. Nhờ hiểu con, cha mẹ có thể đưa ra những lời khuyên phù hợp với nhu cầu của từng đứa trẻ.",
@@ -354243,6 +355799,14 @@ const ESSAY_DATA = [
                     {
                       "en": "interest",
                       "vi": "sở thích"
+                    },
+                    {
+                      "en": "live with sb every day",
+                      "vi": "sống cùng ai mỗi ngày"
+                    },
+                    {
+                      "en": "understand sth well",
+                      "vi": "hiểu rõ cái gì"
                     }
                   ],
                   [
@@ -354267,6 +355831,10 @@ const ESSAY_DATA = [
                     {
                       "en": "suit someone's needs",
                       "vi": "phù hợp với nhu cầu của ai"
+                    },
+                    {
+                      "en": "each child's needs",
+                      "vi": "nhu cầu của từng đứa trẻ"
                     }
                   ]
                 ],
@@ -354280,12 +355848,24 @@ const ESSAY_DATA = [
                     "vi": "hơn những người khác"
                   },
                   {
+                    "en": "parents",
+                    "vi": "cha mẹ"
+                  },
+                  {
                     "en": "personality",
                     "vi": "tính cách"
                   },
                   {
                     "en": "interest",
                     "vi": "sở thích"
+                  },
+                  {
+                    "en": "live with sb every day",
+                    "vi": "sống cùng ai mỗi ngày"
+                  },
+                  {
+                    "en": "understand sth well",
+                    "vi": "hiểu rõ cái gì"
                   },
                   {
                     "en": "recognize",
@@ -354306,6 +355886,10 @@ const ESSAY_DATA = [
                   {
                     "en": "suit someone's needs",
                     "vi": "phù hợp với nhu cầu của ai"
+                  },
+                  {
+                    "en": "each child's needs",
+                    "vi": "nhu cầu của từng đứa trẻ"
                   }
                 ]
               },
@@ -354321,6 +355905,10 @@ const ESSAY_DATA = [
                   {
                     "en": "good behaviour",
                     "vi": "cách cư xử đúng đắn"
+                  },
+                  {
+                    "en": "teach children sth",
+                    "vi": "dạy trẻ cái gì"
                   }
                 ],
                 "evidence_vi": "Cha mẹ dạy con biết tôn trọng người khác và cư xử lịch sự trong cuộc sống hằng ngày. Trẻ học cách trung thực và có trách nhiệm thông qua những lời dạy và hành động của cha mẹ. Những bài học từ cha mẹ giúp trẻ phân biệt giữa hành vi đúng và sai.",
@@ -354334,6 +355922,14 @@ const ESSAY_DATA = [
                     {
                       "en": "behave politely",
                       "vi": "cư xử lịch sự"
+                    },
+                    {
+                      "en": "in daily life",
+                      "vi": "trong cuộc sống hằng ngày"
+                    },
+                    {
+                      "en": "teach sb to V",
+                      "vi": "dạy ai làm gì"
                     }
                   ],
                   [
@@ -354358,6 +355954,10 @@ const ESSAY_DATA = [
                     {
                       "en": "right and wrong behaviour",
                       "vi": "hành vi đúng và sai"
+                    },
+                    {
+                      "en": "lessons from parents",
+                      "vi": "những bài học từ cha mẹ"
                     }
                   ]
                 ],
@@ -354371,12 +355971,24 @@ const ESSAY_DATA = [
                     "vi": "cách cư xử đúng đắn"
                   },
                   {
+                    "en": "teach children sth",
+                    "vi": "dạy trẻ cái gì"
+                  },
+                  {
                     "en": "respect others",
                     "vi": "tôn trọng người khác"
                   },
                   {
                     "en": "behave politely",
                     "vi": "cư xử lịch sự"
+                  },
+                  {
+                    "en": "in daily life",
+                    "vi": "trong cuộc sống hằng ngày"
+                  },
+                  {
+                    "en": "teach sb to V",
+                    "vi": "dạy ai làm gì"
                   },
                   {
                     "en": "honest",
@@ -354397,6 +356009,10 @@ const ESSAY_DATA = [
                   {
                     "en": "right and wrong behaviour",
                     "vi": "hành vi đúng và sai"
+                  },
+                  {
+                    "en": "lessons from parents",
+                    "vi": "những bài học từ cha mẹ"
                   }
                 ]
               },
@@ -354412,6 +356028,10 @@ const ESSAY_DATA = [
                   {
                     "en": "a safe learning environment",
                     "vi": "môi trường học tập an toàn"
+                  },
+                  {
+                    "en": "provide sth and create sth",
+                    "vi": "cung cấp ... và tạo ra ..."
                   }
                 ],
                 "evidence_vi": "Trẻ thường cảm thấy thoải mái khi chia sẻ những vấn đề cá nhân với cha mẹ. Cha mẹ có thể động viên con khi các em gặp khó khăn trong học tập hoặc cuộc sống. Sự quan tâm của cha mẹ giúp trẻ cảm thấy được yêu thương và tự tin hơn.",
@@ -354425,6 +356045,10 @@ const ESSAY_DATA = [
                     {
                       "en": "share personal problems",
                       "vi": "chia sẻ vấn đề cá nhân"
+                    },
+                    {
+                      "en": "feel comfortable + V-ing",
+                      "vi": "cảm thấy thoải mái khi làm gì"
                     }
                   ],
                   [
@@ -354435,6 +356059,10 @@ const ESSAY_DATA = [
                     {
                       "en": "face difficulties",
                       "vi": "đối mặt với khó khăn"
+                    },
+                    {
+                      "en": "in their studies or lives",
+                      "vi": "trong học tập hoặc cuộc sống"
                     }
                   ],
                   [
@@ -354462,6 +356090,10 @@ const ESSAY_DATA = [
                     "vi": "môi trường học tập an toàn"
                   },
                   {
+                    "en": "provide sth and create sth",
+                    "vi": "cung cấp ... và tạo ra ..."
+                  },
+                  {
                     "en": "feel comfortable",
                     "vi": "cảm thấy thoải mái"
                   },
@@ -354470,12 +356102,20 @@ const ESSAY_DATA = [
                     "vi": "chia sẻ vấn đề cá nhân"
                   },
                   {
+                    "en": "feel comfortable + V-ing",
+                    "vi": "cảm thấy thoải mái khi làm gì"
+                  },
+                  {
                     "en": "encourage",
                     "vi": "động viên"
                   },
                   {
                     "en": "face difficulties",
                     "vi": "đối mặt với khó khăn"
+                  },
+                  {
+                    "en": "in their studies or lives",
+                    "vi": "trong học tập hoặc cuộc sống"
                   },
                   {
                     "en": "care",
@@ -354503,6 +356143,10 @@ const ESSAY_DATA = [
                   {
                     "en": "from an early age",
                     "vi": "từ khi còn nhỏ"
+                  },
+                  {
+                    "en": "teach children sth",
+                    "vi": "dạy trẻ cái gì"
                   }
                 ],
                 "evidence_vi": "Cha mẹ có thể dạy con cách tự chăm sóc bản thân như mặc quần áo và giữ gìn vệ sinh cá nhân. Trẻ có thể học cách quản lý tiền bạc thông qua việc tiết kiệm tiền tiêu vặt. Những kỹ năng này giúp trẻ giải quyết các tình huống đơn giản trong cuộc sống.",
@@ -354516,6 +356160,14 @@ const ESSAY_DATA = [
                     {
                       "en": "personal hygiene",
                       "vi": "vệ sinh cá nhân"
+                    },
+                    {
+                      "en": "get dressed",
+                      "vi": "mặc quần áo"
+                    },
+                    {
+                      "en": "maintain personal hygiene",
+                      "vi": "giữ gìn vệ sinh cá nhân"
                     }
                   ],
                   [
@@ -354526,6 +356178,14 @@ const ESSAY_DATA = [
                     {
                       "en": "pocket money",
                       "vi": "tiền tiêu vặt"
+                    },
+                    {
+                      "en": "learn how to V",
+                      "vi": "học cách làm gì"
+                    },
+                    {
+                      "en": "by saving ...",
+                      "vi": "thông qua việc tiết kiệm ..."
                     }
                   ],
                   [
@@ -354536,6 +356196,10 @@ const ESSAY_DATA = [
                     {
                       "en": "daily life",
                       "vi": "cuộc sống hằng ngày"
+                    },
+                    {
+                      "en": "simple situations",
+                      "vi": "các tình huống đơn giản"
                     }
                   ]
                 ],
@@ -354549,12 +356213,24 @@ const ESSAY_DATA = [
                     "vi": "từ khi còn nhỏ"
                   },
                   {
+                    "en": "teach children sth",
+                    "vi": "dạy trẻ cái gì"
+                  },
+                  {
                     "en": "take care of oneself",
                     "vi": "tự chăm sóc bản thân"
                   },
                   {
                     "en": "personal hygiene",
                     "vi": "vệ sinh cá nhân"
+                  },
+                  {
+                    "en": "get dressed",
+                    "vi": "mặc quần áo"
+                  },
+                  {
+                    "en": "maintain personal hygiene",
+                    "vi": "giữ gìn vệ sinh cá nhân"
                   },
                   {
                     "en": "manage money",
@@ -354565,12 +356241,24 @@ const ESSAY_DATA = [
                     "vi": "tiền tiêu vặt"
                   },
                   {
+                    "en": "learn how to V",
+                    "vi": "học cách làm gì"
+                  },
+                  {
+                    "en": "by saving ...",
+                    "vi": "thông qua việc tiết kiệm ..."
+                  },
+                  {
                     "en": "deal with",
                     "vi": "xử lý"
                   },
                   {
                     "en": "daily life",
                     "vi": "cuộc sống hằng ngày"
+                  },
+                  {
+                    "en": "simple situations",
+                    "vi": "các tình huống đơn giản"
                   }
                 ]
               },
@@ -354586,6 +356274,10 @@ const ESSAY_DATA = [
                   {
                     "en": "children's development",
                     "vi": "sự phát triển của con cái"
+                  },
+                  {
+                    "en": "have an influence on",
+                    "vi": "có ảnh hưởng đến"
                   }
                 ],
                 "evidence_vi": "Trẻ thường ghi nhớ những lời khuyên và bài học từ cha mẹ trong nhiều năm. Cha mẹ có thể hướng dẫn con đưa ra những quyết định quan trọng trong cuộc sống. Những ảnh hưởng tích cực từ cha mẹ có thể giúp trẻ trở thành người trưởng thành tốt hơn.",
@@ -354599,6 +356291,10 @@ const ESSAY_DATA = [
                     {
                       "en": "advice and lessons",
                       "vi": "lời khuyên và bài học"
+                    },
+                    {
+                      "en": "for many years",
+                      "vi": "trong nhiều năm"
                     }
                   ],
                   [
@@ -354609,6 +356305,10 @@ const ESSAY_DATA = [
                     {
                       "en": "make decisions",
                       "vi": "đưa ra quyết định"
+                    },
+                    {
+                      "en": "important decisions in life",
+                      "vi": "những quyết định quan trọng trong cuộc sống"
                     }
                   ],
                   [
@@ -354619,6 +356319,10 @@ const ESSAY_DATA = [
                     {
                       "en": "adults",
                       "vi": "người trưởng thành"
+                    },
+                    {
+                      "en": "become better adults",
+                      "vi": "trở thành người trưởng thành tốt hơn"
                     }
                   ]
                 ],
@@ -354632,12 +356336,20 @@ const ESSAY_DATA = [
                     "vi": "sự phát triển của con cái"
                   },
                   {
+                    "en": "have an influence on",
+                    "vi": "có ảnh hưởng đến"
+                  },
+                  {
                     "en": "remember",
                     "vi": "ghi nhớ"
                   },
                   {
                     "en": "advice and lessons",
                     "vi": "lời khuyên và bài học"
+                  },
+                  {
+                    "en": "for many years",
+                    "vi": "trong nhiều năm"
                   },
                   {
                     "en": "guide",
@@ -354648,12 +356360,20 @@ const ESSAY_DATA = [
                     "vi": "đưa ra quyết định"
                   },
                   {
+                    "en": "important decisions in life",
+                    "vi": "những quyết định quan trọng trong cuộc sống"
+                  },
+                  {
                     "en": "positive influences",
                     "vi": "những ảnh hưởng tích cực"
                   },
                   {
                     "en": "adults",
                     "vi": "người trưởng thành"
+                  },
+                  {
+                    "en": "become better adults",
+                    "vi": "trở thành người trưởng thành tốt hơn"
                   }
                 ]
               }
@@ -354674,6 +356394,10 @@ const ESSAY_DATA = [
                   {
                     "en": "better than other people",
                     "vi": "hơn những người khác"
+                  },
+                  {
+                    "en": "parents",
+                    "vi": "cha mẹ"
                   }
                 ],
                 "evidence_vi": "Vì thường xuyên quan sát con trong các tình huống hằng ngày, cha mẹ có thể hiểu rõ tính cách, cảm xúc và cách phản ứng của con trước những vấn đề khác nhau. Sự thấu hiểu này giúp cha mẹ nhận ra những khó khăn mà trẻ đang gặp phải và lựa chọn cách hỗ trợ phù hợp. Không giống những người chỉ tiếp xúc với trẻ trong một khoảng thời gian nhất định, cha mẹ có thể theo dõi sự thay đổi và tiến bộ của con qua nhiều giai đoạn phát triển. Nhờ hiểu rõ hoàn cảnh và khả năng của con, cha mẹ có thể điều chỉnh lời khuyên và phương pháp giáo dục theo nhu cầu cá nhân của trẻ.",
@@ -354701,6 +356425,14 @@ const ESSAY_DATA = [
                     {
                       "en": "suitable ways to support",
                       "vi": "những cách hỗ trợ phù hợp"
+                    },
+                    {
+                      "en": "allow parents to V",
+                      "vi": "giúp/cho phép cha mẹ làm gì"
+                    },
+                    {
+                      "en": "face difficulties",
+                      "vi": "gặp phải khó khăn"
                     }
                   ],
                   [
@@ -354742,6 +356474,10 @@ const ESSAY_DATA = [
                     "vi": "hơn những người khác"
                   },
                   {
+                    "en": "parents",
+                    "vi": "cha mẹ"
+                  },
+                  {
                     "en": "observe",
                     "vi": "quan sát"
                   },
@@ -354760,6 +356496,14 @@ const ESSAY_DATA = [
                   {
                     "en": "suitable ways to support",
                     "vi": "những cách hỗ trợ phù hợp"
+                  },
+                  {
+                    "en": "allow parents to V",
+                    "vi": "giúp/cho phép cha mẹ làm gì"
+                  },
+                  {
+                    "en": "face difficulties",
+                    "vi": "gặp phải khó khăn"
                   },
                   {
                     "en": "interact with",
@@ -354799,6 +356543,10 @@ const ESSAY_DATA = [
                   {
                     "en": "good behaviour",
                     "vi": "cách cư xử đúng đắn"
+                  },
+                  {
+                    "en": "teach children sth",
+                    "vi": "dạy trẻ cái gì"
                   }
                 ],
                 "evidence_vi": "Cha mẹ có thể hình thành những giá trị đạo đức tích cực cho con bằng cách hướng dẫn các em cách tôn trọng người khác, trung thực và giữ lời hứa. Trẻ thường quan sát và bắt chước hành vi của cha mẹ, vì vậy cách người lớn cư xử có ảnh hưởng trực tiếp đến thái độ của trẻ. Khi cha mẹ giải thích hậu quả của những hành động sai trái, trẻ có thể hiểu rõ hơn tầm quan trọng của việc đưa ra những lựa chọn đúng đắn. Những giá trị được hình thành trong gia đình có thể trở thành nền tảng giúp trẻ xây dựng các mối quan hệ lành mạnh khi trưởng thành.",
@@ -354871,6 +356619,10 @@ const ESSAY_DATA = [
                     "vi": "cách cư xử đúng đắn"
                   },
                   {
+                    "en": "teach children sth",
+                    "vi": "dạy trẻ cái gì"
+                  },
+                  {
                     "en": "moral values",
                     "vi": "giá trị đạo đức"
                   },
@@ -354932,6 +356684,10 @@ const ESSAY_DATA = [
                   {
                     "en": "a safe learning environment",
                     "vi": "môi trường học tập an toàn"
+                  },
+                  {
+                    "en": "provide sth and create sth",
+                    "vi": "cung cấp ... và tạo ra ..."
                   }
                 ],
                 "evidence_vi": "Một môi trường gia đình yêu thương giúp trẻ cảm thấy an toàn về mặt tinh thần và dễ dàng chia sẻ những lo lắng của mình. Khi trẻ gặp thất bại hoặc mắc sai lầm, cha mẹ có thể đưa ra sự động viên và hướng dẫn để các em vượt qua khó khăn. Sự hỗ trợ thường xuyên từ gia đình giúp trẻ xây dựng lòng tự trọng và phát triển sự tự tin khi đối mặt với những thử thách mới. Khi cảm thấy được lắng nghe và tôn trọng, trẻ có xu hướng cởi mở hơn trong việc tiếp nhận lời khuyên và học hỏi từ cha mẹ.",
@@ -354945,6 +356701,14 @@ const ESSAY_DATA = [
                     {
                       "en": "worries",
                       "vi": "những lo lắng"
+                    },
+                    {
+                      "en": "a loving family environment",
+                      "vi": "một môi trường gia đình yêu thương"
+                    },
+                    {
+                      "en": "share their worries",
+                      "vi": "chia sẻ những lo lắng của mình"
                     }
                   ],
                   [
@@ -355000,12 +356764,24 @@ const ESSAY_DATA = [
                     "vi": "môi trường học tập an toàn"
                   },
                   {
+                    "en": "provide sth and create sth",
+                    "vi": "cung cấp ... và tạo ra ..."
+                  },
+                  {
                     "en": "emotionally secure",
                     "vi": "an toàn về mặt tinh thần"
                   },
                   {
                     "en": "worries",
                     "vi": "những lo lắng"
+                  },
+                  {
+                    "en": "a loving family environment",
+                    "vi": "một môi trường gia đình yêu thương"
+                  },
+                  {
+                    "en": "share their worries",
+                    "vi": "chia sẻ những lo lắng của mình"
                   },
                   {
                     "en": "experience failure",
@@ -355057,6 +356833,10 @@ const ESSAY_DATA = [
                   {
                     "en": "from an early age",
                     "vi": "từ khi còn nhỏ"
+                  },
+                  {
+                    "en": "teach children sth",
+                    "vi": "dạy trẻ cái gì"
                   }
                 ],
                 "evidence_vi": "Cha mẹ có thể hướng dẫn trẻ những kỹ năng thiết thực như quản lý thời gian, chi tiêu hợp lý và tự chăm sóc sức khỏe. Thông qua những công việc hằng ngày, trẻ có cơ hội áp dụng kiến thức vào các tình huống thực tế thay vì chỉ học lý thuyết. Những bài học thực tế từ cha mẹ có thể giúp trẻ chuẩn bị tốt hơn cho cuộc sống tự lập trong tương lai. Vì cha mẹ có thể hướng dẫn trẻ trong những tình huống quen thuộc, các em dễ hiểu cách áp dụng những kỹ năng này vào cuộc sống thực tế.",
@@ -355098,6 +356878,14 @@ const ESSAY_DATA = [
                     {
                       "en": "independent living",
                       "vi": "cuộc sống tự lập"
+                    },
+                    {
+                      "en": "practical lessons",
+                      "vi": "những bài học thực tế"
+                    },
+                    {
+                      "en": "in the future",
+                      "vi": "trong tương lai"
                     }
                   ],
                   [
@@ -355123,6 +356911,10 @@ const ESSAY_DATA = [
                   {
                     "en": "from an early age",
                     "vi": "từ khi còn nhỏ"
+                  },
+                  {
+                    "en": "teach children sth",
+                    "vi": "dạy trẻ cái gì"
                   },
                   {
                     "en": "practical skills",
@@ -355157,6 +356949,14 @@ const ESSAY_DATA = [
                     "vi": "cuộc sống tự lập"
                   },
                   {
+                    "en": "practical lessons",
+                    "vi": "những bài học thực tế"
+                  },
+                  {
+                    "en": "in the future",
+                    "vi": "trong tương lai"
+                  },
+                  {
                     "en": "familiar situations",
                     "vi": "những tình huống quen thuộc"
                   },
@@ -355182,6 +356982,10 @@ const ESSAY_DATA = [
                   {
                     "en": "children's development",
                     "vi": "sự phát triển của con cái"
+                  },
+                  {
+                    "en": "have an influence on",
+                    "vi": "có ảnh hưởng đến"
                   }
                 ],
                 "evidence_vi": "Những thói quen và giá trị mà trẻ tiếp nhận từ gia đình trong những năm đầu đời có thể tiếp tục ảnh hưởng đến hành vi của các em khi trưởng thành. Cha mẹ có thể đồng hành cùng con qua nhiều giai đoạn quan trọng, từ việc lựa chọn trường học đến định hướng nghề nghiệp. Mối quan hệ lâu dài giữa cha mẹ và con cái tạo điều kiện để cha mẹ liên tục điều chỉnh cách giáo dục theo sự trưởng thành của trẻ. Những định hướng nhất quán từ gia đình có thể giúp trẻ xây dựng mục tiêu rõ ràng và đưa ra những quyết định có trách nhiệm trong tương lai.",
@@ -355209,6 +357013,14 @@ const ESSAY_DATA = [
                     {
                       "en": "career decisions",
                       "vi": "quyết định nghề nghiệp"
+                    },
+                    {
+                      "en": "support sb through sth",
+                      "vi": "đồng hành/hỗ trợ ai qua điều gì"
+                    },
+                    {
+                      "en": "from ... to ...",
+                      "vi": "từ ... đến ..."
                     }
                   ],
                   [
@@ -355250,6 +357062,10 @@ const ESSAY_DATA = [
                     "vi": "sự phát triển của con cái"
                   },
                   {
+                    "en": "have an influence on",
+                    "vi": "có ảnh hưởng đến"
+                  },
+                  {
                     "en": "early years",
                     "vi": "những năm đầu đời"
                   },
@@ -355268,6 +357084,14 @@ const ESSAY_DATA = [
                   {
                     "en": "career decisions",
                     "vi": "quyết định nghề nghiệp"
+                  },
+                  {
+                    "en": "support sb through sth",
+                    "vi": "đồng hành/hỗ trợ ai qua điều gì"
+                  },
+                  {
+                    "en": "from ... to ...",
+                    "vi": "từ ... đến ..."
                   },
                   {
                     "en": "long-term relationship",
@@ -355871,6 +357695,10 @@ const ESSAY_DATA = [
                       {
                         "en": "better than other people",
                         "vi": "hơn những người khác"
+                      },
+                      {
+                        "en": "parents",
+                        "vi": "cha mẹ"
                       }
                     ],
                     "evidence_vi": "Cha mẹ sống cùng con mỗi ngày nên họ hiểu rõ tính cách và sở thích của con. Cha mẹ có thể nhận ra những điểm mạnh và điểm yếu của con từ khi các em còn nhỏ. Nhờ hiểu con, cha mẹ có thể đưa ra những lời khuyên phù hợp với nhu cầu của từng đứa trẻ.",
@@ -355884,6 +357712,14 @@ const ESSAY_DATA = [
                         {
                           "en": "interest",
                           "vi": "sở thích"
+                        },
+                        {
+                          "en": "live with sb every day",
+                          "vi": "sống cùng ai mỗi ngày"
+                        },
+                        {
+                          "en": "understand sth well",
+                          "vi": "hiểu rõ cái gì"
                         }
                       ],
                       [
@@ -355908,6 +357744,10 @@ const ESSAY_DATA = [
                         {
                           "en": "suit someone's needs",
                           "vi": "phù hợp với nhu cầu của ai"
+                        },
+                        {
+                          "en": "each child's needs",
+                          "vi": "nhu cầu của từng đứa trẻ"
                         }
                       ]
                     ],
@@ -355921,12 +357761,24 @@ const ESSAY_DATA = [
                         "vi": "hơn những người khác"
                       },
                       {
+                        "en": "parents",
+                        "vi": "cha mẹ"
+                      },
+                      {
                         "en": "personality",
                         "vi": "tính cách"
                       },
                       {
                         "en": "interest",
                         "vi": "sở thích"
+                      },
+                      {
+                        "en": "live with sb every day",
+                        "vi": "sống cùng ai mỗi ngày"
+                      },
+                      {
+                        "en": "understand sth well",
+                        "vi": "hiểu rõ cái gì"
                       },
                       {
                         "en": "recognize",
@@ -355947,6 +357799,10 @@ const ESSAY_DATA = [
                       {
                         "en": "suit someone's needs",
                         "vi": "phù hợp với nhu cầu của ai"
+                      },
+                      {
+                        "en": "each child's needs",
+                        "vi": "nhu cầu của từng đứa trẻ"
                       }
                     ]
                   },
@@ -355962,6 +357818,10 @@ const ESSAY_DATA = [
                       {
                         "en": "good behaviour",
                         "vi": "cách cư xử đúng đắn"
+                      },
+                      {
+                        "en": "teach children sth",
+                        "vi": "dạy trẻ cái gì"
                       }
                     ],
                     "evidence_vi": "Cha mẹ dạy con biết tôn trọng người khác và cư xử lịch sự trong cuộc sống hằng ngày. Trẻ học cách trung thực và có trách nhiệm thông qua những lời dạy và hành động của cha mẹ. Những bài học từ cha mẹ giúp trẻ phân biệt giữa hành vi đúng và sai.",
@@ -355975,6 +357835,14 @@ const ESSAY_DATA = [
                         {
                           "en": "behave politely",
                           "vi": "cư xử lịch sự"
+                        },
+                        {
+                          "en": "in daily life",
+                          "vi": "trong cuộc sống hằng ngày"
+                        },
+                        {
+                          "en": "teach sb to V",
+                          "vi": "dạy ai làm gì"
                         }
                       ],
                       [
@@ -355999,6 +357867,10 @@ const ESSAY_DATA = [
                         {
                           "en": "right and wrong behaviour",
                           "vi": "hành vi đúng và sai"
+                        },
+                        {
+                          "en": "lessons from parents",
+                          "vi": "những bài học từ cha mẹ"
                         }
                       ]
                     ],
@@ -356012,12 +357884,24 @@ const ESSAY_DATA = [
                         "vi": "cách cư xử đúng đắn"
                       },
                       {
+                        "en": "teach children sth",
+                        "vi": "dạy trẻ cái gì"
+                      },
+                      {
                         "en": "respect others",
                         "vi": "tôn trọng người khác"
                       },
                       {
                         "en": "behave politely",
                         "vi": "cư xử lịch sự"
+                      },
+                      {
+                        "en": "in daily life",
+                        "vi": "trong cuộc sống hằng ngày"
+                      },
+                      {
+                        "en": "teach sb to V",
+                        "vi": "dạy ai làm gì"
                       },
                       {
                         "en": "honest",
@@ -356038,6 +357922,10 @@ const ESSAY_DATA = [
                       {
                         "en": "right and wrong behaviour",
                         "vi": "hành vi đúng và sai"
+                      },
+                      {
+                        "en": "lessons from parents",
+                        "vi": "những bài học từ cha mẹ"
                       }
                     ]
                   },
@@ -356053,6 +357941,10 @@ const ESSAY_DATA = [
                       {
                         "en": "a safe learning environment",
                         "vi": "môi trường học tập an toàn"
+                      },
+                      {
+                        "en": "provide sth and create sth",
+                        "vi": "cung cấp ... và tạo ra ..."
                       }
                     ],
                     "evidence_vi": "Trẻ thường cảm thấy thoải mái khi chia sẻ những vấn đề cá nhân với cha mẹ. Cha mẹ có thể động viên con khi các em gặp khó khăn trong học tập hoặc cuộc sống. Sự quan tâm của cha mẹ giúp trẻ cảm thấy được yêu thương và tự tin hơn.",
@@ -356066,6 +357958,10 @@ const ESSAY_DATA = [
                         {
                           "en": "share personal problems",
                           "vi": "chia sẻ vấn đề cá nhân"
+                        },
+                        {
+                          "en": "feel comfortable + V-ing",
+                          "vi": "cảm thấy thoải mái khi làm gì"
                         }
                       ],
                       [
@@ -356076,6 +357972,10 @@ const ESSAY_DATA = [
                         {
                           "en": "face difficulties",
                           "vi": "đối mặt với khó khăn"
+                        },
+                        {
+                          "en": "in their studies or lives",
+                          "vi": "trong học tập hoặc cuộc sống"
                         }
                       ],
                       [
@@ -356103,6 +358003,10 @@ const ESSAY_DATA = [
                         "vi": "môi trường học tập an toàn"
                       },
                       {
+                        "en": "provide sth and create sth",
+                        "vi": "cung cấp ... và tạo ra ..."
+                      },
+                      {
                         "en": "feel comfortable",
                         "vi": "cảm thấy thoải mái"
                       },
@@ -356111,12 +358015,20 @@ const ESSAY_DATA = [
                         "vi": "chia sẻ vấn đề cá nhân"
                       },
                       {
+                        "en": "feel comfortable + V-ing",
+                        "vi": "cảm thấy thoải mái khi làm gì"
+                      },
+                      {
                         "en": "encourage",
                         "vi": "động viên"
                       },
                       {
                         "en": "face difficulties",
                         "vi": "đối mặt với khó khăn"
+                      },
+                      {
+                        "en": "in their studies or lives",
+                        "vi": "trong học tập hoặc cuộc sống"
                       },
                       {
                         "en": "care",
@@ -356144,6 +358056,10 @@ const ESSAY_DATA = [
                       {
                         "en": "from an early age",
                         "vi": "từ khi còn nhỏ"
+                      },
+                      {
+                        "en": "teach children sth",
+                        "vi": "dạy trẻ cái gì"
                       }
                     ],
                     "evidence_vi": "Cha mẹ có thể dạy con cách tự chăm sóc bản thân như mặc quần áo và giữ gìn vệ sinh cá nhân. Trẻ có thể học cách quản lý tiền bạc thông qua việc tiết kiệm tiền tiêu vặt. Những kỹ năng này giúp trẻ giải quyết các tình huống đơn giản trong cuộc sống.",
@@ -356157,6 +358073,14 @@ const ESSAY_DATA = [
                         {
                           "en": "personal hygiene",
                           "vi": "vệ sinh cá nhân"
+                        },
+                        {
+                          "en": "get dressed",
+                          "vi": "mặc quần áo"
+                        },
+                        {
+                          "en": "maintain personal hygiene",
+                          "vi": "giữ gìn vệ sinh cá nhân"
                         }
                       ],
                       [
@@ -356167,6 +358091,14 @@ const ESSAY_DATA = [
                         {
                           "en": "pocket money",
                           "vi": "tiền tiêu vặt"
+                        },
+                        {
+                          "en": "learn how to V",
+                          "vi": "học cách làm gì"
+                        },
+                        {
+                          "en": "by saving ...",
+                          "vi": "thông qua việc tiết kiệm ..."
                         }
                       ],
                       [
@@ -356177,6 +358109,10 @@ const ESSAY_DATA = [
                         {
                           "en": "daily life",
                           "vi": "cuộc sống hằng ngày"
+                        },
+                        {
+                          "en": "simple situations",
+                          "vi": "các tình huống đơn giản"
                         }
                       ]
                     ],
@@ -356190,12 +358126,24 @@ const ESSAY_DATA = [
                         "vi": "từ khi còn nhỏ"
                       },
                       {
+                        "en": "teach children sth",
+                        "vi": "dạy trẻ cái gì"
+                      },
+                      {
                         "en": "take care of oneself",
                         "vi": "tự chăm sóc bản thân"
                       },
                       {
                         "en": "personal hygiene",
                         "vi": "vệ sinh cá nhân"
+                      },
+                      {
+                        "en": "get dressed",
+                        "vi": "mặc quần áo"
+                      },
+                      {
+                        "en": "maintain personal hygiene",
+                        "vi": "giữ gìn vệ sinh cá nhân"
                       },
                       {
                         "en": "manage money",
@@ -356206,12 +358154,24 @@ const ESSAY_DATA = [
                         "vi": "tiền tiêu vặt"
                       },
                       {
+                        "en": "learn how to V",
+                        "vi": "học cách làm gì"
+                      },
+                      {
+                        "en": "by saving ...",
+                        "vi": "thông qua việc tiết kiệm ..."
+                      },
+                      {
                         "en": "deal with",
                         "vi": "xử lý"
                       },
                       {
                         "en": "daily life",
                         "vi": "cuộc sống hằng ngày"
+                      },
+                      {
+                        "en": "simple situations",
+                        "vi": "các tình huống đơn giản"
                       }
                     ]
                   },
@@ -356227,6 +358187,10 @@ const ESSAY_DATA = [
                       {
                         "en": "children's development",
                         "vi": "sự phát triển của con cái"
+                      },
+                      {
+                        "en": "have an influence on",
+                        "vi": "có ảnh hưởng đến"
                       }
                     ],
                     "evidence_vi": "Trẻ thường ghi nhớ những lời khuyên và bài học từ cha mẹ trong nhiều năm. Cha mẹ có thể hướng dẫn con đưa ra những quyết định quan trọng trong cuộc sống. Những ảnh hưởng tích cực từ cha mẹ có thể giúp trẻ trở thành người trưởng thành tốt hơn.",
@@ -356240,6 +358204,10 @@ const ESSAY_DATA = [
                         {
                           "en": "advice and lessons",
                           "vi": "lời khuyên và bài học"
+                        },
+                        {
+                          "en": "for many years",
+                          "vi": "trong nhiều năm"
                         }
                       ],
                       [
@@ -356250,6 +358218,10 @@ const ESSAY_DATA = [
                         {
                           "en": "make decisions",
                           "vi": "đưa ra quyết định"
+                        },
+                        {
+                          "en": "important decisions in life",
+                          "vi": "những quyết định quan trọng trong cuộc sống"
                         }
                       ],
                       [
@@ -356260,6 +358232,10 @@ const ESSAY_DATA = [
                         {
                           "en": "adults",
                           "vi": "người trưởng thành"
+                        },
+                        {
+                          "en": "become better adults",
+                          "vi": "trở thành người trưởng thành tốt hơn"
                         }
                       ]
                     ],
@@ -356273,12 +358249,20 @@ const ESSAY_DATA = [
                         "vi": "sự phát triển của con cái"
                       },
                       {
+                        "en": "have an influence on",
+                        "vi": "có ảnh hưởng đến"
+                      },
+                      {
                         "en": "remember",
                         "vi": "ghi nhớ"
                       },
                       {
                         "en": "advice and lessons",
                         "vi": "lời khuyên và bài học"
+                      },
+                      {
+                        "en": "for many years",
+                        "vi": "trong nhiều năm"
                       },
                       {
                         "en": "guide",
@@ -356289,12 +358273,20 @@ const ESSAY_DATA = [
                         "vi": "đưa ra quyết định"
                       },
                       {
+                        "en": "important decisions in life",
+                        "vi": "những quyết định quan trọng trong cuộc sống"
+                      },
+                      {
                         "en": "positive influences",
                         "vi": "những ảnh hưởng tích cực"
                       },
                       {
                         "en": "adults",
                         "vi": "người trưởng thành"
+                      },
+                      {
+                        "en": "become better adults",
+                        "vi": "trở thành người trưởng thành tốt hơn"
                       }
                     ]
                   }
@@ -356315,6 +358307,10 @@ const ESSAY_DATA = [
                       {
                         "en": "better than other people",
                         "vi": "hơn những người khác"
+                      },
+                      {
+                        "en": "parents",
+                        "vi": "cha mẹ"
                       }
                     ],
                     "evidence_vi": "Vì thường xuyên quan sát con trong các tình huống hằng ngày, cha mẹ có thể hiểu rõ tính cách, cảm xúc và cách phản ứng của con trước những vấn đề khác nhau. Sự thấu hiểu này giúp cha mẹ nhận ra những khó khăn mà trẻ đang gặp phải và lựa chọn cách hỗ trợ phù hợp. Không giống những người chỉ tiếp xúc với trẻ trong một khoảng thời gian nhất định, cha mẹ có thể theo dõi sự thay đổi và tiến bộ của con qua nhiều giai đoạn phát triển. Nhờ hiểu rõ hoàn cảnh và khả năng của con, cha mẹ có thể điều chỉnh lời khuyên và phương pháp giáo dục theo nhu cầu cá nhân của trẻ.",
@@ -356342,6 +358338,14 @@ const ESSAY_DATA = [
                         {
                           "en": "suitable ways to support",
                           "vi": "những cách hỗ trợ phù hợp"
+                        },
+                        {
+                          "en": "allow parents to V",
+                          "vi": "giúp/cho phép cha mẹ làm gì"
+                        },
+                        {
+                          "en": "face difficulties",
+                          "vi": "gặp phải khó khăn"
                         }
                       ],
                       [
@@ -356383,6 +358387,10 @@ const ESSAY_DATA = [
                         "vi": "hơn những người khác"
                       },
                       {
+                        "en": "parents",
+                        "vi": "cha mẹ"
+                      },
+                      {
                         "en": "observe",
                         "vi": "quan sát"
                       },
@@ -356401,6 +358409,14 @@ const ESSAY_DATA = [
                       {
                         "en": "suitable ways to support",
                         "vi": "những cách hỗ trợ phù hợp"
+                      },
+                      {
+                        "en": "allow parents to V",
+                        "vi": "giúp/cho phép cha mẹ làm gì"
+                      },
+                      {
+                        "en": "face difficulties",
+                        "vi": "gặp phải khó khăn"
                       },
                       {
                         "en": "interact with",
@@ -356440,6 +358456,10 @@ const ESSAY_DATA = [
                       {
                         "en": "good behaviour",
                         "vi": "cách cư xử đúng đắn"
+                      },
+                      {
+                        "en": "teach children sth",
+                        "vi": "dạy trẻ cái gì"
                       }
                     ],
                     "evidence_vi": "Cha mẹ có thể hình thành những giá trị đạo đức tích cực cho con bằng cách hướng dẫn các em cách tôn trọng người khác, trung thực và giữ lời hứa. Trẻ thường quan sát và bắt chước hành vi của cha mẹ, vì vậy cách người lớn cư xử có ảnh hưởng trực tiếp đến thái độ của trẻ. Khi cha mẹ giải thích hậu quả của những hành động sai trái, trẻ có thể hiểu rõ hơn tầm quan trọng của việc đưa ra những lựa chọn đúng đắn. Những giá trị được hình thành trong gia đình có thể trở thành nền tảng giúp trẻ xây dựng các mối quan hệ lành mạnh khi trưởng thành.",
@@ -356512,6 +358532,10 @@ const ESSAY_DATA = [
                         "vi": "cách cư xử đúng đắn"
                       },
                       {
+                        "en": "teach children sth",
+                        "vi": "dạy trẻ cái gì"
+                      },
+                      {
                         "en": "moral values",
                         "vi": "giá trị đạo đức"
                       },
@@ -356573,6 +358597,10 @@ const ESSAY_DATA = [
                       {
                         "en": "a safe learning environment",
                         "vi": "môi trường học tập an toàn"
+                      },
+                      {
+                        "en": "provide sth and create sth",
+                        "vi": "cung cấp ... và tạo ra ..."
                       }
                     ],
                     "evidence_vi": "Một môi trường gia đình yêu thương giúp trẻ cảm thấy an toàn về mặt tinh thần và dễ dàng chia sẻ những lo lắng của mình. Khi trẻ gặp thất bại hoặc mắc sai lầm, cha mẹ có thể đưa ra sự động viên và hướng dẫn để các em vượt qua khó khăn. Sự hỗ trợ thường xuyên từ gia đình giúp trẻ xây dựng lòng tự trọng và phát triển sự tự tin khi đối mặt với những thử thách mới. Khi cảm thấy được lắng nghe và tôn trọng, trẻ có xu hướng cởi mở hơn trong việc tiếp nhận lời khuyên và học hỏi từ cha mẹ.",
@@ -356586,6 +358614,14 @@ const ESSAY_DATA = [
                         {
                           "en": "worries",
                           "vi": "những lo lắng"
+                        },
+                        {
+                          "en": "a loving family environment",
+                          "vi": "một môi trường gia đình yêu thương"
+                        },
+                        {
+                          "en": "share their worries",
+                          "vi": "chia sẻ những lo lắng của mình"
                         }
                       ],
                       [
@@ -356641,12 +358677,24 @@ const ESSAY_DATA = [
                         "vi": "môi trường học tập an toàn"
                       },
                       {
+                        "en": "provide sth and create sth",
+                        "vi": "cung cấp ... và tạo ra ..."
+                      },
+                      {
                         "en": "emotionally secure",
                         "vi": "an toàn về mặt tinh thần"
                       },
                       {
                         "en": "worries",
                         "vi": "những lo lắng"
+                      },
+                      {
+                        "en": "a loving family environment",
+                        "vi": "một môi trường gia đình yêu thương"
+                      },
+                      {
+                        "en": "share their worries",
+                        "vi": "chia sẻ những lo lắng của mình"
                       },
                       {
                         "en": "experience failure",
@@ -356698,6 +358746,10 @@ const ESSAY_DATA = [
                       {
                         "en": "from an early age",
                         "vi": "từ khi còn nhỏ"
+                      },
+                      {
+                        "en": "teach children sth",
+                        "vi": "dạy trẻ cái gì"
                       }
                     ],
                     "evidence_vi": "Cha mẹ có thể hướng dẫn trẻ những kỹ năng thiết thực như quản lý thời gian, chi tiêu hợp lý và tự chăm sóc sức khỏe. Thông qua những công việc hằng ngày, trẻ có cơ hội áp dụng kiến thức vào các tình huống thực tế thay vì chỉ học lý thuyết. Những bài học thực tế từ cha mẹ có thể giúp trẻ chuẩn bị tốt hơn cho cuộc sống tự lập trong tương lai. Vì cha mẹ có thể hướng dẫn trẻ trong những tình huống quen thuộc, các em dễ hiểu cách áp dụng những kỹ năng này vào cuộc sống thực tế.",
@@ -356739,6 +358791,14 @@ const ESSAY_DATA = [
                         {
                           "en": "independent living",
                           "vi": "cuộc sống tự lập"
+                        },
+                        {
+                          "en": "practical lessons",
+                          "vi": "những bài học thực tế"
+                        },
+                        {
+                          "en": "in the future",
+                          "vi": "trong tương lai"
                         }
                       ],
                       [
@@ -356764,6 +358824,10 @@ const ESSAY_DATA = [
                       {
                         "en": "from an early age",
                         "vi": "từ khi còn nhỏ"
+                      },
+                      {
+                        "en": "teach children sth",
+                        "vi": "dạy trẻ cái gì"
                       },
                       {
                         "en": "practical skills",
@@ -356798,6 +358862,14 @@ const ESSAY_DATA = [
                         "vi": "cuộc sống tự lập"
                       },
                       {
+                        "en": "practical lessons",
+                        "vi": "những bài học thực tế"
+                      },
+                      {
+                        "en": "in the future",
+                        "vi": "trong tương lai"
+                      },
+                      {
                         "en": "familiar situations",
                         "vi": "những tình huống quen thuộc"
                       },
@@ -356823,6 +358895,10 @@ const ESSAY_DATA = [
                       {
                         "en": "children's development",
                         "vi": "sự phát triển của con cái"
+                      },
+                      {
+                        "en": "have an influence on",
+                        "vi": "có ảnh hưởng đến"
                       }
                     ],
                     "evidence_vi": "Những thói quen và giá trị mà trẻ tiếp nhận từ gia đình trong những năm đầu đời có thể tiếp tục ảnh hưởng đến hành vi của các em khi trưởng thành. Cha mẹ có thể đồng hành cùng con qua nhiều giai đoạn quan trọng, từ việc lựa chọn trường học đến định hướng nghề nghiệp. Mối quan hệ lâu dài giữa cha mẹ và con cái tạo điều kiện để cha mẹ liên tục điều chỉnh cách giáo dục theo sự trưởng thành của trẻ. Những định hướng nhất quán từ gia đình có thể giúp trẻ xây dựng mục tiêu rõ ràng và đưa ra những quyết định có trách nhiệm trong tương lai.",
@@ -356850,6 +358926,14 @@ const ESSAY_DATA = [
                         {
                           "en": "career decisions",
                           "vi": "quyết định nghề nghiệp"
+                        },
+                        {
+                          "en": "support sb through sth",
+                          "vi": "đồng hành/hỗ trợ ai qua điều gì"
+                        },
+                        {
+                          "en": "from ... to ...",
+                          "vi": "từ ... đến ..."
                         }
                       ],
                       [
@@ -356891,6 +358975,10 @@ const ESSAY_DATA = [
                         "vi": "sự phát triển của con cái"
                       },
                       {
+                        "en": "have an influence on",
+                        "vi": "có ảnh hưởng đến"
+                      },
+                      {
                         "en": "early years",
                         "vi": "những năm đầu đời"
                       },
@@ -356909,6 +358997,14 @@ const ESSAY_DATA = [
                       {
                         "en": "career decisions",
                         "vi": "quyết định nghề nghiệp"
+                      },
+                      {
+                        "en": "support sb through sth",
+                        "vi": "đồng hành/hỗ trợ ai qua điều gì"
+                      },
+                      {
+                        "en": "from ... to ...",
+                        "vi": "từ ... đến ..."
                       },
                       {
                         "en": "long-term relationship",
@@ -357512,6 +359608,10 @@ const ESSAY_DATA = [
                       {
                         "en": "teaching skills",
                         "vi": "kỹ năng giảng dạy"
+                      },
+                      {
+                        "en": "better knowledge",
+                        "vi": "kiến thức tốt hơn"
                       }
                     ],
                     "evidence_vi": "Giáo viên được đào tạo để giảng dạy các môn học như Toán, Khoa học và Tiếng Anh. Họ biết cách giải thích những kiến thức khó bằng những ví dụ dễ hiểu. Giáo viên có thể giúp học sinh cải thiện kết quả học tập thông qua những bài học và hoạt động phù hợp.",
@@ -357525,6 +359625,10 @@ const ESSAY_DATA = [
                         {
                           "en": "subjects",
                           "vi": "môn học"
+                        },
+                        {
+                          "en": "such as",
+                          "vi": "như là"
                         }
                       ],
                       [
@@ -357535,6 +359639,14 @@ const ESSAY_DATA = [
                         {
                           "en": "difficult knowledge",
                           "vi": "kiến thức khó"
+                        },
+                        {
+                          "en": "easy examples",
+                          "vi": "những ví dụ dễ hiểu"
+                        },
+                        {
+                          "en": "know how to V",
+                          "vi": "biết cách làm gì"
                         }
                       ],
                       [
@@ -357545,6 +359657,10 @@ const ESSAY_DATA = [
                         {
                           "en": "suitable activities",
                           "vi": "hoạt động phù hợp"
+                        },
+                        {
+                          "en": "through suitable lessons",
+                          "vi": "thông qua những bài học phù hợp"
                         }
                       ]
                     ],
@@ -357558,12 +359674,20 @@ const ESSAY_DATA = [
                         "vi": "kỹ năng giảng dạy"
                       },
                       {
+                        "en": "better knowledge",
+                        "vi": "kiến thức tốt hơn"
+                      },
+                      {
                         "en": "be trained to",
                         "vi": "được đào tạo để"
                       },
                       {
                         "en": "subjects",
                         "vi": "môn học"
+                      },
+                      {
+                        "en": "such as",
+                        "vi": "như là"
                       },
                       {
                         "en": "explain",
@@ -357574,12 +359698,24 @@ const ESSAY_DATA = [
                         "vi": "kiến thức khó"
                       },
                       {
+                        "en": "easy examples",
+                        "vi": "những ví dụ dễ hiểu"
+                      },
+                      {
+                        "en": "know how to V",
+                        "vi": "biết cách làm gì"
+                      },
+                      {
                         "en": "improve academic results",
                         "vi": "cải thiện kết quả học tập"
                       },
                       {
                         "en": "suitable activities",
                         "vi": "hoạt động phù hợp"
+                      },
+                      {
+                        "en": "through suitable lessons",
+                        "vi": "thông qua những bài học phù hợp"
                       }
                     ]
                   },
@@ -357595,6 +359731,10 @@ const ESSAY_DATA = [
                       {
                         "en": "social environments",
                         "vi": "môi trường xã hội"
+                      },
+                      {
+                        "en": "need to + V",
+                        "vi": "cần làm gì"
                       }
                     ],
                     "evidence_vi": "Ở trường học, trẻ có cơ hội giao tiếp và học hỏi từ bạn bè. Trẻ có thể hiểu thêm về những lối sống và quan điểm khác nhau khi gặp gỡ nhiều người. Những trải nghiệm này giúp trẻ hòa nhập tốt hơn với xã hội.",
@@ -357608,6 +359748,10 @@ const ESSAY_DATA = [
                         {
                           "en": "communicate",
                           "vi": "giao tiếp"
+                        },
+                        {
+                          "en": "learn from their friends",
+                          "vi": "học hỏi từ bạn bè"
                         }
                       ],
                       [
@@ -357618,6 +359762,10 @@ const ESSAY_DATA = [
                         {
                           "en": "opinions",
                           "vi": "quan điểm"
+                        },
+                        {
+                          "en": "meet different people",
+                          "vi": "gặp gỡ nhiều người"
                         }
                       ],
                       [
@@ -357628,6 +359776,10 @@ const ESSAY_DATA = [
                         {
                           "en": "fit into society",
                           "vi": "hòa nhập với xã hội"
+                        },
+                        {
+                          "en": "more easily",
+                          "vi": "dễ dàng hơn"
                         }
                       ]
                     ],
@@ -357641,12 +359793,20 @@ const ESSAY_DATA = [
                         "vi": "môi trường xã hội"
                       },
                       {
+                        "en": "need to + V",
+                        "vi": "cần làm gì"
+                      },
+                      {
                         "en": "have opportunities to",
                         "vi": "có cơ hội"
                       },
                       {
                         "en": "communicate",
                         "vi": "giao tiếp"
+                      },
+                      {
+                        "en": "learn from their friends",
+                        "vi": "học hỏi từ bạn bè"
                       },
                       {
                         "en": "lifestyles",
@@ -357657,12 +359817,20 @@ const ESSAY_DATA = [
                         "vi": "quan điểm"
                       },
                       {
+                        "en": "meet different people",
+                        "vi": "gặp gỡ nhiều người"
+                      },
+                      {
                         "en": "experiences",
                         "vi": "trải nghiệm"
                       },
                       {
                         "en": "fit into society",
                         "vi": "hòa nhập với xã hội"
+                      },
+                      {
+                        "en": "more easily",
+                        "vi": "dễ dàng hơn"
                       }
                     ]
                   },
@@ -357678,6 +359846,10 @@ const ESSAY_DATA = [
                       {
                         "en": "in certain subjects",
                         "vi": "trong một số môn học/lĩnh vực"
+                      },
+                      {
+                        "en": "lack sth",
+                        "vi": "thiếu cái gì"
                       }
                     ],
                     "evidence_vi": "Không phải cha mẹ nào cũng có đủ kiến thức để dạy con những môn học khó. Một số cha mẹ có thể gặp khó khăn khi giải thích những vấn đề khoa học hoặc toán học phức tạp. Vì vậy, trẻ cần giáo viên có chuyên môn để học những kiến thức này một cách chính xác.",
@@ -357691,6 +359863,10 @@ const ESSAY_DATA = [
                         {
                           "en": "difficult subjects",
                           "vi": "những môn học khó"
+                        },
+                        {
+                          "en": "not all parents",
+                          "vi": "không phải cha mẹ nào cũng"
                         }
                       ],
                       [
@@ -357701,6 +359877,10 @@ const ESSAY_DATA = [
                         {
                           "en": "complicated",
                           "vi": "phức tạp"
+                        },
+                        {
+                          "en": "scientific or mathematical problems",
+                          "vi": "những vấn đề khoa học hoặc toán học"
                         }
                       ],
                       [
@@ -357711,6 +359891,14 @@ const ESSAY_DATA = [
                         {
                           "en": "accurately",
                           "vi": "một cách chính xác"
+                        },
+                        {
+                          "en": "therefore",
+                          "vi": "vì vậy"
+                        },
+                        {
+                          "en": "learn this knowledge",
+                          "vi": "học những kiến thức này"
                         }
                       ]
                     ],
@@ -357724,12 +359912,20 @@ const ESSAY_DATA = [
                         "vi": "trong một số môn học/lĩnh vực"
                       },
                       {
+                        "en": "lack sth",
+                        "vi": "thiếu cái gì"
+                      },
+                      {
                         "en": "have enough knowledge",
                         "vi": "có đủ kiến thức"
                       },
                       {
                         "en": "difficult subjects",
                         "vi": "những môn học khó"
+                      },
+                      {
+                        "en": "not all parents",
+                        "vi": "không phải cha mẹ nào cũng"
                       },
                       {
                         "en": "have difficulty doing something",
@@ -357740,12 +359936,24 @@ const ESSAY_DATA = [
                         "vi": "phức tạp"
                       },
                       {
+                        "en": "scientific or mathematical problems",
+                        "vi": "những vấn đề khoa học hoặc toán học"
+                      },
+                      {
                         "en": "professional teachers",
                         "vi": "giáo viên chuyên môn"
                       },
                       {
                         "en": "accurately",
                         "vi": "một cách chính xác"
+                      },
+                      {
+                        "en": "therefore",
+                        "vi": "vì vậy"
+                      },
+                      {
+                        "en": "learn this knowledge",
+                        "vi": "học những kiến thức này"
                       }
                     ]
                   },
@@ -357761,6 +359969,10 @@ const ESSAY_DATA = [
                       {
                         "en": "teach their children",
                         "vi": "dạy dỗ con cái"
+                      },
+                      {
+                        "en": "enough time to V",
+                        "vi": "đủ thời gian để làm gì"
                       }
                     ],
                     "evidence_vi": "Nhiều cha mẹ phải làm việc nhiều giờ để kiếm tiền và chăm lo cho gia đình. Họ có thể cảm thấy mệt mỏi sau một ngày làm việc và không có nhiều thời gian dạy con. Giáo viên có thể dành thời gian trong lớp để hướng dẫn và hỗ trợ học sinh.",
@@ -357788,6 +360000,10 @@ const ESSAY_DATA = [
                         {
                           "en": "have little time",
                           "vi": "có ít thời gian"
+                        },
+                        {
+                          "en": "after a working day",
+                          "vi": "sau một ngày làm việc"
                         }
                       ],
                       [
@@ -357798,6 +360014,14 @@ const ESSAY_DATA = [
                         {
                           "en": "support students",
                           "vi": "hỗ trợ học sinh"
+                        },
+                        {
+                          "en": "spend time + V-ing",
+                          "vi": "dành thời gian làm gì"
+                        },
+                        {
+                          "en": "in class",
+                          "vi": "trong lớp"
                         }
                       ]
                     ],
@@ -357809,6 +360033,10 @@ const ESSAY_DATA = [
                       {
                         "en": "teach their children",
                         "vi": "dạy dỗ con cái"
+                      },
+                      {
+                        "en": "enough time to V",
+                        "vi": "đủ thời gian để làm gì"
                       },
                       {
                         "en": "work long hours",
@@ -357831,12 +360059,24 @@ const ESSAY_DATA = [
                         "vi": "có ít thời gian"
                       },
                       {
+                        "en": "after a working day",
+                        "vi": "sau một ngày làm việc"
+                      },
+                      {
                         "en": "guide",
                         "vi": "hướng dẫn"
                       },
                       {
                         "en": "support students",
                         "vi": "hỗ trợ học sinh"
+                      },
+                      {
+                        "en": "spend time + V-ing",
+                        "vi": "dành thời gian làm gì"
+                      },
+                      {
+                        "en": "in class",
+                        "vi": "trong lớp"
                       }
                     ]
                   },
@@ -357852,6 +360092,10 @@ const ESSAY_DATA = [
                       {
                         "en": "follow parents' opinions",
                         "vi": "làm theo quan điểm của cha mẹ"
+                      },
+                      {
+                        "en": "rather than + V-ing",
+                        "vi": "thay vì làm gì"
                       }
                     ],
                     "evidence_vi": "Trẻ cần có cơ hội tự đưa ra quyết định trong những tình huống phù hợp với độ tuổi. Việc tự giải quyết vấn đề giúp trẻ học cách suy nghĩ và tìm ra giải pháp. Trẻ có thể phát triển sự tự tin khi được tự do bày tỏ ý kiến.",
@@ -357865,6 +360109,10 @@ const ESSAY_DATA = [
                         {
                           "en": "suitable for their age",
                           "vi": "phù hợp với độ tuổi"
+                        },
+                        {
+                          "en": "need opportunities to V",
+                          "vi": "cần có cơ hội để làm gì"
                         }
                       ],
                       [
@@ -357875,6 +360123,14 @@ const ESSAY_DATA = [
                         {
                           "en": "find solutions",
                           "vi": "tìm giải pháp"
+                        },
+                        {
+                          "en": "by themselves",
+                          "vi": "tự mình"
+                        },
+                        {
+                          "en": "learn to think",
+                          "vi": "học cách suy nghĩ"
                         }
                       ],
                       [
@@ -357885,6 +360141,10 @@ const ESSAY_DATA = [
                         {
                           "en": "express opinions",
                           "vi": "bày tỏ ý kiến"
+                        },
+                        {
+                          "en": "be free to V",
+                          "vi": "được tự do làm gì"
                         }
                       ]
                     ],
@@ -357898,12 +360158,20 @@ const ESSAY_DATA = [
                         "vi": "làm theo quan điểm của cha mẹ"
                       },
                       {
+                        "en": "rather than + V-ing",
+                        "vi": "thay vì làm gì"
+                      },
+                      {
                         "en": "make their own decisions",
                         "vi": "tự đưa ra quyết định"
                       },
                       {
                         "en": "suitable for their age",
                         "vi": "phù hợp với độ tuổi"
+                      },
+                      {
+                        "en": "need opportunities to V",
+                        "vi": "cần có cơ hội để làm gì"
                       },
                       {
                         "en": "solve problems",
@@ -357914,12 +360182,24 @@ const ESSAY_DATA = [
                         "vi": "tìm giải pháp"
                       },
                       {
+                        "en": "by themselves",
+                        "vi": "tự mình"
+                      },
+                      {
+                        "en": "learn to think",
+                        "vi": "học cách suy nghĩ"
+                      },
+                      {
                         "en": "develop confidence",
                         "vi": "phát triển sự tự tin"
                       },
                       {
                         "en": "express opinions",
                         "vi": "bày tỏ ý kiến"
+                      },
+                      {
+                        "en": "be free to V",
+                        "vi": "được tự do làm gì"
                       }
                     ]
                   }
@@ -357940,6 +360220,10 @@ const ESSAY_DATA = [
                       {
                         "en": "teaching skills",
                         "vi": "kỹ năng giảng dạy"
+                      },
+                      {
+                        "en": "better knowledge",
+                        "vi": "kiến thức tốt hơn"
                       }
                     ],
                     "evidence_vi": "Giáo viên được đào tạo bài bản về chuyên môn và phương pháp giảng dạy, vì vậy họ có thể truyền đạt kiến thức một cách có hệ thống. Họ có thể thiết kế các hoạt động học tập phù hợp với trình độ và nhu cầu khác nhau của học sinh. Khi học sinh gặp khó khăn, giáo viên có thể xác định những phần kiến thức các em chưa hiểu và đưa ra hướng dẫn cụ thể. Nhờ kiến thức chuyên môn và kinh nghiệm sư phạm, giáo viên thường có khả năng giúp học sinh phát triển năng lực học thuật hiệu quả hơn.",
@@ -357967,6 +360251,10 @@ const ESSAY_DATA = [
                         {
                           "en": "match students' levels",
                           "vi": "phù hợp với trình độ học sinh"
+                        },
+                        {
+                          "en": "different levels and needs",
+                          "vi": "trình độ và nhu cầu khác nhau"
                         }
                       ],
                       [
@@ -358008,6 +360296,10 @@ const ESSAY_DATA = [
                         "vi": "kỹ năng giảng dạy"
                       },
                       {
+                        "en": "better knowledge",
+                        "vi": "kiến thức tốt hơn"
+                      },
+                      {
                         "en": "formal training",
                         "vi": "đào tạo bài bản"
                       },
@@ -358026,6 +360318,10 @@ const ESSAY_DATA = [
                       {
                         "en": "match students' levels",
                         "vi": "phù hợp với trình độ học sinh"
+                      },
+                      {
+                        "en": "different levels and needs",
+                        "vi": "trình độ và nhu cầu khác nhau"
                       },
                       {
                         "en": "identify",
@@ -358065,6 +360361,10 @@ const ESSAY_DATA = [
                       {
                         "en": "social environments",
                         "vi": "môi trường xã hội"
+                      },
+                      {
+                        "en": "need to + V",
+                        "vi": "cần làm gì"
                       }
                     ],
                     "evidence_vi": "Việc tiếp xúc với những người có hoàn cảnh và quan điểm khác nhau giúp trẻ mở rộng hiểu biết về thế giới xung quanh. Môi trường học đường tạo cơ hội để trẻ hợp tác với bạn bè, giải quyết bất đồng và phát triển kỹ năng giao tiếp. Những tương tác xã hội này giúp trẻ học cách tôn trọng sự khác biệt và điều chỉnh hành vi khi tham gia vào cộng đồng. Nếu chỉ tiếp nhận quan điểm từ cha mẹ, trẻ có thể có ít cơ hội tiếp xúc với những cách suy nghĩ khác nhau và phát triển tư duy độc lập.",
@@ -358137,6 +360437,10 @@ const ESSAY_DATA = [
                         "vi": "môi trường xã hội"
                       },
                       {
+                        "en": "need to + V",
+                        "vi": "cần làm gì"
+                      },
+                      {
                         "en": "interact with",
                         "vi": "tiếp xúc với"
                       },
@@ -358198,6 +360502,10 @@ const ESSAY_DATA = [
                       {
                         "en": "in certain subjects",
                         "vi": "trong một số lĩnh vực"
+                      },
+                      {
+                        "en": "lack sth",
+                        "vi": "thiếu cái gì"
                       }
                     ],
                     "evidence_vi": "Trong một số lĩnh vực chuyên sâu như khoa học, công nghệ và ngoại ngữ, cha mẹ có thể không có đủ kiến thức cập nhật để hướng dẫn con hiệu quả. Việc truyền đạt kiến thức không chính xác có thể khiến trẻ hiểu sai những khái niệm quan trọng và gặp khó khăn trong quá trình học tập. Giáo viên có chuyên môn có thể cập nhật nội dung giảng dạy theo chương trình học và những yêu cầu giáo dục hiện hành. Do đó, việc kết hợp sự hướng dẫn của cha mẹ với kiến thức chuyên môn từ giáo viên sẽ giúp trẻ nhận được sự giáo dục toàn diện hơn.",
@@ -358270,6 +360578,10 @@ const ESSAY_DATA = [
                         "vi": "trong một số lĩnh vực"
                       },
                       {
+                        "en": "lack sth",
+                        "vi": "thiếu cái gì"
+                      },
+                      {
                         "en": "specialized fields",
                         "vi": "lĩnh vực chuyên sâu"
                       },
@@ -358331,6 +360643,10 @@ const ESSAY_DATA = [
                       {
                         "en": "teach their children",
                         "vi": "dạy dỗ con cái"
+                      },
+                      {
+                        "en": "enough time to V",
+                        "vi": "đủ thời gian để làm gì"
                       }
                     ],
                     "evidence_vi": "Áp lực công việc và những trách nhiệm gia đình có thể khiến nhiều phụ huynh khó duy trì thời gian chất lượng để hướng dẫn con học tập mỗi ngày. Khi cha mẹ thường xuyên bận rộn, trẻ có thể không nhận được sự hướng dẫn kịp thời khi gặp khó khăn trong học tập. Trường học cung cấp một lịch trình học tập ổn định, giúp trẻ tiếp nhận kiến thức và nhận phản hồi thường xuyên từ giáo viên. Vì vậy, giáo viên có thể đảm nhận một phần quan trọng trong quá trình giáo dục, đặc biệt khi cha mẹ không thể dành đủ thời gian cho con.",
@@ -358376,6 +360692,14 @@ const ESSAY_DATA = [
                         {
                           "en": "regular feedback",
                           "vi": "phản hồi thường xuyên"
+                        },
+                        {
+                          "en": "receive knowledge",
+                          "vi": "tiếp nhận kiến thức"
+                        },
+                        {
+                          "en": "allow children to V",
+                          "vi": "giúp trẻ làm gì"
                         }
                       ],
                       [
@@ -358386,6 +360710,14 @@ const ESSAY_DATA = [
                         {
                           "en": "children's education",
                           "vi": "việc giáo dục trẻ em"
+                        },
+                        {
+                          "en": "take on an important part of",
+                          "vi": "đảm nhận một phần quan trọng trong"
+                        },
+                        {
+                          "en": "spend enough time with sb",
+                          "vi": "dành đủ thời gian cho ai"
                         }
                       ]
                     ],
@@ -358397,6 +360729,10 @@ const ESSAY_DATA = [
                       {
                         "en": "teach their children",
                         "vi": "dạy dỗ con cái"
+                      },
+                      {
+                        "en": "enough time to V",
+                        "vi": "đủ thời gian để làm gì"
                       },
                       {
                         "en": "work pressure",
@@ -358435,12 +360771,28 @@ const ESSAY_DATA = [
                         "vi": "phản hồi thường xuyên"
                       },
                       {
+                        "en": "receive knowledge",
+                        "vi": "tiếp nhận kiến thức"
+                      },
+                      {
+                        "en": "allow children to V",
+                        "vi": "giúp trẻ làm gì"
+                      },
+                      {
                         "en": "take on a role",
                         "vi": "đảm nhận vai trò"
                       },
                       {
                         "en": "children's education",
                         "vi": "việc giáo dục trẻ em"
+                      },
+                      {
+                        "en": "take on an important part of",
+                        "vi": "đảm nhận một phần quan trọng trong"
+                      },
+                      {
+                        "en": "spend enough time with sb",
+                        "vi": "dành đủ thời gian cho ai"
                       }
                     ]
                   },
@@ -358456,6 +360808,10 @@ const ESSAY_DATA = [
                       {
                         "en": "follow parents' opinions",
                         "vi": "làm theo quan điểm của cha mẹ"
+                      },
+                      {
+                        "en": "rather than + V-ing",
+                        "vi": "thay vì làm gì"
                       }
                     ],
                     "evidence_vi": "Khi được khuyến khích đánh giá thông tin và đưa ra lựa chọn riêng, trẻ có thể phát triển khả năng tư duy phản biện. Việc tiếp xúc với nhiều quan điểm khác nhau giúp trẻ hiểu rằng một vấn đề có thể được nhìn nhận theo nhiều cách. Nếu cha mẹ luôn áp đặt quan điểm cá nhân, trẻ có thể trở nên thiếu tự tin khi phải đưa ra quyết định mà không có sự hỗ trợ. Giáo viên có thể khuyến khích trẻ đặt câu hỏi, trao đổi ý tưởng và tự tìm câu trả lời thay vì chỉ chấp nhận những gì người lớn nói.",
@@ -358483,6 +360839,10 @@ const ESSAY_DATA = [
                         {
                           "en": "be viewed in various ways",
                           "vi": "được nhìn nhận theo nhiều cách"
+                        },
+                        {
+                          "en": "different opinions",
+                          "vi": "nhiều quan điểm khác nhau"
                         }
                       ],
                       [
@@ -358493,6 +360853,10 @@ const ESSAY_DATA = [
                         {
                           "en": "become less confident",
                           "vi": "trở nên thiếu tự tin"
+                        },
+                        {
+                          "en": "make decisions without support",
+                          "vi": "đưa ra quyết định mà không có sự hỗ trợ"
                         }
                       ],
                       [
@@ -358520,6 +360884,10 @@ const ESSAY_DATA = [
                         "vi": "làm theo quan điểm của cha mẹ"
                       },
                       {
+                        "en": "rather than + V-ing",
+                        "vi": "thay vì làm gì"
+                      },
+                      {
                         "en": "evaluate information",
                         "vi": "đánh giá thông tin"
                       },
@@ -358540,12 +360908,20 @@ const ESSAY_DATA = [
                         "vi": "được nhìn nhận theo nhiều cách"
                       },
                       {
+                        "en": "different opinions",
+                        "vi": "nhiều quan điểm khác nhau"
+                      },
+                      {
                         "en": "impose opinions",
                         "vi": "áp đặt quan điểm"
                       },
                       {
                         "en": "become less confident",
                         "vi": "trở nên thiếu tự tin"
+                      },
+                      {
+                        "en": "make decisions without support",
+                        "vi": "đưa ra quyết định mà không có sự hỗ trợ"
                       },
                       {
                         "en": "ask questions",
@@ -359126,351 +361502,697 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO ĐỒNG Ý 01: CÁC VẤN ĐỀ VỀ SỨC KHỎE THỂ CHẤT (PHYSICAL HEALTH PROBLEMS)",
-                "point_en": "Playing computer games for a long time can cause physical health problems.",
-                "point_vi": "Chơi trò chơi điện tử trong thời gian dài có thể gây ra các vấn đề về sức khỏe thể chất.",
+                "title": "LÝ DO ĐỒNG Ý 01: ẢNH HƯỞNG TIÊU CỰC ĐẾN SỨC KHỎE THỂ CHẤT VÀ TINH THẦN",
+                "point_vi": "Chơi trò chơi điện tử quá nhiều có thể gây ảnh hưởng tiêu cực đến sức khỏe thể chất và tinh thần của con người.",
+                "point_en": "Excessive gaming can have negative effects on people's physical and mental health.",
                 "point_collocations": [
                   {
-                    "en": "playing computer games",
-                    "vi": "chơi trò chơi điện tử"
+                    "en": "excessive gaming",
+                    "vi": "chơi game quá nhiều"
                   },
                   {
-                    "en": "physical health problems",
-                    "vi": "các vấn đề về sức khỏe thể chất"
+                    "en": "have negative effects on",
+                    "vi": "gây ảnh hưởng tiêu cực đến"
+                  },
+                  {
+                    "en": "physical and mental health",
+                    "vi": "sức khỏe thể chất và tinh thần"
                   }
                 ],
-                "evidence_en": "Looking at screens for a long time can cause eye strain and headaches.\nSitting for too long reduces physical activity and increases the risk of being overweight or obese.",
-                "evidence_vi": "Nhìn màn hình trong thời gian dài có thể khiến mắt bị mỏi và gây đau đầu.\nNgồi chơi game quá lâu làm giảm hoạt động thể chất và tăng nguy cơ thừa cân, béo phì.",
+                "evidence_vi": "Ngồi trước màn hình trong thời gian dài có thể gây mỏi mắt và đau đầu. Chơi game trong nhiều giờ khiến mọi người ít vận động và có thể dẫn đến tăng cân. Một số người thức khuya để chơi game, vì vậy họ không ngủ đủ giấc và cảm thấy mệt mỏi vào ngày hôm sau.",
+                "evidence_en": "Sitting in front of a screen for long periods can cause eye strain and headaches. Playing games for many hours makes people less physically active and can lead to weight gain. Some people stay up late playing games, so they do not get enough sleep and feel tired the next day.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "looking at screens",
-                      "vi": "nhìn màn hình"
+                      "en": "sit in front of a screen",
+                      "vi": "ngồi trước màn hình"
                     },
                     {
-                      "en": "eye strain and headaches",
-                      "vi": "mỏi mắt và đau đầu"
+                      "en": "for long periods",
+                      "vi": "trong thời gian dài"
+                    },
+                    {
+                      "en": "eye strain",
+                      "vi": "tình trạng mỏi mắt"
+                    },
+                    {
+                      "en": "headaches",
+                      "vi": "chứng đau đầu"
                     }
                   ],
                   [
                     {
-                      "en": "reduces physical activity",
-                      "vi": "làm giảm hoạt động thể chất"
+                      "en": "physically active",
+                      "vi": "năng động về thể chất"
                     },
                     {
-                      "en": "increases the risk",
-                      "vi": "làm tăng nguy cơ"
+                      "en": "less active",
+                      "vi": "ít vận động hơn"
                     },
                     {
-                      "en": "overweight or obese",
-                      "vi": "thừa cân hoặc béo phì"
+                      "en": "lead to",
+                      "vi": "dẫn đến"
+                    },
+                    {
+                      "en": "weight gain",
+                      "vi": "tăng cân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "stay up late",
+                      "vi": "thức khuya"
+                    },
+                    {
+                      "en": "get enough sleep",
+                      "vi": "ngủ đủ giấc"
+                    },
+                    {
+                      "en": "feel tired",
+                      "vi": "cảm thấy mệt mỏi"
+                    },
+                    {
+                      "en": "the next day",
+                      "vi": "ngày hôm sau"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "playing computer games",
-                    "vi": "chơi trò chơi điện tử"
+                    "en": "excessive gaming",
+                    "vi": "chơi game quá nhiều"
                   },
                   {
-                    "en": "physical health problems",
-                    "vi": "các vấn đề về sức khỏe thể chất"
+                    "en": "have negative effects on",
+                    "vi": "gây ảnh hưởng tiêu cực đến"
                   },
                   {
-                    "en": "looking at screens",
-                    "vi": "nhìn màn hình"
+                    "en": "physical and mental health",
+                    "vi": "sức khỏe thể chất và tinh thần"
                   },
                   {
-                    "en": "eye strain and headaches",
-                    "vi": "mỏi mắt và đau đầu"
+                    "en": "sit in front of a screen",
+                    "vi": "ngồi trước màn hình"
                   },
                   {
-                    "en": "reduces physical activity",
-                    "vi": "làm giảm hoạt động thể chất"
+                    "en": "for long periods",
+                    "vi": "trong thời gian dài"
                   },
                   {
-                    "en": "increases the risk",
-                    "vi": "làm tăng nguy cơ"
+                    "en": "eye strain",
+                    "vi": "tình trạng mỏi mắt"
                   },
                   {
-                    "en": "overweight or obese",
-                    "vi": "thừa cân hoặc béo phì"
+                    "en": "headaches",
+                    "vi": "chứng đau đầu"
+                  },
+                  {
+                    "en": "physically active",
+                    "vi": "năng động về thể chất"
+                  },
+                  {
+                    "en": "less active",
+                    "vi": "ít vận động hơn"
+                  },
+                  {
+                    "en": "lead to",
+                    "vi": "dẫn đến"
+                  },
+                  {
+                    "en": "weight gain",
+                    "vi": "tăng cân"
+                  },
+                  {
+                    "en": "stay up late",
+                    "vi": "thức khuya"
+                  },
+                  {
+                    "en": "get enough sleep",
+                    "vi": "ngủ đủ giấc"
+                  },
+                  {
+                    "en": "feel tired",
+                    "vi": "cảm thấy mệt mỏi"
+                  },
+                  {
+                    "en": "the next day",
+                    "vi": "ngày hôm sau"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 02: KẾT QUẢ HỌC TẬP KÉM (POOR ACADEMIC PERFORMANCE)",
-                "point_en": "Playing computer games too much can have a negative effect on students' academic performance.",
-                "point_vi": "Chơi game quá nhiều có thể ảnh hưởng tiêu cực đến kết quả học tập của học sinh, sinh viên.",
+                "title": "LÝ DO ĐỒNG Ý 02: ẢNH HƯỞNG TIÊU CỰC ĐẾN KẾT QUẢ HỌC TẬP CỦA HỌC SINH",
+                "point_vi": "Trò chơi điện tử có thể ảnh hưởng tiêu cực đến kết quả học tập của học sinh.",
+                "point_en": "Computer games can have a negative effect on students' academic performance.",
                 "point_collocations": [
                   {
-                    "en": "have a negative effect",
-                    "vi": "có ảnh hưởng tiêu cực"
+                    "en": "computer games",
+                    "vi": "trò chơi điện tử"
                   },
                   {
-                    "en": "students' academic performance",
-                    "vi": "kết quả học tập của học sinh"
+                    "en": "have a negative effect on",
+                    "vi": "ảnh hưởng tiêu cực đến"
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập"
                   }
                 ],
-                "evidence_en": "Students may spend too much time playing games instead of doing their homework or studying for exams.\nWhen they do not have enough time to study, they may find it difficult to understand their lessons and get good grades.",
-                "evidence_vi": "Học sinh có thể dành nhiều thời gian chơi game thay vì hoàn thành bài tập hoặc ôn bài.\nKhi không có đủ thời gian học tập, họ có thể gặp khó khăn trong việc tiếp thu kiến thức và đạt điểm cao.",
+                "evidence_vi": "Học sinh dành quá nhiều thời gian chơi game có thể không còn đủ thời gian để hoàn thành bài tập về nhà. Một số học sinh thường nghĩ về trò chơi trong giờ học, vì vậy các em khó tập trung vào bài giảng. Khi học sinh không dành đủ thời gian ôn bài, kết quả kiểm tra của các em có thể bị ảnh hưởng.",
+                "evidence_en": "When students spend too much time playing games, they may not have enough time to finish their homework. Some students often think about games during lessons, so they find it difficult to concentrate on their lessons. When students do not spend enough time reviewing their lessons, their test results may be affected.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "doing their homework",
-                      "vi": "làm bài tập về nhà"
+                      "en": "spend time doing something",
+                      "vi": "dành thời gian làm gì"
                     },
                     {
-                      "en": "studying for exams",
-                      "vi": "ôn thi"
+                      "en": "have enough time",
+                      "vi": "có đủ thời gian"
+                    },
+                    {
+                      "en": "finish homework",
+                      "vi": "hoàn thành bài tập về nhà"
+                    },
+                    {
+                      "en": "too much time",
+                      "vi": "quá nhiều thời gian"
                     }
                   ],
                   [
                     {
-                      "en": "understand their lessons",
-                      "vi": "hiểu bài học"
+                      "en": "during lessons",
+                      "vi": "trong giờ học"
                     },
                     {
-                      "en": "get good grades",
-                      "vi": "đạt điểm cao"
+                      "en": "think about",
+                      "vi": "nghĩ về"
+                    },
+                    {
+                      "en": "concentrate on",
+                      "vi": "tập trung vào"
+                    },
+                    {
+                      "en": "find it difficult to",
+                      "vi": "cảm thấy khó khăn khi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "spend time reviewing",
+                      "vi": "dành thời gian ôn tập"
+                    },
+                    {
+                      "en": "review lessons",
+                      "vi": "ôn bài"
+                    },
+                    {
+                      "en": "test results",
+                      "vi": "kết quả kiểm tra"
+                    },
+                    {
+                      "en": "be affected",
+                      "vi": "bị ảnh hưởng"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "have a negative effect",
-                    "vi": "có ảnh hưởng tiêu cực"
+                    "en": "computer games",
+                    "vi": "trò chơi điện tử"
                   },
                   {
-                    "en": "students' academic performance",
-                    "vi": "kết quả học tập của học sinh"
+                    "en": "have a negative effect on",
+                    "vi": "ảnh hưởng tiêu cực đến"
                   },
                   {
-                    "en": "doing their homework",
-                    "vi": "làm bài tập về nhà"
+                    "en": "academic performance",
+                    "vi": "kết quả học tập"
                   },
                   {
-                    "en": "studying for exams",
-                    "vi": "ôn thi"
+                    "en": "spend time doing something",
+                    "vi": "dành thời gian làm gì"
                   },
                   {
-                    "en": "understand their lessons",
-                    "vi": "hiểu bài học"
+                    "en": "have enough time",
+                    "vi": "có đủ thời gian"
                   },
                   {
-                    "en": "get good grades",
-                    "vi": "đạt điểm cao"
+                    "en": "finish homework",
+                    "vi": "hoàn thành bài tập về nhà"
+                  },
+                  {
+                    "en": "too much time",
+                    "vi": "quá nhiều thời gian"
+                  },
+                  {
+                    "en": "during lessons",
+                    "vi": "trong giờ học"
+                  },
+                  {
+                    "en": "think about",
+                    "vi": "nghĩ về"
+                  },
+                  {
+                    "en": "concentrate on",
+                    "vi": "tập trung vào"
+                  },
+                  {
+                    "en": "find it difficult to",
+                    "vi": "cảm thấy khó khăn khi"
+                  },
+                  {
+                    "en": "spend time reviewing",
+                    "vi": "dành thời gian ôn tập"
+                  },
+                  {
+                    "en": "review lessons",
+                    "vi": "ôn bài"
+                  },
+                  {
+                    "en": "test results",
+                    "vi": "kết quả kiểm tra"
+                  },
+                  {
+                    "en": "be affected",
+                    "vi": "bị ảnh hưởng"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 03: CÁC MỐI QUAN HỆ XÃ HỘI KÉM GẮN BÓ (WEAKER SOCIAL RELATIONSHIPS)",
-                "point_en": "Playing computer games too much can weaken real-life relationships.",
+                "title": "LÝ DO ĐỒNG Ý 03: LÀM SUY YẾU CÁC MỐI QUAN HỆ NGOÀI ĐỜI THỰC",
                 "point_vi": "Chơi game quá nhiều có thể làm suy yếu các mối quan hệ ngoài đời thực.",
+                "point_en": "Playing games too much can weaken real-life relationships.",
                 "point_collocations": [
                   {
-                    "en": "playing computer games",
-                    "vi": "chơi trò chơi điện tử"
+                    "en": "play games too much",
+                    "vi": "chơi game quá nhiều"
                   },
                   {
-                    "en": "weaken real-life relationships",
-                    "vi": "làm suy yếu các mối quan hệ ngoài đời thực"
+                    "en": "weaken",
+                    "vi": "làm suy yếu"
+                  },
+                  {
+                    "en": "real-life relationships",
+                    "vi": "các mối quan hệ ngoài đời thực"
                   }
                 ],
-                "evidence_en": "Gamers may spend less time with their family members and friends.\nThey have fewer chances to talk face to face and share daily activities with people around them.",
-                "evidence_vi": "Người chơi có thể dành ít thời gian hơn cho gia đình và bạn bè.\nHọ có ít cơ hội trò chuyện trực tiếp và chia sẻ những hoạt động thường ngày với những người xung quanh.",
+                "evidence_vi": "Những người chơi game trong nhiều giờ thường có ít thời gian trò chuyện với gia đình. Họ có thể dành ít thời gian gặp gỡ bạn bè và tham gia các hoạt động xã hội. Khi ít giao tiếp trực tiếp với người khác, mọi người có thể gặp khó khăn trong việc phát triển kỹ năng giao tiếp.",
+                "evidence_en": "When people play games for many hours, they often have less time to talk to their families. They may spend less time meeting friends and taking part in social activities. When people have little face-to-face communication, they may have difficulty developing communication skills.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "spend less time",
-                      "vi": "dành ít thời gian hơn"
+                      "en": "for many hours",
+                      "vi": "trong nhiều giờ"
+                    },
+                    {
+                      "en": "have less time",
+                      "vi": "có ít thời gian hơn"
+                    },
+                    {
+                      "en": "talk to",
+                      "vi": "trò chuyện với"
                     },
                     {
                       "en": "family members",
-                      "vi": "các thành viên gia đình"
+                      "vi": "các thành viên trong gia đình"
                     }
                   ],
                   [
                     {
-                      "en": "talk face to face",
-                      "vi": "trò chuyện trực tiếp"
+                      "en": "meet friends",
+                      "vi": "gặp gỡ bạn bè"
                     },
                     {
-                      "en": "share daily activities",
-                      "vi": "chia sẻ các hoạt động hằng ngày"
+                      "en": "take part in",
+                      "vi": "tham gia"
+                    },
+                    {
+                      "en": "social activities",
+                      "vi": "các hoạt động xã hội"
+                    },
+                    {
+                      "en": "spend time doing something",
+                      "vi": "dành thời gian làm gì"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "face-to-face communication",
+                      "vi": "giao tiếp trực tiếp"
+                    },
+                    {
+                      "en": "have difficulty doing something",
+                      "vi": "gặp khó khăn khi làm gì"
+                    },
+                    {
+                      "en": "develop",
+                      "vi": "phát triển"
+                    },
+                    {
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "playing computer games",
-                    "vi": "chơi trò chơi điện tử"
+                    "en": "play games too much",
+                    "vi": "chơi game quá nhiều"
                   },
                   {
-                    "en": "weaken real-life relationships",
-                    "vi": "làm suy yếu các mối quan hệ ngoài đời thực"
+                    "en": "weaken",
+                    "vi": "làm suy yếu"
                   },
                   {
-                    "en": "spend less time",
-                    "vi": "dành ít thời gian hơn"
+                    "en": "real-life relationships",
+                    "vi": "các mối quan hệ ngoài đời thực"
+                  },
+                  {
+                    "en": "for many hours",
+                    "vi": "trong nhiều giờ"
+                  },
+                  {
+                    "en": "have less time",
+                    "vi": "có ít thời gian hơn"
+                  },
+                  {
+                    "en": "talk to",
+                    "vi": "trò chuyện với"
                   },
                   {
                     "en": "family members",
-                    "vi": "các thành viên gia đình"
+                    "vi": "các thành viên trong gia đình"
                   },
                   {
-                    "en": "talk face to face",
-                    "vi": "trò chuyện trực tiếp"
+                    "en": "meet friends",
+                    "vi": "gặp gỡ bạn bè"
                   },
                   {
-                    "en": "share daily activities",
-                    "vi": "chia sẻ các hoạt động hằng ngày"
+                    "en": "take part in",
+                    "vi": "tham gia"
+                  },
+                  {
+                    "en": "social activities",
+                    "vi": "các hoạt động xã hội"
+                  },
+                  {
+                    "en": "spend time doing something",
+                    "vi": "dành thời gian làm gì"
+                  },
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp"
+                  },
+                  {
+                    "en": "have difficulty doing something",
+                    "vi": "gặp khó khăn khi làm gì"
+                  },
+                  {
+                    "en": "develop",
+                    "vi": "phát triển"
+                  },
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 04: QUẢN LÝ THỜI GIAN KÉM (POOR TIME MANAGEMENT)",
-                "point_en": "Failing to control gaming time can make it difficult for players to manage their daily activities.",
-                "point_vi": "Việc không kiểm soát thời gian chơi game có thể khiến người chơi khó quản lý các hoạt động hằng ngày.",
+                "title": "LÝ DO ĐỒNG Ý 04: KHIẾN NGƯỜI CHƠI TIẾP XÚC VỚI NỘI DUNG BẠO LỰC VÀ KHÔNG PHÙ HỢP",
+                "point_vi": "Một số trò chơi điện tử có thể khiến người chơi tiếp xúc với nội dung bạo lực và không phù hợp.",
+                "point_en": "Some computer games can expose players to violent and inappropriate content.",
                 "point_collocations": [
                   {
-                    "en": "control gaming time",
-                    "vi": "kiểm soát thời gian chơi game"
+                    "en": "expose somebody to",
+                    "vi": "khiến ai tiếp xúc với"
                   },
                   {
-                    "en": "manage their daily activities",
-                    "vi": "quản lý các hoạt động hằng ngày"
+                    "en": "violent content",
+                    "vi": "nội dung bạo lực"
+                  },
+                  {
+                    "en": "inappropriate content",
+                    "vi": "nội dung không phù hợp"
                   }
                 ],
-                "evidence_en": "Players may spend hours on games and forget about important daily tasks.\nAs a result, they may often put off their work and fail to complete their responsibilities on time.",
-                "evidence_vi": "Người chơi có thể dành hàng giờ cho trò chơi và quên mất những công việc hằng ngày quan trọng.\nĐiều này có thể khiến họ thường xuyên trì hoãn công việc và không hoàn thành trách nhiệm đúng hạn.",
+                "evidence_vi": "Một số trò chơi có hình ảnh đánh nhau và hành vi bạo lực. Trẻ em có thể bắt chước những hành động tiêu cực mà các em nhìn thấy trong trò chơi. Cha mẹ có thể không biết con mình đang chơi những trò chơi nào hoặc tiếp xúc với nội dung gì.",
+                "evidence_en": "Some games contain images of fighting and violent behaviour. Children may copy negative actions they see in games. Parents may not know what games their children are playing or what content they are exposed to.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "spend hours on games",
-                      "vi": "dành hàng giờ cho trò chơi"
+                      "en": "contain",
+                      "vi": "chứa đựng"
                     },
                     {
-                      "en": "important daily tasks",
-                      "vi": "những công việc hằng ngày quan trọng"
+                      "en": "images of fighting",
+                      "vi": "hình ảnh đánh nhau"
+                    },
+                    {
+                      "en": "violent behaviour",
+                      "vi": "hành vi bạo lực"
+                    },
+                    {
+                      "en": "violent content",
+                      "vi": "nội dung bạo lực"
                     }
                   ],
                   [
                     {
-                      "en": "put off their work",
-                      "vi": "trì hoãn công việc"
+                      "en": "copy",
+                      "vi": "bắt chước"
                     },
                     {
-                      "en": "complete their responsibilities",
-                      "vi": "hoàn thành trách nhiệm"
+                      "en": "negative actions",
+                      "vi": "những hành động tiêu cực"
                     },
                     {
-                      "en": "on time",
-                      "vi": "đúng hạn"
+                      "en": "see in games",
+                      "vi": "nhìn thấy trong trò chơi"
+                    },
+                    {
+                      "en": "influence behaviour",
+                      "vi": "ảnh hưởng đến hành vi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "be aware of",
+                      "vi": "nhận thức được"
+                    },
+                    {
+                      "en": "be exposed to",
+                      "vi": "tiếp xúc với"
+                    },
+                    {
+                      "en": "content",
+                      "vi": "nội dung"
+                    },
+                    {
+                      "en": "children's activities",
+                      "vi": "hoạt động của trẻ"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "control gaming time",
-                    "vi": "kiểm soát thời gian chơi game"
+                    "en": "expose somebody to",
+                    "vi": "khiến ai tiếp xúc với"
                   },
                   {
-                    "en": "manage their daily activities",
-                    "vi": "quản lý các hoạt động hằng ngày"
+                    "en": "violent content",
+                    "vi": "nội dung bạo lực"
                   },
                   {
-                    "en": "spend hours on games",
-                    "vi": "dành hàng giờ cho trò chơi"
+                    "en": "inappropriate content",
+                    "vi": "nội dung không phù hợp"
                   },
                   {
-                    "en": "important daily tasks",
-                    "vi": "những công việc hằng ngày quan trọng"
+                    "en": "contain",
+                    "vi": "chứa đựng"
                   },
                   {
-                    "en": "put off their work",
-                    "vi": "trì hoãn công việc"
+                    "en": "images of fighting",
+                    "vi": "hình ảnh đánh nhau"
                   },
                   {
-                    "en": "complete their responsibilities",
-                    "vi": "hoàn thành trách nhiệm"
+                    "en": "violent behaviour",
+                    "vi": "hành vi bạo lực"
                   },
                   {
-                    "en": "on time",
-                    "vi": "đúng hạn"
+                    "en": "violent content",
+                    "vi": "nội dung bạo lực"
+                  },
+                  {
+                    "en": "copy",
+                    "vi": "bắt chước"
+                  },
+                  {
+                    "en": "negative actions",
+                    "vi": "những hành động tiêu cực"
+                  },
+                  {
+                    "en": "see in games",
+                    "vi": "nhìn thấy trong trò chơi"
+                  },
+                  {
+                    "en": "influence behaviour",
+                    "vi": "ảnh hưởng đến hành vi"
+                  },
+                  {
+                    "en": "be aware of",
+                    "vi": "nhận thức được"
+                  },
+                  {
+                    "en": "be exposed to",
+                    "vi": "tiếp xúc với"
+                  },
+                  {
+                    "en": "content",
+                    "vi": "nội dung"
+                  },
+                  {
+                    "en": "children's activities",
+                    "vi": "hoạt động của trẻ"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 05: CÁC VẤN ĐỀ VỀ SỨC KHỎE TINH THẦN (MENTAL HEALTH PROBLEMS)",
-                "point_en": "Uncontrolled gaming can have negative effects on players' mental health.",
-                "point_vi": "Việc chơi game thiếu kiểm soát có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần của người chơi.",
+                "title": "LÝ DO ĐỒNG Ý 05: DỄ GÂY NGHIỆN VÀ KHÓ KIỂM SOÁT THỜI GIAN",
+                "point_vi": "Trò chơi điện tử có thể gây nghiện và khiến người chơi khó kiểm soát thời gian của mình.",
+                "point_en": "Computer games can become addictive and make it difficult for players to control their time.",
                 "point_collocations": [
                   {
-                    "en": "uncontrolled gaming",
-                    "vi": "việc chơi game thiếu kiểm soát"
+                    "en": "become addictive",
+                    "vi": "trở nên gây nghiện"
                   },
                   {
-                    "en": "negative effects",
-                    "vi": "ảnh hưởng tiêu cực"
+                    "en": "make it difficult for somebody to",
+                    "vi": "khiến ai khó làm gì"
                   },
                   {
-                    "en": "players' mental health",
-                    "vi": "sức khỏe tinh thần của người chơi"
+                    "en": "control their time",
+                    "vi": "kiểm soát thời gian của mình"
                   }
                 ],
-                "evidence_en": "Players may feel angry or frustrated when they repeatedly lose games.\nSome people may become dependent on games and feel uncomfortable when they cannot play.",
-                "evidence_vi": "Người chơi có thể cảm thấy tức giận hoặc thất vọng khi liên tục thua cuộc trong trò chơi.\nMột số người có thể trở nên phụ thuộc vào trò chơi và cảm thấy khó chịu khi không được chơi.",
+                "evidence_vi": "Một số người chơi muốn tiếp tục chơi để đạt điểm cao hơn hoặc hoàn thành các cấp độ mới. Họ có thể dành nhiều thời gian chơi game ngay cả khi có những công việc quan trọng cần hoàn thành. Một số người cảm thấy khó dừng chơi game và không thể tuân thủ thời gian biểu hằng ngày.",
+                "evidence_en": "Some players want to continue playing to get higher scores or complete new levels. They may spend a lot of time gaming even when they have important tasks to complete. Some people find it difficult to stop playing games and follow their daily schedules.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "angry or frustrated",
-                      "vi": "tức giận hoặc bực bội"
+                      "en": "continue playing",
+                      "vi": "tiếp tục chơi"
                     },
                     {
-                      "en": "repeatedly lose games",
-                      "vi": "liên tục thua cuộc trong game"
+                      "en": "get higher scores",
+                      "vi": "đạt điểm cao hơn"
+                    },
+                    {
+                      "en": "complete new levels",
+                      "vi": "hoàn thành các cấp độ mới"
+                    },
+                    {
+                      "en": "want to",
+                      "vi": "muốn"
                     }
                   ],
                   [
                     {
-                      "en": "become dependent on games",
-                      "vi": "trở nên phụ thuộc vào trò chơi"
+                      "en": "spend time gaming",
+                      "vi": "dành thời gian chơi game"
                     },
                     {
-                      "en": "feel uncomfortable",
-                      "vi": "cảm thấy khó chịu"
+                      "en": "even when",
+                      "vi": "ngay cả khi"
+                    },
+                    {
+                      "en": "important tasks",
+                      "vi": "những nhiệm vụ quan trọng"
+                    },
+                    {
+                      "en": "complete",
+                      "vi": "hoàn thành"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "find it difficult to",
+                      "vi": "cảm thấy khó khăn khi"
+                    },
+                    {
+                      "en": "stop doing something",
+                      "vi": "ngừng làm gì"
+                    },
+                    {
+                      "en": "follow a schedule",
+                      "vi": "tuân thủ thời gian biểu"
+                    },
+                    {
+                      "en": "daily schedule",
+                      "vi": "thời gian biểu hằng ngày"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "uncontrolled gaming",
-                    "vi": "việc chơi game thiếu kiểm soát"
+                    "en": "become addictive",
+                    "vi": "trở nên gây nghiện"
                   },
                   {
-                    "en": "negative effects",
-                    "vi": "ảnh hưởng tiêu cực"
+                    "en": "make it difficult for somebody to",
+                    "vi": "khiến ai khó làm gì"
                   },
                   {
-                    "en": "players' mental health",
-                    "vi": "sức khỏe tinh thần của người chơi"
+                    "en": "control their time",
+                    "vi": "kiểm soát thời gian của mình"
                   },
                   {
-                    "en": "angry or frustrated",
-                    "vi": "tức giận hoặc bực bội"
+                    "en": "continue playing",
+                    "vi": "tiếp tục chơi"
                   },
                   {
-                    "en": "repeatedly lose games",
-                    "vi": "liên tục thua cuộc trong game"
+                    "en": "get higher scores",
+                    "vi": "đạt điểm cao hơn"
                   },
                   {
-                    "en": "become dependent on games",
-                    "vi": "trở nên phụ thuộc vào trò chơi"
+                    "en": "complete new levels",
+                    "vi": "hoàn thành các cấp độ mới"
                   },
                   {
-                    "en": "feel uncomfortable",
-                    "vi": "cảm thấy khó chịu"
+                    "en": "want to",
+                    "vi": "muốn"
+                  },
+                  {
+                    "en": "spend time gaming",
+                    "vi": "dành thời gian chơi game"
+                  },
+                  {
+                    "en": "even when",
+                    "vi": "ngay cả khi"
+                  },
+                  {
+                    "en": "important tasks",
+                    "vi": "những nhiệm vụ quan trọng"
+                  },
+                  {
+                    "en": "complete",
+                    "vi": "hoàn thành"
+                  },
+                  {
+                    "en": "find it difficult to",
+                    "vi": "cảm thấy khó khăn khi"
+                  },
+                  {
+                    "en": "stop doing something",
+                    "vi": "ngừng làm gì"
+                  },
+                  {
+                    "en": "follow a schedule",
+                    "vi": "tuân thủ thời gian biểu"
+                  },
+                  {
+                    "en": "daily schedule",
+                    "vi": "thời gian biểu hằng ngày"
                   }
                 ]
               }
@@ -359480,48 +362202,42 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO ĐỒNG Ý 01: CÁC VẤN ĐỀ VỀ SỨC KHỎE THỂ CHẤT (PHYSICAL HEALTH PROBLEMS)",
-                "point_en": "Playing computer games for long periods can cause serious physical health problems.",
-                "point_vi": "Chơi trò chơi điện tử trong thời gian dài có thể gây ra nhiều vấn đề nghiêm trọng về sức khỏe thể chất.",
+                "title": "LÝ DO ĐỒNG Ý 01: LÀM SUY GIẢM SỨC KHỎE THỂ CHẤT VÀ GÂY VẤN ĐỀ TINH THẦN",
+                "point_vi": "Việc chơi trò chơi điện tử quá mức có thể làm suy giảm sức khỏe thể chất và gây ra các vấn đề về tinh thần.",
+                "point_en": "Excessive gaming can damage physical health and cause various mental health problems.",
                 "point_collocations": [
                   {
-                    "en": "for long periods",
-                    "vi": "trong thời gian dài"
+                    "en": "excessive gaming",
+                    "vi": "việc chơi game quá mức"
                   },
                   {
-                    "en": "serious physical health problems",
-                    "vi": "các vấn đề sức khỏe thể chất nghiêm trọng"
+                    "en": "damage physical health",
+                    "vi": "làm suy giảm sức khỏe thể chất"
+                  },
+                  {
+                    "en": "mental health problems",
+                    "vi": "các vấn đề về sức khỏe tinh thần"
                   }
                 ],
-                "evidence_en": "Staring at bright screens for many hours often leads to eye strain, blurred vision, and frequent headaches.\nSitting in one position for too long also reduces physical activity and raises the risk of weight gain and obesity.\nOver time, an inactive lifestyle can weaken overall fitness and cause back or neck pain.",
-                "evidence_vi": "Nhìn chằm chằm vào màn hình sáng trong nhiều giờ thường gây mỏi mắt, mờ mắt và đau đầu thường xuyên.\nNgồi một chỗ quá lâu cũng làm giảm hoạt động thể chất và tăng nguy cơ tăng cân, béo phì.\nTheo thời gian, lối sống ít vận động có thể làm suy giảm thể lực tổng thể và gây đau lưng hoặc đau cổ.",
+                "evidence_vi": "Việc tiếp xúc với màn hình trong nhiều giờ có thể gây mỏi mắt, đau đầu và làm gián đoạn thói quen ngủ lành mạnh. Lối sống ít vận động do chơi game thường xuyên có thể làm tăng nguy cơ béo phì và các vấn đề sức khỏe lâu dài. Khi người chơi dành quá nhiều thời gian trong thế giới ảo, họ có thể cảm thấy căng thẳng và khó thư giãn trong cuộc sống thực. Về lâu dài, tình trạng thiếu ngủ và căng thẳng kéo dài có thể làm giảm năng lượng và ảnh hưởng tiêu cực đến chất lượng cuộc sống của họ.",
+                "evidence_en": "Spending hours in front of screens can cause eye strain and headaches and disrupt healthy sleeping habits. An inactive lifestyle caused by frequent gaming can increase the risk of obesity and long-term health problems. When players spend too much time in the virtual world, they may feel stressed and find it difficult to relax in real life. In the long term, poor sleep and ongoing stress can lower their energy levels and negatively affect their overall quality of life.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "staring at bright screens",
-                      "vi": "nhìn chằm chằm vào màn hình sáng"
+                      "en": "exposure to screens",
+                      "vi": "sự tiếp xúc với màn hình"
                     },
                     {
-                      "en": "eye strain",
-                      "vi": "mỏi mắt"
+                      "en": "disrupt",
+                      "vi": "làm gián đoạn"
                     },
                     {
-                      "en": "blurred vision",
-                      "vi": "mờ mắt"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "reduces physical activity",
-                      "vi": "làm giảm hoạt động thể chất"
+                      "en": "sleeping habits",
+                      "vi": "thói quen ngủ"
                     },
                     {
-                      "en": "raises the risk",
-                      "vi": "làm tăng nguy cơ"
-                    },
-                    {
-                      "en": "weight gain and obesity",
-                      "vi": "tăng cân và béo phì"
+                      "en": "healthy habits",
+                      "vi": "thói quen lành mạnh"
                     }
                   ],
                   [
@@ -359530,439 +362246,839 @@ const ESSAY_DATA = [
                       "vi": "lối sống ít vận động"
                     },
                     {
-                      "en": "weaken overall fitness",
-                      "vi": "làm suy giảm thể lực tổng thể"
+                      "en": "frequent gaming",
+                      "vi": "việc chơi game thường xuyên"
                     },
                     {
-                      "en": "back or neck pain",
-                      "vi": "đau lưng hoặc đau cổ"
+                      "en": "increase the risk of",
+                      "vi": "làm tăng nguy cơ"
+                    },
+                    {
+                      "en": "obesity",
+                      "vi": "bệnh béo phì"
+                    },
+                    {
+                      "en": "long-term health problems",
+                      "vi": "các vấn đề sức khỏe lâu dài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "virtual world",
+                      "vi": "thế giới ảo"
+                    },
+                    {
+                      "en": "real life",
+                      "vi": "cuộc sống thực"
+                    },
+                    {
+                      "en": "feel stressed",
+                      "vi": "cảm thấy căng thẳng"
+                    },
+                    {
+                      "en": "find it difficult to",
+                      "vi": "cảm thấy khó khăn khi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "in the long term",
+                      "vi": "về lâu dài"
+                    },
+                    {
+                      "en": "poor sleep",
+                      "vi": "tình trạng thiếu ngủ"
+                    },
+                    {
+                      "en": "energy levels",
+                      "vi": "mức năng lượng"
+                    },
+                    {
+                      "en": "overall quality of life",
+                      "vi": "chất lượng cuộc sống nói chung"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "for long periods",
-                    "vi": "trong thời gian dài"
+                    "en": "excessive gaming",
+                    "vi": "việc chơi game quá mức"
                   },
                   {
-                    "en": "serious physical health problems",
-                    "vi": "các vấn đề sức khỏe thể chất nghiêm trọng"
+                    "en": "damage physical health",
+                    "vi": "làm suy giảm sức khỏe thể chất"
                   },
                   {
-                    "en": "staring at bright screens",
-                    "vi": "nhìn chằm chằm vào màn hình sáng"
+                    "en": "mental health problems",
+                    "vi": "các vấn đề về sức khỏe tinh thần"
                   },
                   {
-                    "en": "eye strain",
-                    "vi": "mỏi mắt"
+                    "en": "exposure to screens",
+                    "vi": "sự tiếp xúc với màn hình"
                   },
                   {
-                    "en": "blurred vision",
-                    "vi": "mờ mắt"
+                    "en": "disrupt",
+                    "vi": "làm gián đoạn"
                   },
                   {
-                    "en": "reduces physical activity",
-                    "vi": "làm giảm hoạt động thể chất"
+                    "en": "sleeping habits",
+                    "vi": "thói quen ngủ"
                   },
                   {
-                    "en": "raises the risk",
-                    "vi": "làm tăng nguy cơ"
-                  },
-                  {
-                    "en": "weight gain and obesity",
-                    "vi": "tăng cân và béo phì"
+                    "en": "healthy habits",
+                    "vi": "thói quen lành mạnh"
                   },
                   {
                     "en": "inactive lifestyle",
                     "vi": "lối sống ít vận động"
                   },
                   {
-                    "en": "weaken overall fitness",
-                    "vi": "làm suy giảm thể lực tổng thể"
+                    "en": "frequent gaming",
+                    "vi": "việc chơi game thường xuyên"
                   },
                   {
-                    "en": "back or neck pain",
-                    "vi": "đau lưng hoặc đau cổ"
+                    "en": "increase the risk of",
+                    "vi": "làm tăng nguy cơ"
+                  },
+                  {
+                    "en": "obesity",
+                    "vi": "bệnh béo phì"
+                  },
+                  {
+                    "en": "long-term health problems",
+                    "vi": "các vấn đề sức khỏe lâu dài"
+                  },
+                  {
+                    "en": "virtual world",
+                    "vi": "thế giới ảo"
+                  },
+                  {
+                    "en": "real life",
+                    "vi": "cuộc sống thực"
+                  },
+                  {
+                    "en": "feel stressed",
+                    "vi": "cảm thấy căng thẳng"
+                  },
+                  {
+                    "en": "find it difficult to",
+                    "vi": "cảm thấy khó khăn khi"
+                  },
+                  {
+                    "en": "in the long term",
+                    "vi": "về lâu dài"
+                  },
+                  {
+                    "en": "poor sleep",
+                    "vi": "tình trạng thiếu ngủ"
+                  },
+                  {
+                    "en": "energy levels",
+                    "vi": "mức năng lượng"
+                  },
+                  {
+                    "en": "overall quality of life",
+                    "vi": "chất lượng cuộc sống nói chung"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 02: KẾT QUẢ HỌC TẬP KÉM (POOR ACADEMIC PERFORMANCE)",
-                "point_en": "Excessive gaming can negatively affect students' academic performance.",
-                "point_vi": "Việc chơi game quá mức có thể ảnh hưởng tiêu cực đến kết quả học tập của học sinh, sinh viên.",
+                "title": "LÝ DO ĐỒNG Ý 02: LÀM GIẢM HIỆU QUẢ HỌC TẬP DO MẤT TẬP TRUNG VÀ QUẢN LÝ THỜI GIAN KÉM",
+                "point_vi": "Việc chơi game quá mức có thể làm giảm hiệu quả học tập do học sinh mất tập trung và không quản lý tốt thời gian.",
+                "point_en": "Excessive gaming can reduce academic performance because students lose concentration and fail to manage their time effectively.",
                 "point_collocations": [
                   {
-                    "en": "excessive gaming",
-                    "vi": "việc chơi game quá mức"
+                    "en": "reduce academic performance",
+                    "vi": "làm giảm hiệu quả học tập"
                   },
                   {
-                    "en": "negatively affect",
-                    "vi": "ảnh hưởng tiêu cực đến"
+                    "en": "lose concentration",
+                    "vi": "mất tập trung"
                   },
                   {
-                    "en": "students' academic performance",
-                    "vi": "kết quả học tập của học sinh"
+                    "en": "manage their time effectively",
+                    "vi": "quản lý thời gian hiệu quả"
                   }
                 ],
-                "evidence_en": "Many students spend hours playing computer games instead of finishing homework or revising for exams.\nStaying up late to play games also makes them feel tired and lose focus during classes.\nWithout enough study time and concentration, they struggle to understand lessons and earn good grades.",
-                "evidence_vi": "Nhiều học sinh dành hàng giờ chơi trò chơi điện tử thay vì hoàn thành bài tập về nhà hoặc ôn thi.\nThức khuya chơi game cũng khiến các em mệt mỏi và mất tập trung trong giờ học.\nKhi thiếu thời gian học và sự tập trung, các em khó hiểu bài và khó đạt điểm cao.",
+                "evidence_vi": "Khi trò chơi trở thành ưu tiên hàng đầu, học sinh có thể trì hoãn việc học và bỏ bê các nhiệm vụ học tập quan trọng. Việc liên tục kiểm tra trò chơi hoặc nghĩ về các màn chơi tiếp theo có thể làm gián đoạn sự tập trung trong lớp học. Nếu học sinh dành phần lớn thời gian rảnh để chơi game, các em sẽ có ít thời gian hơn để đọc sách, ôn tập và chuẩn bị cho các kỳ thi. Hậu quả là điểm số của học sinh có thể giảm sút và làm hạn chế cơ hội học tập tốt hơn trong tương lai.",
+                "evidence_en": "When gaming becomes a top priority, students may put off studying and neglect important academic tasks. Constantly checking games or thinking about the next levels can interrupt students' concentration in class. If students spend most of their free time gaming, they will have less time to read books, review lessons, and prepare for exams. As a result, their grades may decline and limit their chances of entering better educational programmes in the future.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "finishing homework",
-                      "vi": "hoàn thành bài tập về nhà"
+                      "en": "top priority",
+                      "vi": "ưu tiên hàng đầu"
                     },
                     {
-                      "en": "revising for exams",
-                      "vi": "ôn thi"
+                      "en": "put off",
+                      "vi": "trì hoãn"
+                    },
+                    {
+                      "en": "neglect",
+                      "vi": "bỏ bê"
+                    },
+                    {
+                      "en": "academic tasks",
+                      "vi": "nhiệm vụ học tập"
                     }
                   ],
                   [
                     {
-                      "en": "staying up late",
-                      "vi": "thức khuya"
+                      "en": "constantly",
+                      "vi": "liên tục"
                     },
                     {
-                      "en": "lose focus",
-                      "vi": "mất tập trung"
+                      "en": "check games",
+                      "vi": "kiểm tra trò chơi"
+                    },
+                    {
+                      "en": "the next levels",
+                      "vi": "các màn chơi tiếp theo"
+                    },
+                    {
+                      "en": "interrupt concentration",
+                      "vi": "làm gián đoạn sự tập trung"
                     }
                   ],
                   [
                     {
-                      "en": "study time",
-                      "vi": "thời gian học tập"
+                      "en": "spend most of one's time",
+                      "vi": "dành phần lớn thời gian"
                     },
                     {
-                      "en": "earn good grades",
-                      "vi": "đạt điểm cao"
+                      "en": "free time",
+                      "vi": "thời gian rảnh"
+                    },
+                    {
+                      "en": "review lessons",
+                      "vi": "ôn tập bài học"
+                    },
+                    {
+                      "en": "prepare for exams",
+                      "vi": "chuẩn bị cho kỳ thi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "as a result",
+                      "vi": "hậu quả là"
+                    },
+                    {
+                      "en": "grades may decline",
+                      "vi": "điểm số có thể giảm sút"
+                    },
+                    {
+                      "en": "limit their chances",
+                      "vi": "hạn chế cơ hội của họ"
+                    },
+                    {
+                      "en": "educational programmes",
+                      "vi": "các chương trình học tập"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "excessive gaming",
-                    "vi": "việc chơi game quá mức"
+                    "en": "reduce academic performance",
+                    "vi": "làm giảm hiệu quả học tập"
                   },
                   {
-                    "en": "negatively affect",
-                    "vi": "ảnh hưởng tiêu cực đến"
-                  },
-                  {
-                    "en": "students' academic performance",
-                    "vi": "kết quả học tập của học sinh"
-                  },
-                  {
-                    "en": "finishing homework",
-                    "vi": "hoàn thành bài tập về nhà"
-                  },
-                  {
-                    "en": "revising for exams",
-                    "vi": "ôn thi"
-                  },
-                  {
-                    "en": "staying up late",
-                    "vi": "thức khuya"
-                  },
-                  {
-                    "en": "lose focus",
+                    "en": "lose concentration",
                     "vi": "mất tập trung"
                   },
                   {
-                    "en": "study time",
-                    "vi": "thời gian học tập"
+                    "en": "manage their time effectively",
+                    "vi": "quản lý thời gian hiệu quả"
                   },
                   {
-                    "en": "earn good grades",
-                    "vi": "đạt điểm cao"
+                    "en": "top priority",
+                    "vi": "ưu tiên hàng đầu"
+                  },
+                  {
+                    "en": "put off",
+                    "vi": "trì hoãn"
+                  },
+                  {
+                    "en": "neglect",
+                    "vi": "bỏ bê"
+                  },
+                  {
+                    "en": "academic tasks",
+                    "vi": "nhiệm vụ học tập"
+                  },
+                  {
+                    "en": "constantly",
+                    "vi": "liên tục"
+                  },
+                  {
+                    "en": "check games",
+                    "vi": "kiểm tra trò chơi"
+                  },
+                  {
+                    "en": "the next levels",
+                    "vi": "các màn chơi tiếp theo"
+                  },
+                  {
+                    "en": "interrupt concentration",
+                    "vi": "làm gián đoạn sự tập trung"
+                  },
+                  {
+                    "en": "spend most of one's time",
+                    "vi": "dành phần lớn thời gian"
+                  },
+                  {
+                    "en": "free time",
+                    "vi": "thời gian rảnh"
+                  },
+                  {
+                    "en": "review lessons",
+                    "vi": "ôn tập bài học"
+                  },
+                  {
+                    "en": "prepare for exams",
+                    "vi": "chuẩn bị cho kỳ thi"
+                  },
+                  {
+                    "en": "as a result",
+                    "vi": "hậu quả là"
+                  },
+                  {
+                    "en": "grades may decline",
+                    "vi": "điểm số có thể giảm sút"
+                  },
+                  {
+                    "en": "limit their chances",
+                    "vi": "hạn chế cơ hội của họ"
+                  },
+                  {
+                    "en": "educational programmes",
+                    "vi": "các chương trình học tập"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 03: CÁC MỐI QUAN HỆ XÃ HỘI KÉM GẮN BÓ (WEAKER SOCIAL RELATIONSHIPS)",
-                "point_en": "Spending too much time on computer games can weaken real-life relationships.",
-                "point_vi": "Dành quá nhiều thời gian cho trò chơi điện tử có thể làm suy yếu các mối quan hệ ngoài đời thực.",
+                "title": "LÝ DO ĐỒNG Ý 03: GIẢM TƯƠNG TÁC TRỰC TIẾP VÀ ẢNH HƯỞNG CÁC MỐI QUAN HỆ CÁ NHÂN",
+                "point_vi": "Việc dành quá nhiều thời gian cho trò chơi điện tử có thể làm giảm sự tương tác trực tiếp và ảnh hưởng đến các mối quan hệ cá nhân.",
+                "point_en": "Spending excessive time on computer games can reduce face-to-face interaction and damage personal relationships.",
                 "point_collocations": [
                   {
-                    "en": "computer games",
-                    "vi": "trò chơi điện tử"
+                    "en": "spending excessive time on",
+                    "vi": "dành quá nhiều thời gian cho"
                   },
                   {
-                    "en": "weaken real-life relationships",
-                    "vi": "làm suy yếu các mối quan hệ ngoài đời thực"
+                    "en": "reduce face-to-face interaction",
+                    "vi": "giảm sự tương tác trực tiếp"
+                  },
+                  {
+                    "en": "damage personal relationships",
+                    "vi": "ảnh hưởng xấu đến mối quan hệ cá nhân"
                   }
                 ],
-                "evidence_en": "Heavy gamers often stay inside their rooms and spend much less time with family members and close friends.\nThey miss out on face-to-face conversations, family meals, and shared outdoor activities.\nGradually, this lack of real interaction can create emotional distance and weaken family bonds.",
-                "evidence_vi": "Những người chơi game nhiều thường ở lì trong phòng và dành ít thời gian hơn hẳn cho gia đình và bạn bè thân thiết.\nHọ bỏ lỡ những cuộc trò chuyện trực tiếp, bữa cơm gia đình và các hoạt động ngoài trời cùng nhau.\nDần dần, sự thiếu tương tác thực tế này có thể tạo ra khoảng cách tình cảm và làm suy yếu sự gắn kết gia đình.",
+                "evidence_vi": "Người chơi có thể ưu tiên các hoạt động trực tuyến hơn những cuộc trò chuyện trực tiếp với người thân và bạn bè. Việc thiếu tương tác xã hội thường xuyên có thể khiến một số người cảm thấy cô đơn và bị cô lập khỏi cộng đồng. Những người ít tham gia các hoạt động ngoài đời thực có thể bỏ lỡ cơ hội xây dựng tình bạn và học cách giao tiếp hiệu quả. Theo thời gian, sự xa cách này có thể tạo ra hiểu lầm trong gia đình và khiến các mối quan hệ thân thiết dần trở nên lỏng lẻo.",
+                "evidence_en": "Players may prioritise online activities over face-to-face conversations with family members and friends. A lack of regular social interaction can make some people feel lonely and isolated from their communities. People who rarely join real-life activities may miss opportunities to build friendships and learn how to communicate effectively. Over time, this growing distance can cause misunderstandings within families and make close relationships gradually weaker.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "heavy gamers",
-                      "vi": "người chơi game nhiều"
+                      "en": "prioritise",
+                      "vi": "ưu tiên"
                     },
                     {
-                      "en": "family members",
-                      "vi": "thành viên gia đình"
-                    },
-                    {
-                      "en": "close friends",
-                      "vi": "bạn bè thân thiết"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "miss out on",
-                      "vi": "bỏ lỡ"
+                      "en": "online activities",
+                      "vi": "các hoạt động trực tuyến"
                     },
                     {
                       "en": "face-to-face conversations",
                       "vi": "những cuộc trò chuyện trực tiếp"
                     },
                     {
-                      "en": "shared outdoor activities",
-                      "vi": "các hoạt động ngoài trời chung"
+                      "en": "family members",
+                      "vi": "các thành viên trong gia đình"
                     }
                   ],
                   [
                     {
-                      "en": "real interaction",
-                      "vi": "tương tác thực tế"
+                      "en": "a lack of",
+                      "vi": "sự thiếu hụt"
                     },
                     {
-                      "en": "emotional distance",
-                      "vi": "khoảng cách tình cảm"
+                      "en": "regular social interaction",
+                      "vi": "tương tác xã hội thường xuyên"
                     },
                     {
-                      "en": "weaken family bonds",
-                      "vi": "làm suy yếu sự gắn kết gia đình"
+                      "en": "lonely",
+                      "vi": "cô đơn"
+                    },
+                    {
+                      "en": "isolated from",
+                      "vi": "bị cô lập khỏi"
+                    },
+                    {
+                      "en": "community",
+                      "vi": "cộng đồng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "rarely",
+                      "vi": "hiếm khi"
+                    },
+                    {
+                      "en": "miss opportunities",
+                      "vi": "bỏ lỡ cơ hội"
+                    },
+                    {
+                      "en": "build friendships",
+                      "vi": "xây dựng tình bạn"
+                    },
+                    {
+                      "en": "communicate effectively",
+                      "vi": "giao tiếp hiệu quả"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "over time",
+                      "vi": "theo thời gian"
+                    },
+                    {
+                      "en": "growing distance",
+                      "vi": "sự xa cách ngày càng lớn"
+                    },
+                    {
+                      "en": "cause misunderstandings",
+                      "vi": "gây ra hiểu lầm"
+                    },
+                    {
+                      "en": "close relationships",
+                      "vi": "các mối quan hệ thân thiết"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "computer games",
-                    "vi": "trò chơi điện tử"
+                    "en": "spending excessive time on",
+                    "vi": "dành quá nhiều thời gian cho"
                   },
                   {
-                    "en": "weaken real-life relationships",
-                    "vi": "làm suy yếu các mối quan hệ ngoài đời thực"
+                    "en": "reduce face-to-face interaction",
+                    "vi": "giảm sự tương tác trực tiếp"
                   },
                   {
-                    "en": "heavy gamers",
-                    "vi": "người chơi game nhiều"
+                    "en": "damage personal relationships",
+                    "vi": "ảnh hưởng xấu đến mối quan hệ cá nhân"
                   },
                   {
-                    "en": "family members",
-                    "vi": "thành viên gia đình"
+                    "en": "prioritise",
+                    "vi": "ưu tiên"
                   },
                   {
-                    "en": "close friends",
-                    "vi": "bạn bè thân thiết"
-                  },
-                  {
-                    "en": "miss out on",
-                    "vi": "bỏ lỡ"
+                    "en": "online activities",
+                    "vi": "các hoạt động trực tuyến"
                   },
                   {
                     "en": "face-to-face conversations",
                     "vi": "những cuộc trò chuyện trực tiếp"
                   },
                   {
-                    "en": "shared outdoor activities",
-                    "vi": "các hoạt động ngoài trời chung"
+                    "en": "family members",
+                    "vi": "các thành viên trong gia đình"
                   },
                   {
-                    "en": "real interaction",
-                    "vi": "tương tác thực tế"
+                    "en": "a lack of",
+                    "vi": "sự thiếu hụt"
                   },
                   {
-                    "en": "emotional distance",
-                    "vi": "khoảng cách tình cảm"
+                    "en": "regular social interaction",
+                    "vi": "tương tác xã hội thường xuyên"
                   },
                   {
-                    "en": "weaken family bonds",
-                    "vi": "làm suy yếu sự gắn kết gia đình"
+                    "en": "lonely",
+                    "vi": "cô đơn"
+                  },
+                  {
+                    "en": "isolated from",
+                    "vi": "bị cô lập khỏi"
+                  },
+                  {
+                    "en": "community",
+                    "vi": "cộng đồng"
+                  },
+                  {
+                    "en": "rarely",
+                    "vi": "hiếm khi"
+                  },
+                  {
+                    "en": "miss opportunities",
+                    "vi": "bỏ lỡ cơ hội"
+                  },
+                  {
+                    "en": "build friendships",
+                    "vi": "xây dựng tình bạn"
+                  },
+                  {
+                    "en": "communicate effectively",
+                    "vi": "giao tiếp hiệu quả"
+                  },
+                  {
+                    "en": "over time",
+                    "vi": "theo thời gian"
+                  },
+                  {
+                    "en": "growing distance",
+                    "vi": "sự xa cách ngày càng lớn"
+                  },
+                  {
+                    "en": "cause misunderstandings",
+                    "vi": "gây ra hiểu lầm"
+                  },
+                  {
+                    "en": "close relationships",
+                    "vi": "các mối quan hệ thân thiết"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 04: QUẢN LÝ THỜI GIAN KÉM (POOR TIME MANAGEMENT)",
-                "point_en": "Failing to control gaming habits makes it hard for players to manage their daily schedules.",
-                "point_vi": "Không kiểm soát được thói quen chơi game khiến người chơi khó sắp xếp lịch trình hằng ngày.",
+                "title": "LÝ DO ĐỒNG Ý 04: NỘI DUNG BẠO LỰC ẢNH HƯỞNG TIÊU CỰC ĐẾN NHẬN THỨC VÀ HÀNH VI NGƯỜI TRẺ",
+                "point_vi": "Việc tiếp xúc thường xuyên với nội dung bạo lực trong một số trò chơi có thể ảnh hưởng tiêu cực đến nhận thức và hành vi của người chơi trẻ tuổi.",
+                "point_en": "Frequent exposure to violent content in some games can negatively influence the attitudes and behaviour of young players.",
                 "point_collocations": [
                   {
-                    "en": "control gaming habits",
-                    "vi": "kiểm soát thói quen chơi game"
+                    "en": "frequent exposure to",
+                    "vi": "việc tiếp xúc thường xuyên với"
                   },
                   {
-                    "en": "manage their daily schedules",
-                    "vi": "sắp xếp lịch trình hằng ngày"
+                    "en": "violent content",
+                    "vi": "nội dung bạo lực"
+                  },
+                  {
+                    "en": "attitudes and behaviour",
+                    "vi": "nhận thức và hành vi"
                   }
                 ],
-                "evidence_en": "Players easily lose track of time while trying to complete another level or match.\nAs a result, they frequently put off important chores, schoolwork, or workplace deadlines.\nOver time, poor time management reduces productivity and causes unnecessary stress.",
-                "evidence_vi": "Người chơi dễ dàng quên mất thời gian khi cố gắng vượt qua thêm một màn chơi hoặc trận đấu nữa.\nKết quả là họ thường xuyên trì hoãn việc nhà, bài vở hoặc hạn chót công việc.\nTheo thời gian, việc quản lý thời gian kém làm giảm hiệu suất và gây ra căng thẳng không đáng có.",
+                "evidence_vi": "Trẻ em chưa có đủ kinh nghiệm để đánh giá chính xác các tình huống bạo lực, vì vậy các em có thể hiểu sai những hành động này. Một số người chơi trẻ tuổi có thể coi hành vi hung hăng trong trò chơi là bình thường và áp dụng cách cư xử tương tự trong cuộc sống. Nếu cha mẹ không kiểm soát nội dung trò chơi, trẻ em có thể tiếp xúc với những hình ảnh hoặc thông tin không phù hợp với độ tuổi. Vì vậy, việc thiếu sự kiểm soát nội dung có thể làm tăng nguy cơ hình thành những hành vi tiêu cực ở trẻ em và thanh thiếu niên.",
+                "evidence_en": "Children may not have enough experience to judge violent situations properly, so they may misunderstand these actions. Some young players may consider aggressive behaviour in games normal and adopt similar attitudes in real life. If parents do not monitor game content, children may encounter images or information that are unsuitable for their age. Therefore, a lack of content control can increase the risk of negative behaviours developing among children and teenagers.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "lose track of time",
-                      "vi": "quên mất thời gian"
+                      "en": "exposure to violence",
+                      "vi": "sự tiếp xúc với bạo lực"
                     },
                     {
-                      "en": "complete another level",
-                      "vi": "vượt qua màn chơi khác"
+                      "en": "judge",
+                      "vi": "đánh giá"
+                    },
+                    {
+                      "en": "properly",
+                      "vi": "một cách chính xác"
+                    },
+                    {
+                      "en": "misunderstand",
+                      "vi": "hiểu sai"
                     }
                   ],
                   [
                     {
-                      "en": "put off important chores",
-                      "vi": "trì hoãn việc nhà quan trọng"
+                      "en": "aggressive behaviour",
+                      "vi": "hành vi hung hăng"
                     },
                     {
-                      "en": "workplace deadlines",
-                      "vi": "hạn chót công việc"
+                      "en": "consider something normal",
+                      "vi": "xem điều gì là bình thường"
+                    },
+                    {
+                      "en": "adopt",
+                      "vi": "tiếp nhận, áp dụng"
+                    },
+                    {
+                      "en": "similar attitudes",
+                      "vi": "thái độ tương tự"
                     }
                   ],
                   [
                     {
-                      "en": "poor time management",
-                      "vi": "quản lý thời gian kém"
+                      "en": "monitor",
+                      "vi": "giám sát"
                     },
                     {
-                      "en": "reduces productivity",
-                      "vi": "làm giảm năng suất"
+                      "en": "encounter",
+                      "vi": "bắt gặp, tiếp xúc với"
                     },
                     {
-                      "en": "unnecessary stress",
-                      "vi": "căng thẳng không đáng có"
+                      "en": "unsuitable for",
+                      "vi": "không phù hợp với"
+                    },
+                    {
+                      "en": "age-appropriate",
+                      "vi": "phù hợp với độ tuổi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "content control",
+                      "vi": "sự kiểm soát nội dung"
+                    },
+                    {
+                      "en": "increase the risk of",
+                      "vi": "làm tăng nguy cơ"
+                    },
+                    {
+                      "en": "negative behaviours",
+                      "vi": "những hành vi tiêu cực"
+                    },
+                    {
+                      "en": "children and teenagers",
+                      "vi": "trẻ em và thanh thiếu niên"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "control gaming habits",
-                    "vi": "kiểm soát thói quen chơi game"
+                    "en": "frequent exposure to",
+                    "vi": "việc tiếp xúc thường xuyên với"
                   },
                   {
-                    "en": "manage their daily schedules",
-                    "vi": "sắp xếp lịch trình hằng ngày"
+                    "en": "violent content",
+                    "vi": "nội dung bạo lực"
                   },
                   {
-                    "en": "lose track of time",
-                    "vi": "quên mất thời gian"
+                    "en": "attitudes and behaviour",
+                    "vi": "nhận thức và hành vi"
                   },
                   {
-                    "en": "complete another level",
-                    "vi": "vượt qua màn chơi khác"
+                    "en": "exposure to violence",
+                    "vi": "sự tiếp xúc với bạo lực"
                   },
                   {
-                    "en": "put off important chores",
-                    "vi": "trì hoãn việc nhà quan trọng"
+                    "en": "judge",
+                    "vi": "đánh giá"
                   },
                   {
-                    "en": "workplace deadlines",
-                    "vi": "hạn chót công việc"
+                    "en": "properly",
+                    "vi": "một cách chính xác"
                   },
                   {
-                    "en": "poor time management",
-                    "vi": "quản lý thời gian kém"
+                    "en": "misunderstand",
+                    "vi": "hiểu sai"
                   },
                   {
-                    "en": "reduces productivity",
-                    "vi": "làm giảm năng suất"
+                    "en": "aggressive behaviour",
+                    "vi": "hành vi hung hăng"
                   },
                   {
-                    "en": "unnecessary stress",
-                    "vi": "căng thẳng không đáng có"
+                    "en": "consider something normal",
+                    "vi": "xem điều gì là bình thường"
+                  },
+                  {
+                    "en": "adopt",
+                    "vi": "tiếp nhận, áp dụng"
+                  },
+                  {
+                    "en": "similar attitudes",
+                    "vi": "thái độ tương tự"
+                  },
+                  {
+                    "en": "monitor",
+                    "vi": "giám sát"
+                  },
+                  {
+                    "en": "encounter",
+                    "vi": "bắt gặp, tiếp xúc với"
+                  },
+                  {
+                    "en": "unsuitable for",
+                    "vi": "không phù hợp với"
+                  },
+                  {
+                    "en": "age-appropriate",
+                    "vi": "phù hợp với độ tuổi"
+                  },
+                  {
+                    "en": "content control",
+                    "vi": "sự kiểm soát nội dung"
+                  },
+                  {
+                    "en": "increase the risk of",
+                    "vi": "làm tăng nguy cơ"
+                  },
+                  {
+                    "en": "negative behaviours",
+                    "vi": "những hành vi tiêu cực"
+                  },
+                  {
+                    "en": "children and teenagers",
+                    "vi": "trẻ em và thanh thiếu niên"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 05: CÁC VẤN ĐỀ VỀ SỨC KHỎE TINH THẦN (MENTAL HEALTH PROBLEMS)",
-                "point_en": "Uncontrolled gaming can negatively affect players' mental health and emotions.",
-                "point_vi": "Việc chơi game thiếu kiểm soát có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần và cảm xúc của người chơi.",
+                "title": "LÝ DO ĐỒNG Ý 05: CHƠI GAME KHÔNG KIỂM SOÁT DẪN ĐẾN PHỤ THUỘC VÀ BỎ BÊ TRÁCH NHIỆM",
+                "point_vi": "Việc chơi game không kiểm soát có thể dẫn đến sự phụ thuộc và khiến người chơi bỏ bê các trách nhiệm cá nhân.",
+                "point_en": "Uncontrolled gaming can lead to dependency and cause players to neglect their personal responsibilities.",
                 "point_collocations": [
                   {
                     "en": "uncontrolled gaming",
-                    "vi": "việc chơi game thiếu kiểm soát"
+                    "vi": "chơi game không kiểm soát"
                   },
                   {
-                    "en": "negatively affect",
-                    "vi": "ảnh hưởng tiêu cực đến"
+                    "en": "lead to dependency",
+                    "vi": "dẫn đến sự phụ thuộc"
                   },
                   {
-                    "en": "players' mental health",
-                    "vi": "sức khỏe tinh thần của người chơi"
+                    "en": "neglect personal responsibilities",
+                    "vi": "bỏ bê trách nhiệm cá nhân"
                   }
                 ],
-                "evidence_en": "Competitive players may feel angry, anxious, or frustrated after repeated losses online.\nSome individuals can gradually become dependent on computer games and feel restless when they cannot play.\nIn serious cases, uncontrolled gaming harms emotional balance and daily mood.",
-                "evidence_vi": "Những người chơi mang tính cạnh tranh có thể cảm thấy tức giận, lo âu hoặc bực bội sau những trận thua liên tiếp.\nMột số cá nhân có thể dần phụ thuộc vào trò chơi điện tử và cảm thấy bồn chồn khi không được chơi.\nTrong các trường hợp nghiêm trọng, việc chơi game thiếu kiểm soát làm tổn hại sự cân bằng cảm xúc và tâm trạng hằng ngày.",
+                "evidence_vi": "Những người dành quá nhiều thời gian chơi game có thể dần mất khả năng kiểm soát thói quen giải trí của mình. Khi việc chơi game trở thành một thói quen khó kiểm soát, người chơi có thể bỏ bê việc học, công việc và các nhiệm vụ gia đình. Sự phụ thuộc vào trò chơi điện tử có thể ảnh hưởng đến khả năng quản lý thời gian và duy trì một lối sống cân bằng. Một số người thậm chí còn chi tiêu quá mức cho các vật phẩm trong game và gây ra áp lực tài chính cho bản thân hoặc gia đình.",
+                "evidence_en": "People who spend excessive time gaming may gradually lose control over their entertainment habits. When gaming becomes a difficult habit to control, players may neglect their studies, jobs, and family duties. Dependency on computer games can affect people's ability to manage their time and maintain a balanced lifestyle. Some players even spend excessive money on in-game items and create financial pressure for themselves or their families.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "competitive players",
-                      "vi": "người chơi mang tính cạnh tranh"
+                      "en": "excessive",
+                      "vi": "quá mức"
                     },
                     {
-                      "en": "repeated losses",
-                      "vi": "những trận thua liên tiếp"
+                      "en": "gradually",
+                      "vi": "dần dần"
+                    },
+                    {
+                      "en": "lose control over",
+                      "vi": "mất kiểm soát đối với"
+                    },
+                    {
+                      "en": "entertainment habits",
+                      "vi": "thói quen giải trí"
                     }
                   ],
                   [
                     {
-                      "en": "become dependent on",
-                      "vi": "trở nên phụ thuộc vào"
+                      "en": "become a habit",
+                      "vi": "trở thành một thói quen"
                     },
                     {
-                      "en": "feel restless",
-                      "vi": "cảm thấy bồn chồn"
+                      "en": "difficult to control",
+                      "vi": "khó kiểm soát"
+                    },
+                    {
+                      "en": "neglect",
+                      "vi": "bỏ bê"
+                    },
+                    {
+                      "en": "family duties",
+                      "vi": "trách nhiệm gia đình"
                     }
                   ],
                   [
                     {
-                      "en": "harms emotional balance",
-                      "vi": "làm tổn hại sự cân bằng cảm xúc"
+                      "en": "dependency on",
+                      "vi": "sự phụ thuộc vào"
                     },
                     {
-                      "en": "daily mood",
-                      "vi": "tâm trạng hằng ngày"
+                      "en": "ability to",
+                      "vi": "khả năng"
+                    },
+                    {
+                      "en": "manage time",
+                      "vi": "quản lý thời gian"
+                    },
+                    {
+                      "en": "balanced lifestyle",
+                      "vi": "lối sống cân bằng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "spend excessive money on",
+                      "vi": "chi tiêu quá mức cho"
+                    },
+                    {
+                      "en": "in-game items",
+                      "vi": "các vật phẩm trong game"
+                    },
+                    {
+                      "en": "create financial pressure",
+                      "vi": "gây ra áp lực tài chính"
+                    },
+                    {
+                      "en": "for themselves or their families",
+                      "vi": "cho bản thân hoặc gia đình"
                     }
                   ]
                 ],
                 "collocations": [
                   {
                     "en": "uncontrolled gaming",
-                    "vi": "việc chơi game thiếu kiểm soát"
+                    "vi": "chơi game không kiểm soát"
                   },
                   {
-                    "en": "negatively affect",
-                    "vi": "ảnh hưởng tiêu cực đến"
+                    "en": "lead to dependency",
+                    "vi": "dẫn đến sự phụ thuộc"
                   },
                   {
-                    "en": "players' mental health",
-                    "vi": "sức khỏe tinh thần của người chơi"
+                    "en": "neglect personal responsibilities",
+                    "vi": "bỏ bê trách nhiệm cá nhân"
                   },
                   {
-                    "en": "competitive players",
-                    "vi": "người chơi mang tính cạnh tranh"
+                    "en": "excessive",
+                    "vi": "quá mức"
                   },
                   {
-                    "en": "repeated losses",
-                    "vi": "những trận thua liên tiếp"
+                    "en": "gradually",
+                    "vi": "dần dần"
                   },
                   {
-                    "en": "become dependent on",
-                    "vi": "trở nên phụ thuộc vào"
+                    "en": "lose control over",
+                    "vi": "mất kiểm soát đối với"
                   },
                   {
-                    "en": "feel restless",
-                    "vi": "cảm thấy bồn chồn"
+                    "en": "entertainment habits",
+                    "vi": "thói quen giải trí"
                   },
                   {
-                    "en": "harms emotional balance",
-                    "vi": "làm tổn hại sự cân bằng cảm xúc"
+                    "en": "become a habit",
+                    "vi": "trở thành một thói quen"
                   },
                   {
-                    "en": "daily mood",
-                    "vi": "tâm trạng hằng ngày"
+                    "en": "difficult to control",
+                    "vi": "khó kiểm soát"
+                  },
+                  {
+                    "en": "neglect",
+                    "vi": "bỏ bê"
+                  },
+                  {
+                    "en": "family duties",
+                    "vi": "trách nhiệm gia đình"
+                  },
+                  {
+                    "en": "dependency on",
+                    "vi": "sự phụ thuộc vào"
+                  },
+                  {
+                    "en": "ability to",
+                    "vi": "khả năng"
+                  },
+                  {
+                    "en": "manage time",
+                    "vi": "quản lý thời gian"
+                  },
+                  {
+                    "en": "balanced lifestyle",
+                    "vi": "lối sống cân bằng"
+                  },
+                  {
+                    "en": "spend excessive money on",
+                    "vi": "chi tiêu quá mức cho"
+                  },
+                  {
+                    "en": "in-game items",
+                    "vi": "các vật phẩm trong game"
+                  },
+                  {
+                    "en": "create financial pressure",
+                    "vi": "gây ra áp lực tài chính"
+                  },
+                  {
+                    "en": "for themselves or their families",
+                    "vi": "cho bản thân hoặc gia đình"
                   }
                 ]
               }
@@ -360523,351 +363639,697 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: CÁC VẤN ĐỀ VỀ SỨC KHỎE THỂ CHẤT (PHYSICAL HEALTH PROBLEMS)",
-                    "point_en": "Playing computer games for a long time can cause physical health problems.",
-                    "point_vi": "Chơi trò chơi điện tử trong thời gian dài có thể gây ra các vấn đề về sức khỏe thể chất.",
+                    "title": "LÝ DO ĐỒNG Ý 01: ẢNH HƯỞNG TIÊU CỰC ĐẾN SỨC KHỎE THỂ CHẤT VÀ TINH THẦN",
+                    "point_vi": "Chơi trò chơi điện tử quá nhiều có thể gây ảnh hưởng tiêu cực đến sức khỏe thể chất và tinh thần của con người.",
+                    "point_en": "Excessive gaming can have negative effects on people's physical and mental health.",
                     "point_collocations": [
                       {
-                        "en": "playing computer games",
-                        "vi": "chơi trò chơi điện tử"
+                        "en": "excessive gaming",
+                        "vi": "chơi game quá nhiều"
                       },
                       {
-                        "en": "physical health problems",
-                        "vi": "các vấn đề về sức khỏe thể chất"
+                        "en": "have negative effects on",
+                        "vi": "gây ảnh hưởng tiêu cực đến"
+                      },
+                      {
+                        "en": "physical and mental health",
+                        "vi": "sức khỏe thể chất và tinh thần"
                       }
                     ],
-                    "evidence_en": "Looking at screens for a long time can cause eye strain and headaches.\nSitting for too long reduces physical activity and increases the risk of being overweight or obese.",
-                    "evidence_vi": "Nhìn màn hình trong thời gian dài có thể khiến mắt bị mỏi và gây đau đầu.\nNgồi chơi game quá lâu làm giảm hoạt động thể chất và tăng nguy cơ thừa cân, béo phì.",
+                    "evidence_vi": "Ngồi trước màn hình trong thời gian dài có thể gây mỏi mắt và đau đầu. Chơi game trong nhiều giờ khiến mọi người ít vận động và có thể dẫn đến tăng cân. Một số người thức khuya để chơi game, vì vậy họ không ngủ đủ giấc và cảm thấy mệt mỏi vào ngày hôm sau.",
+                    "evidence_en": "Sitting in front of a screen for long periods can cause eye strain and headaches. Playing games for many hours makes people less physically active and can lead to weight gain. Some people stay up late playing games, so they do not get enough sleep and feel tired the next day.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "looking at screens",
-                          "vi": "nhìn màn hình"
+                          "en": "sit in front of a screen",
+                          "vi": "ngồi trước màn hình"
                         },
                         {
-                          "en": "eye strain and headaches",
-                          "vi": "mỏi mắt và đau đầu"
+                          "en": "for long periods",
+                          "vi": "trong thời gian dài"
+                        },
+                        {
+                          "en": "eye strain",
+                          "vi": "tình trạng mỏi mắt"
+                        },
+                        {
+                          "en": "headaches",
+                          "vi": "chứng đau đầu"
                         }
                       ],
                       [
                         {
-                          "en": "reduces physical activity",
-                          "vi": "làm giảm hoạt động thể chất"
+                          "en": "physically active",
+                          "vi": "năng động về thể chất"
                         },
                         {
-                          "en": "increases the risk",
-                          "vi": "làm tăng nguy cơ"
+                          "en": "less active",
+                          "vi": "ít vận động hơn"
                         },
                         {
-                          "en": "overweight or obese",
-                          "vi": "thừa cân hoặc béo phì"
+                          "en": "lead to",
+                          "vi": "dẫn đến"
+                        },
+                        {
+                          "en": "weight gain",
+                          "vi": "tăng cân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "stay up late",
+                          "vi": "thức khuya"
+                        },
+                        {
+                          "en": "get enough sleep",
+                          "vi": "ngủ đủ giấc"
+                        },
+                        {
+                          "en": "feel tired",
+                          "vi": "cảm thấy mệt mỏi"
+                        },
+                        {
+                          "en": "the next day",
+                          "vi": "ngày hôm sau"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "playing computer games",
-                        "vi": "chơi trò chơi điện tử"
+                        "en": "excessive gaming",
+                        "vi": "chơi game quá nhiều"
                       },
                       {
-                        "en": "physical health problems",
-                        "vi": "các vấn đề về sức khỏe thể chất"
+                        "en": "have negative effects on",
+                        "vi": "gây ảnh hưởng tiêu cực đến"
                       },
                       {
-                        "en": "looking at screens",
-                        "vi": "nhìn màn hình"
+                        "en": "physical and mental health",
+                        "vi": "sức khỏe thể chất và tinh thần"
                       },
                       {
-                        "en": "eye strain and headaches",
-                        "vi": "mỏi mắt và đau đầu"
+                        "en": "sit in front of a screen",
+                        "vi": "ngồi trước màn hình"
                       },
                       {
-                        "en": "reduces physical activity",
-                        "vi": "làm giảm hoạt động thể chất"
+                        "en": "for long periods",
+                        "vi": "trong thời gian dài"
                       },
                       {
-                        "en": "increases the risk",
-                        "vi": "làm tăng nguy cơ"
+                        "en": "eye strain",
+                        "vi": "tình trạng mỏi mắt"
                       },
                       {
-                        "en": "overweight or obese",
-                        "vi": "thừa cân hoặc béo phì"
+                        "en": "headaches",
+                        "vi": "chứng đau đầu"
+                      },
+                      {
+                        "en": "physically active",
+                        "vi": "năng động về thể chất"
+                      },
+                      {
+                        "en": "less active",
+                        "vi": "ít vận động hơn"
+                      },
+                      {
+                        "en": "lead to",
+                        "vi": "dẫn đến"
+                      },
+                      {
+                        "en": "weight gain",
+                        "vi": "tăng cân"
+                      },
+                      {
+                        "en": "stay up late",
+                        "vi": "thức khuya"
+                      },
+                      {
+                        "en": "get enough sleep",
+                        "vi": "ngủ đủ giấc"
+                      },
+                      {
+                        "en": "feel tired",
+                        "vi": "cảm thấy mệt mỏi"
+                      },
+                      {
+                        "en": "the next day",
+                        "vi": "ngày hôm sau"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 02: KẾT QUẢ HỌC TẬP KÉM (POOR ACADEMIC PERFORMANCE)",
-                    "point_en": "Playing computer games too much can have a negative effect on students' academic performance.",
-                    "point_vi": "Chơi game quá nhiều có thể ảnh hưởng tiêu cực đến kết quả học tập của học sinh, sinh viên.",
+                    "title": "LÝ DO ĐỒNG Ý 02: ẢNH HƯỞNG TIÊU CỰC ĐẾN KẾT QUẢ HỌC TẬP CỦA HỌC SINH",
+                    "point_vi": "Trò chơi điện tử có thể ảnh hưởng tiêu cực đến kết quả học tập của học sinh.",
+                    "point_en": "Computer games can have a negative effect on students' academic performance.",
                     "point_collocations": [
                       {
-                        "en": "have a negative effect",
-                        "vi": "có ảnh hưởng tiêu cực"
+                        "en": "computer games",
+                        "vi": "trò chơi điện tử"
                       },
                       {
-                        "en": "students' academic performance",
-                        "vi": "kết quả học tập của học sinh"
+                        "en": "have a negative effect on",
+                        "vi": "ảnh hưởng tiêu cực đến"
+                      },
+                      {
+                        "en": "academic performance",
+                        "vi": "kết quả học tập"
                       }
                     ],
-                    "evidence_en": "Students may spend too much time playing games instead of doing their homework or studying for exams.\nWhen they do not have enough time to study, they may find it difficult to understand their lessons and get good grades.",
-                    "evidence_vi": "Học sinh có thể dành nhiều thời gian chơi game thay vì hoàn thành bài tập hoặc ôn bài.\nKhi không có đủ thời gian học tập, họ có thể gặp khó khăn trong việc tiếp thu kiến thức và đạt điểm cao.",
+                    "evidence_vi": "Học sinh dành quá nhiều thời gian chơi game có thể không còn đủ thời gian để hoàn thành bài tập về nhà. Một số học sinh thường nghĩ về trò chơi trong giờ học, vì vậy các em khó tập trung vào bài giảng. Khi học sinh không dành đủ thời gian ôn bài, kết quả kiểm tra của các em có thể bị ảnh hưởng.",
+                    "evidence_en": "When students spend too much time playing games, they may not have enough time to finish their homework. Some students often think about games during lessons, so they find it difficult to concentrate on their lessons. When students do not spend enough time reviewing their lessons, their test results may be affected.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "doing their homework",
-                          "vi": "làm bài tập về nhà"
+                          "en": "spend time doing something",
+                          "vi": "dành thời gian làm gì"
                         },
                         {
-                          "en": "studying for exams",
-                          "vi": "ôn thi"
+                          "en": "have enough time",
+                          "vi": "có đủ thời gian"
+                        },
+                        {
+                          "en": "finish homework",
+                          "vi": "hoàn thành bài tập về nhà"
+                        },
+                        {
+                          "en": "too much time",
+                          "vi": "quá nhiều thời gian"
                         }
                       ],
                       [
                         {
-                          "en": "understand their lessons",
-                          "vi": "hiểu bài học"
+                          "en": "during lessons",
+                          "vi": "trong giờ học"
                         },
                         {
-                          "en": "get good grades",
-                          "vi": "đạt điểm cao"
+                          "en": "think about",
+                          "vi": "nghĩ về"
+                        },
+                        {
+                          "en": "concentrate on",
+                          "vi": "tập trung vào"
+                        },
+                        {
+                          "en": "find it difficult to",
+                          "vi": "cảm thấy khó khăn khi"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "spend time reviewing",
+                          "vi": "dành thời gian ôn tập"
+                        },
+                        {
+                          "en": "review lessons",
+                          "vi": "ôn bài"
+                        },
+                        {
+                          "en": "test results",
+                          "vi": "kết quả kiểm tra"
+                        },
+                        {
+                          "en": "be affected",
+                          "vi": "bị ảnh hưởng"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "have a negative effect",
-                        "vi": "có ảnh hưởng tiêu cực"
+                        "en": "computer games",
+                        "vi": "trò chơi điện tử"
                       },
                       {
-                        "en": "students' academic performance",
-                        "vi": "kết quả học tập của học sinh"
+                        "en": "have a negative effect on",
+                        "vi": "ảnh hưởng tiêu cực đến"
                       },
                       {
-                        "en": "doing their homework",
-                        "vi": "làm bài tập về nhà"
+                        "en": "academic performance",
+                        "vi": "kết quả học tập"
                       },
                       {
-                        "en": "studying for exams",
-                        "vi": "ôn thi"
+                        "en": "spend time doing something",
+                        "vi": "dành thời gian làm gì"
                       },
                       {
-                        "en": "understand their lessons",
-                        "vi": "hiểu bài học"
+                        "en": "have enough time",
+                        "vi": "có đủ thời gian"
                       },
                       {
-                        "en": "get good grades",
-                        "vi": "đạt điểm cao"
+                        "en": "finish homework",
+                        "vi": "hoàn thành bài tập về nhà"
+                      },
+                      {
+                        "en": "too much time",
+                        "vi": "quá nhiều thời gian"
+                      },
+                      {
+                        "en": "during lessons",
+                        "vi": "trong giờ học"
+                      },
+                      {
+                        "en": "think about",
+                        "vi": "nghĩ về"
+                      },
+                      {
+                        "en": "concentrate on",
+                        "vi": "tập trung vào"
+                      },
+                      {
+                        "en": "find it difficult to",
+                        "vi": "cảm thấy khó khăn khi"
+                      },
+                      {
+                        "en": "spend time reviewing",
+                        "vi": "dành thời gian ôn tập"
+                      },
+                      {
+                        "en": "review lessons",
+                        "vi": "ôn bài"
+                      },
+                      {
+                        "en": "test results",
+                        "vi": "kết quả kiểm tra"
+                      },
+                      {
+                        "en": "be affected",
+                        "vi": "bị ảnh hưởng"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 03: CÁC MỐI QUAN HỆ XÃ HỘI KÉM GẮN BÓ (WEAKER SOCIAL RELATIONSHIPS)",
-                    "point_en": "Playing computer games too much can weaken real-life relationships.",
+                    "title": "LÝ DO ĐỒNG Ý 03: LÀM SUY YẾU CÁC MỐI QUAN HỆ NGOÀI ĐỜI THỰC",
                     "point_vi": "Chơi game quá nhiều có thể làm suy yếu các mối quan hệ ngoài đời thực.",
+                    "point_en": "Playing games too much can weaken real-life relationships.",
                     "point_collocations": [
                       {
-                        "en": "playing computer games",
-                        "vi": "chơi trò chơi điện tử"
+                        "en": "play games too much",
+                        "vi": "chơi game quá nhiều"
                       },
                       {
-                        "en": "weaken real-life relationships",
-                        "vi": "làm suy yếu các mối quan hệ ngoài đời thực"
+                        "en": "weaken",
+                        "vi": "làm suy yếu"
+                      },
+                      {
+                        "en": "real-life relationships",
+                        "vi": "các mối quan hệ ngoài đời thực"
                       }
                     ],
-                    "evidence_en": "Gamers may spend less time with their family members and friends.\nThey have fewer chances to talk face to face and share daily activities with people around them.",
-                    "evidence_vi": "Người chơi có thể dành ít thời gian hơn cho gia đình và bạn bè.\nHọ có ít cơ hội trò chuyện trực tiếp và chia sẻ những hoạt động thường ngày với những người xung quanh.",
+                    "evidence_vi": "Những người chơi game trong nhiều giờ thường có ít thời gian trò chuyện với gia đình. Họ có thể dành ít thời gian gặp gỡ bạn bè và tham gia các hoạt động xã hội. Khi ít giao tiếp trực tiếp với người khác, mọi người có thể gặp khó khăn trong việc phát triển kỹ năng giao tiếp.",
+                    "evidence_en": "When people play games for many hours, they often have less time to talk to their families. They may spend less time meeting friends and taking part in social activities. When people have little face-to-face communication, they may have difficulty developing communication skills.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "spend less time",
-                          "vi": "dành ít thời gian hơn"
+                          "en": "for many hours",
+                          "vi": "trong nhiều giờ"
+                        },
+                        {
+                          "en": "have less time",
+                          "vi": "có ít thời gian hơn"
+                        },
+                        {
+                          "en": "talk to",
+                          "vi": "trò chuyện với"
                         },
                         {
                           "en": "family members",
-                          "vi": "các thành viên gia đình"
+                          "vi": "các thành viên trong gia đình"
                         }
                       ],
                       [
                         {
-                          "en": "talk face to face",
-                          "vi": "trò chuyện trực tiếp"
+                          "en": "meet friends",
+                          "vi": "gặp gỡ bạn bè"
                         },
                         {
-                          "en": "share daily activities",
-                          "vi": "chia sẻ các hoạt động hằng ngày"
+                          "en": "take part in",
+                          "vi": "tham gia"
+                        },
+                        {
+                          "en": "social activities",
+                          "vi": "các hoạt động xã hội"
+                        },
+                        {
+                          "en": "spend time doing something",
+                          "vi": "dành thời gian làm gì"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "face-to-face communication",
+                          "vi": "giao tiếp trực tiếp"
+                        },
+                        {
+                          "en": "have difficulty doing something",
+                          "vi": "gặp khó khăn khi làm gì"
+                        },
+                        {
+                          "en": "develop",
+                          "vi": "phát triển"
+                        },
+                        {
+                          "en": "communication skills",
+                          "vi": "kỹ năng giao tiếp"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "playing computer games",
-                        "vi": "chơi trò chơi điện tử"
+                        "en": "play games too much",
+                        "vi": "chơi game quá nhiều"
                       },
                       {
-                        "en": "weaken real-life relationships",
-                        "vi": "làm suy yếu các mối quan hệ ngoài đời thực"
+                        "en": "weaken",
+                        "vi": "làm suy yếu"
                       },
                       {
-                        "en": "spend less time",
-                        "vi": "dành ít thời gian hơn"
+                        "en": "real-life relationships",
+                        "vi": "các mối quan hệ ngoài đời thực"
+                      },
+                      {
+                        "en": "for many hours",
+                        "vi": "trong nhiều giờ"
+                      },
+                      {
+                        "en": "have less time",
+                        "vi": "có ít thời gian hơn"
+                      },
+                      {
+                        "en": "talk to",
+                        "vi": "trò chuyện với"
                       },
                       {
                         "en": "family members",
-                        "vi": "các thành viên gia đình"
+                        "vi": "các thành viên trong gia đình"
                       },
                       {
-                        "en": "talk face to face",
-                        "vi": "trò chuyện trực tiếp"
+                        "en": "meet friends",
+                        "vi": "gặp gỡ bạn bè"
                       },
                       {
-                        "en": "share daily activities",
-                        "vi": "chia sẻ các hoạt động hằng ngày"
+                        "en": "take part in",
+                        "vi": "tham gia"
+                      },
+                      {
+                        "en": "social activities",
+                        "vi": "các hoạt động xã hội"
+                      },
+                      {
+                        "en": "spend time doing something",
+                        "vi": "dành thời gian làm gì"
+                      },
+                      {
+                        "en": "face-to-face communication",
+                        "vi": "giao tiếp trực tiếp"
+                      },
+                      {
+                        "en": "have difficulty doing something",
+                        "vi": "gặp khó khăn khi làm gì"
+                      },
+                      {
+                        "en": "develop",
+                        "vi": "phát triển"
+                      },
+                      {
+                        "en": "communication skills",
+                        "vi": "kỹ năng giao tiếp"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 04: QUẢN LÝ THỜI GIAN KÉM (POOR TIME MANAGEMENT)",
-                    "point_en": "Failing to control gaming time can make it difficult for players to manage their daily activities.",
-                    "point_vi": "Việc không kiểm soát thời gian chơi game có thể khiến người chơi khó quản lý các hoạt động hằng ngày.",
+                    "title": "LÝ DO ĐỒNG Ý 04: KHIẾN NGƯỜI CHƠI TIẾP XÚC VỚI NỘI DUNG BẠO LỰC VÀ KHÔNG PHÙ HỢP",
+                    "point_vi": "Một số trò chơi điện tử có thể khiến người chơi tiếp xúc với nội dung bạo lực và không phù hợp.",
+                    "point_en": "Some computer games can expose players to violent and inappropriate content.",
                     "point_collocations": [
                       {
-                        "en": "control gaming time",
-                        "vi": "kiểm soát thời gian chơi game"
+                        "en": "expose somebody to",
+                        "vi": "khiến ai tiếp xúc với"
                       },
                       {
-                        "en": "manage their daily activities",
-                        "vi": "quản lý các hoạt động hằng ngày"
+                        "en": "violent content",
+                        "vi": "nội dung bạo lực"
+                      },
+                      {
+                        "en": "inappropriate content",
+                        "vi": "nội dung không phù hợp"
                       }
                     ],
-                    "evidence_en": "Players may spend hours on games and forget about important daily tasks.\nAs a result, they may often put off their work and fail to complete their responsibilities on time.",
-                    "evidence_vi": "Người chơi có thể dành hàng giờ cho trò chơi và quên mất những công việc hằng ngày quan trọng.\nĐiều này có thể khiến họ thường xuyên trì hoãn công việc và không hoàn thành trách nhiệm đúng hạn.",
+                    "evidence_vi": "Một số trò chơi có hình ảnh đánh nhau và hành vi bạo lực. Trẻ em có thể bắt chước những hành động tiêu cực mà các em nhìn thấy trong trò chơi. Cha mẹ có thể không biết con mình đang chơi những trò chơi nào hoặc tiếp xúc với nội dung gì.",
+                    "evidence_en": "Some games contain images of fighting and violent behaviour. Children may copy negative actions they see in games. Parents may not know what games their children are playing or what content they are exposed to.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "spend hours on games",
-                          "vi": "dành hàng giờ cho trò chơi"
+                          "en": "contain",
+                          "vi": "chứa đựng"
                         },
                         {
-                          "en": "important daily tasks",
-                          "vi": "những công việc hằng ngày quan trọng"
+                          "en": "images of fighting",
+                          "vi": "hình ảnh đánh nhau"
+                        },
+                        {
+                          "en": "violent behaviour",
+                          "vi": "hành vi bạo lực"
+                        },
+                        {
+                          "en": "violent content",
+                          "vi": "nội dung bạo lực"
                         }
                       ],
                       [
                         {
-                          "en": "put off their work",
-                          "vi": "trì hoãn công việc"
+                          "en": "copy",
+                          "vi": "bắt chước"
                         },
                         {
-                          "en": "complete their responsibilities",
-                          "vi": "hoàn thành trách nhiệm"
+                          "en": "negative actions",
+                          "vi": "những hành động tiêu cực"
                         },
                         {
-                          "en": "on time",
-                          "vi": "đúng hạn"
+                          "en": "see in games",
+                          "vi": "nhìn thấy trong trò chơi"
+                        },
+                        {
+                          "en": "influence behaviour",
+                          "vi": "ảnh hưởng đến hành vi"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "be aware of",
+                          "vi": "nhận thức được"
+                        },
+                        {
+                          "en": "be exposed to",
+                          "vi": "tiếp xúc với"
+                        },
+                        {
+                          "en": "content",
+                          "vi": "nội dung"
+                        },
+                        {
+                          "en": "children's activities",
+                          "vi": "hoạt động của trẻ"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "control gaming time",
-                        "vi": "kiểm soát thời gian chơi game"
+                        "en": "expose somebody to",
+                        "vi": "khiến ai tiếp xúc với"
                       },
                       {
-                        "en": "manage their daily activities",
-                        "vi": "quản lý các hoạt động hằng ngày"
+                        "en": "violent content",
+                        "vi": "nội dung bạo lực"
                       },
                       {
-                        "en": "spend hours on games",
-                        "vi": "dành hàng giờ cho trò chơi"
+                        "en": "inappropriate content",
+                        "vi": "nội dung không phù hợp"
                       },
                       {
-                        "en": "important daily tasks",
-                        "vi": "những công việc hằng ngày quan trọng"
+                        "en": "contain",
+                        "vi": "chứa đựng"
                       },
                       {
-                        "en": "put off their work",
-                        "vi": "trì hoãn công việc"
+                        "en": "images of fighting",
+                        "vi": "hình ảnh đánh nhau"
                       },
                       {
-                        "en": "complete their responsibilities",
-                        "vi": "hoàn thành trách nhiệm"
+                        "en": "violent behaviour",
+                        "vi": "hành vi bạo lực"
                       },
                       {
-                        "en": "on time",
-                        "vi": "đúng hạn"
+                        "en": "violent content",
+                        "vi": "nội dung bạo lực"
+                      },
+                      {
+                        "en": "copy",
+                        "vi": "bắt chước"
+                      },
+                      {
+                        "en": "negative actions",
+                        "vi": "những hành động tiêu cực"
+                      },
+                      {
+                        "en": "see in games",
+                        "vi": "nhìn thấy trong trò chơi"
+                      },
+                      {
+                        "en": "influence behaviour",
+                        "vi": "ảnh hưởng đến hành vi"
+                      },
+                      {
+                        "en": "be aware of",
+                        "vi": "nhận thức được"
+                      },
+                      {
+                        "en": "be exposed to",
+                        "vi": "tiếp xúc với"
+                      },
+                      {
+                        "en": "content",
+                        "vi": "nội dung"
+                      },
+                      {
+                        "en": "children's activities",
+                        "vi": "hoạt động của trẻ"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 05: CÁC VẤN ĐỀ VỀ SỨC KHỎE TINH THẦN (MENTAL HEALTH PROBLEMS)",
-                    "point_en": "Uncontrolled gaming can have negative effects on players' mental health.",
-                    "point_vi": "Việc chơi game thiếu kiểm soát có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần của người chơi.",
+                    "title": "LÝ DO ĐỒNG Ý 05: DỄ GÂY NGHIỆN VÀ KHÓ KIỂM SOÁT THỜI GIAN",
+                    "point_vi": "Trò chơi điện tử có thể gây nghiện và khiến người chơi khó kiểm soát thời gian của mình.",
+                    "point_en": "Computer games can become addictive and make it difficult for players to control their time.",
                     "point_collocations": [
                       {
-                        "en": "uncontrolled gaming",
-                        "vi": "việc chơi game thiếu kiểm soát"
+                        "en": "become addictive",
+                        "vi": "trở nên gây nghiện"
                       },
                       {
-                        "en": "negative effects",
-                        "vi": "ảnh hưởng tiêu cực"
+                        "en": "make it difficult for somebody to",
+                        "vi": "khiến ai khó làm gì"
                       },
                       {
-                        "en": "players' mental health",
-                        "vi": "sức khỏe tinh thần của người chơi"
+                        "en": "control their time",
+                        "vi": "kiểm soát thời gian của mình"
                       }
                     ],
-                    "evidence_en": "Players may feel angry or frustrated when they repeatedly lose games.\nSome people may become dependent on games and feel uncomfortable when they cannot play.",
-                    "evidence_vi": "Người chơi có thể cảm thấy tức giận hoặc thất vọng khi liên tục thua cuộc trong trò chơi.\nMột số người có thể trở nên phụ thuộc vào trò chơi và cảm thấy khó chịu khi không được chơi.",
+                    "evidence_vi": "Một số người chơi muốn tiếp tục chơi để đạt điểm cao hơn hoặc hoàn thành các cấp độ mới. Họ có thể dành nhiều thời gian chơi game ngay cả khi có những công việc quan trọng cần hoàn thành. Một số người cảm thấy khó dừng chơi game và không thể tuân thủ thời gian biểu hằng ngày.",
+                    "evidence_en": "Some players want to continue playing to get higher scores or complete new levels. They may spend a lot of time gaming even when they have important tasks to complete. Some people find it difficult to stop playing games and follow their daily schedules.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "angry or frustrated",
-                          "vi": "tức giận hoặc bực bội"
+                          "en": "continue playing",
+                          "vi": "tiếp tục chơi"
                         },
                         {
-                          "en": "repeatedly lose games",
-                          "vi": "liên tục thua cuộc trong game"
+                          "en": "get higher scores",
+                          "vi": "đạt điểm cao hơn"
+                        },
+                        {
+                          "en": "complete new levels",
+                          "vi": "hoàn thành các cấp độ mới"
+                        },
+                        {
+                          "en": "want to",
+                          "vi": "muốn"
                         }
                       ],
                       [
                         {
-                          "en": "become dependent on games",
-                          "vi": "trở nên phụ thuộc vào trò chơi"
+                          "en": "spend time gaming",
+                          "vi": "dành thời gian chơi game"
                         },
                         {
-                          "en": "feel uncomfortable",
-                          "vi": "cảm thấy khó chịu"
+                          "en": "even when",
+                          "vi": "ngay cả khi"
+                        },
+                        {
+                          "en": "important tasks",
+                          "vi": "những nhiệm vụ quan trọng"
+                        },
+                        {
+                          "en": "complete",
+                          "vi": "hoàn thành"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "find it difficult to",
+                          "vi": "cảm thấy khó khăn khi"
+                        },
+                        {
+                          "en": "stop doing something",
+                          "vi": "ngừng làm gì"
+                        },
+                        {
+                          "en": "follow a schedule",
+                          "vi": "tuân thủ thời gian biểu"
+                        },
+                        {
+                          "en": "daily schedule",
+                          "vi": "thời gian biểu hằng ngày"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "uncontrolled gaming",
-                        "vi": "việc chơi game thiếu kiểm soát"
+                        "en": "become addictive",
+                        "vi": "trở nên gây nghiện"
                       },
                       {
-                        "en": "negative effects",
-                        "vi": "ảnh hưởng tiêu cực"
+                        "en": "make it difficult for somebody to",
+                        "vi": "khiến ai khó làm gì"
                       },
                       {
-                        "en": "players' mental health",
-                        "vi": "sức khỏe tinh thần của người chơi"
+                        "en": "control their time",
+                        "vi": "kiểm soát thời gian của mình"
                       },
                       {
-                        "en": "angry or frustrated",
-                        "vi": "tức giận hoặc bực bội"
+                        "en": "continue playing",
+                        "vi": "tiếp tục chơi"
                       },
                       {
-                        "en": "repeatedly lose games",
-                        "vi": "liên tục thua cuộc trong game"
+                        "en": "get higher scores",
+                        "vi": "đạt điểm cao hơn"
                       },
                       {
-                        "en": "become dependent on games",
-                        "vi": "trở nên phụ thuộc vào trò chơi"
+                        "en": "complete new levels",
+                        "vi": "hoàn thành các cấp độ mới"
                       },
                       {
-                        "en": "feel uncomfortable",
-                        "vi": "cảm thấy khó chịu"
+                        "en": "want to",
+                        "vi": "muốn"
+                      },
+                      {
+                        "en": "spend time gaming",
+                        "vi": "dành thời gian chơi game"
+                      },
+                      {
+                        "en": "even when",
+                        "vi": "ngay cả khi"
+                      },
+                      {
+                        "en": "important tasks",
+                        "vi": "những nhiệm vụ quan trọng"
+                      },
+                      {
+                        "en": "complete",
+                        "vi": "hoàn thành"
+                      },
+                      {
+                        "en": "find it difficult to",
+                        "vi": "cảm thấy khó khăn khi"
+                      },
+                      {
+                        "en": "stop doing something",
+                        "vi": "ngừng làm gì"
+                      },
+                      {
+                        "en": "follow a schedule",
+                        "vi": "tuân thủ thời gian biểu"
+                      },
+                      {
+                        "en": "daily schedule",
+                        "vi": "thời gian biểu hằng ngày"
                       }
                     ]
                   }
@@ -360877,48 +364339,42 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: CÁC VẤN ĐỀ VỀ SỨC KHỎE THỂ CHẤT (PHYSICAL HEALTH PROBLEMS)",
-                    "point_en": "Playing computer games for long periods can cause serious physical health problems.",
-                    "point_vi": "Chơi trò chơi điện tử trong thời gian dài có thể gây ra nhiều vấn đề nghiêm trọng về sức khỏe thể chất.",
+                    "title": "LÝ DO ĐỒNG Ý 01: LÀM SUY GIẢM SỨC KHỎE THỂ CHẤT VÀ GÂY VẤN ĐỀ TINH THẦN",
+                    "point_vi": "Việc chơi trò chơi điện tử quá mức có thể làm suy giảm sức khỏe thể chất và gây ra các vấn đề về tinh thần.",
+                    "point_en": "Excessive gaming can damage physical health and cause various mental health problems.",
                     "point_collocations": [
                       {
-                        "en": "for long periods",
-                        "vi": "trong thời gian dài"
+                        "en": "excessive gaming",
+                        "vi": "việc chơi game quá mức"
                       },
                       {
-                        "en": "serious physical health problems",
-                        "vi": "các vấn đề sức khỏe thể chất nghiêm trọng"
+                        "en": "damage physical health",
+                        "vi": "làm suy giảm sức khỏe thể chất"
+                      },
+                      {
+                        "en": "mental health problems",
+                        "vi": "các vấn đề về sức khỏe tinh thần"
                       }
                     ],
-                    "evidence_en": "Staring at bright screens for many hours often leads to eye strain, blurred vision, and frequent headaches.\nSitting in one position for too long also reduces physical activity and raises the risk of weight gain and obesity.\nOver time, an inactive lifestyle can weaken overall fitness and cause back or neck pain.",
-                    "evidence_vi": "Nhìn chằm chằm vào màn hình sáng trong nhiều giờ thường gây mỏi mắt, mờ mắt và đau đầu thường xuyên.\nNgồi một chỗ quá lâu cũng làm giảm hoạt động thể chất và tăng nguy cơ tăng cân, béo phì.\nTheo thời gian, lối sống ít vận động có thể làm suy giảm thể lực tổng thể và gây đau lưng hoặc đau cổ.",
+                    "evidence_vi": "Việc tiếp xúc với màn hình trong nhiều giờ có thể gây mỏi mắt, đau đầu và làm gián đoạn thói quen ngủ lành mạnh. Lối sống ít vận động do chơi game thường xuyên có thể làm tăng nguy cơ béo phì và các vấn đề sức khỏe lâu dài. Khi người chơi dành quá nhiều thời gian trong thế giới ảo, họ có thể cảm thấy căng thẳng và khó thư giãn trong cuộc sống thực. Về lâu dài, tình trạng thiếu ngủ và căng thẳng kéo dài có thể làm giảm năng lượng và ảnh hưởng tiêu cực đến chất lượng cuộc sống của họ.",
+                    "evidence_en": "Spending hours in front of screens can cause eye strain and headaches and disrupt healthy sleeping habits. An inactive lifestyle caused by frequent gaming can increase the risk of obesity and long-term health problems. When players spend too much time in the virtual world, they may feel stressed and find it difficult to relax in real life. In the long term, poor sleep and ongoing stress can lower their energy levels and negatively affect their overall quality of life.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "staring at bright screens",
-                          "vi": "nhìn chằm chằm vào màn hình sáng"
+                          "en": "exposure to screens",
+                          "vi": "sự tiếp xúc với màn hình"
                         },
                         {
-                          "en": "eye strain",
-                          "vi": "mỏi mắt"
+                          "en": "disrupt",
+                          "vi": "làm gián đoạn"
                         },
                         {
-                          "en": "blurred vision",
-                          "vi": "mờ mắt"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "reduces physical activity",
-                          "vi": "làm giảm hoạt động thể chất"
+                          "en": "sleeping habits",
+                          "vi": "thói quen ngủ"
                         },
                         {
-                          "en": "raises the risk",
-                          "vi": "làm tăng nguy cơ"
-                        },
-                        {
-                          "en": "weight gain and obesity",
-                          "vi": "tăng cân và béo phì"
+                          "en": "healthy habits",
+                          "vi": "thói quen lành mạnh"
                         }
                       ],
                       [
@@ -360927,439 +364383,839 @@ const ESSAY_DATA = [
                           "vi": "lối sống ít vận động"
                         },
                         {
-                          "en": "weaken overall fitness",
-                          "vi": "làm suy giảm thể lực tổng thể"
+                          "en": "frequent gaming",
+                          "vi": "việc chơi game thường xuyên"
                         },
                         {
-                          "en": "back or neck pain",
-                          "vi": "đau lưng hoặc đau cổ"
+                          "en": "increase the risk of",
+                          "vi": "làm tăng nguy cơ"
+                        },
+                        {
+                          "en": "obesity",
+                          "vi": "bệnh béo phì"
+                        },
+                        {
+                          "en": "long-term health problems",
+                          "vi": "các vấn đề sức khỏe lâu dài"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "virtual world",
+                          "vi": "thế giới ảo"
+                        },
+                        {
+                          "en": "real life",
+                          "vi": "cuộc sống thực"
+                        },
+                        {
+                          "en": "feel stressed",
+                          "vi": "cảm thấy căng thẳng"
+                        },
+                        {
+                          "en": "find it difficult to",
+                          "vi": "cảm thấy khó khăn khi"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "in the long term",
+                          "vi": "về lâu dài"
+                        },
+                        {
+                          "en": "poor sleep",
+                          "vi": "tình trạng thiếu ngủ"
+                        },
+                        {
+                          "en": "energy levels",
+                          "vi": "mức năng lượng"
+                        },
+                        {
+                          "en": "overall quality of life",
+                          "vi": "chất lượng cuộc sống nói chung"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "for long periods",
-                        "vi": "trong thời gian dài"
+                        "en": "excessive gaming",
+                        "vi": "việc chơi game quá mức"
                       },
                       {
-                        "en": "serious physical health problems",
-                        "vi": "các vấn đề sức khỏe thể chất nghiêm trọng"
+                        "en": "damage physical health",
+                        "vi": "làm suy giảm sức khỏe thể chất"
                       },
                       {
-                        "en": "staring at bright screens",
-                        "vi": "nhìn chằm chằm vào màn hình sáng"
+                        "en": "mental health problems",
+                        "vi": "các vấn đề về sức khỏe tinh thần"
                       },
                       {
-                        "en": "eye strain",
-                        "vi": "mỏi mắt"
+                        "en": "exposure to screens",
+                        "vi": "sự tiếp xúc với màn hình"
                       },
                       {
-                        "en": "blurred vision",
-                        "vi": "mờ mắt"
+                        "en": "disrupt",
+                        "vi": "làm gián đoạn"
                       },
                       {
-                        "en": "reduces physical activity",
-                        "vi": "làm giảm hoạt động thể chất"
+                        "en": "sleeping habits",
+                        "vi": "thói quen ngủ"
                       },
                       {
-                        "en": "raises the risk",
-                        "vi": "làm tăng nguy cơ"
-                      },
-                      {
-                        "en": "weight gain and obesity",
-                        "vi": "tăng cân và béo phì"
+                        "en": "healthy habits",
+                        "vi": "thói quen lành mạnh"
                       },
                       {
                         "en": "inactive lifestyle",
                         "vi": "lối sống ít vận động"
                       },
                       {
-                        "en": "weaken overall fitness",
-                        "vi": "làm suy giảm thể lực tổng thể"
+                        "en": "frequent gaming",
+                        "vi": "việc chơi game thường xuyên"
                       },
                       {
-                        "en": "back or neck pain",
-                        "vi": "đau lưng hoặc đau cổ"
+                        "en": "increase the risk of",
+                        "vi": "làm tăng nguy cơ"
+                      },
+                      {
+                        "en": "obesity",
+                        "vi": "bệnh béo phì"
+                      },
+                      {
+                        "en": "long-term health problems",
+                        "vi": "các vấn đề sức khỏe lâu dài"
+                      },
+                      {
+                        "en": "virtual world",
+                        "vi": "thế giới ảo"
+                      },
+                      {
+                        "en": "real life",
+                        "vi": "cuộc sống thực"
+                      },
+                      {
+                        "en": "feel stressed",
+                        "vi": "cảm thấy căng thẳng"
+                      },
+                      {
+                        "en": "find it difficult to",
+                        "vi": "cảm thấy khó khăn khi"
+                      },
+                      {
+                        "en": "in the long term",
+                        "vi": "về lâu dài"
+                      },
+                      {
+                        "en": "poor sleep",
+                        "vi": "tình trạng thiếu ngủ"
+                      },
+                      {
+                        "en": "energy levels",
+                        "vi": "mức năng lượng"
+                      },
+                      {
+                        "en": "overall quality of life",
+                        "vi": "chất lượng cuộc sống nói chung"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 02: KẾT QUẢ HỌC TẬP KÉM (POOR ACADEMIC PERFORMANCE)",
-                    "point_en": "Excessive gaming can negatively affect students' academic performance.",
-                    "point_vi": "Việc chơi game quá mức có thể ảnh hưởng tiêu cực đến kết quả học tập của học sinh, sinh viên.",
+                    "title": "LÝ DO ĐỒNG Ý 02: LÀM GIẢM HIỆU QUẢ HỌC TẬP DO MẤT TẬP TRUNG VÀ QUẢN LÝ THỜI GIAN KÉM",
+                    "point_vi": "Việc chơi game quá mức có thể làm giảm hiệu quả học tập do học sinh mất tập trung và không quản lý tốt thời gian.",
+                    "point_en": "Excessive gaming can reduce academic performance because students lose concentration and fail to manage their time effectively.",
                     "point_collocations": [
                       {
-                        "en": "excessive gaming",
-                        "vi": "việc chơi game quá mức"
+                        "en": "reduce academic performance",
+                        "vi": "làm giảm hiệu quả học tập"
                       },
                       {
-                        "en": "negatively affect",
-                        "vi": "ảnh hưởng tiêu cực đến"
+                        "en": "lose concentration",
+                        "vi": "mất tập trung"
                       },
                       {
-                        "en": "students' academic performance",
-                        "vi": "kết quả học tập của học sinh"
+                        "en": "manage their time effectively",
+                        "vi": "quản lý thời gian hiệu quả"
                       }
                     ],
-                    "evidence_en": "Many students spend hours playing computer games instead of finishing homework or revising for exams.\nStaying up late to play games also makes them feel tired and lose focus during classes.\nWithout enough study time and concentration, they struggle to understand lessons and earn good grades.",
-                    "evidence_vi": "Nhiều học sinh dành hàng giờ chơi trò chơi điện tử thay vì hoàn thành bài tập về nhà hoặc ôn thi.\nThức khuya chơi game cũng khiến các em mệt mỏi và mất tập trung trong giờ học.\nKhi thiếu thời gian học và sự tập trung, các em khó hiểu bài và khó đạt điểm cao.",
+                    "evidence_vi": "Khi trò chơi trở thành ưu tiên hàng đầu, học sinh có thể trì hoãn việc học và bỏ bê các nhiệm vụ học tập quan trọng. Việc liên tục kiểm tra trò chơi hoặc nghĩ về các màn chơi tiếp theo có thể làm gián đoạn sự tập trung trong lớp học. Nếu học sinh dành phần lớn thời gian rảnh để chơi game, các em sẽ có ít thời gian hơn để đọc sách, ôn tập và chuẩn bị cho các kỳ thi. Hậu quả là điểm số của học sinh có thể giảm sút và làm hạn chế cơ hội học tập tốt hơn trong tương lai.",
+                    "evidence_en": "When gaming becomes a top priority, students may put off studying and neglect important academic tasks. Constantly checking games or thinking about the next levels can interrupt students' concentration in class. If students spend most of their free time gaming, they will have less time to read books, review lessons, and prepare for exams. As a result, their grades may decline and limit their chances of entering better educational programmes in the future.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "finishing homework",
-                          "vi": "hoàn thành bài tập về nhà"
+                          "en": "top priority",
+                          "vi": "ưu tiên hàng đầu"
                         },
                         {
-                          "en": "revising for exams",
-                          "vi": "ôn thi"
+                          "en": "put off",
+                          "vi": "trì hoãn"
+                        },
+                        {
+                          "en": "neglect",
+                          "vi": "bỏ bê"
+                        },
+                        {
+                          "en": "academic tasks",
+                          "vi": "nhiệm vụ học tập"
                         }
                       ],
                       [
                         {
-                          "en": "staying up late",
-                          "vi": "thức khuya"
+                          "en": "constantly",
+                          "vi": "liên tục"
                         },
                         {
-                          "en": "lose focus",
-                          "vi": "mất tập trung"
+                          "en": "check games",
+                          "vi": "kiểm tra trò chơi"
+                        },
+                        {
+                          "en": "the next levels",
+                          "vi": "các màn chơi tiếp theo"
+                        },
+                        {
+                          "en": "interrupt concentration",
+                          "vi": "làm gián đoạn sự tập trung"
                         }
                       ],
                       [
                         {
-                          "en": "study time",
-                          "vi": "thời gian học tập"
+                          "en": "spend most of one's time",
+                          "vi": "dành phần lớn thời gian"
                         },
                         {
-                          "en": "earn good grades",
-                          "vi": "đạt điểm cao"
+                          "en": "free time",
+                          "vi": "thời gian rảnh"
+                        },
+                        {
+                          "en": "review lessons",
+                          "vi": "ôn tập bài học"
+                        },
+                        {
+                          "en": "prepare for exams",
+                          "vi": "chuẩn bị cho kỳ thi"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "as a result",
+                          "vi": "hậu quả là"
+                        },
+                        {
+                          "en": "grades may decline",
+                          "vi": "điểm số có thể giảm sút"
+                        },
+                        {
+                          "en": "limit their chances",
+                          "vi": "hạn chế cơ hội của họ"
+                        },
+                        {
+                          "en": "educational programmes",
+                          "vi": "các chương trình học tập"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "excessive gaming",
-                        "vi": "việc chơi game quá mức"
+                        "en": "reduce academic performance",
+                        "vi": "làm giảm hiệu quả học tập"
                       },
                       {
-                        "en": "negatively affect",
-                        "vi": "ảnh hưởng tiêu cực đến"
-                      },
-                      {
-                        "en": "students' academic performance",
-                        "vi": "kết quả học tập của học sinh"
-                      },
-                      {
-                        "en": "finishing homework",
-                        "vi": "hoàn thành bài tập về nhà"
-                      },
-                      {
-                        "en": "revising for exams",
-                        "vi": "ôn thi"
-                      },
-                      {
-                        "en": "staying up late",
-                        "vi": "thức khuya"
-                      },
-                      {
-                        "en": "lose focus",
+                        "en": "lose concentration",
                         "vi": "mất tập trung"
                       },
                       {
-                        "en": "study time",
-                        "vi": "thời gian học tập"
+                        "en": "manage their time effectively",
+                        "vi": "quản lý thời gian hiệu quả"
                       },
                       {
-                        "en": "earn good grades",
-                        "vi": "đạt điểm cao"
+                        "en": "top priority",
+                        "vi": "ưu tiên hàng đầu"
+                      },
+                      {
+                        "en": "put off",
+                        "vi": "trì hoãn"
+                      },
+                      {
+                        "en": "neglect",
+                        "vi": "bỏ bê"
+                      },
+                      {
+                        "en": "academic tasks",
+                        "vi": "nhiệm vụ học tập"
+                      },
+                      {
+                        "en": "constantly",
+                        "vi": "liên tục"
+                      },
+                      {
+                        "en": "check games",
+                        "vi": "kiểm tra trò chơi"
+                      },
+                      {
+                        "en": "the next levels",
+                        "vi": "các màn chơi tiếp theo"
+                      },
+                      {
+                        "en": "interrupt concentration",
+                        "vi": "làm gián đoạn sự tập trung"
+                      },
+                      {
+                        "en": "spend most of one's time",
+                        "vi": "dành phần lớn thời gian"
+                      },
+                      {
+                        "en": "free time",
+                        "vi": "thời gian rảnh"
+                      },
+                      {
+                        "en": "review lessons",
+                        "vi": "ôn tập bài học"
+                      },
+                      {
+                        "en": "prepare for exams",
+                        "vi": "chuẩn bị cho kỳ thi"
+                      },
+                      {
+                        "en": "as a result",
+                        "vi": "hậu quả là"
+                      },
+                      {
+                        "en": "grades may decline",
+                        "vi": "điểm số có thể giảm sút"
+                      },
+                      {
+                        "en": "limit their chances",
+                        "vi": "hạn chế cơ hội của họ"
+                      },
+                      {
+                        "en": "educational programmes",
+                        "vi": "các chương trình học tập"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 03: CÁC MỐI QUAN HỆ XÃ HỘI KÉM GẮN BÓ (WEAKER SOCIAL RELATIONSHIPS)",
-                    "point_en": "Spending too much time on computer games can weaken real-life relationships.",
-                    "point_vi": "Dành quá nhiều thời gian cho trò chơi điện tử có thể làm suy yếu các mối quan hệ ngoài đời thực.",
+                    "title": "LÝ DO ĐỒNG Ý 03: GIẢM TƯƠNG TÁC TRỰC TIẾP VÀ ẢNH HƯỞNG CÁC MỐI QUAN HỆ CÁ NHÂN",
+                    "point_vi": "Việc dành quá nhiều thời gian cho trò chơi điện tử có thể làm giảm sự tương tác trực tiếp và ảnh hưởng đến các mối quan hệ cá nhân.",
+                    "point_en": "Spending excessive time on computer games can reduce face-to-face interaction and damage personal relationships.",
                     "point_collocations": [
                       {
-                        "en": "computer games",
-                        "vi": "trò chơi điện tử"
+                        "en": "spending excessive time on",
+                        "vi": "dành quá nhiều thời gian cho"
                       },
                       {
-                        "en": "weaken real-life relationships",
-                        "vi": "làm suy yếu các mối quan hệ ngoài đời thực"
+                        "en": "reduce face-to-face interaction",
+                        "vi": "giảm sự tương tác trực tiếp"
+                      },
+                      {
+                        "en": "damage personal relationships",
+                        "vi": "ảnh hưởng xấu đến mối quan hệ cá nhân"
                       }
                     ],
-                    "evidence_en": "Heavy gamers often stay inside their rooms and spend much less time with family members and close friends.\nThey miss out on face-to-face conversations, family meals, and shared outdoor activities.\nGradually, this lack of real interaction can create emotional distance and weaken family bonds.",
-                    "evidence_vi": "Những người chơi game nhiều thường ở lì trong phòng và dành ít thời gian hơn hẳn cho gia đình và bạn bè thân thiết.\nHọ bỏ lỡ những cuộc trò chuyện trực tiếp, bữa cơm gia đình và các hoạt động ngoài trời cùng nhau.\nDần dần, sự thiếu tương tác thực tế này có thể tạo ra khoảng cách tình cảm và làm suy yếu sự gắn kết gia đình.",
+                    "evidence_vi": "Người chơi có thể ưu tiên các hoạt động trực tuyến hơn những cuộc trò chuyện trực tiếp với người thân và bạn bè. Việc thiếu tương tác xã hội thường xuyên có thể khiến một số người cảm thấy cô đơn và bị cô lập khỏi cộng đồng. Những người ít tham gia các hoạt động ngoài đời thực có thể bỏ lỡ cơ hội xây dựng tình bạn và học cách giao tiếp hiệu quả. Theo thời gian, sự xa cách này có thể tạo ra hiểu lầm trong gia đình và khiến các mối quan hệ thân thiết dần trở nên lỏng lẻo.",
+                    "evidence_en": "Players may prioritise online activities over face-to-face conversations with family members and friends. A lack of regular social interaction can make some people feel lonely and isolated from their communities. People who rarely join real-life activities may miss opportunities to build friendships and learn how to communicate effectively. Over time, this growing distance can cause misunderstandings within families and make close relationships gradually weaker.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "heavy gamers",
-                          "vi": "người chơi game nhiều"
+                          "en": "prioritise",
+                          "vi": "ưu tiên"
                         },
                         {
-                          "en": "family members",
-                          "vi": "thành viên gia đình"
-                        },
-                        {
-                          "en": "close friends",
-                          "vi": "bạn bè thân thiết"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "miss out on",
-                          "vi": "bỏ lỡ"
+                          "en": "online activities",
+                          "vi": "các hoạt động trực tuyến"
                         },
                         {
                           "en": "face-to-face conversations",
                           "vi": "những cuộc trò chuyện trực tiếp"
                         },
                         {
-                          "en": "shared outdoor activities",
-                          "vi": "các hoạt động ngoài trời chung"
+                          "en": "family members",
+                          "vi": "các thành viên trong gia đình"
                         }
                       ],
                       [
                         {
-                          "en": "real interaction",
-                          "vi": "tương tác thực tế"
+                          "en": "a lack of",
+                          "vi": "sự thiếu hụt"
                         },
                         {
-                          "en": "emotional distance",
-                          "vi": "khoảng cách tình cảm"
+                          "en": "regular social interaction",
+                          "vi": "tương tác xã hội thường xuyên"
                         },
                         {
-                          "en": "weaken family bonds",
-                          "vi": "làm suy yếu sự gắn kết gia đình"
+                          "en": "lonely",
+                          "vi": "cô đơn"
+                        },
+                        {
+                          "en": "isolated from",
+                          "vi": "bị cô lập khỏi"
+                        },
+                        {
+                          "en": "community",
+                          "vi": "cộng đồng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "rarely",
+                          "vi": "hiếm khi"
+                        },
+                        {
+                          "en": "miss opportunities",
+                          "vi": "bỏ lỡ cơ hội"
+                        },
+                        {
+                          "en": "build friendships",
+                          "vi": "xây dựng tình bạn"
+                        },
+                        {
+                          "en": "communicate effectively",
+                          "vi": "giao tiếp hiệu quả"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "over time",
+                          "vi": "theo thời gian"
+                        },
+                        {
+                          "en": "growing distance",
+                          "vi": "sự xa cách ngày càng lớn"
+                        },
+                        {
+                          "en": "cause misunderstandings",
+                          "vi": "gây ra hiểu lầm"
+                        },
+                        {
+                          "en": "close relationships",
+                          "vi": "các mối quan hệ thân thiết"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "computer games",
-                        "vi": "trò chơi điện tử"
+                        "en": "spending excessive time on",
+                        "vi": "dành quá nhiều thời gian cho"
                       },
                       {
-                        "en": "weaken real-life relationships",
-                        "vi": "làm suy yếu các mối quan hệ ngoài đời thực"
+                        "en": "reduce face-to-face interaction",
+                        "vi": "giảm sự tương tác trực tiếp"
                       },
                       {
-                        "en": "heavy gamers",
-                        "vi": "người chơi game nhiều"
+                        "en": "damage personal relationships",
+                        "vi": "ảnh hưởng xấu đến mối quan hệ cá nhân"
                       },
                       {
-                        "en": "family members",
-                        "vi": "thành viên gia đình"
+                        "en": "prioritise",
+                        "vi": "ưu tiên"
                       },
                       {
-                        "en": "close friends",
-                        "vi": "bạn bè thân thiết"
-                      },
-                      {
-                        "en": "miss out on",
-                        "vi": "bỏ lỡ"
+                        "en": "online activities",
+                        "vi": "các hoạt động trực tuyến"
                       },
                       {
                         "en": "face-to-face conversations",
                         "vi": "những cuộc trò chuyện trực tiếp"
                       },
                       {
-                        "en": "shared outdoor activities",
-                        "vi": "các hoạt động ngoài trời chung"
+                        "en": "family members",
+                        "vi": "các thành viên trong gia đình"
                       },
                       {
-                        "en": "real interaction",
-                        "vi": "tương tác thực tế"
+                        "en": "a lack of",
+                        "vi": "sự thiếu hụt"
                       },
                       {
-                        "en": "emotional distance",
-                        "vi": "khoảng cách tình cảm"
+                        "en": "regular social interaction",
+                        "vi": "tương tác xã hội thường xuyên"
                       },
                       {
-                        "en": "weaken family bonds",
-                        "vi": "làm suy yếu sự gắn kết gia đình"
+                        "en": "lonely",
+                        "vi": "cô đơn"
+                      },
+                      {
+                        "en": "isolated from",
+                        "vi": "bị cô lập khỏi"
+                      },
+                      {
+                        "en": "community",
+                        "vi": "cộng đồng"
+                      },
+                      {
+                        "en": "rarely",
+                        "vi": "hiếm khi"
+                      },
+                      {
+                        "en": "miss opportunities",
+                        "vi": "bỏ lỡ cơ hội"
+                      },
+                      {
+                        "en": "build friendships",
+                        "vi": "xây dựng tình bạn"
+                      },
+                      {
+                        "en": "communicate effectively",
+                        "vi": "giao tiếp hiệu quả"
+                      },
+                      {
+                        "en": "over time",
+                        "vi": "theo thời gian"
+                      },
+                      {
+                        "en": "growing distance",
+                        "vi": "sự xa cách ngày càng lớn"
+                      },
+                      {
+                        "en": "cause misunderstandings",
+                        "vi": "gây ra hiểu lầm"
+                      },
+                      {
+                        "en": "close relationships",
+                        "vi": "các mối quan hệ thân thiết"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 04: QUẢN LÝ THỜI GIAN KÉM (POOR TIME MANAGEMENT)",
-                    "point_en": "Failing to control gaming habits makes it hard for players to manage their daily schedules.",
-                    "point_vi": "Không kiểm soát được thói quen chơi game khiến người chơi khó sắp xếp lịch trình hằng ngày.",
+                    "title": "LÝ DO ĐỒNG Ý 04: NỘI DUNG BẠO LỰC ẢNH HƯỞNG TIÊU CỰC ĐẾN NHẬN THỨC VÀ HÀNH VI NGƯỜI TRẺ",
+                    "point_vi": "Việc tiếp xúc thường xuyên với nội dung bạo lực trong một số trò chơi có thể ảnh hưởng tiêu cực đến nhận thức và hành vi của người chơi trẻ tuổi.",
+                    "point_en": "Frequent exposure to violent content in some games can negatively influence the attitudes and behaviour of young players.",
                     "point_collocations": [
                       {
-                        "en": "control gaming habits",
-                        "vi": "kiểm soát thói quen chơi game"
+                        "en": "frequent exposure to",
+                        "vi": "việc tiếp xúc thường xuyên với"
                       },
                       {
-                        "en": "manage their daily schedules",
-                        "vi": "sắp xếp lịch trình hằng ngày"
+                        "en": "violent content",
+                        "vi": "nội dung bạo lực"
+                      },
+                      {
+                        "en": "attitudes and behaviour",
+                        "vi": "nhận thức và hành vi"
                       }
                     ],
-                    "evidence_en": "Players easily lose track of time while trying to complete another level or match.\nAs a result, they frequently put off important chores, schoolwork, or workplace deadlines.\nOver time, poor time management reduces productivity and causes unnecessary stress.",
-                    "evidence_vi": "Người chơi dễ dàng quên mất thời gian khi cố gắng vượt qua thêm một màn chơi hoặc trận đấu nữa.\nKết quả là họ thường xuyên trì hoãn việc nhà, bài vở hoặc hạn chót công việc.\nTheo thời gian, việc quản lý thời gian kém làm giảm hiệu suất và gây ra căng thẳng không đáng có.",
+                    "evidence_vi": "Trẻ em chưa có đủ kinh nghiệm để đánh giá chính xác các tình huống bạo lực, vì vậy các em có thể hiểu sai những hành động này. Một số người chơi trẻ tuổi có thể coi hành vi hung hăng trong trò chơi là bình thường và áp dụng cách cư xử tương tự trong cuộc sống. Nếu cha mẹ không kiểm soát nội dung trò chơi, trẻ em có thể tiếp xúc với những hình ảnh hoặc thông tin không phù hợp với độ tuổi. Vì vậy, việc thiếu sự kiểm soát nội dung có thể làm tăng nguy cơ hình thành những hành vi tiêu cực ở trẻ em và thanh thiếu niên.",
+                    "evidence_en": "Children may not have enough experience to judge violent situations properly, so they may misunderstand these actions. Some young players may consider aggressive behaviour in games normal and adopt similar attitudes in real life. If parents do not monitor game content, children may encounter images or information that are unsuitable for their age. Therefore, a lack of content control can increase the risk of negative behaviours developing among children and teenagers.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "lose track of time",
-                          "vi": "quên mất thời gian"
+                          "en": "exposure to violence",
+                          "vi": "sự tiếp xúc với bạo lực"
                         },
                         {
-                          "en": "complete another level",
-                          "vi": "vượt qua màn chơi khác"
+                          "en": "judge",
+                          "vi": "đánh giá"
+                        },
+                        {
+                          "en": "properly",
+                          "vi": "một cách chính xác"
+                        },
+                        {
+                          "en": "misunderstand",
+                          "vi": "hiểu sai"
                         }
                       ],
                       [
                         {
-                          "en": "put off important chores",
-                          "vi": "trì hoãn việc nhà quan trọng"
+                          "en": "aggressive behaviour",
+                          "vi": "hành vi hung hăng"
                         },
                         {
-                          "en": "workplace deadlines",
-                          "vi": "hạn chót công việc"
+                          "en": "consider something normal",
+                          "vi": "xem điều gì là bình thường"
+                        },
+                        {
+                          "en": "adopt",
+                          "vi": "tiếp nhận, áp dụng"
+                        },
+                        {
+                          "en": "similar attitudes",
+                          "vi": "thái độ tương tự"
                         }
                       ],
                       [
                         {
-                          "en": "poor time management",
-                          "vi": "quản lý thời gian kém"
+                          "en": "monitor",
+                          "vi": "giám sát"
                         },
                         {
-                          "en": "reduces productivity",
-                          "vi": "làm giảm năng suất"
+                          "en": "encounter",
+                          "vi": "bắt gặp, tiếp xúc với"
                         },
                         {
-                          "en": "unnecessary stress",
-                          "vi": "căng thẳng không đáng có"
+                          "en": "unsuitable for",
+                          "vi": "không phù hợp với"
+                        },
+                        {
+                          "en": "age-appropriate",
+                          "vi": "phù hợp với độ tuổi"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "content control",
+                          "vi": "sự kiểm soát nội dung"
+                        },
+                        {
+                          "en": "increase the risk of",
+                          "vi": "làm tăng nguy cơ"
+                        },
+                        {
+                          "en": "negative behaviours",
+                          "vi": "những hành vi tiêu cực"
+                        },
+                        {
+                          "en": "children and teenagers",
+                          "vi": "trẻ em và thanh thiếu niên"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "control gaming habits",
-                        "vi": "kiểm soát thói quen chơi game"
+                        "en": "frequent exposure to",
+                        "vi": "việc tiếp xúc thường xuyên với"
                       },
                       {
-                        "en": "manage their daily schedules",
-                        "vi": "sắp xếp lịch trình hằng ngày"
+                        "en": "violent content",
+                        "vi": "nội dung bạo lực"
                       },
                       {
-                        "en": "lose track of time",
-                        "vi": "quên mất thời gian"
+                        "en": "attitudes and behaviour",
+                        "vi": "nhận thức và hành vi"
                       },
                       {
-                        "en": "complete another level",
-                        "vi": "vượt qua màn chơi khác"
+                        "en": "exposure to violence",
+                        "vi": "sự tiếp xúc với bạo lực"
                       },
                       {
-                        "en": "put off important chores",
-                        "vi": "trì hoãn việc nhà quan trọng"
+                        "en": "judge",
+                        "vi": "đánh giá"
                       },
                       {
-                        "en": "workplace deadlines",
-                        "vi": "hạn chót công việc"
+                        "en": "properly",
+                        "vi": "một cách chính xác"
                       },
                       {
-                        "en": "poor time management",
-                        "vi": "quản lý thời gian kém"
+                        "en": "misunderstand",
+                        "vi": "hiểu sai"
                       },
                       {
-                        "en": "reduces productivity",
-                        "vi": "làm giảm năng suất"
+                        "en": "aggressive behaviour",
+                        "vi": "hành vi hung hăng"
                       },
                       {
-                        "en": "unnecessary stress",
-                        "vi": "căng thẳng không đáng có"
+                        "en": "consider something normal",
+                        "vi": "xem điều gì là bình thường"
+                      },
+                      {
+                        "en": "adopt",
+                        "vi": "tiếp nhận, áp dụng"
+                      },
+                      {
+                        "en": "similar attitudes",
+                        "vi": "thái độ tương tự"
+                      },
+                      {
+                        "en": "monitor",
+                        "vi": "giám sát"
+                      },
+                      {
+                        "en": "encounter",
+                        "vi": "bắt gặp, tiếp xúc với"
+                      },
+                      {
+                        "en": "unsuitable for",
+                        "vi": "không phù hợp với"
+                      },
+                      {
+                        "en": "age-appropriate",
+                        "vi": "phù hợp với độ tuổi"
+                      },
+                      {
+                        "en": "content control",
+                        "vi": "sự kiểm soát nội dung"
+                      },
+                      {
+                        "en": "increase the risk of",
+                        "vi": "làm tăng nguy cơ"
+                      },
+                      {
+                        "en": "negative behaviours",
+                        "vi": "những hành vi tiêu cực"
+                      },
+                      {
+                        "en": "children and teenagers",
+                        "vi": "trẻ em và thanh thiếu niên"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 05: CÁC VẤN ĐỀ VỀ SỨC KHỎE TINH THẦN (MENTAL HEALTH PROBLEMS)",
-                    "point_en": "Uncontrolled gaming can negatively affect players' mental health and emotions.",
-                    "point_vi": "Việc chơi game thiếu kiểm soát có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần và cảm xúc của người chơi.",
+                    "title": "LÝ DO ĐỒNG Ý 05: CHƠI GAME KHÔNG KIỂM SOÁT DẪN ĐẾN PHỤ THUỘC VÀ BỎ BÊ TRÁCH NHIỆM",
+                    "point_vi": "Việc chơi game không kiểm soát có thể dẫn đến sự phụ thuộc và khiến người chơi bỏ bê các trách nhiệm cá nhân.",
+                    "point_en": "Uncontrolled gaming can lead to dependency and cause players to neglect their personal responsibilities.",
                     "point_collocations": [
                       {
                         "en": "uncontrolled gaming",
-                        "vi": "việc chơi game thiếu kiểm soát"
+                        "vi": "chơi game không kiểm soát"
                       },
                       {
-                        "en": "negatively affect",
-                        "vi": "ảnh hưởng tiêu cực đến"
+                        "en": "lead to dependency",
+                        "vi": "dẫn đến sự phụ thuộc"
                       },
                       {
-                        "en": "players' mental health",
-                        "vi": "sức khỏe tinh thần của người chơi"
+                        "en": "neglect personal responsibilities",
+                        "vi": "bỏ bê trách nhiệm cá nhân"
                       }
                     ],
-                    "evidence_en": "Competitive players may feel angry, anxious, or frustrated after repeated losses online.\nSome individuals can gradually become dependent on computer games and feel restless when they cannot play.\nIn serious cases, uncontrolled gaming harms emotional balance and daily mood.",
-                    "evidence_vi": "Những người chơi mang tính cạnh tranh có thể cảm thấy tức giận, lo âu hoặc bực bội sau những trận thua liên tiếp.\nMột số cá nhân có thể dần phụ thuộc vào trò chơi điện tử và cảm thấy bồn chồn khi không được chơi.\nTrong các trường hợp nghiêm trọng, việc chơi game thiếu kiểm soát làm tổn hại sự cân bằng cảm xúc và tâm trạng hằng ngày.",
+                    "evidence_vi": "Những người dành quá nhiều thời gian chơi game có thể dần mất khả năng kiểm soát thói quen giải trí của mình. Khi việc chơi game trở thành một thói quen khó kiểm soát, người chơi có thể bỏ bê việc học, công việc và các nhiệm vụ gia đình. Sự phụ thuộc vào trò chơi điện tử có thể ảnh hưởng đến khả năng quản lý thời gian và duy trì một lối sống cân bằng. Một số người thậm chí còn chi tiêu quá mức cho các vật phẩm trong game và gây ra áp lực tài chính cho bản thân hoặc gia đình.",
+                    "evidence_en": "People who spend excessive time gaming may gradually lose control over their entertainment habits. When gaming becomes a difficult habit to control, players may neglect their studies, jobs, and family duties. Dependency on computer games can affect people's ability to manage their time and maintain a balanced lifestyle. Some players even spend excessive money on in-game items and create financial pressure for themselves or their families.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "competitive players",
-                          "vi": "người chơi mang tính cạnh tranh"
+                          "en": "excessive",
+                          "vi": "quá mức"
                         },
                         {
-                          "en": "repeated losses",
-                          "vi": "những trận thua liên tiếp"
+                          "en": "gradually",
+                          "vi": "dần dần"
+                        },
+                        {
+                          "en": "lose control over",
+                          "vi": "mất kiểm soát đối với"
+                        },
+                        {
+                          "en": "entertainment habits",
+                          "vi": "thói quen giải trí"
                         }
                       ],
                       [
                         {
-                          "en": "become dependent on",
-                          "vi": "trở nên phụ thuộc vào"
+                          "en": "become a habit",
+                          "vi": "trở thành một thói quen"
                         },
                         {
-                          "en": "feel restless",
-                          "vi": "cảm thấy bồn chồn"
+                          "en": "difficult to control",
+                          "vi": "khó kiểm soát"
+                        },
+                        {
+                          "en": "neglect",
+                          "vi": "bỏ bê"
+                        },
+                        {
+                          "en": "family duties",
+                          "vi": "trách nhiệm gia đình"
                         }
                       ],
                       [
                         {
-                          "en": "harms emotional balance",
-                          "vi": "làm tổn hại sự cân bằng cảm xúc"
+                          "en": "dependency on",
+                          "vi": "sự phụ thuộc vào"
                         },
                         {
-                          "en": "daily mood",
-                          "vi": "tâm trạng hằng ngày"
+                          "en": "ability to",
+                          "vi": "khả năng"
+                        },
+                        {
+                          "en": "manage time",
+                          "vi": "quản lý thời gian"
+                        },
+                        {
+                          "en": "balanced lifestyle",
+                          "vi": "lối sống cân bằng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "spend excessive money on",
+                          "vi": "chi tiêu quá mức cho"
+                        },
+                        {
+                          "en": "in-game items",
+                          "vi": "các vật phẩm trong game"
+                        },
+                        {
+                          "en": "create financial pressure",
+                          "vi": "gây ra áp lực tài chính"
+                        },
+                        {
+                          "en": "for themselves or their families",
+                          "vi": "cho bản thân hoặc gia đình"
                         }
                       ]
                     ],
                     "collocations": [
                       {
                         "en": "uncontrolled gaming",
-                        "vi": "việc chơi game thiếu kiểm soát"
+                        "vi": "chơi game không kiểm soát"
                       },
                       {
-                        "en": "negatively affect",
-                        "vi": "ảnh hưởng tiêu cực đến"
+                        "en": "lead to dependency",
+                        "vi": "dẫn đến sự phụ thuộc"
                       },
                       {
-                        "en": "players' mental health",
-                        "vi": "sức khỏe tinh thần của người chơi"
+                        "en": "neglect personal responsibilities",
+                        "vi": "bỏ bê trách nhiệm cá nhân"
                       },
                       {
-                        "en": "competitive players",
-                        "vi": "người chơi mang tính cạnh tranh"
+                        "en": "excessive",
+                        "vi": "quá mức"
                       },
                       {
-                        "en": "repeated losses",
-                        "vi": "những trận thua liên tiếp"
+                        "en": "gradually",
+                        "vi": "dần dần"
                       },
                       {
-                        "en": "become dependent on",
-                        "vi": "trở nên phụ thuộc vào"
+                        "en": "lose control over",
+                        "vi": "mất kiểm soát đối với"
                       },
                       {
-                        "en": "feel restless",
-                        "vi": "cảm thấy bồn chồn"
+                        "en": "entertainment habits",
+                        "vi": "thói quen giải trí"
                       },
                       {
-                        "en": "harms emotional balance",
-                        "vi": "làm tổn hại sự cân bằng cảm xúc"
+                        "en": "become a habit",
+                        "vi": "trở thành một thói quen"
                       },
                       {
-                        "en": "daily mood",
-                        "vi": "tâm trạng hằng ngày"
+                        "en": "difficult to control",
+                        "vi": "khó kiểm soát"
+                      },
+                      {
+                        "en": "neglect",
+                        "vi": "bỏ bê"
+                      },
+                      {
+                        "en": "family duties",
+                        "vi": "trách nhiệm gia đình"
+                      },
+                      {
+                        "en": "dependency on",
+                        "vi": "sự phụ thuộc vào"
+                      },
+                      {
+                        "en": "ability to",
+                        "vi": "khả năng"
+                      },
+                      {
+                        "en": "manage time",
+                        "vi": "quản lý thời gian"
+                      },
+                      {
+                        "en": "balanced lifestyle",
+                        "vi": "lối sống cân bằng"
+                      },
+                      {
+                        "en": "spend excessive money on",
+                        "vi": "chi tiêu quá mức cho"
+                      },
+                      {
+                        "en": "in-game items",
+                        "vi": "các vật phẩm trong game"
+                      },
+                      {
+                        "en": "create financial pressure",
+                        "vi": "gây ra áp lực tài chính"
+                      },
+                      {
+                        "en": "for themselves or their families",
+                        "vi": "cho bản thân hoặc gia đình"
                       }
                     ]
                   }
@@ -361920,351 +365776,697 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 01: KỸ NĂNG GIẢI QUYẾT VẤN ĐỀ (PROBLEM-SOLVING SKILLS)",
-                    "point_en": "Computer games can help players develop problem-solving skills.",
-                    "point_vi": "Trò chơi điện tử có thể giúp người chơi phát triển kỹ năng giải quyết vấn đề.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: PHÁT TRIỂN KỸ NĂNG TƯ DUY VÀ GIẢI QUYẾT VẤN ĐỀ",
+                    "point_vi": "Trò chơi điện tử có thể giúp người chơi phát triển kỹ năng tư duy và giải quyết vấn đề.",
+                    "point_en": "Computer games can help players develop thinking and problem-solving skills.",
                     "point_collocations": [
                       {
-                        "en": "computer games",
-                        "vi": "trò chơi điện tử"
+                        "en": "develop skills",
+                        "vi": "phát triển kỹ năng"
                       },
                       {
-                        "en": "develop problem-solving skills",
-                        "vi": "phát triển kỹ năng giải quyết vấn đề"
+                        "en": "thinking skills",
+                        "vi": "kỹ năng tư duy"
+                      },
+                      {
+                        "en": "problem-solving skills",
+                        "vi": "kỹ năng giải quyết vấn đề"
                       }
                     ],
-                    "evidence_en": "Players have to think carefully and find ways to overcome challenges in games.\nThey can learn how to make decisions and choose suitable strategies in different situations.",
-                    "evidence_vi": "Người chơi phải suy nghĩ cẩn thận và tìm cách vượt qua các thử thách trong trò chơi.\nHọ có thể học cách đưa ra quyết định và lựa chọn chiến lược phù hợp trong những tình huống khác nhau.",
+                    "evidence_vi": "Một số trò chơi yêu cầu người chơi suy nghĩ cẩn thận trước khi đưa ra quyết định. Người chơi phải tìm cách vượt qua các thử thách và hoàn thành nhiệm vụ trong trò chơi. Một số trò chơi giúp người chơi cải thiện trí nhớ và khả năng tập trung.",
+                    "evidence_en": "Some games require players to think carefully before making decisions. Players have to find ways to overcome challenges and complete tasks in games. Some games help players improve their memory and concentration.",
                     "evidence_collocations": [
                       [
+                        {
+                          "en": "require",
+                          "vi": "yêu cầu"
+                        },
                         {
                           "en": "think carefully",
                           "vi": "suy nghĩ cẩn thận"
                         },
                         {
-                          "en": "overcome challenges",
-                          "vi": "vượt qua thử thách"
-                        }
-                      ],
-                      [
-                        {
                           "en": "make decisions",
                           "vi": "đưa ra quyết định"
                         },
                         {
-                          "en": "choose suitable strategies",
-                          "vi": "lựa chọn chiến lược phù hợp"
+                          "en": "problem-solving skills",
+                          "vi": "kỹ năng giải quyết vấn đề"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "find ways to",
+                          "vi": "tìm cách"
                         },
                         {
-                          "en": "different situations",
-                          "vi": "những tình huống khác nhau"
+                          "en": "overcome challenges",
+                          "vi": "vượt qua thử thách"
+                        },
+                        {
+                          "en": "complete tasks",
+                          "vi": "hoàn thành nhiệm vụ"
+                        },
+                        {
+                          "en": "challenges",
+                          "vi": "thử thách"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "improve",
+                          "vi": "cải thiện"
+                        },
+                        {
+                          "en": "memory",
+                          "vi": "trí nhớ"
+                        },
+                        {
+                          "en": "concentration",
+                          "vi": "sự tập trung"
+                        },
+                        {
+                          "en": "ability",
+                          "vi": "khả năng"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "computer games",
-                        "vi": "trò chơi điện tử"
+                        "en": "develop skills",
+                        "vi": "phát triển kỹ năng"
                       },
                       {
-                        "en": "develop problem-solving skills",
-                        "vi": "phát triển kỹ năng giải quyết vấn đề"
+                        "en": "thinking skills",
+                        "vi": "kỹ năng tư duy"
+                      },
+                      {
+                        "en": "problem-solving skills",
+                        "vi": "kỹ năng giải quyết vấn đề"
+                      },
+                      {
+                        "en": "require",
+                        "vi": "yêu cầu"
                       },
                       {
                         "en": "think carefully",
                         "vi": "suy nghĩ cẩn thận"
                       },
                       {
-                        "en": "overcome challenges",
-                        "vi": "vượt qua thử thách"
-                      },
-                      {
                         "en": "make decisions",
                         "vi": "đưa ra quyết định"
                       },
                       {
-                        "en": "choose suitable strategies",
-                        "vi": "lựa chọn chiến lược phù hợp"
+                        "en": "problem-solving skills",
+                        "vi": "kỹ năng giải quyết vấn đề"
                       },
                       {
-                        "en": "different situations",
-                        "vi": "những tình huống khác nhau"
+                        "en": "find ways to",
+                        "vi": "tìm cách"
+                      },
+                      {
+                        "en": "overcome challenges",
+                        "vi": "vượt qua thử thách"
+                      },
+                      {
+                        "en": "complete tasks",
+                        "vi": "hoàn thành nhiệm vụ"
+                      },
+                      {
+                        "en": "challenges",
+                        "vi": "thử thách"
+                      },
+                      {
+                        "en": "improve",
+                        "vi": "cải thiện"
+                      },
+                      {
+                        "en": "memory",
+                        "vi": "trí nhớ"
+                      },
+                      {
+                        "en": "concentration",
+                        "vi": "sự tập trung"
+                      },
+                      {
+                        "en": "ability",
+                        "vi": "khả năng"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 02: KỸ NĂNG NGOẠI NGỮ (FOREIGN LANGUAGE SKILLS)",
-                    "point_en": "Some computer games can help players improve their foreign language skills, especially English.",
-                    "point_vi": "Một số trò chơi điện tử có thể giúp người chơi cải thiện khả năng sử dụng ngoại ngữ, đặc biệt là tiếng Anh.",
+                    "title": "LÝ DO PHẢN ĐỐI 02: MANG LẠI GIẢI TRÍ VÀ GIÚP GIẢM CĂNG THẲNG",
+                    "point_vi": "Trò chơi điện tử mang lại sự giải trí và giúp mọi người giảm căng thẳng sau những giờ học tập hoặc làm việc.",
+                    "point_en": "Computer games provide entertainment and help people reduce stress after studying or working.",
                     "point_collocations": [
                       {
-                        "en": "computer games",
-                        "vi": "trò chơi điện tử"
+                        "en": "provide entertainment",
+                        "vi": "mang lại sự giải trí"
                       },
                       {
-                        "en": "foreign language skills",
-                        "vi": "kỹ năng ngoại ngữ"
+                        "en": "reduce stress",
+                        "vi": "giảm căng thẳng"
+                      },
+                      {
+                        "en": "after studying or working",
+                        "vi": "sau giờ học tập hoặc làm việc"
                       }
                     ],
-                    "evidence_en": "Players can learn new vocabulary and expressions through instructions, conversations, and tasks in games.\nOnline games also give them opportunities to communicate in English with players from different countries.",
-                    "evidence_vi": "Người chơi có thể học thêm từ vựng và cách diễn đạt thông qua hướng dẫn, hội thoại và nhiệm vụ trong trò chơi.\nCác trò chơi trực tuyến còn tạo cơ hội để họ giao tiếp bằng tiếng Anh với người chơi đến từ nhiều quốc gia.",
+                    "evidence_vi": "Chơi game là một hoạt động thú vị giúp mọi người thư giãn trong thời gian rảnh. Trò chơi điện tử giúp người chơi tạm quên đi áp lực từ học tập và công việc. Mọi người có thể chơi game cùng bạn bè để có những khoảng thời gian vui vẻ.",
+                    "evidence_en": "Playing games is an enjoyable activity that helps people relax in their free time. Computer games help players forget the pressure from their studies and jobs for a while. People can play games with friends and have enjoyable moments together.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "learn new vocabulary",
-                          "vi": "học từ vựng mới"
+                          "en": "enjoyable activity",
+                          "vi": "hoạt động thú vị"
                         },
                         {
-                          "en": "tasks in games",
-                          "vi": "nhiệm vụ trong trò chơi"
+                          "en": "relax",
+                          "vi": "thư giãn"
+                        },
+                        {
+                          "en": "free time",
+                          "vi": "thời gian rảnh"
+                        },
+                        {
+                          "en": "entertainment",
+                          "vi": "sự giải trí"
                         }
                       ],
                       [
+                        {
+                          "en": "forget something for a while",
+                          "vi": "tạm quên điều gì"
+                        },
+                        {
+                          "en": "pressure",
+                          "vi": "áp lực"
+                        },
+                        {
+                          "en": "studies",
+                          "vi": "việc học"
+                        },
+                        {
+                          "en": "jobs",
+                          "vi": "công việc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "play games with friends",
+                          "vi": "chơi game cùng bạn bè"
+                        },
+                        {
+                          "en": "enjoyable moments",
+                          "vi": "những khoảnh khắc vui vẻ"
+                        },
+                        {
+                          "en": "together",
+                          "vi": "cùng nhau"
+                        },
+                        {
+                          "en": "have fun",
+                          "vi": "vui chơi"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "provide entertainment",
+                        "vi": "mang lại sự giải trí"
+                      },
+                      {
+                        "en": "reduce stress",
+                        "vi": "giảm căng thẳng"
+                      },
+                      {
+                        "en": "after studying or working",
+                        "vi": "sau giờ học tập hoặc làm việc"
+                      },
+                      {
+                        "en": "enjoyable activity",
+                        "vi": "hoạt động thú vị"
+                      },
+                      {
+                        "en": "relax",
+                        "vi": "thư giãn"
+                      },
+                      {
+                        "en": "free time",
+                        "vi": "thời gian rảnh"
+                      },
+                      {
+                        "en": "entertainment",
+                        "vi": "sự giải trí"
+                      },
+                      {
+                        "en": "forget something for a while",
+                        "vi": "tạm quên điều gì"
+                      },
+                      {
+                        "en": "pressure",
+                        "vi": "áp lực"
+                      },
+                      {
+                        "en": "studies",
+                        "vi": "việc học"
+                      },
+                      {
+                        "en": "jobs",
+                        "vi": "công việc"
+                      },
+                      {
+                        "en": "play games with friends",
+                        "vi": "chơi game cùng bạn bè"
+                      },
+                      {
+                        "en": "enjoyable moments",
+                        "vi": "những khoảnh khắc vui vẻ"
+                      },
+                      {
+                        "en": "together",
+                        "vi": "cùng nhau"
+                      },
+                      {
+                        "en": "have fun",
+                        "vi": "vui chơi"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: PHÁT TRIỂN KỸ NĂNG GIAO TIẾP VÀ LÀM VIỆC NHÓM",
+                    "point_vi": "Trò chơi điện tử có thể giúp người chơi phát triển kỹ năng giao tiếp và làm việc nhóm.",
+                    "point_en": "Computer games can help players develop communication and teamwork skills.",
+                    "point_collocations": [
+                      {
+                        "en": "help players develop",
+                        "vi": "giúp người chơi phát triển"
+                      },
+                      {
+                        "en": "communication skills",
+                        "vi": "kỹ năng giao tiếp"
+                      },
+                      {
+                        "en": "teamwork skills",
+                        "vi": "kỹ năng làm việc nhóm"
+                      }
+                    ],
+                    "evidence_vi": "Người chơi có thể trò chuyện với bạn bè và những người chơi khác thông qua các trò chơi trực tuyến. Một số trò chơi yêu cầu các thành viên hợp tác để hoàn thành nhiệm vụ chung. Người chơi có thể học cách lắng nghe ý kiến và chia sẻ ý tưởng với người khác.",
+                    "evidence_en": "Players can talk to friends and other people through online games. Some games require team members to cooperate to complete common tasks. Players can learn to listen to opinions and share ideas with others.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "talk to",
+                          "vi": "trò chuyện với"
+                        },
+                        {
+                          "en": "other players",
+                          "vi": "những người chơi khác"
+                        },
                         {
                           "en": "online games",
                           "vi": "trò chơi trực tuyến"
                         },
                         {
-                          "en": "communicate in English",
-                          "vi": "giao tiếp bằng tiếng Anh"
+                          "en": "through",
+                          "vi": "thông qua"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "team members",
+                          "vi": "thành viên trong nhóm"
                         },
                         {
-                          "en": "different countries",
-                          "vi": "nhiều quốc gia khác nhau"
+                          "en": "cooperate",
+                          "vi": "hợp tác"
+                        },
+                        {
+                          "en": "complete tasks",
+                          "vi": "hoàn thành nhiệm vụ"
+                        },
+                        {
+                          "en": "common tasks",
+                          "vi": "nhiệm vụ chung"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "listen to opinions",
+                          "vi": "lắng nghe ý kiến"
+                        },
+                        {
+                          "en": "share ideas",
+                          "vi": "chia sẻ ý tưởng"
+                        },
+                        {
+                          "en": "learn to",
+                          "vi": "học cách"
+                        },
+                        {
+                          "en": "others",
+                          "vi": "người khác"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "computer games",
-                        "vi": "trò chơi điện tử"
+                        "en": "help players develop",
+                        "vi": "giúp người chơi phát triển"
                       },
                       {
-                        "en": "foreign language skills",
-                        "vi": "kỹ năng ngoại ngữ"
+                        "en": "communication skills",
+                        "vi": "kỹ năng giao tiếp"
                       },
                       {
-                        "en": "learn new vocabulary",
-                        "vi": "học từ vựng mới"
+                        "en": "teamwork skills",
+                        "vi": "kỹ năng làm việc nhóm"
                       },
                       {
-                        "en": "tasks in games",
-                        "vi": "nhiệm vụ trong trò chơi"
+                        "en": "talk to",
+                        "vi": "trò chuyện với"
+                      },
+                      {
+                        "en": "other players",
+                        "vi": "những người chơi khác"
                       },
                       {
                         "en": "online games",
                         "vi": "trò chơi trực tuyến"
                       },
                       {
-                        "en": "communicate in English",
-                        "vi": "giao tiếp bằng tiếng Anh"
+                        "en": "through",
+                        "vi": "thông qua"
                       },
                       {
-                        "en": "different countries",
-                        "vi": "nhiều quốc gia khác nhau"
+                        "en": "team members",
+                        "vi": "thành viên trong nhóm"
+                      },
+                      {
+                        "en": "cooperate",
+                        "vi": "hợp tác"
+                      },
+                      {
+                        "en": "complete tasks",
+                        "vi": "hoàn thành nhiệm vụ"
+                      },
+                      {
+                        "en": "common tasks",
+                        "vi": "nhiệm vụ chung"
+                      },
+                      {
+                        "en": "listen to opinions",
+                        "vi": "lắng nghe ý kiến"
+                      },
+                      {
+                        "en": "share ideas",
+                        "vi": "chia sẻ ý tưởng"
+                      },
+                      {
+                        "en": "learn to",
+                        "vi": "học cách"
+                      },
+                      {
+                        "en": "others",
+                        "vi": "người khác"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 03: GIẢI TRÍ VÀ THƯ GIÃN (ENTERTAINMENT AND RELAXATION)",
-                    "point_en": "Computer games are a popular form of entertainment and help players relax after stressful hours of studying or working.",
-                    "point_vi": "Trò chơi điện tử là một hình thức giải trí phổ biến và giúp người chơi thư giãn sau những giờ học tập hoặc làm việc căng thẳng.",
+                    "title": "LÝ DO PHẢN ĐỐI 04: HỖ TRỢ VIỆC HỌC VÀ GIÚP HIỂU BÀI TỐT HƠN",
+                    "point_vi": "Một số trò chơi điện tử có thể hỗ trợ việc học và giúp học sinh tiếp thu kiến thức tốt hơn.",
+                    "point_en": "Some computer games can support learning and help students understand lessons better.",
                     "point_collocations": [
                       {
-                        "en": "popular form of entertainment",
-                        "vi": "hình thức giải trí phổ biến"
+                        "en": "support learning",
+                        "vi": "hỗ trợ việc học"
                       },
                       {
-                        "en": "stressful hours",
-                        "vi": "những giờ căng thẳng"
+                        "en": "understand lessons better",
+                        "vi": "hiểu bài tốt hơn"
+                      },
+                      {
+                        "en": "computer games",
+                        "vi": "trò chơi điện tử"
                       }
                     ],
-                    "evidence_en": "Playing their favourite games can help players forget about daily pressures for a while.\nThis activity can make them feel happier and more relaxed.",
-                    "evidence_vi": "Chơi những trò chơi yêu thích có thể giúp người chơi tạm thời quên đi áp lực trong cuộc sống.\nHoạt động này có thể giúp họ cảm thấy vui vẻ và thoải mái hơn.",
+                    "evidence_vi": "Trò chơi giáo dục giúp học sinh học từ vựng và ngữ pháp theo cách thú vị hơn. Học sinh có thể ghi nhớ thông tin tốt hơn khi được tham gia các hoạt động tương tác. Một số trò chơi cung cấp câu hỏi và phản hồi ngay lập tức, giúp học sinh nhận ra lỗi sai của mình.",
+                    "evidence_en": "Educational games help students learn vocabulary and grammar in a more interesting way. Students can remember information better when they take part in interactive activities. Some games provide questions and immediate feedback, so students can recognise their mistakes.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "favourite games",
-                          "vi": "trò chơi yêu thích"
+                          "en": "educational games",
+                          "vi": "trò chơi giáo dục"
                         },
                         {
-                          "en": "forget about daily pressures",
-                          "vi": "tạm quên đi áp lực hằng ngày"
+                          "en": "vocabulary",
+                          "vi": "từ vựng"
+                        },
+                        {
+                          "en": "grammar",
+                          "vi": "ngữ pháp"
+                        },
+                        {
+                          "en": "interesting",
+                          "vi": "thú vị"
                         }
                       ],
                       [
                         {
-                          "en": "feel happier",
-                          "vi": "cảm thấy vui vẻ hơn"
+                          "en": "remember information",
+                          "vi": "ghi nhớ thông tin"
                         },
                         {
-                          "en": "more relaxed",
-                          "vi": "thoải mái hơn"
+                          "en": "take part in",
+                          "vi": "tham gia"
+                        },
+                        {
+                          "en": "interactive activities",
+                          "vi": "hoạt động tương tác"
+                        },
+                        {
+                          "en": "information",
+                          "vi": "thông tin"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "provide",
+                          "vi": "cung cấp"
+                        },
+                        {
+                          "en": "immediate feedback",
+                          "vi": "phản hồi ngay lập tức"
+                        },
+                        {
+                          "en": "recognise mistakes",
+                          "vi": "nhận ra lỗi sai"
+                        },
+                        {
+                          "en": "questions",
+                          "vi": "câu hỏi"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "popular form of entertainment",
-                        "vi": "hình thức giải trí phổ biến"
+                        "en": "support learning",
+                        "vi": "hỗ trợ việc học"
                       },
                       {
-                        "en": "stressful hours",
-                        "vi": "những giờ căng thẳng"
+                        "en": "understand lessons better",
+                        "vi": "hiểu bài tốt hơn"
                       },
-                      {
-                        "en": "favourite games",
-                        "vi": "trò chơi yêu thích"
-                      },
-                      {
-                        "en": "forget about daily pressures",
-                        "vi": "tạm quên đi áp lực hằng ngày"
-                      },
-                      {
-                        "en": "feel happier",
-                        "vi": "cảm thấy vui vẻ hơn"
-                      },
-                      {
-                        "en": "more relaxed",
-                        "vi": "thoải mái hơn"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO PHẢN ĐỐI 04: TƯƠNG TÁC XÃ HỘI VÀ LÀM VIỆC NHÓM (SOCIAL INTERACTION AND TEAMWORK)",
-                    "point_en": "Online games can give players opportunities to communicate and cooperate with others.",
-                    "point_vi": "Các trò chơi trực tuyến có thể tạo cơ hội cho người chơi giao tiếp và hợp tác với người khác.",
-                    "point_collocations": [
-                      {
-                        "en": "online games",
-                        "vi": "trò chơi trực tuyến"
-                      },
-                      {
-                        "en": "communicate and cooperate",
-                        "vi": "giao tiếp và hợp tác"
-                      }
-                    ],
-                    "evidence_en": "Players can make friends with other gamers from different places with similar interests.\nIn team-based games, they need to exchange information and work together to achieve common goals.",
-                    "evidence_vi": "Người chơi có thể kết bạn với những người chơi khác có cùng sở thích từ nhiều nơi khác nhau.\nTrong các trò chơi đồng đội, họ cần trao đổi thông tin và phối hợp với nhau để đạt được mục tiêu chung.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "make friends",
-                          "vi": "kết bạn"
-                        },
-                        {
-                          "en": "similar interests",
-                          "vi": "sở thích tương đồng"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "team-based games",
-                          "vi": "trò chơi đồng đội"
-                        },
-                        {
-                          "en": "exchange information",
-                          "vi": "trao đổi thông tin"
-                        },
-                        {
-                          "en": "achieve common goals",
-                          "vi": "đạt được mục tiêu chung"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "online games",
-                        "vi": "trò chơi trực tuyến"
-                      },
-                      {
-                        "en": "communicate and cooperate",
-                        "vi": "giao tiếp và hợp tác"
-                      },
-                      {
-                        "en": "make friends",
-                        "vi": "kết bạn"
-                      },
-                      {
-                        "en": "similar interests",
-                        "vi": "sở thích tương đồng"
-                      },
-                      {
-                        "en": "team-based games",
-                        "vi": "trò chơi đồng đội"
-                      },
-                      {
-                        "en": "exchange information",
-                        "vi": "trao đổi thông tin"
-                      },
-                      {
-                        "en": "achieve common goals",
-                        "vi": "đạt được mục tiêu chung"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO PHẢN ĐỐI 05: KHẢ NĂNG SÁNG TẠO (CREATIVITY)",
-                    "point_en": "Some computer games can encourage players to develop their creativity.",
-                    "point_vi": "Một số trò chơi điện tử có thể khuyến khích người chơi phát huy khả năng sáng tạo.",
-                    "point_collocations": [
                       {
                         "en": "computer games",
                         "vi": "trò chơi điện tử"
                       },
                       {
-                        "en": "develop their creativity",
-                        "vi": "phát huy khả năng sáng tạo"
+                        "en": "educational games",
+                        "vi": "trò chơi giáo dục"
+                      },
+                      {
+                        "en": "vocabulary",
+                        "vi": "từ vựng"
+                      },
+                      {
+                        "en": "grammar",
+                        "vi": "ngữ pháp"
+                      },
+                      {
+                        "en": "interesting",
+                        "vi": "thú vị"
+                      },
+                      {
+                        "en": "remember information",
+                        "vi": "ghi nhớ thông tin"
+                      },
+                      {
+                        "en": "take part in",
+                        "vi": "tham gia"
+                      },
+                      {
+                        "en": "interactive activities",
+                        "vi": "hoạt động tương tác"
+                      },
+                      {
+                        "en": "information",
+                        "vi": "thông tin"
+                      },
+                      {
+                        "en": "provide",
+                        "vi": "cung cấp"
+                      },
+                      {
+                        "en": "immediate feedback",
+                        "vi": "phản hồi ngay lập tức"
+                      },
+                      {
+                        "en": "recognise mistakes",
+                        "vi": "nhận ra lỗi sai"
+                      },
+                      {
+                        "en": "questions",
+                        "vi": "câu hỏi"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 05: PHÁT TRIỂN KHẢ NĂNG SÁNG TẠO VÀ TRÍ TƯỞNG TƯỢNG",
+                    "point_vi": "Trò chơi điện tử có thể giúp người chơi phát triển khả năng sáng tạo và trí tưởng tượng.",
+                    "point_en": "Computer games can help players develop creativity and imagination.",
+                    "point_collocations": [
+                      {
+                        "en": "help players develop",
+                        "vi": "giúp người chơi phát triển"
+                      },
+                      {
+                        "en": "creativity",
+                        "vi": "khả năng sáng tạo"
+                      },
+                      {
+                        "en": "imagination",
+                        "vi": "trí tưởng tượng"
                       }
                     ],
-                    "evidence_en": "Players can design houses, cities, or buildings based on their own ideas.\nThey can try different designs and create unique products.",
-                    "evidence_vi": "Người chơi có thể tự thiết kế nhà cửa, thành phố hoặc các công trình theo ý tưởng của mình.\nHọ có thể thử nghiệm những cách thiết kế khác nhau và tạo ra các sản phẩm độc đáo.",
+                    "evidence_vi": "Một số trò chơi cho phép người chơi thiết kế nhân vật, ngôi nhà hoặc thế giới riêng của mình. Người chơi có thể tự do thử nghiệm những ý tưởng mới trong trò chơi. Một số trò chơi khuyến khích người chơi tìm ra những cách khác nhau để hoàn thành nhiệm vụ.",
+                    "evidence_en": "Some games allow players to design their own characters, houses, or worlds. Players can freely try new ideas in games. Some games encourage players to find different ways to complete tasks.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "design houses",
-                          "vi": "thiết kế nhà cửa"
+                          "en": "allow somebody to do something",
+                          "vi": "cho phép ai làm gì"
                         },
                         {
-                          "en": "their own ideas",
-                          "vi": "ý tưởng của riêng mình"
+                          "en": "design",
+                          "vi": "thiết kế"
+                        },
+                        {
+                          "en": "characters",
+                          "vi": "nhân vật"
+                        },
+                        {
+                          "en": "their own",
+                          "vi": "của riêng họ"
                         }
                       ],
                       [
                         {
-                          "en": "different designs",
-                          "vi": "những thiết kế khác nhau"
+                          "en": "freely",
+                          "vi": "một cách tự do"
                         },
                         {
-                          "en": "create unique products",
-                          "vi": "tạo ra các sản phẩm độc đáo"
+                          "en": "try new ideas",
+                          "vi": "thử những ý tưởng mới"
+                        },
+                        {
+                          "en": "experiment",
+                          "vi": "thử nghiệm"
+                        },
+                        {
+                          "en": "ideas",
+                          "vi": "ý tưởng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "encourage",
+                          "vi": "khuyến khích"
+                        },
+                        {
+                          "en": "different ways",
+                          "vi": "những cách khác nhau"
+                        },
+                        {
+                          "en": "complete tasks",
+                          "vi": "hoàn thành nhiệm vụ"
+                        },
+                        {
+                          "en": "find solutions",
+                          "vi": "tìm giải pháp"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "computer games",
-                        "vi": "trò chơi điện tử"
+                        "en": "help players develop",
+                        "vi": "giúp người chơi phát triển"
                       },
                       {
-                        "en": "develop their creativity",
-                        "vi": "phát huy khả năng sáng tạo"
+                        "en": "creativity",
+                        "vi": "khả năng sáng tạo"
                       },
                       {
-                        "en": "design houses",
-                        "vi": "thiết kế nhà cửa"
+                        "en": "imagination",
+                        "vi": "trí tưởng tượng"
                       },
                       {
-                        "en": "their own ideas",
-                        "vi": "ý tưởng của riêng mình"
+                        "en": "allow somebody to do something",
+                        "vi": "cho phép ai làm gì"
                       },
                       {
-                        "en": "different designs",
-                        "vi": "những thiết kế khác nhau"
+                        "en": "design",
+                        "vi": "thiết kế"
                       },
                       {
-                        "en": "create unique products",
-                        "vi": "tạo ra các sản phẩm độc đáo"
+                        "en": "characters",
+                        "vi": "nhân vật"
+                      },
+                      {
+                        "en": "their own",
+                        "vi": "của riêng họ"
+                      },
+                      {
+                        "en": "freely",
+                        "vi": "một cách tự do"
+                      },
+                      {
+                        "en": "try new ideas",
+                        "vi": "thử những ý tưởng mới"
+                      },
+                      {
+                        "en": "experiment",
+                        "vi": "thử nghiệm"
+                      },
+                      {
+                        "en": "ideas",
+                        "vi": "ý tưởng"
+                      },
+                      {
+                        "en": "encourage",
+                        "vi": "khuyến khích"
+                      },
+                      {
+                        "en": "different ways",
+                        "vi": "những cách khác nhau"
+                      },
+                      {
+                        "en": "complete tasks",
+                        "vi": "hoàn thành nhiệm vụ"
+                      },
+                      {
+                        "en": "find solutions",
+                        "vi": "tìm giải pháp"
                       }
                     ]
                   }
@@ -362274,497 +366476,867 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 01: KỸ NĂNG GIẢI QUYẾT VẤN ĐỀ (PROBLEM-SOLVING SKILLS)",
-                    "point_en": "Computer games can help players strengthen their problem-solving and decision-making skills.",
-                    "point_vi": "Trò chơi điện tử có thể giúp người chơi rèn luyện kỹ năng giải quyết vấn đề và đưa ra quyết định.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: KÍCH THÍCH HOẠT ĐỘNG TRÍ NÃO VÀ PHÁT TRIỂN KỸ NĂNG TƯ DUY",
+                    "point_vi": "Nhiều trò chơi điện tử có thể kích thích hoạt động trí não và phát triển các kỹ năng tư duy cần thiết trong cuộc sống.",
+                    "point_en": "Many computer games can stimulate brain activity and develop thinking skills that are useful in everyday life.",
                     "point_collocations": [
                       {
-                        "en": "computer games",
-                        "vi": "trò chơi điện tử"
+                        "en": "stimulate brain activity",
+                        "vi": "kích thích hoạt động trí não"
                       },
                       {
-                        "en": "decision-making skills",
-                        "vi": "kỹ năng ra quyết định"
+                        "en": "develop thinking skills",
+                        "vi": "phát triển kỹ năng tư duy"
+                      },
+                      {
+                        "en": "useful in everyday life",
+                        "vi": "hữu ích trong cuộc sống hằng ngày"
                       }
                     ],
-                    "evidence_en": "Many strategy and puzzle games require players to think logically and overcome complex challenges.\nPlayers learn to evaluate different options, make quick decisions, and choose suitable strategies under pressure.\nThese practical thinking skills can also be useful in academic tasks and future careers.",
-                    "evidence_vi": "Nhiều trò chơi chiến thuật và giải đố đòi hỏi người chơi tư duy logic và vượt qua những thử thách phức tạp.\nNgười chơi học cách đánh giá các lựa chọn, ra quyết định nhanh và chọn chiến lược phù hợp dưới áp lực.\nNhững kỹ năng tư duy thực tế này cũng rất hữu ích trong học tập và sự nghiệp tương lai.",
+                    "evidence_vi": "Các trò chơi chiến thuật yêu cầu người chơi phân tích tình huống, lập kế hoạch và lựa chọn phương án phù hợp. Những trò chơi giải đố khuyến khích người chơi suy nghĩ logic và tìm ra nhiều cách khác nhau để giải quyết một vấn đề. Khi đối mặt với những nhiệm vụ khó, người chơi cần kiên nhẫn thử nghiệm các phương án cho đến khi tìm được câu trả lời. Những kỹ năng này có thể hỗ trợ người chơi trong việc xử lý các tình huống và đưa ra quyết định trong học tập cũng như cuộc sống hằng ngày.",
+                    "evidence_en": "Strategy games require players to analyse situations, make plans, and choose suitable solutions. Puzzle games encourage players to think logically and find different ways to solve a problem. When facing difficult tasks, players need to patiently try different approaches until they find an answer. These skills can help players deal with situations and make decisions in their studies and daily lives.",
                     "evidence_collocations": [
+                      [
+                        {
+                          "en": "strategy games",
+                          "vi": "trò chơi chiến thuật"
+                        },
+                        {
+                          "en": "analyse situations",
+                          "vi": "phân tích tình huống"
+                        },
+                        {
+                          "en": "make plans",
+                          "vi": "lập kế hoạch"
+                        },
+                        {
+                          "en": "suitable solutions",
+                          "vi": "giải pháp phù hợp"
+                        }
+                      ],
                       [
                         {
                           "en": "puzzle games",
                           "vi": "trò chơi giải đố"
                         },
                         {
+                          "en": "encourage",
+                          "vi": "khuyến khích"
+                        },
+                        {
                           "en": "think logically",
-                          "vi": "tư duy logic"
+                          "vi": "suy nghĩ logic"
                         },
                         {
-                          "en": "overcome complex challenges",
-                          "vi": "vượt qua thử thách phức tạp"
+                          "en": "solve a problem",
+                          "vi": "giải quyết vấn đề"
                         }
                       ],
                       [
                         {
-                          "en": "evaluate different options",
-                          "vi": "đánh giá các lựa chọn khác nhau"
+                          "en": "face difficult tasks",
+                          "vi": "đối mặt với nhiệm vụ khó"
                         },
                         {
-                          "en": "make quick decisions",
-                          "vi": "ra quyết định nhanh"
+                          "en": "patiently",
+                          "vi": "một cách kiên nhẫn"
                         },
                         {
-                          "en": "under pressure",
-                          "vi": "dưới áp lực"
+                          "en": "try different approaches",
+                          "vi": "thử những cách tiếp cận khác nhau"
+                        },
+                        {
+                          "en": "find an answer",
+                          "vi": "tìm ra câu trả lời"
                         }
                       ],
                       [
                         {
-                          "en": "practical thinking skills",
-                          "vi": "kỹ năng tư duy thực tế"
+                          "en": "deal with situations",
+                          "vi": "xử lý các tình huống"
                         },
                         {
-                          "en": "academic tasks",
-                          "vi": "nhiệm vụ học tập"
+                          "en": "make decisions",
+                          "vi": "đưa ra quyết định"
                         },
                         {
-                          "en": "future careers",
-                          "vi": "sự nghiệp tương lai"
+                          "en": "daily lives",
+                          "vi": "cuộc sống hằng ngày"
+                        },
+                        {
+                          "en": "support",
+                          "vi": "hỗ trợ"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "computer games",
-                        "vi": "trò chơi điện tử"
+                        "en": "stimulate brain activity",
+                        "vi": "kích thích hoạt động trí não"
                       },
                       {
-                        "en": "decision-making skills",
-                        "vi": "kỹ năng ra quyết định"
+                        "en": "develop thinking skills",
+                        "vi": "phát triển kỹ năng tư duy"
+                      },
+                      {
+                        "en": "useful in everyday life",
+                        "vi": "hữu ích trong cuộc sống hằng ngày"
+                      },
+                      {
+                        "en": "strategy games",
+                        "vi": "trò chơi chiến thuật"
+                      },
+                      {
+                        "en": "analyse situations",
+                        "vi": "phân tích tình huống"
+                      },
+                      {
+                        "en": "make plans",
+                        "vi": "lập kế hoạch"
+                      },
+                      {
+                        "en": "suitable solutions",
+                        "vi": "giải pháp phù hợp"
                       },
                       {
                         "en": "puzzle games",
                         "vi": "trò chơi giải đố"
                       },
                       {
+                        "en": "encourage",
+                        "vi": "khuyến khích"
+                      },
+                      {
                         "en": "think logically",
-                        "vi": "tư duy logic"
+                        "vi": "suy nghĩ logic"
                       },
                       {
-                        "en": "overcome complex challenges",
-                        "vi": "vượt qua thử thách phức tạp"
+                        "en": "solve a problem",
+                        "vi": "giải quyết vấn đề"
                       },
                       {
-                        "en": "evaluate different options",
-                        "vi": "đánh giá các lựa chọn khác nhau"
+                        "en": "face difficult tasks",
+                        "vi": "đối mặt với nhiệm vụ khó"
                       },
                       {
-                        "en": "make quick decisions",
-                        "vi": "ra quyết định nhanh"
+                        "en": "patiently",
+                        "vi": "một cách kiên nhẫn"
                       },
                       {
-                        "en": "under pressure",
-                        "vi": "dưới áp lực"
+                        "en": "try different approaches",
+                        "vi": "thử những cách tiếp cận khác nhau"
                       },
                       {
-                        "en": "practical thinking skills",
-                        "vi": "kỹ năng tư duy thực tế"
+                        "en": "find an answer",
+                        "vi": "tìm ra câu trả lời"
                       },
                       {
-                        "en": "academic tasks",
-                        "vi": "nhiệm vụ học tập"
+                        "en": "deal with situations",
+                        "vi": "xử lý các tình huống"
                       },
                       {
-                        "en": "future careers",
-                        "vi": "sự nghiệp tương lai"
+                        "en": "make decisions",
+                        "vi": "đưa ra quyết định"
+                      },
+                      {
+                        "en": "daily lives",
+                        "vi": "cuộc sống hằng ngày"
+                      },
+                      {
+                        "en": "support",
+                        "vi": "hỗ trợ"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 02: KỸ NĂNG NGOẠI NGỮ (FOREIGN LANGUAGE SKILLS)",
-                    "point_en": "Computer games offer an engaging way for players to improve their foreign language skills, especially English.",
-                    "point_vi": "Trò chơi điện tử mang đến một cách hấp dẫn giúp người chơi cải thiện kỹ năng ngoại ngữ, đặc biệt là tiếng Anh.",
+                    "title": "LÝ DO PHẢN ĐỐI 02: HÌNH THỨC GIẢI TRÍ TIỆN LỢI, GIẢI TỎA ÁP LỰC VÀ CẢI THIỆN TINH THẦN",
+                    "point_vi": "Trò chơi điện tử là một hình thức giải trí tiện lợi, giúp con người giải tỏa áp lực và cải thiện trạng thái tinh thần.",
+                    "point_en": "Computer games are a convenient form of entertainment that helps people relieve pressure and improve their mental well-being.",
                     "point_collocations": [
                       {
-                        "en": "engaging way",
-                        "vi": "cách thức hấp dẫn"
+                        "en": "a convenient form of entertainment",
+                        "vi": "hình thức giải trí tiện lợi"
                       },
                       {
-                        "en": "foreign language skills",
-                        "vi": "kỹ năng ngoại ngữ"
+                        "en": "relieve pressure",
+                        "vi": "giải tỏa áp lực"
+                      },
+                      {
+                        "en": "improve mental well-being",
+                        "vi": "cải thiện sức khỏe tinh thần"
                       }
                     ],
-                    "evidence_en": "Players naturally pick up useful vocabulary and expressions through instructions, dialogues, and missions in games.\nMultiplayer online games also give them real opportunities to chat and speak in English with international players.\nBecause learning happens in a fun context, students often remember new words much longer.",
-                    "evidence_vi": "Người chơi tiếp thu tự nhiên nhiều từ vựng và cách diễn đạt hữu ích qua hướng dẫn, hội thoại và nhiệm vụ trong trò chơi.\nCác trò chơi trực tuyến nhiều người chơi còn mang lại cơ hội thực tế để nhắn tin và nói tiếng Anh với người chơi quốc tế.\nVì việc học diễn ra trong bối cảnh thú vị nên học sinh thường nhớ từ mới lâu hơn nhiều.",
+                    "evidence_vi": "Sau những giờ học tập hoặc làm việc căng thẳng, người chơi có thể sử dụng trò chơi điện tử như một cách thư giãn và thay đổi không khí. Những trải nghiệm thú vị trong trò chơi có thể giúp người chơi cải thiện tâm trạng và cảm thấy thoải mái hơn. So với một số hoạt động giải trí đòi hỏi nhiều chi phí hoặc thời gian di chuyển, trò chơi điện tử có thể được tiếp cận dễ dàng tại nhà. Khi được sử dụng hợp lý, trò chơi điện tử có thể trở thành một phần của lối sống cân bằng giữa học tập, công việc và giải trí.",
+                    "evidence_en": "After stressful hours of studying or working, players can use computer games as a way to relax and change their routine. Enjoyable gaming experiences can help players improve their mood and feel more comfortable. Compared with some leisure activities that require high costs or travel time, computer games can be easily accessed at home. When computer games are used appropriately, they can become part of a balanced lifestyle involving study, work, and entertainment.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "pick up useful vocabulary",
-                          "vi": "tiếp thu từ vựng hữu ích"
+                          "en": "stressful hours",
+                          "vi": "những giờ căng thẳng"
                         },
                         {
-                          "en": "missions in games",
-                          "vi": "nhiệm vụ trong trò chơi"
+                          "en": "a way to relax",
+                          "vi": "một cách thư giãn"
+                        },
+                        {
+                          "en": "change one's routine",
+                          "vi": "thay đổi thói quen thường ngày"
+                        },
+                        {
+                          "en": "relieve pressure",
+                          "vi": "giải tỏa áp lực"
                         }
                       ],
                       [
                         {
-                          "en": "multiplayer online games",
-                          "vi": "trò chơi trực tuyến nhiều người chơi"
+                          "en": "gaming experiences",
+                          "vi": "trải nghiệm chơi game"
                         },
                         {
-                          "en": "speak in English",
-                          "vi": "nói tiếng Anh"
-                        },
-                        {
-                          "en": "international players",
-                          "vi": "người chơi quốc tế"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "fun context",
-                          "vi": "bối cảnh thú vị"
-                        },
-                        {
-                          "en": "remember new words",
-                          "vi": "nhớ từ mới"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "engaging way",
-                        "vi": "cách thức hấp dẫn"
-                      },
-                      {
-                        "en": "foreign language skills",
-                        "vi": "kỹ năng ngoại ngữ"
-                      },
-                      {
-                        "en": "pick up useful vocabulary",
-                        "vi": "tiếp thu từ vựng hữu ích"
-                      },
-                      {
-                        "en": "missions in games",
-                        "vi": "nhiệm vụ trong trò chơi"
-                      },
-                      {
-                        "en": "multiplayer online games",
-                        "vi": "trò chơi trực tuyến nhiều người chơi"
-                      },
-                      {
-                        "en": "speak in English",
-                        "vi": "nói tiếng Anh"
-                      },
-                      {
-                        "en": "international players",
-                        "vi": "người chơi quốc tế"
-                      },
-                      {
-                        "en": "fun context",
-                        "vi": "bối cảnh thú vị"
-                      },
-                      {
-                        "en": "remember new words",
-                        "vi": "nhớ từ mới"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO PHẢN ĐỐI 03: GIẢI TRÍ VÀ THƯ GIÃN (ENTERTAINMENT AND RELAXATION)",
-                    "point_en": "Computer games provide an enjoyable form of entertainment and help people relieve stress after busy days.",
-                    "point_vi": "Trò chơi điện tử là một hình thức giải trí thú vị và giúp mọi người giải tỏa căng thẳng sau những ngày bận rộn.",
-                    "point_collocations": [
-                      {
-                        "en": "enjoyable form of entertainment",
-                        "vi": "hình thức giải trí thú vị"
-                      },
-                      {
-                        "en": "relieve stress",
-                        "vi": "giải tỏa căng thẳng"
-                      },
-                      {
-                        "en": "after busy days",
-                        "vi": "sau những ngày bận rộn"
-                      }
-                    ],
-                    "evidence_en": "Playing favourite games for a reasonable period helps students and workers temporarily forget about daily pressures.\nInteractive stories and fun challenges can lift their mood and help them feel refreshed.\nWhen played in moderation, gaming gives people energy to return to study or work more effectively.",
-                    "evidence_vi": "Chơi những trò chơi yêu thích trong khoảng thời gian hợp lý giúp học sinh và người đi làm tạm quên đi áp lực hằng ngày.\nCác cốt truyện tương tác và thử thách thú vị có thể cải thiện tâm trạng và giúp họ thấy sảng khoái.\nKhi chơi điều độ, game giúp mọi người nạp lại năng lượng để quay lại học tập và làm việc hiệu quả hơn.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "reasonable period",
-                          "vi": "khoảng thời gian hợp lý"
-                        },
-                        {
-                          "en": "daily pressures",
-                          "vi": "áp lực hằng ngày"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "interactive stories",
-                          "vi": "cốt truyện tương tác"
-                        },
-                        {
-                          "en": "lift their mood",
+                          "en": "improve one's mood",
                           "vi": "cải thiện tâm trạng"
                         },
                         {
-                          "en": "feel refreshed",
-                          "vi": "cảm thấy sảng khoái"
+                          "en": "feel comfortable",
+                          "vi": "cảm thấy thoải mái"
+                        },
+                        {
+                          "en": "enjoyable",
+                          "vi": "thú vị"
                         }
                       ],
                       [
                         {
-                          "en": "played in moderation",
-                          "vi": "chơi có điều độ"
+                          "en": "compared with",
+                          "vi": "so với"
                         },
                         {
-                          "en": "more effectively",
-                          "vi": "hiệu quả hơn"
+                          "en": "leisure activities",
+                          "vi": "hoạt động giải trí"
+                        },
+                        {
+                          "en": "require high costs",
+                          "vi": "đòi hỏi chi phí cao"
+                        },
+                        {
+                          "en": "be easily accessed",
+                          "vi": "có thể dễ dàng tiếp cận"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "appropriately",
+                          "vi": "một cách hợp lý"
+                        },
+                        {
+                          "en": "a balanced lifestyle",
+                          "vi": "lối sống cân bằng"
+                        },
+                        {
+                          "en": "involve",
+                          "vi": "bao gồm"
+                        },
+                        {
+                          "en": "entertainment",
+                          "vi": "giải trí"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "enjoyable form of entertainment",
-                        "vi": "hình thức giải trí thú vị"
+                        "en": "a convenient form of entertainment",
+                        "vi": "hình thức giải trí tiện lợi"
                       },
                       {
-                        "en": "relieve stress",
-                        "vi": "giải tỏa căng thẳng"
+                        "en": "relieve pressure",
+                        "vi": "giải tỏa áp lực"
                       },
                       {
-                        "en": "after busy days",
-                        "vi": "sau những ngày bận rộn"
+                        "en": "improve mental well-being",
+                        "vi": "cải thiện sức khỏe tinh thần"
                       },
                       {
-                        "en": "reasonable period",
-                        "vi": "khoảng thời gian hợp lý"
+                        "en": "stressful hours",
+                        "vi": "những giờ căng thẳng"
                       },
                       {
-                        "en": "daily pressures",
-                        "vi": "áp lực hằng ngày"
+                        "en": "a way to relax",
+                        "vi": "một cách thư giãn"
                       },
                       {
-                        "en": "interactive stories",
-                        "vi": "cốt truyện tương tác"
+                        "en": "change one's routine",
+                        "vi": "thay đổi thói quen thường ngày"
                       },
                       {
-                        "en": "lift their mood",
+                        "en": "relieve pressure",
+                        "vi": "giải tỏa áp lực"
+                      },
+                      {
+                        "en": "gaming experiences",
+                        "vi": "trải nghiệm chơi game"
+                      },
+                      {
+                        "en": "improve one's mood",
                         "vi": "cải thiện tâm trạng"
                       },
                       {
-                        "en": "feel refreshed",
-                        "vi": "cảm thấy sảng khoái"
+                        "en": "feel comfortable",
+                        "vi": "cảm thấy thoải mái"
                       },
                       {
-                        "en": "played in moderation",
-                        "vi": "chơi có điều độ"
+                        "en": "enjoyable",
+                        "vi": "thú vị"
                       },
                       {
-                        "en": "more effectively",
-                        "vi": "hiệu quả hơn"
+                        "en": "compared with",
+                        "vi": "so với"
+                      },
+                      {
+                        "en": "leisure activities",
+                        "vi": "hoạt động giải trí"
+                      },
+                      {
+                        "en": "require high costs",
+                        "vi": "đòi hỏi chi phí cao"
+                      },
+                      {
+                        "en": "be easily accessed",
+                        "vi": "có thể dễ dàng tiếp cận"
+                      },
+                      {
+                        "en": "appropriately",
+                        "vi": "một cách hợp lý"
+                      },
+                      {
+                        "en": "a balanced lifestyle",
+                        "vi": "lối sống cân bằng"
+                      },
+                      {
+                        "en": "involve",
+                        "vi": "bao gồm"
+                      },
+                      {
+                        "en": "entertainment",
+                        "vi": "giải trí"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 04: TƯƠNG TÁC XÃ HỘI VÀ LÀM VIỆC NHÓM (SOCIAL INTERACTION AND TEAMWORK)",
-                    "point_en": "Online games promote social interaction and teach valuable teamwork skills.",
-                    "point_vi": "Các trò chơi trực tuyến thúc đẩy tương tác xã hội và rèn luyện kỹ năng làm việc nhóm quý giá.",
+                    "title": "LÝ DO PHẢN ĐỐI 03: TRÒ CHƠI TRỰC TUYẾN RÈN LUYỆN GIAO TIẾP VÀ HỢP TÁC",
+                    "point_vi": "Các trò chơi trực tuyến có tính tương tác cao có thể tạo cơ hội cho người chơi rèn luyện kỹ năng giao tiếp và hợp tác.",
+                    "point_en": "Interactive online games can provide opportunities for players to practise communication and cooperation skills.",
                     "point_collocations": [
                       {
-                        "en": "promote social interaction",
-                        "vi": "thúc đẩy tương tác xã hội"
+                        "en": "interactive online games",
+                        "vi": "trò chơi trực tuyến tương tác"
                       },
                       {
-                        "en": "valuable teamwork skills",
-                        "vi": "kỹ năng làm việc nhóm quý giá"
+                        "en": "provide opportunities for",
+                        "vi": "tạo cơ hội cho"
+                      },
+                      {
+                        "en": "communication and cooperation skills",
+                        "vi": "kỹ năng giao tiếp và hợp tác"
                       }
                     ],
-                    "evidence_en": "Players can connect and make friends with other gamers from different regions with similar hobbies.\nIn team-based games, players must share information clearly, divide roles, and support teammates to achieve common goals.\nThis regular cooperation helps shy learners become more confident in group communication.",
-                    "evidence_vi": "Người chơi có thể kết nối và kết bạn với những người chơi khác cùng sở thích đến từ nhiều khu vực.\nTrong các trò chơi đồng đội, người chơi phải chia sẻ thông tin rõ ràng, phân chia vai trò và hỗ trợ đồng đội để đạt mục tiêu chung.\nSự phối hợp thường xuyên này giúp những người rụt rè tự tin hơn trong giao tiếp nhóm.",
+                    "evidence_vi": "Trong các trò chơi nhiều người tham gia, người chơi cần trao đổi thông tin thường xuyên để phối hợp hành động và đạt được mục tiêu chung. Việc làm việc với những người chơi có quan điểm khác nhau giúp họ học cách lắng nghe và tôn trọng ý kiến của người khác. Người chơi có thể xây dựng tình bạn trực tuyến với những người có cùng sở thích, kể cả những người sống ở quốc gia khác. Những trải nghiệm hợp tác này có thể giúp người chơi tự tin hơn khi giao tiếp và làm việc với người khác.",
+                    "evidence_en": "In multiplayer games, players need to exchange information regularly to coordinate their actions and achieve common goals. Working with players who have different opinions helps them learn to listen to and respect other people's views. Players can build online friendships with people who share similar interests, including those living in other countries. These cooperative experiences can make players more confident when communicating and working with others.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "make friends",
-                          "vi": "kết bạn"
+                          "en": "multiplayer games",
+                          "vi": "trò chơi nhiều người tham gia"
                         },
                         {
-                          "en": "different regions",
-                          "vi": "nhiều khu vực khác nhau"
+                          "en": "exchange information",
+                          "vi": "trao đổi thông tin"
                         },
                         {
-                          "en": "similar hobbies",
-                          "vi": "sở thích tương đồng"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "team-based games",
-                          "vi": "trò chơi đồng đội"
-                        },
-                        {
-                          "en": "divide roles",
-                          "vi": "phân chia vai trò"
+                          "en": "coordinate actions",
+                          "vi": "phối hợp hành động"
                         },
                         {
                           "en": "achieve common goals",
-                          "vi": "đạt mục tiêu chung"
+                          "vi": "đạt được mục tiêu chung"
                         }
                       ],
                       [
                         {
-                          "en": "regular cooperation",
-                          "vi": "sự phối hợp thường xuyên"
+                          "en": "different opinions",
+                          "vi": "những ý kiến khác nhau"
                         },
                         {
-                          "en": "become more confident",
-                          "vi": "trở nên tự tin hơn"
+                          "en": "respect",
+                          "vi": "tôn trọng"
                         },
                         {
-                          "en": "group communication",
-                          "vi": "giao tiếp nhóm"
+                          "en": "other people's views",
+                          "vi": "quan điểm của người khác"
+                        },
+                        {
+                          "en": "learn to",
+                          "vi": "học cách"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "build online friendships",
+                          "vi": "xây dựng tình bạn trực tuyến"
+                        },
+                        {
+                          "en": "share similar interests",
+                          "vi": "có cùng sở thích"
+                        },
+                        {
+                          "en": "including",
+                          "vi": "bao gồm"
+                        },
+                        {
+                          "en": "other countries",
+                          "vi": "các quốc gia khác"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "cooperative experiences",
+                          "vi": "những trải nghiệm hợp tác"
+                        },
+                        {
+                          "en": "confident",
+                          "vi": "tự tin"
+                        },
+                        {
+                          "en": "communicate",
+                          "vi": "giao tiếp"
+                        },
+                        {
+                          "en": "work with others",
+                          "vi": "làm việc với người khác"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "promote social interaction",
-                        "vi": "thúc đẩy tương tác xã hội"
+                        "en": "interactive online games",
+                        "vi": "trò chơi trực tuyến tương tác"
                       },
                       {
-                        "en": "valuable teamwork skills",
-                        "vi": "kỹ năng làm việc nhóm quý giá"
+                        "en": "provide opportunities for",
+                        "vi": "tạo cơ hội cho"
                       },
                       {
-                        "en": "make friends",
-                        "vi": "kết bạn"
+                        "en": "communication and cooperation skills",
+                        "vi": "kỹ năng giao tiếp và hợp tác"
                       },
                       {
-                        "en": "different regions",
-                        "vi": "nhiều khu vực khác nhau"
+                        "en": "multiplayer games",
+                        "vi": "trò chơi nhiều người tham gia"
                       },
                       {
-                        "en": "similar hobbies",
-                        "vi": "sở thích tương đồng"
+                        "en": "exchange information",
+                        "vi": "trao đổi thông tin"
                       },
                       {
-                        "en": "team-based games",
-                        "vi": "trò chơi đồng đội"
-                      },
-                      {
-                        "en": "divide roles",
-                        "vi": "phân chia vai trò"
+                        "en": "coordinate actions",
+                        "vi": "phối hợp hành động"
                       },
                       {
                         "en": "achieve common goals",
-                        "vi": "đạt mục tiêu chung"
+                        "vi": "đạt được mục tiêu chung"
                       },
                       {
-                        "en": "regular cooperation",
-                        "vi": "sự phối hợp thường xuyên"
+                        "en": "different opinions",
+                        "vi": "những ý kiến khác nhau"
                       },
                       {
-                        "en": "become more confident",
-                        "vi": "trở nên tự tin hơn"
+                        "en": "respect",
+                        "vi": "tôn trọng"
                       },
                       {
-                        "en": "group communication",
-                        "vi": "giao tiếp nhóm"
+                        "en": "other people's views",
+                        "vi": "quan điểm của người khác"
+                      },
+                      {
+                        "en": "learn to",
+                        "vi": "học cách"
+                      },
+                      {
+                        "en": "build online friendships",
+                        "vi": "xây dựng tình bạn trực tuyến"
+                      },
+                      {
+                        "en": "share similar interests",
+                        "vi": "có cùng sở thích"
+                      },
+                      {
+                        "en": "including",
+                        "vi": "bao gồm"
+                      },
+                      {
+                        "en": "other countries",
+                        "vi": "các quốc gia khác"
+                      },
+                      {
+                        "en": "cooperative experiences",
+                        "vi": "những trải nghiệm hợp tác"
+                      },
+                      {
+                        "en": "confident",
+                        "vi": "tự tin"
+                      },
+                      {
+                        "en": "communicate",
+                        "vi": "giao tiếp"
+                      },
+                      {
+                        "en": "work with others",
+                        "vi": "làm việc với người khác"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 05: KHẢ NĂNG SÁNG TẠO (CREATIVITY)",
-                    "point_en": "Many modern computer games actively encourage players to develop their creativity and imagination.",
-                    "point_vi": "Nhiều trò chơi điện tử hiện đại tích cực khuyến khích người chơi phát huy khả năng sáng tạo và trí tưởng tượng.",
+                    "title": "LÝ DO PHẢN ĐỐI 04: TRÒ CHƠI GIÁO DỤC BỔ TRỢ GIẢNG DẠY VÀ NÂNG CAO HIỆU QUẢ HỌC TẬP",
+                    "point_vi": "Những trò chơi được thiết kế với mục đích giáo dục có thể bổ trợ cho phương pháp giảng dạy truyền thống và nâng cao hiệu quả học tập.",
+                    "point_en": "Games designed for educational purposes can support traditional teaching methods and improve learning effectiveness.",
                     "point_collocations": [
                       {
-                        "en": "modern computer games",
-                        "vi": "trò chơi điện tử hiện đại"
+                        "en": "educational purposes",
+                        "vi": "mục đích giáo dục"
                       },
                       {
-                        "en": "creativity and imagination",
-                        "vi": "khả năng sáng tạo và trí tưởng tượng"
+                        "en": "traditional teaching methods",
+                        "vi": "phương pháp giảng dạy truyền thống"
+                      },
+                      {
+                        "en": "improve learning effectiveness",
+                        "vi": "nâng cao hiệu quả học tập"
                       }
                     ],
-                    "evidence_en": "Creative building games allow players to design houses, entire cities, or virtual worlds from their own ideas.\nPlayers can experiment freely with different layouts, colours, and styles to create unique designs.\nSuch open-ended activities inspire original thinking and artistic interest among young learners.",
-                    "evidence_vi": "Các trò chơi xây dựng sáng tạo cho phép người chơi tự thiết kế nhà cửa, cả thành phố hoặc thế giới ảo từ ý tưởng của riêng mình.\nNgười chơi có thể tự do thử nghiệm nhiều bố cục, màu sắc và phong cách khác nhau để tạo ra thiết kế độc đáo.\nNhững hoạt động mở như vậy truyền cảm hứng cho tư duy độc đáo và niềm yêu thích nghệ thuật ở người học trẻ.",
+                    "evidence_vi": "Các trò chơi ngôn ngữ tạo cơ hội cho học sinh luyện tập từ vựng và cấu trúc ngữ pháp trong những tình huống tương tác. Một số trò chơi mô phỏng các tình huống thực tế, giúp học sinh hiểu cách áp dụng kiến thức vào thực hành. Các hoạt động học tập có yếu tố trò chơi có thể tăng động lực và khuyến khích học sinh chủ động tham gia bài học. Khi được kết hợp với hướng dẫn của giáo viên, các trò chơi giáo dục có thể giúp học sinh củng cố kiến thức đã học.",
+                    "evidence_en": "Language games give students opportunities to practise vocabulary and grammatical structures in interactive situations. Some games simulate real-life situations and help students understand how to apply knowledge in practice. Game-based learning activities can increase motivation and encourage students to participate actively in lessons. When educational games are combined with teachers' guidance, they can help students strengthen what they have learned.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "creative building games",
-                          "vi": "trò chơi xây dựng sáng tạo"
+                          "en": "language games",
+                          "vi": "trò chơi ngôn ngữ"
                         },
                         {
-                          "en": "virtual worlds",
-                          "vi": "thế giới ảo"
+                          "en": "grammatical structures",
+                          "vi": "cấu trúc ngữ pháp"
+                        },
+                        {
+                          "en": "practise vocabulary",
+                          "vi": "luyện tập từ vựng"
+                        },
+                        {
+                          "en": "interactive situations",
+                          "vi": "tình huống tương tác"
                         }
                       ],
                       [
                         {
-                          "en": "experiment freely",
-                          "vi": "tự do thử nghiệm"
+                          "en": "simulate",
+                          "vi": "mô phỏng"
                         },
                         {
-                          "en": "create unique designs",
-                          "vi": "tạo ra thiết kế độc đáo"
+                          "en": "real-life situations",
+                          "vi": "tình huống thực tế"
+                        },
+                        {
+                          "en": "apply knowledge",
+                          "vi": "áp dụng kiến thức"
+                        },
+                        {
+                          "en": "in practice",
+                          "vi": "vào thực tế"
                         }
                       ],
                       [
                         {
-                          "en": "open-ended activities",
-                          "vi": "hoạt động mở"
+                          "en": "game-based learning",
+                          "vi": "học tập dựa trên trò chơi"
                         },
                         {
-                          "en": "original thinking",
-                          "vi": "tư duy độc đáo"
+                          "en": "increase motivation",
+                          "vi": "tăng động lực"
                         },
                         {
-                          "en": "artistic interest",
-                          "vi": "niềm yêu thích nghệ thuật"
+                          "en": "encourage",
+                          "vi": "khuyến khích"
+                        },
+                        {
+                          "en": "participate actively",
+                          "vi": "tham gia tích cực"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "be combined with",
+                          "vi": "được kết hợp với"
+                        },
+                        {
+                          "en": "teachers' guidance",
+                          "vi": "sự hướng dẫn của giáo viên"
+                        },
+                        {
+                          "en": "strengthen knowledge",
+                          "vi": "củng cố kiến thức"
+                        },
+                        {
+                          "en": "what they have learned",
+                          "vi": "những gì họ đã học"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "modern computer games",
-                        "vi": "trò chơi điện tử hiện đại"
+                        "en": "educational purposes",
+                        "vi": "mục đích giáo dục"
                       },
                       {
-                        "en": "creativity and imagination",
-                        "vi": "khả năng sáng tạo và trí tưởng tượng"
+                        "en": "traditional teaching methods",
+                        "vi": "phương pháp giảng dạy truyền thống"
                       },
                       {
-                        "en": "creative building games",
-                        "vi": "trò chơi xây dựng sáng tạo"
+                        "en": "improve learning effectiveness",
+                        "vi": "nâng cao hiệu quả học tập"
                       },
                       {
-                        "en": "virtual worlds",
-                        "vi": "thế giới ảo"
+                        "en": "language games",
+                        "vi": "trò chơi ngôn ngữ"
                       },
                       {
-                        "en": "experiment freely",
-                        "vi": "tự do thử nghiệm"
+                        "en": "grammatical structures",
+                        "vi": "cấu trúc ngữ pháp"
                       },
                       {
-                        "en": "create unique designs",
-                        "vi": "tạo ra thiết kế độc đáo"
+                        "en": "practise vocabulary",
+                        "vi": "luyện tập từ vựng"
                       },
                       {
-                        "en": "open-ended activities",
-                        "vi": "hoạt động mở"
+                        "en": "interactive situations",
+                        "vi": "tình huống tương tác"
                       },
                       {
-                        "en": "original thinking",
-                        "vi": "tư duy độc đáo"
+                        "en": "simulate",
+                        "vi": "mô phỏng"
                       },
                       {
-                        "en": "artistic interest",
-                        "vi": "niềm yêu thích nghệ thuật"
+                        "en": "real-life situations",
+                        "vi": "tình huống thực tế"
+                      },
+                      {
+                        "en": "apply knowledge",
+                        "vi": "áp dụng kiến thức"
+                      },
+                      {
+                        "en": "in practice",
+                        "vi": "vào thực tế"
+                      },
+                      {
+                        "en": "game-based learning",
+                        "vi": "học tập dựa trên trò chơi"
+                      },
+                      {
+                        "en": "increase motivation",
+                        "vi": "tăng động lực"
+                      },
+                      {
+                        "en": "encourage",
+                        "vi": "khuyến khích"
+                      },
+                      {
+                        "en": "participate actively",
+                        "vi": "tham gia tích cực"
+                      },
+                      {
+                        "en": "be combined with",
+                        "vi": "được kết hợp với"
+                      },
+                      {
+                        "en": "teachers' guidance",
+                        "vi": "sự hướng dẫn của giáo viên"
+                      },
+                      {
+                        "en": "strengthen knowledge",
+                        "vi": "củng cố kiến thức"
+                      },
+                      {
+                        "en": "what they have learned",
+                        "vi": "những gì họ đã học"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 05: KHUYẾN KHÍCH TRÍ TƯỞNG TƯỢNG VÀ THỂ HIỆN Ý TƯỞNG CÁ NHÂN",
+                    "point_vi": "Những trò chơi có tính sáng tạo cao có thể khuyến khích người chơi phát triển trí tưởng tượng và khả năng thể hiện ý tưởng cá nhân.",
+                    "point_en": "Creative computer games can encourage players to develop their imagination and express their personal ideas.",
+                    "point_collocations": [
+                      {
+                        "en": "creative computer games",
+                        "vi": "trò chơi có tính sáng tạo"
+                      },
+                      {
+                        "en": "develop their imagination",
+                        "vi": "phát triển trí tưởng tượng"
+                      },
+                      {
+                        "en": "express personal ideas",
+                        "vi": "thể hiện ý tưởng cá nhân"
+                      }
+                    ],
+                    "evidence_vi": "Các trò chơi xây dựng thế giới ảo cho phép người chơi tự thiết kế không gian và tạo ra những sản phẩm theo ý tưởng riêng. Việc lựa chọn nhân vật, thiết kế môi trường và xây dựng câu chuyện giúp người chơi thể hiện trí tưởng tượng. Những hoạt động này khuyến khích người chơi suy nghĩ độc lập và phát triển các ý tưởng mới thay vì chỉ làm theo hướng dẫn có sẵn. Khả năng sáng tạo được rèn luyện thông qua trò chơi có thể hỗ trợ người chơi trong các hoạt động nghệ thuật và giải quyết vấn đề trong cuộc sống.",
+                    "evidence_en": "Virtual world-building games allow players to design spaces and create products based on their own ideas. Choosing characters, designing environments, and creating stories allow players to express their imagination. These activities encourage players to think independently and develop new ideas instead of simply following existing instructions. Creativity developed through gaming can support players in artistic activities and problem-solving in everyday life.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "virtual world-building games",
+                          "vi": "trò chơi xây dựng thế giới ảo"
+                        },
+                        {
+                          "en": "design spaces",
+                          "vi": "thiết kế không gian"
+                        },
+                        {
+                          "en": "create products",
+                          "vi": "tạo ra sản phẩm"
+                        },
+                        {
+                          "en": "based on",
+                          "vi": "dựa trên"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "choose characters",
+                          "vi": "lựa chọn nhân vật"
+                        },
+                        {
+                          "en": "design environments",
+                          "vi": "thiết kế môi trường"
+                        },
+                        {
+                          "en": "create stories",
+                          "vi": "tạo ra câu chuyện"
+                        },
+                        {
+                          "en": "express imagination",
+                          "vi": "thể hiện trí tưởng tượng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "think independently",
+                          "vi": "suy nghĩ độc lập"
+                        },
+                        {
+                          "en": "develop new ideas",
+                          "vi": "phát triển ý tưởng mới"
+                        },
+                        {
+                          "en": "instead of",
+                          "vi": "thay vì"
+                        },
+                        {
+                          "en": "existing instructions",
+                          "vi": "hướng dẫn có sẵn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "creativity",
+                          "vi": "khả năng sáng tạo"
+                        },
+                        {
+                          "en": "developed through",
+                          "vi": "được phát triển thông qua"
+                        },
+                        {
+                          "en": "artistic activities",
+                          "vi": "hoạt động nghệ thuật"
+                        },
+                        {
+                          "en": "problem-solving",
+                          "vi": "giải quyết vấn đề"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "creative computer games",
+                        "vi": "trò chơi có tính sáng tạo"
+                      },
+                      {
+                        "en": "develop their imagination",
+                        "vi": "phát triển trí tưởng tượng"
+                      },
+                      {
+                        "en": "express personal ideas",
+                        "vi": "thể hiện ý tưởng cá nhân"
+                      },
+                      {
+                        "en": "virtual world-building games",
+                        "vi": "trò chơi xây dựng thế giới ảo"
+                      },
+                      {
+                        "en": "design spaces",
+                        "vi": "thiết kế không gian"
+                      },
+                      {
+                        "en": "create products",
+                        "vi": "tạo ra sản phẩm"
+                      },
+                      {
+                        "en": "based on",
+                        "vi": "dựa trên"
+                      },
+                      {
+                        "en": "choose characters",
+                        "vi": "lựa chọn nhân vật"
+                      },
+                      {
+                        "en": "design environments",
+                        "vi": "thiết kế môi trường"
+                      },
+                      {
+                        "en": "create stories",
+                        "vi": "tạo ra câu chuyện"
+                      },
+                      {
+                        "en": "express imagination",
+                        "vi": "thể hiện trí tưởng tượng"
+                      },
+                      {
+                        "en": "think independently",
+                        "vi": "suy nghĩ độc lập"
+                      },
+                      {
+                        "en": "develop new ideas",
+                        "vi": "phát triển ý tưởng mới"
+                      },
+                      {
+                        "en": "instead of",
+                        "vi": "thay vì"
+                      },
+                      {
+                        "en": "existing instructions",
+                        "vi": "hướng dẫn có sẵn"
+                      },
+                      {
+                        "en": "creativity",
+                        "vi": "khả năng sáng tạo"
+                      },
+                      {
+                        "en": "developed through",
+                        "vi": "được phát triển thông qua"
+                      },
+                      {
+                        "en": "artistic activities",
+                        "vi": "hoạt động nghệ thuật"
+                      },
+                      {
+                        "en": "problem-solving",
+                        "vi": "giải quyết vấn đề"
                       }
                     ]
                   }
