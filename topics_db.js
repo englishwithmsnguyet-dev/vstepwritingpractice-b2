@@ -354219,449 +354219,441 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO ĐỒNG Ý 01: CHA MẸ DẠY TRẺ NHỮNG BÀI HỌC ĐẦU ĐỜI VÀ NHÂN CÁCH SỐNG",
-                "point_vi": "Cha mẹ là những người đầu tiên dạy trẻ cách nói chuyện, cư xử lễ phép và phân biệt đúng sai.",
-                "point_en": "Parents are the first people to teach children how to speak, be polite, and tell right from wrong.",
+                "title": "LÝ DO ĐỒNG Ý 01: CHA MẸ HIỂU CON CÁI HƠN NHỮNG NGƯỜI KHÁC",
+                "point_vi": "Cha mẹ hiểu con cái hơn những người khác.",
+                "point_en": "Parents understand their children better than other people.",
                 "point_collocations": [
                   {
-                    "en": "be polite",
-                    "vi": "cư xử lễ phép"
+                    "en": "understand their children",
+                    "vi": "hiểu con cái"
                   },
                   {
-                    "en": "tell right from wrong",
-                    "vi": "phân biệt đúng sai"
+                    "en": "better than other people",
+                    "vi": "hơn những người khác"
                   }
                 ],
-                "evidence_vi": "Ngay từ những năm đầu đời trước khi đến trường, trẻ học cách đi đứng, chào hỏi và chia sẻ từ chính cha mẹ. Cha mẹ cũng dạy con những giá trị đạo đức quan trọng như lòng trung thực, sự tử tế và biết tôn trọng mọi người. Nền tảng nhân cách sớm này ảnh hưởng sâu sắc đến cách trẻ suy nghĩ và hành động suốt cuộc đời.",
-                "evidence_en": "During the early years before school, children learn to walk, greet others, and share from their parents. Parents also teach key moral values such as honesty, kindness, and respect for everyone. This early character foundation strongly shapes how children think and act for the rest of their lives.",
+                "evidence_vi": "Cha mẹ sống cùng con mỗi ngày nên họ hiểu rõ tính cách và sở thích của con. Cha mẹ có thể nhận ra những điểm mạnh và điểm yếu của con từ khi các em còn nhỏ. Nhờ hiểu con, cha mẹ có thể đưa ra những lời khuyên phù hợp với nhu cầu của từng đứa trẻ.",
+                "evidence_en": "Parents live with their children every day, so they understand their personalities and interests well. Parents can recognize their children's strengths and weaknesses from an early age. Because they understand their children, parents can give advice that suits each child's needs.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "the early years",
-                      "vi": "những năm đầu đời"
+                      "en": "personality",
+                      "vi": "tính cách"
                     },
                     {
-                      "en": "greet others",
-                      "vi": "chào hỏi mọi người"
+                      "en": "interest",
+                      "vi": "sở thích"
                     }
                   ],
                   [
                     {
-                      "en": "key moral values",
-                      "vi": "những giá trị đạo đức cốt lõi"
+                      "en": "recognize",
+                      "vi": "nhận ra"
                     },
                     {
-                      "en": "respect for everyone",
-                      "vi": "sự tôn trọng mọi người"
+                      "en": "strengths and weaknesses",
+                      "vi": "điểm mạnh và điểm yếu"
+                    },
+                    {
+                      "en": "from an early age",
+                      "vi": "từ khi còn nhỏ"
                     }
                   ],
                   [
                     {
-                      "en": "early character foundation",
-                      "vi": "nền tảng nhân cách sớm"
+                      "en": "give advice",
+                      "vi": "đưa ra lời khuyên"
                     },
                     {
-                      "en": "think and act",
-                      "vi": "suy nghĩ và hành động"
-                    },
-                    {
-                      "en": "the rest of their lives",
-                      "vi": "suốt phần đời còn lại"
+                      "en": "suit someone's needs",
+                      "vi": "phù hợp với nhu cầu của ai"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "be polite",
-                    "vi": "cư xử lễ phép"
+                    "en": "understand their children",
+                    "vi": "hiểu con cái"
                   },
                   {
-                    "en": "tell right from wrong",
-                    "vi": "phân biệt đúng sai"
+                    "en": "better than other people",
+                    "vi": "hơn những người khác"
                   },
                   {
-                    "en": "the early years",
-                    "vi": "những năm đầu đời"
+                    "en": "personality",
+                    "vi": "tính cách"
                   },
                   {
-                    "en": "greet others",
-                    "vi": "chào hỏi mọi người"
+                    "en": "interest",
+                    "vi": "sở thích"
                   },
                   {
-                    "en": "key moral values",
-                    "vi": "những giá trị đạo đức cốt lõi"
+                    "en": "recognize",
+                    "vi": "nhận ra"
                   },
                   {
-                    "en": "respect for everyone",
-                    "vi": "sự tôn trọng mọi người"
+                    "en": "strengths and weaknesses",
+                    "vi": "điểm mạnh và điểm yếu"
                   },
                   {
-                    "en": "early character foundation",
-                    "vi": "nền tảng nhân cách sớm"
+                    "en": "from an early age",
+                    "vi": "từ khi còn nhỏ"
                   },
                   {
-                    "en": "think and act",
-                    "vi": "suy nghĩ và hành động"
+                    "en": "give advice",
+                    "vi": "đưa ra lời khuyên"
                   },
                   {
-                    "en": "the rest of their lives",
-                    "vi": "suốt phần đời còn lại"
+                    "en": "suit someone's needs",
+                    "vi": "phù hợp với nhu cầu của ai"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 02: CHA MẸ HIỂU RÕ TÍNH CÁCH, ĐIỂM MẠNH VÀ ĐIỂM YẾU CỦA CON NHẤT",
-                "point_vi": "Vì sống cùng con mỗi ngày, cha mẹ hiểu rõ tính cách của con hơn bất kỳ ai để dạy bảo phù hợp.",
-                "point_en": "Because they live with their children every day, parents understand their kids' personalities best.",
+                "title": "LÝ DO ĐỒNG Ý 02: DẠY TRẺ GIÁ TRỊ ĐẠO ĐỨC VÀ CÁCH CƯ XỬ ĐÚNG ĐẮN",
+                "point_vi": "Cha mẹ dạy trẻ những giá trị đạo đức và cách cư xử đúng đắn.",
+                "point_en": "Parents teach children important moral values and good behaviour.",
                 "point_collocations": [
                   {
-                    "en": "live with their children",
-                    "vi": "sống cùng con cái"
+                    "en": "moral values",
+                    "vi": "giá trị đạo đức"
                   },
                   {
-                    "en": "understand their kids' personalities",
-                    "vi": "hiểu rõ tính cách của con"
+                    "en": "good behaviour",
+                    "vi": "cách cư xử đúng đắn"
                   }
                 ],
-                "evidence_vi": "Ở trường, một giáo viên phải dạy hàng chục học sinh nên khó quan tâm sát sao tới từng em. Ngược lại, cha mẹ biết rõ con mình thích gì, sợ gì và học nhanh hơn theo cách nào. Nhờ vậy, cha mẹ có thể kiên nhẫn động viên và chọn phương pháp giáo dục hiệu quả nhất cho con.",
-                "evidence_en": "At school, one teacher has to teach dozens of students, so it is hard to focus closely on every child. In contrast, parents know clearly what their child enjoys, fears, and how they learn best. Therefore, parents can encourage them patiently and choose the most effective way to guide them.",
+                "evidence_vi": "Cha mẹ dạy con biết tôn trọng người khác và cư xử lịch sự trong cuộc sống hằng ngày. Trẻ học cách trung thực và có trách nhiệm thông qua những lời dạy và hành động của cha mẹ. Những bài học từ cha mẹ giúp trẻ phân biệt giữa hành vi đúng và sai.",
+                "evidence_en": "Parents teach their children to respect others and behave politely in daily life. Children learn to be honest and responsible through their parents' words and actions. Lessons from parents help children tell the difference between right and wrong behaviour.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "dozens of students",
-                      "vi": "hàng chục học sinh"
+                      "en": "respect others",
+                      "vi": "tôn trọng người khác"
                     },
                     {
-                      "en": "focus closely on",
-                      "vi": "tập trung sát sao vào"
+                      "en": "behave politely",
+                      "vi": "cư xử lịch sự"
                     }
                   ],
                   [
                     {
-                      "en": "know clearly",
-                      "vi": "hiểu rõ"
+                      "en": "honest",
+                      "vi": "trung thực"
                     },
                     {
-                      "en": "learn best",
-                      "vi": "học hiệu quả nhất"
+                      "en": "responsible",
+                      "vi": "có trách nhiệm"
+                    },
+                    {
+                      "en": "words and actions",
+                      "vi": "lời nói và hành động"
                     }
                   ],
                   [
                     {
-                      "en": "encourage them patiently",
-                      "vi": "kiên nhẫn động viên chúng"
+                      "en": "tell the difference between A and B",
+                      "vi": "phân biệt giữa A và B"
                     },
                     {
-                      "en": "most effective way",
-                      "vi": "cách hiệu quả nhất"
+                      "en": "right and wrong behaviour",
+                      "vi": "hành vi đúng và sai"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "live with their children",
-                    "vi": "sống cùng con cái"
+                    "en": "moral values",
+                    "vi": "giá trị đạo đức"
                   },
                   {
-                    "en": "understand their kids' personalities",
-                    "vi": "hiểu rõ tính cách của con"
+                    "en": "good behaviour",
+                    "vi": "cách cư xử đúng đắn"
                   },
                   {
-                    "en": "dozens of students",
-                    "vi": "hàng chục học sinh"
+                    "en": "respect others",
+                    "vi": "tôn trọng người khác"
                   },
                   {
-                    "en": "focus closely on",
-                    "vi": "tập trung sát sao vào"
+                    "en": "behave politely",
+                    "vi": "cư xử lịch sự"
                   },
                   {
-                    "en": "know clearly",
-                    "vi": "hiểu rõ"
+                    "en": "honest",
+                    "vi": "trung thực"
                   },
                   {
-                    "en": "learn best",
-                    "vi": "học hiệu quả nhất"
+                    "en": "responsible",
+                    "vi": "có trách nhiệm"
                   },
                   {
-                    "en": "encourage them patiently",
-                    "vi": "kiên nhẫn động viên chúng"
+                    "en": "words and actions",
+                    "vi": "lời nói và hành động"
                   },
                   {
-                    "en": "most effective way",
-                    "vi": "cách hiệu quả nhất"
+                    "en": "tell the difference between A and B",
+                    "vi": "phân biệt giữa A và B"
+                  },
+                  {
+                    "en": "right and wrong behaviour",
+                    "vi": "hành vi đúng và sai"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 03: CHA MẸ DẠY CON BẰNG TÌNH YÊU THƯƠNG VÀ SỰ KIÊN NHẪN VÔ ĐIỀU KIỆN",
-                "point_vi": "Cha mẹ luôn yêu thương vô điều kiện và sẵn sàng đồng hành cùng con qua mọi khó khăn.",
-                "point_en": "Parents love their children unconditionally and are always ready to support them through difficulties.",
+                "title": "LÝ DO ĐỒNG Ý 03: HỖ TRỢ TINH THẦN VÀ TẠO MÔI TRƯỜNG HỌC TẬP AN TOÀN",
+                "point_vi": "Cha mẹ cung cấp sự hỗ trợ về mặt tinh thần và tạo ra một môi trường học tập an toàn.",
+                "point_en": "Parents provide emotional support and create a safe learning environment.",
                 "point_collocations": [
                   {
-                    "en": "love their children unconditionally",
-                    "vi": "yêu thương con vô điều kiện"
+                    "en": "emotional support",
+                    "vi": "sự hỗ trợ về mặt tinh thần"
                   },
                   {
-                    "en": "support them through difficulties",
-                    "vi": "hỗ trợ con vượt qua khó khăn"
+                    "en": "a safe learning environment",
+                    "vi": "môi trường học tập an toàn"
                   }
                 ],
-                "evidence_vi": "Khi trẻ mắc lỗi hoặc thất bại trong học tập, cha mẹ vẫn kiên nhẫn lắng nghe và giúp con sửa sai. Sự động viên ấm áp từ gia đình giúp trẻ cảm thấy an toàn và dám thử sức với những điều mới mẻ. Tình cảm gắn bó đặc biệt này là điều mà hiếm có người thầy nào bên ngoài có thể thay thế được.",
-                "evidence_en": "When children make mistakes or fail at school, parents listen patiently and help them improve. Warm encouragement from family makes children feel safe and brave enough to try new things. This special loving bond is something very few outside teachers can ever replace.",
+                "evidence_vi": "Trẻ thường cảm thấy thoải mái khi chia sẻ những vấn đề cá nhân với cha mẹ. Cha mẹ có thể động viên con khi các em gặp khó khăn trong học tập hoặc cuộc sống. Sự quan tâm của cha mẹ giúp trẻ cảm thấy được yêu thương và tự tin hơn.",
+                "evidence_en": "Children often feel comfortable sharing personal problems with their parents. Parents can encourage their children when they face difficulties in their studies or lives. Parents' care helps children feel loved and more confident.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "make mistakes",
-                      "vi": "mắc lỗi"
+                      "en": "feel comfortable",
+                      "vi": "cảm thấy thoải mái"
                     },
                     {
-                      "en": "listen patiently",
-                      "vi": "kiên nhẫn lắng nghe"
+                      "en": "share personal problems",
+                      "vi": "chia sẻ vấn đề cá nhân"
                     }
                   ],
                   [
                     {
-                      "en": "warm encouragement",
-                      "vi": "sự động viên ấm áp"
+                      "en": "encourage",
+                      "vi": "động viên"
                     },
                     {
-                      "en": "feel safe",
-                      "vi": "cảm thấy an toàn"
-                    },
-                    {
-                      "en": "try new things",
-                      "vi": "thử những điều mới mẻ"
+                      "en": "face difficulties",
+                      "vi": "đối mặt với khó khăn"
                     }
                   ],
                   [
                     {
-                      "en": "special loving bond",
-                      "vi": "mối gắn kết yêu thương đặc biệt"
+                      "en": "care",
+                      "vi": "sự quan tâm"
                     },
                     {
-                      "en": "outside teachers",
-                      "vi": "giáo viên bên ngoài"
+                      "en": "feel loved",
+                      "vi": "cảm thấy được yêu thương"
+                    },
+                    {
+                      "en": "confident",
+                      "vi": "tự tin"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "love their children unconditionally",
-                    "vi": "yêu thương con vô điều kiện"
+                    "en": "emotional support",
+                    "vi": "sự hỗ trợ về mặt tinh thần"
                   },
                   {
-                    "en": "support them through difficulties",
-                    "vi": "hỗ trợ con vượt qua khó khăn"
+                    "en": "a safe learning environment",
+                    "vi": "môi trường học tập an toàn"
                   },
                   {
-                    "en": "make mistakes",
-                    "vi": "mắc lỗi"
+                    "en": "feel comfortable",
+                    "vi": "cảm thấy thoải mái"
                   },
                   {
-                    "en": "listen patiently",
-                    "vi": "kiên nhẫn lắng nghe"
+                    "en": "share personal problems",
+                    "vi": "chia sẻ vấn đề cá nhân"
                   },
                   {
-                    "en": "warm encouragement",
-                    "vi": "sự động viên ấm áp"
+                    "en": "encourage",
+                    "vi": "động viên"
                   },
                   {
-                    "en": "feel safe",
-                    "vi": "cảm thấy an toàn"
+                    "en": "face difficulties",
+                    "vi": "đối mặt với khó khăn"
                   },
                   {
-                    "en": "try new things",
-                    "vi": "thử những điều mới mẻ"
+                    "en": "care",
+                    "vi": "sự quan tâm"
                   },
                   {
-                    "en": "special loving bond",
-                    "vi": "mối gắn kết yêu thương đặc biệt"
+                    "en": "feel loved",
+                    "vi": "cảm thấy được yêu thương"
                   },
                   {
-                    "en": "outside teachers",
-                    "vi": "giáo viên bên ngoài"
+                    "en": "confident",
+                    "vi": "tự tin"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 04: CHA MẸ LÀ TẤM GƯƠNG THỰC TẾ TRONG CUỘC SỐNG HẰNG NGÀY",
-                "point_vi": "Trẻ em học rất nhanh bằng cách quan sát và bắt chước hành vi hằng ngày của cha mẹ.",
-                "point_en": "Children learn very fast by watching and copying their parents' daily actions.",
+                "title": "LÝ DO ĐỒNG Ý 04: DẠY TRẺ NHỮNG KỸ NĂNG SỐNG THỰC TẾ TỪ NHỎ",
+                "point_vi": "Cha mẹ có thể dạy trẻ những kỹ năng sống thực tế từ khi còn nhỏ.",
+                "point_en": "Parents can teach children practical life skills from an early age.",
                 "point_collocations": [
                   {
-                    "en": "watching and copying",
-                    "vi": "quan sát và bắt chước"
+                    "en": "practical life skills",
+                    "vi": "kỹ năng sống thực tế"
                   },
                   {
-                    "en": "daily actions",
-                    "vi": "hành vi hằng ngày"
+                    "en": "from an early age",
+                    "vi": "từ khi còn nhỏ"
                   }
                 ],
-                "evidence_vi": "Cách cha mẹ nói chuyện lịch sự, làm việc chăm chỉ và đối xử tốt với người khác là bài học sống động nhất. Trẻ cũng học được nhiều kỹ năng thiết thực tại nhà như quản lý tiền tiêu vặt, nấu ăn và giải quyết mâu thuẫn. Những bài học thực tế mỗi ngày như thế giúp trẻ trưởng thành vững vàng hơn cả lý thuyết trong sách vở.",
-                "evidence_en": "How parents speak politely, work hard, and treat others kindly are the clearest real-life lessons. Children also learn useful skills at home like managing pocket money, cooking, and solving problems. Such everyday lessons help children grow up stronger than textbook theory alone.",
+                "evidence_vi": "Cha mẹ có thể dạy con cách tự chăm sóc bản thân như mặc quần áo và giữ gìn vệ sinh cá nhân. Trẻ có thể học cách quản lý tiền bạc thông qua việc tiết kiệm tiền tiêu vặt. Những kỹ năng này giúp trẻ giải quyết các tình huống đơn giản trong cuộc sống.",
+                "evidence_en": "Parents can teach their children to take care of themselves, such as getting dressed and maintaining personal hygiene. Children can learn how to manage money by saving their pocket money. These skills help children deal with simple situations in daily life.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "work hard",
-                      "vi": "làm việc chăm chỉ"
+                      "en": "take care of oneself",
+                      "vi": "tự chăm sóc bản thân"
                     },
                     {
-                      "en": "real-life lessons",
-                      "vi": "bài học thực tế"
+                      "en": "personal hygiene",
+                      "vi": "vệ sinh cá nhân"
                     }
                   ],
                   [
+                    {
+                      "en": "manage money",
+                      "vi": "quản lý tiền bạc"
+                    },
                     {
                       "en": "pocket money",
                       "vi": "tiền tiêu vặt"
-                    },
-                    {
-                      "en": "solving problems",
-                      "vi": "giải quyết vấn đề"
                     }
                   ],
                   [
                     {
-                      "en": "everyday lessons",
-                      "vi": "bài học mỗi ngày"
+                      "en": "deal with",
+                      "vi": "xử lý"
                     },
                     {
-                      "en": "textbook theory",
-                      "vi": "lý thuyết sách vở"
+                      "en": "daily life",
+                      "vi": "cuộc sống hằng ngày"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "watching and copying",
-                    "vi": "quan sát và bắt chước"
+                    "en": "practical life skills",
+                    "vi": "kỹ năng sống thực tế"
                   },
                   {
-                    "en": "daily actions",
-                    "vi": "hành vi hằng ngày"
+                    "en": "from an early age",
+                    "vi": "từ khi còn nhỏ"
                   },
                   {
-                    "en": "work hard",
-                    "vi": "làm việc chăm chỉ"
+                    "en": "take care of oneself",
+                    "vi": "tự chăm sóc bản thân"
                   },
                   {
-                    "en": "real-life lessons",
-                    "vi": "bài học thực tế"
+                    "en": "personal hygiene",
+                    "vi": "vệ sinh cá nhân"
+                  },
+                  {
+                    "en": "manage money",
+                    "vi": "quản lý tiền bạc"
                   },
                   {
                     "en": "pocket money",
                     "vi": "tiền tiêu vặt"
                   },
                   {
-                    "en": "solving problems",
-                    "vi": "giải quyết vấn đề"
+                    "en": "deal with",
+                    "vi": "xử lý"
                   },
                   {
-                    "en": "everyday lessons",
-                    "vi": "bài học mỗi ngày"
-                  },
-                  {
-                    "en": "textbook theory",
-                    "vi": "lý thuyết sách vở"
+                    "en": "daily life",
+                    "vi": "cuộc sống hằng ngày"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 05: CHA MẸ ĐỒNG HÀNH VÀ DẠY BẢO CON TRONG SUỐT CUỘC ĐỜI",
-                "point_vi": "Khác với giáo viên ở trường chỉ dạy vài năm, cha mẹ đồng hành và định hướng cho con suốt cuộc đời.",
-                "point_en": "Unlike school teachers, parents guide their children throughout their whole lives.",
+                "title": "LÝ DO ĐỒNG Ý 05: CHA MẸ CÓ ẢNH HƯỞNG LÂU DÀI ĐẾN SỰ PHÁT TRIỂN CỦA CON",
+                "point_vi": "Cha mẹ có ảnh hưởng lâu dài đến sự phát triển của con cái.",
+                "point_en": "Parents have a long-term influence on their children's development.",
                 "point_collocations": [
                   {
-                    "en": "school teachers",
-                    "vi": "giáo viên ở trường"
+                    "en": "a long-term influence on",
+                    "vi": "ảnh hưởng lâu dài đến"
                   },
                   {
-                    "en": "guide their children",
-                    "vi": "định hướng con cái"
-                  },
-                  {
-                    "en": "their whole lives",
-                    "vi": "suốt cuộc đời của họ"
+                    "en": "children's development",
+                    "vi": "sự phát triển của con cái"
                   }
                 ],
-                "evidence_vi": "Ở mỗi giai đoạn trưởng thành, trẻ đều gặp những thử thách mới từ chọn ngành học đến xây dựng gia đình. Cha mẹ luôn ở bên chia sẻ kinh nghiệm sống và đưa ra những lời khuyên chân thành nhất cho con. Nhờ sự dẫn dắt bền bỉ đó, cha mẹ xứng đáng được xem là những người thầy quan trọng nhất của mỗi người.",
-                "evidence_en": "At each stage of life, children face new challenges from choosing a major to building a family. Parents are always there to share life experience and give the most honest advice. Because of this lifelong guidance, parents truly deserve to be called our best teachers.",
+                "evidence_vi": "Trẻ thường ghi nhớ những lời khuyên và bài học từ cha mẹ trong nhiều năm. Cha mẹ có thể hướng dẫn con đưa ra những quyết định quan trọng trong cuộc sống. Những ảnh hưởng tích cực từ cha mẹ có thể giúp trẻ trở thành người trưởng thành tốt hơn.",
+                "evidence_en": "Children often remember their parents' advice and lessons for many years. Parents can guide their children in making important decisions in life. Positive influences from parents can help children become better adults.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "stage of life",
-                      "vi": "giai đoạn cuộc đời"
+                      "en": "remember",
+                      "vi": "ghi nhớ"
                     },
                     {
-                      "en": "face new challenges",
-                      "vi": "đối mặt với những thử thách mới"
-                    },
-                    {
-                      "en": "choosing a major",
-                      "vi": "chọn ngành học"
+                      "en": "advice and lessons",
+                      "vi": "lời khuyên và bài học"
                     }
                   ],
                   [
                     {
-                      "en": "share life experience",
-                      "vi": "chia sẻ kinh nghiệm sống"
+                      "en": "guide",
+                      "vi": "hướng dẫn"
                     },
                     {
-                      "en": "honest advice",
-                      "vi": "lời khuyên chân thành"
+                      "en": "make decisions",
+                      "vi": "đưa ra quyết định"
                     }
                   ],
                   [
                     {
-                      "en": "lifelong guidance",
-                      "vi": "sự dẫn dắt suốt đời"
+                      "en": "positive influences",
+                      "vi": "những ảnh hưởng tích cực"
                     },
                     {
-                      "en": "best teachers",
-                      "vi": "những người thầy tốt nhất"
+                      "en": "adults",
+                      "vi": "người trưởng thành"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "school teachers",
-                    "vi": "giáo viên ở trường"
+                    "en": "a long-term influence on",
+                    "vi": "ảnh hưởng lâu dài đến"
                   },
                   {
-                    "en": "guide their children",
-                    "vi": "định hướng con cái"
+                    "en": "children's development",
+                    "vi": "sự phát triển của con cái"
                   },
                   {
-                    "en": "their whole lives",
-                    "vi": "suốt cuộc đời của họ"
+                    "en": "remember",
+                    "vi": "ghi nhớ"
                   },
                   {
-                    "en": "stage of life",
-                    "vi": "giai đoạn cuộc đời"
+                    "en": "advice and lessons",
+                    "vi": "lời khuyên và bài học"
                   },
                   {
-                    "en": "face new challenges",
-                    "vi": "đối mặt với những thử thách mới"
+                    "en": "guide",
+                    "vi": "hướng dẫn"
                   },
                   {
-                    "en": "choosing a major",
-                    "vi": "chọn ngành học"
+                    "en": "make decisions",
+                    "vi": "đưa ra quyết định"
                   },
                   {
-                    "en": "share life experience",
-                    "vi": "chia sẻ kinh nghiệm sống"
+                    "en": "positive influences",
+                    "vi": "những ảnh hưởng tích cực"
                   },
                   {
-                    "en": "honest advice",
-                    "vi": "lời khuyên chân thành"
-                  },
-                  {
-                    "en": "lifelong guidance",
-                    "vi": "sự dẫn dắt suốt đời"
-                  },
-                  {
-                    "en": "best teachers",
-                    "vi": "những người thầy tốt nhất"
+                    "en": "adults",
+                    "vi": "người trưởng thành"
                   }
                 ]
               }
@@ -354671,253 +354663,635 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO 01: HÌNH THÀNH NHÂN CÁCH VÀ LỄ PHÉP NGAY TỪ NHỎ",
-                "point_vi": "Cha mẹ là những người đầu tiên định hình nhân cách nền tảng và cách cư xử lễ phép cho trẻ.",
-                "point_en": "Parents are the first people to shape a child's core character and everyday good manners.",
+                "title": "LÝ DO ĐỒNG Ý 01: CHA MẸ HIỂU CON CÁI HƠN NHỮNG NGƯỜI KHÁC",
+                "point_vi": "Cha mẹ hiểu con cái hơn những người khác.",
+                "point_en": "Parents understand their children better than other people.",
                 "point_collocations": [
                   {
-                    "en": "core character",
-                    "vi": "nhân cách cốt lõi"
+                    "en": "understand their children",
+                    "vi": "hiểu con cái"
                   },
                   {
-                    "en": "everyday good manners",
-                    "vi": "cách cư xử lễ phép hằng ngày"
+                    "en": "better than other people",
+                    "vi": "hơn những người khác"
                   }
                 ],
-                "evidence_vi": "Rất lâu trước khi bước vào mẫu giáo hay tiểu học, trẻ em học cách nói năng, chia sẻ và ứng xử thông qua việc quan sát cha mẹ mỗi ngày. Những giá trị đạo đức cốt lõi như sự trung thực, lịch sự, lòng tốt và sự tôn trọng người lớn tuổi được nuôi dưỡng tự nhiên trong gia đình và theo trẻ suốt cuộc đời.",
-                "evidence_en": "Long before entering kindergarten or primary school, young children learn how to speak, share, and behave by watching their parents every day. Essential moral values such as honesty, politeness, kindness, and respect for elders grow naturally in family life and guide children into adulthood.",
+                "evidence_vi": "Vì thường xuyên quan sát con trong các tình huống hằng ngày, cha mẹ có thể hiểu rõ tính cách, cảm xúc và cách phản ứng của con trước những vấn đề khác nhau. Sự thấu hiểu này giúp cha mẹ nhận ra những khó khăn mà trẻ đang gặp phải và lựa chọn cách hỗ trợ phù hợp. Không giống những người chỉ tiếp xúc với trẻ trong một khoảng thời gian nhất định, cha mẹ có thể theo dõi sự thay đổi và tiến bộ của con qua nhiều giai đoạn phát triển. Nhờ hiểu rõ hoàn cảnh và khả năng của con, cha mẹ có thể điều chỉnh lời khuyên và phương pháp giáo dục theo nhu cầu cá nhân của trẻ.",
+                "evidence_en": "By observing their children in everyday situations, parents can gain a clear understanding of their personalities, emotions, and reactions to different problems. This understanding allows parents to recognize the difficulties their children are facing and choose suitable ways to support them. Unlike people who interact with children for limited periods, parents can follow their children's changes and progress through different stages of development. Because they understand their children's circumstances and abilities, parents can adjust their advice and teaching methods to meet their individual needs.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "entering kindergarten",
-                      "vi": "bước vào bậc mẫu giáo"
+                      "en": "observe",
+                      "vi": "quan sát"
                     },
                     {
-                      "en": "primary school",
-                      "vi": "trường tiểu học"
+                      "en": "gain a clear understanding of",
+                      "vi": "hiểu rõ"
                     },
                     {
-                      "en": "watching their parents",
-                      "vi": "quan sát cha mẹ"
+                      "en": "reactions to",
+                      "vi": "phản ứng trước"
                     }
                   ],
                   [
                     {
-                      "en": "essential moral values",
-                      "vi": "những giá trị đạo đức cốt lõi"
+                      "en": "recognize difficulties",
+                      "vi": "nhận ra khó khăn"
                     },
                     {
-                      "en": "respect for elders",
-                      "vi": "sự tôn trọng người lớn tuổi"
+                      "en": "suitable ways to support",
+                      "vi": "những cách hỗ trợ phù hợp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "interact with",
+                      "vi": "tương tác với"
                     },
                     {
-                      "en": "into adulthood",
-                      "vi": "cho đến tuổi trưởng thành"
+                      "en": "limited periods",
+                      "vi": "những khoảng thời gian giới hạn"
+                    },
+                    {
+                      "en": "stages of development",
+                      "vi": "các giai đoạn phát triển"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "circumstances",
+                      "vi": "hoàn cảnh"
+                    },
+                    {
+                      "en": "adjust",
+                      "vi": "điều chỉnh"
+                    },
+                    {
+                      "en": "individual needs",
+                      "vi": "nhu cầu cá nhân"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "core character",
-                    "vi": "nhân cách cốt lõi"
+                    "en": "understand their children",
+                    "vi": "hiểu con cái"
                   },
                   {
-                    "en": "everyday good manners",
-                    "vi": "cách cư xử lễ phép hằng ngày"
+                    "en": "better than other people",
+                    "vi": "hơn những người khác"
                   },
                   {
-                    "en": "entering kindergarten",
-                    "vi": "bước vào bậc mẫu giáo"
+                    "en": "observe",
+                    "vi": "quan sát"
                   },
                   {
-                    "en": "primary school",
-                    "vi": "trường tiểu học"
+                    "en": "gain a clear understanding of",
+                    "vi": "hiểu rõ"
                   },
                   {
-                    "en": "watching their parents",
-                    "vi": "quan sát cha mẹ"
+                    "en": "reactions to",
+                    "vi": "phản ứng trước"
                   },
                   {
-                    "en": "essential moral values",
-                    "vi": "những giá trị đạo đức cốt lõi"
+                    "en": "recognize difficulties",
+                    "vi": "nhận ra khó khăn"
                   },
                   {
-                    "en": "respect for elders",
-                    "vi": "sự tôn trọng người lớn tuổi"
+                    "en": "suitable ways to support",
+                    "vi": "những cách hỗ trợ phù hợp"
                   },
                   {
-                    "en": "into adulthood",
-                    "vi": "cho đến tuổi trưởng thành"
+                    "en": "interact with",
+                    "vi": "tương tác với"
+                  },
+                  {
+                    "en": "limited periods",
+                    "vi": "những khoảng thời gian giới hạn"
+                  },
+                  {
+                    "en": "stages of development",
+                    "vi": "các giai đoạn phát triển"
+                  },
+                  {
+                    "en": "circumstances",
+                    "vi": "hoàn cảnh"
+                  },
+                  {
+                    "en": "adjust",
+                    "vi": "điều chỉnh"
+                  },
+                  {
+                    "en": "individual needs",
+                    "vi": "nhu cầu cá nhân"
                   }
                 ]
               },
               {
-                "title": "LÝ DO 02: THẤU HIỂU SÂU SẮC TÍNH CÁCH VÀ ĐIỂM MẠNH, ĐIỂM YẾU CỦA CON",
-                "point_vi": "Cha mẹ thấu hiểu tính cách, điểm mạnh và điểm yếu của con cái rõ ràng hơn bất kỳ ai khác.",
-                "point_en": "Parents understand their children's unique personalities, strengths, and weaknesses far better than anyone else.",
+                "title": "LÝ DO ĐỒNG Ý 02: DẠY TRẺ GIÁ TRỊ ĐẠO ĐỨC VÀ CÁCH CƯ XỬ ĐÚNG ĐẮN",
+                "point_vi": "Cha mẹ dạy trẻ những giá trị đạo đức và cách cư xử đúng đắn.",
+                "point_en": "Parents teach children important moral values and good behaviour.",
                 "point_collocations": [
                   {
-                    "en": "unique personalities",
-                    "vi": "tính cách riêng biệt"
+                    "en": "moral values",
+                    "vi": "giá trị đạo đức"
                   },
                   {
-                    "en": "better than anyone else",
-                    "vi": "tốt hơn bất kỳ ai khác"
+                    "en": "good behaviour",
+                    "vi": "cách cư xử đúng đắn"
                   }
                 ],
-                "evidence_vi": "Trong các lớp học đông đúc, giáo viên phải quản lý hàng chục học sinh cùng lúc nên khó theo sát từng em thường xuyên. Ngược lại, cha mẹ sống gắn bó với con nhiều năm, sớm nhận ra những thay đổi nhỏ về tâm trạng hay thói quen học tập để chọn cách động viên phù hợp nhất.",
-                "evidence_en": "In crowded classrooms, school teachers must manage dozens of students at once and cannot provide constant individual attention to every learner. By contrast, parents live closely with their children for years and notice subtle changes in mood or study habits right away so they can guide each child effectively.",
+                "evidence_vi": "Cha mẹ có thể hình thành những giá trị đạo đức tích cực cho con bằng cách hướng dẫn các em cách tôn trọng người khác, trung thực và giữ lời hứa. Trẻ thường quan sát và bắt chước hành vi của cha mẹ, vì vậy cách người lớn cư xử có ảnh hưởng trực tiếp đến thái độ của trẻ. Khi cha mẹ giải thích hậu quả của những hành động sai trái, trẻ có thể hiểu rõ hơn tầm quan trọng của việc đưa ra những lựa chọn đúng đắn. Những giá trị được hình thành trong gia đình có thể trở thành nền tảng giúp trẻ xây dựng các mối quan hệ lành mạnh khi trưởng thành.",
+                "evidence_en": "Parents can develop positive moral values in their children by teaching them to respect others, be honest, and keep their promises. Children often observe and imitate their parents' behaviour, so the way adults act has a direct influence on children's attitudes. When parents explain the consequences of wrong actions, children can better understand the importance of making good choices. Values developed within the family can become a foundation for children to build healthy relationships as they grow older.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "crowded classrooms",
-                      "vi": "lớp học đông đúc"
+                      "en": "moral values",
+                      "vi": "giá trị đạo đức"
                     },
                     {
-                      "en": "manage dozens of students",
-                      "vi": "quản lý hàng chục học sinh"
+                      "en": "keep promises",
+                      "vi": "giữ lời hứa"
                     },
                     {
-                      "en": "constant individual attention",
-                      "vi": "sự quan tâm sát sao cho từng cá nhân"
+                      "en": "positive",
+                      "vi": "tích cực"
                     }
                   ],
                   [
                     {
-                      "en": "notice subtle changes",
-                      "vi": "nhận ra những thay đổi tinh tế"
+                      "en": "imitate",
+                      "vi": "bắt chước"
                     },
                     {
-                      "en": "study habits",
-                      "vi": "thói quen học tập"
+                      "en": "have a direct influence on",
+                      "vi": "có ảnh hưởng trực tiếp đến"
                     },
                     {
-                      "en": "guide each child effectively",
-                      "vi": "hướng dẫn từng đứa trẻ hiệu quả"
+                      "en": "attitudes",
+                      "vi": "thái độ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "consequences",
+                      "vi": "hậu quả"
+                    },
+                    {
+                      "en": "wrong actions",
+                      "vi": "hành động sai trái"
+                    },
+                    {
+                      "en": "make good choices",
+                      "vi": "đưa ra những lựa chọn đúng đắn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "a foundation for",
+                      "vi": "nền tảng cho"
+                    },
+                    {
+                      "en": "healthy relationships",
+                      "vi": "các mối quan hệ lành mạnh"
+                    },
+                    {
+                      "en": "grow older",
+                      "vi": "trưởng thành hơn"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "unique personalities",
-                    "vi": "tính cách riêng biệt"
+                    "en": "moral values",
+                    "vi": "giá trị đạo đức"
                   },
                   {
-                    "en": "better than anyone else",
-                    "vi": "tốt hơn bất kỳ ai khác"
+                    "en": "good behaviour",
+                    "vi": "cách cư xử đúng đắn"
                   },
                   {
-                    "en": "crowded classrooms",
-                    "vi": "lớp học đông đúc"
+                    "en": "moral values",
+                    "vi": "giá trị đạo đức"
                   },
                   {
-                    "en": "manage dozens of students",
-                    "vi": "quản lý hàng chục học sinh"
+                    "en": "keep promises",
+                    "vi": "giữ lời hứa"
                   },
                   {
-                    "en": "constant individual attention",
-                    "vi": "sự quan tâm sát sao cho từng cá nhân"
+                    "en": "positive",
+                    "vi": "tích cực"
                   },
                   {
-                    "en": "notice subtle changes",
-                    "vi": "nhận ra những thay đổi tinh tế"
+                    "en": "imitate",
+                    "vi": "bắt chước"
                   },
                   {
-                    "en": "study habits",
-                    "vi": "thói quen học tập"
+                    "en": "have a direct influence on",
+                    "vi": "có ảnh hưởng trực tiếp đến"
                   },
                   {
-                    "en": "guide each child effectively",
-                    "vi": "hướng dẫn từng đứa trẻ hiệu quả"
+                    "en": "attitudes",
+                    "vi": "thái độ"
+                  },
+                  {
+                    "en": "consequences",
+                    "vi": "hậu quả"
+                  },
+                  {
+                    "en": "wrong actions",
+                    "vi": "hành động sai trái"
+                  },
+                  {
+                    "en": "make good choices",
+                    "vi": "đưa ra những lựa chọn đúng đắn"
+                  },
+                  {
+                    "en": "a foundation for",
+                    "vi": "nền tảng cho"
+                  },
+                  {
+                    "en": "healthy relationships",
+                    "vi": "các mối quan hệ lành mạnh"
+                  },
+                  {
+                    "en": "grow older",
+                    "vi": "trưởng thành hơn"
                   }
                 ]
               },
               {
-                "title": "LÝ DO 03: DẠY DỖ BẰNG TÌNH YÊU THƯƠNG, SỰ KIÊN NHẪN VÀ GẮN BÓ SUỐT ĐỜI",
-                "point_vi": "Cha mẹ luôn dạy dỗ con cái bằng tình yêu thương bền bỉ, sự kiên nhẫn và tâm huyết trọn đời.",
-                "point_en": "Parents guide their children with lifelong love, genuine patience, and personal dedication.",
+                "title": "LÝ DO ĐỒNG Ý 03: HỖ TRỢ TINH THẦN VÀ TẠO MÔI TRƯỜNG HỌC TẬP AN TOÀN",
+                "point_vi": "Cha mẹ cung cấp sự hỗ trợ về mặt tinh thần và tạo ra một môi trường học tập an toàn.",
+                "point_en": "Parents provide emotional support and create a safe learning environment.",
                 "point_collocations": [
                   {
-                    "en": "lifelong love",
-                    "vi": "tình yêu thương trọn đời"
+                    "en": "emotional support",
+                    "vi": "sự hỗ trợ về mặt tinh thần"
                   },
                   {
-                    "en": "genuine patience",
-                    "vi": "sự kiên nhẫn chân thành"
-                  },
-                  {
-                    "en": "personal dedication",
-                    "vi": "sự tận tâm"
+                    "en": "a safe learning environment",
+                    "vi": "môi trường học tập an toàn"
                   }
                 ],
-                "evidence_vi": "Giáo viên ở trường thường chỉ đồng hành cùng học sinh trong một hoặc hai năm học trước khi chuyển sang lớp mới. Trong khi đó, cha mẹ luôn sát cánh hỗ trợ con từ thời thơ ấu đến lúc trưởng thành, và sự đồng hành ấm áp này giúp trẻ an tâm đặt câu hỏi, sửa sai và không ngừng tiến bộ.",
-                "evidence_en": "School teachers usually instruct a student for only one or two academic years before moving on to a new class. Meanwhile, parents remain devoted to their children's growth from childhood into adulthood, and this warm support helps young people feel safe to ask questions and keep improving.",
+                "evidence_vi": "Một môi trường gia đình yêu thương giúp trẻ cảm thấy an toàn về mặt tinh thần và dễ dàng chia sẻ những lo lắng của mình. Khi trẻ gặp thất bại hoặc mắc sai lầm, cha mẹ có thể đưa ra sự động viên và hướng dẫn để các em vượt qua khó khăn. Sự hỗ trợ thường xuyên từ gia đình giúp trẻ xây dựng lòng tự trọng và phát triển sự tự tin khi đối mặt với những thử thách mới. Khi cảm thấy được lắng nghe và tôn trọng, trẻ có xu hướng cởi mở hơn trong việc tiếp nhận lời khuyên và học hỏi từ cha mẹ.",
+                "evidence_en": "A loving family environment helps children feel emotionally secure and share their worries more easily. When children experience failure or make mistakes, parents can offer encouragement and guidance to help them overcome difficulties. Regular support from family helps children build self-esteem and develop confidence when facing new challenges. When children feel listened to and respected, they are more willing to accept advice and learn from their parents.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "school teachers",
-                      "vi": "giáo viên ở trường"
+                      "en": "emotionally secure",
+                      "vi": "an toàn về mặt tinh thần"
                     },
                     {
-                      "en": "academic years",
-                      "vi": "năm học"
-                    },
-                    {
-                      "en": "moving on to",
-                      "vi": "chuyển sang"
+                      "en": "worries",
+                      "vi": "những lo lắng"
                     }
                   ],
                   [
                     {
-                      "en": "remain devoted to",
-                      "vi": "luôn tận tụy với"
+                      "en": "experience failure",
+                      "vi": "trải qua thất bại"
                     },
                     {
-                      "en": "warm support",
-                      "vi": "sự hỗ trợ ấm áp"
+                      "en": "offer encouragement",
+                      "vi": "đưa ra sự động viên"
                     },
                     {
-                      "en": "keep improving",
-                      "vi": "không ngừng tiến bộ"
+                      "en": "overcome difficulties",
+                      "vi": "vượt qua khó khăn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "regular support",
+                      "vi": "sự hỗ trợ thường xuyên"
+                    },
+                    {
+                      "en": "self-esteem",
+                      "vi": "lòng tự trọng"
+                    },
+                    {
+                      "en": "face challenges",
+                      "vi": "đối mặt với thử thách"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "feel listened to",
+                      "vi": "cảm thấy được lắng nghe"
+                    },
+                    {
+                      "en": "be willing to",
+                      "vi": "sẵn sàng"
+                    },
+                    {
+                      "en": "accept advice",
+                      "vi": "tiếp nhận lời khuyên"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "lifelong love",
-                    "vi": "tình yêu thương trọn đời"
+                    "en": "emotional support",
+                    "vi": "sự hỗ trợ về mặt tinh thần"
                   },
                   {
-                    "en": "genuine patience",
-                    "vi": "sự kiên nhẫn chân thành"
+                    "en": "a safe learning environment",
+                    "vi": "môi trường học tập an toàn"
                   },
                   {
-                    "en": "personal dedication",
-                    "vi": "sự tận tâm"
+                    "en": "emotionally secure",
+                    "vi": "an toàn về mặt tinh thần"
                   },
                   {
-                    "en": "school teachers",
-                    "vi": "giáo viên ở trường"
+                    "en": "worries",
+                    "vi": "những lo lắng"
                   },
                   {
-                    "en": "academic years",
-                    "vi": "năm học"
+                    "en": "experience failure",
+                    "vi": "trải qua thất bại"
                   },
                   {
-                    "en": "moving on to",
-                    "vi": "chuyển sang"
+                    "en": "offer encouragement",
+                    "vi": "đưa ra sự động viên"
                   },
                   {
-                    "en": "remain devoted to",
-                    "vi": "luôn tận tụy với"
+                    "en": "overcome difficulties",
+                    "vi": "vượt qua khó khăn"
                   },
                   {
-                    "en": "warm support",
-                    "vi": "sự hỗ trợ ấm áp"
+                    "en": "regular support",
+                    "vi": "sự hỗ trợ thường xuyên"
                   },
                   {
-                    "en": "keep improving",
-                    "vi": "không ngừng tiến bộ"
+                    "en": "self-esteem",
+                    "vi": "lòng tự trọng"
+                  },
+                  {
+                    "en": "face challenges",
+                    "vi": "đối mặt với thử thách"
+                  },
+                  {
+                    "en": "feel listened to",
+                    "vi": "cảm thấy được lắng nghe"
+                  },
+                  {
+                    "en": "be willing to",
+                    "vi": "sẵn sàng"
+                  },
+                  {
+                    "en": "accept advice",
+                    "vi": "tiếp nhận lời khuyên"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 04: DẠY TRẺ NHỮNG KỸ NĂNG SỐNG THỰC TẾ TỪ NHỎ",
+                "point_vi": "Cha mẹ có thể dạy trẻ những kỹ năng sống thực tế từ khi còn nhỏ.",
+                "point_en": "Parents can teach children practical life skills from an early age.",
+                "point_collocations": [
+                  {
+                    "en": "practical life skills",
+                    "vi": "kỹ năng sống thực tế"
+                  },
+                  {
+                    "en": "from an early age",
+                    "vi": "từ khi còn nhỏ"
+                  }
+                ],
+                "evidence_vi": "Cha mẹ có thể hướng dẫn trẻ những kỹ năng thiết thực như quản lý thời gian, chi tiêu hợp lý và tự chăm sóc sức khỏe. Thông qua những công việc hằng ngày, trẻ có cơ hội áp dụng kiến thức vào các tình huống thực tế thay vì chỉ học lý thuyết. Những bài học thực tế từ cha mẹ có thể giúp trẻ chuẩn bị tốt hơn cho cuộc sống tự lập trong tương lai. Vì cha mẹ có thể hướng dẫn trẻ trong những tình huống quen thuộc, các em dễ hiểu cách áp dụng những kỹ năng này vào cuộc sống thực tế.",
+                "evidence_en": "Parents can guide children in practical skills such as time management, sensible spending, and personal healthcare. Through daily tasks, children have opportunities to apply their knowledge to real-life situations instead of only learning theories. Practical lessons from parents can better prepare children for independent living in the future. Since parents can guide children in familiar situations, children can more easily understand how to apply these skills in real life.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "practical skills",
+                      "vi": "kỹ năng thiết thực"
+                    },
+                    {
+                      "en": "time management",
+                      "vi": "quản lý thời gian"
+                    },
+                    {
+                      "en": "sensible spending",
+                      "vi": "chi tiêu hợp lý"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "apply knowledge",
+                      "vi": "áp dụng kiến thức"
+                    },
+                    {
+                      "en": "real-life situations",
+                      "vi": "tình huống thực tế"
+                    },
+                    {
+                      "en": "theories",
+                      "vi": "lý thuyết"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "prepare somebody for",
+                      "vi": "chuẩn bị cho ai"
+                    },
+                    {
+                      "en": "independent living",
+                      "vi": "cuộc sống tự lập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "familiar situations",
+                      "vi": "những tình huống quen thuộc"
+                    },
+                    {
+                      "en": "apply skills",
+                      "vi": "áp dụng kỹ năng"
+                    },
+                    {
+                      "en": "in real life",
+                      "vi": "trong cuộc sống thực tế"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "practical life skills",
+                    "vi": "kỹ năng sống thực tế"
+                  },
+                  {
+                    "en": "from an early age",
+                    "vi": "từ khi còn nhỏ"
+                  },
+                  {
+                    "en": "practical skills",
+                    "vi": "kỹ năng thiết thực"
+                  },
+                  {
+                    "en": "time management",
+                    "vi": "quản lý thời gian"
+                  },
+                  {
+                    "en": "sensible spending",
+                    "vi": "chi tiêu hợp lý"
+                  },
+                  {
+                    "en": "apply knowledge",
+                    "vi": "áp dụng kiến thức"
+                  },
+                  {
+                    "en": "real-life situations",
+                    "vi": "tình huống thực tế"
+                  },
+                  {
+                    "en": "theories",
+                    "vi": "lý thuyết"
+                  },
+                  {
+                    "en": "prepare somebody for",
+                    "vi": "chuẩn bị cho ai"
+                  },
+                  {
+                    "en": "independent living",
+                    "vi": "cuộc sống tự lập"
+                  },
+                  {
+                    "en": "familiar situations",
+                    "vi": "những tình huống quen thuộc"
+                  },
+                  {
+                    "en": "apply skills",
+                    "vi": "áp dụng kỹ năng"
+                  },
+                  {
+                    "en": "in real life",
+                    "vi": "trong cuộc sống thực tế"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 05: CHA MẸ CÓ ẢNH HƯỞNG LÂU DÀI ĐẾN SỰ PHÁT TRIỂN CỦA CON",
+                "point_vi": "Cha mẹ có ảnh hưởng lâu dài đến sự phát triển của con cái.",
+                "point_en": "Parents have a long-term influence on their children's development.",
+                "point_collocations": [
+                  {
+                    "en": "a long-term influence on",
+                    "vi": "ảnh hưởng lâu dài đến"
+                  },
+                  {
+                    "en": "children's development",
+                    "vi": "sự phát triển của con cái"
+                  }
+                ],
+                "evidence_vi": "Những thói quen và giá trị mà trẻ tiếp nhận từ gia đình trong những năm đầu đời có thể tiếp tục ảnh hưởng đến hành vi của các em khi trưởng thành. Cha mẹ có thể đồng hành cùng con qua nhiều giai đoạn quan trọng, từ việc lựa chọn trường học đến định hướng nghề nghiệp. Mối quan hệ lâu dài giữa cha mẹ và con cái tạo điều kiện để cha mẹ liên tục điều chỉnh cách giáo dục theo sự trưởng thành của trẻ. Những định hướng nhất quán từ gia đình có thể giúp trẻ xây dựng mục tiêu rõ ràng và đưa ra những quyết định có trách nhiệm trong tương lai.",
+                "evidence_en": "The habits and values children develop within their families during their early years can continue to influence their behaviour as adults. Parents can support their children through many important stages, from choosing schools to making career decisions. The long-term relationship between parents and children allows parents to continuously adjust their teaching methods as their children mature. Consistent guidance from family can help children set clear goals and make responsible decisions in the future.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "early years",
+                      "vi": "những năm đầu đời"
+                    },
+                    {
+                      "en": "continue to influence",
+                      "vi": "tiếp tục ảnh hưởng đến"
+                    },
+                    {
+                      "en": "behaviour",
+                      "vi": "hành vi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "important stages",
+                      "vi": "những giai đoạn quan trọng"
+                    },
+                    {
+                      "en": "career decisions",
+                      "vi": "quyết định nghề nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "long-term relationship",
+                      "vi": "mối quan hệ lâu dài"
+                    },
+                    {
+                      "en": "continuously adjust",
+                      "vi": "liên tục điều chỉnh"
+                    },
+                    {
+                      "en": "mature",
+                      "vi": "trưởng thành"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "consistent guidance",
+                      "vi": "sự định hướng nhất quán"
+                    },
+                    {
+                      "en": "set clear goals",
+                      "vi": "đặt ra mục tiêu rõ ràng"
+                    },
+                    {
+                      "en": "responsible decisions",
+                      "vi": "những quyết định có trách nhiệm"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "a long-term influence on",
+                    "vi": "ảnh hưởng lâu dài đến"
+                  },
+                  {
+                    "en": "children's development",
+                    "vi": "sự phát triển của con cái"
+                  },
+                  {
+                    "en": "early years",
+                    "vi": "những năm đầu đời"
+                  },
+                  {
+                    "en": "continue to influence",
+                    "vi": "tiếp tục ảnh hưởng đến"
+                  },
+                  {
+                    "en": "behaviour",
+                    "vi": "hành vi"
+                  },
+                  {
+                    "en": "important stages",
+                    "vi": "những giai đoạn quan trọng"
+                  },
+                  {
+                    "en": "career decisions",
+                    "vi": "quyết định nghề nghiệp"
+                  },
+                  {
+                    "en": "long-term relationship",
+                    "vi": "mối quan hệ lâu dài"
+                  },
+                  {
+                    "en": "continuously adjust",
+                    "vi": "liên tục điều chỉnh"
+                  },
+                  {
+                    "en": "mature",
+                    "vi": "trưởng thành"
+                  },
+                  {
+                    "en": "consistent guidance",
+                    "vi": "sự định hướng nhất quán"
+                  },
+                  {
+                    "en": "set clear goals",
+                    "vi": "đặt ra mục tiêu rõ ràng"
+                  },
+                  {
+                    "en": "responsible decisions",
+                    "vi": "những quyết định có trách nhiệm"
                   }
                 ]
               }
@@ -355486,449 +355860,441 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: CHA MẸ DẠY TRẺ NHỮNG BÀI HỌC ĐẦU ĐỜI VÀ NHÂN CÁCH SỐNG",
-                    "point_vi": "Cha mẹ là những người đầu tiên dạy trẻ cách nói chuyện, cư xử lễ phép và phân biệt đúng sai.",
-                    "point_en": "Parents are the first people to teach children how to speak, be polite, and tell right from wrong.",
+                    "title": "LÝ DO ĐỒNG Ý 01: CHA MẸ HIỂU CON CÁI HƠN NHỮNG NGƯỜI KHÁC",
+                    "point_vi": "Cha mẹ hiểu con cái hơn những người khác.",
+                    "point_en": "Parents understand their children better than other people.",
                     "point_collocations": [
                       {
-                        "en": "be polite",
-                        "vi": "cư xử lễ phép"
+                        "en": "understand their children",
+                        "vi": "hiểu con cái"
                       },
                       {
-                        "en": "tell right from wrong",
-                        "vi": "phân biệt đúng sai"
+                        "en": "better than other people",
+                        "vi": "hơn những người khác"
                       }
                     ],
-                    "evidence_vi": "Ngay từ những năm đầu đời trước khi đến trường, trẻ học cách đi đứng, chào hỏi và chia sẻ từ chính cha mẹ. Cha mẹ cũng dạy con những giá trị đạo đức quan trọng như lòng trung thực, sự tử tế và biết tôn trọng mọi người. Nền tảng nhân cách sớm này ảnh hưởng sâu sắc đến cách trẻ suy nghĩ và hành động suốt cuộc đời.",
-                    "evidence_en": "During the early years before school, children learn to walk, greet others, and share from their parents. Parents also teach key moral values such as honesty, kindness, and respect for everyone. This early character foundation strongly shapes how children think and act for the rest of their lives.",
+                    "evidence_vi": "Cha mẹ sống cùng con mỗi ngày nên họ hiểu rõ tính cách và sở thích của con. Cha mẹ có thể nhận ra những điểm mạnh và điểm yếu của con từ khi các em còn nhỏ. Nhờ hiểu con, cha mẹ có thể đưa ra những lời khuyên phù hợp với nhu cầu của từng đứa trẻ.",
+                    "evidence_en": "Parents live with their children every day, so they understand their personalities and interests well. Parents can recognize their children's strengths and weaknesses from an early age. Because they understand their children, parents can give advice that suits each child's needs.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "the early years",
-                          "vi": "những năm đầu đời"
+                          "en": "personality",
+                          "vi": "tính cách"
                         },
                         {
-                          "en": "greet others",
-                          "vi": "chào hỏi mọi người"
+                          "en": "interest",
+                          "vi": "sở thích"
                         }
                       ],
                       [
                         {
-                          "en": "key moral values",
-                          "vi": "những giá trị đạo đức cốt lõi"
+                          "en": "recognize",
+                          "vi": "nhận ra"
                         },
                         {
-                          "en": "respect for everyone",
-                          "vi": "sự tôn trọng mọi người"
+                          "en": "strengths and weaknesses",
+                          "vi": "điểm mạnh và điểm yếu"
+                        },
+                        {
+                          "en": "from an early age",
+                          "vi": "từ khi còn nhỏ"
                         }
                       ],
                       [
                         {
-                          "en": "early character foundation",
-                          "vi": "nền tảng nhân cách sớm"
+                          "en": "give advice",
+                          "vi": "đưa ra lời khuyên"
                         },
                         {
-                          "en": "think and act",
-                          "vi": "suy nghĩ và hành động"
-                        },
-                        {
-                          "en": "the rest of their lives",
-                          "vi": "suốt phần đời còn lại"
+                          "en": "suit someone's needs",
+                          "vi": "phù hợp với nhu cầu của ai"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "be polite",
-                        "vi": "cư xử lễ phép"
+                        "en": "understand their children",
+                        "vi": "hiểu con cái"
                       },
                       {
-                        "en": "tell right from wrong",
-                        "vi": "phân biệt đúng sai"
+                        "en": "better than other people",
+                        "vi": "hơn những người khác"
                       },
                       {
-                        "en": "the early years",
-                        "vi": "những năm đầu đời"
+                        "en": "personality",
+                        "vi": "tính cách"
                       },
                       {
-                        "en": "greet others",
-                        "vi": "chào hỏi mọi người"
+                        "en": "interest",
+                        "vi": "sở thích"
                       },
                       {
-                        "en": "key moral values",
-                        "vi": "những giá trị đạo đức cốt lõi"
+                        "en": "recognize",
+                        "vi": "nhận ra"
                       },
                       {
-                        "en": "respect for everyone",
-                        "vi": "sự tôn trọng mọi người"
+                        "en": "strengths and weaknesses",
+                        "vi": "điểm mạnh và điểm yếu"
                       },
                       {
-                        "en": "early character foundation",
-                        "vi": "nền tảng nhân cách sớm"
+                        "en": "from an early age",
+                        "vi": "từ khi còn nhỏ"
                       },
                       {
-                        "en": "think and act",
-                        "vi": "suy nghĩ và hành động"
+                        "en": "give advice",
+                        "vi": "đưa ra lời khuyên"
                       },
                       {
-                        "en": "the rest of their lives",
-                        "vi": "suốt phần đời còn lại"
+                        "en": "suit someone's needs",
+                        "vi": "phù hợp với nhu cầu của ai"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 02: CHA MẸ HIỂU RÕ TÍNH CÁCH, ĐIỂM MẠNH VÀ ĐIỂM YẾU CỦA CON NHẤT",
-                    "point_vi": "Vì sống cùng con mỗi ngày, cha mẹ hiểu rõ tính cách của con hơn bất kỳ ai để dạy bảo phù hợp.",
-                    "point_en": "Because they live with their children every day, parents understand their kids' personalities best.",
+                    "title": "LÝ DO ĐỒNG Ý 02: DẠY TRẺ GIÁ TRỊ ĐẠO ĐỨC VÀ CÁCH CƯ XỬ ĐÚNG ĐẮN",
+                    "point_vi": "Cha mẹ dạy trẻ những giá trị đạo đức và cách cư xử đúng đắn.",
+                    "point_en": "Parents teach children important moral values and good behaviour.",
                     "point_collocations": [
                       {
-                        "en": "live with their children",
-                        "vi": "sống cùng con cái"
+                        "en": "moral values",
+                        "vi": "giá trị đạo đức"
                       },
                       {
-                        "en": "understand their kids' personalities",
-                        "vi": "hiểu rõ tính cách của con"
+                        "en": "good behaviour",
+                        "vi": "cách cư xử đúng đắn"
                       }
                     ],
-                    "evidence_vi": "Ở trường, một giáo viên phải dạy hàng chục học sinh nên khó quan tâm sát sao tới từng em. Ngược lại, cha mẹ biết rõ con mình thích gì, sợ gì và học nhanh hơn theo cách nào. Nhờ vậy, cha mẹ có thể kiên nhẫn động viên và chọn phương pháp giáo dục hiệu quả nhất cho con.",
-                    "evidence_en": "At school, one teacher has to teach dozens of students, so it is hard to focus closely on every child. In contrast, parents know clearly what their child enjoys, fears, and how they learn best. Therefore, parents can encourage them patiently and choose the most effective way to guide them.",
+                    "evidence_vi": "Cha mẹ dạy con biết tôn trọng người khác và cư xử lịch sự trong cuộc sống hằng ngày. Trẻ học cách trung thực và có trách nhiệm thông qua những lời dạy và hành động của cha mẹ. Những bài học từ cha mẹ giúp trẻ phân biệt giữa hành vi đúng và sai.",
+                    "evidence_en": "Parents teach their children to respect others and behave politely in daily life. Children learn to be honest and responsible through their parents' words and actions. Lessons from parents help children tell the difference between right and wrong behaviour.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "dozens of students",
-                          "vi": "hàng chục học sinh"
+                          "en": "respect others",
+                          "vi": "tôn trọng người khác"
                         },
                         {
-                          "en": "focus closely on",
-                          "vi": "tập trung sát sao vào"
+                          "en": "behave politely",
+                          "vi": "cư xử lịch sự"
                         }
                       ],
                       [
                         {
-                          "en": "know clearly",
-                          "vi": "hiểu rõ"
+                          "en": "honest",
+                          "vi": "trung thực"
                         },
                         {
-                          "en": "learn best",
-                          "vi": "học hiệu quả nhất"
+                          "en": "responsible",
+                          "vi": "có trách nhiệm"
+                        },
+                        {
+                          "en": "words and actions",
+                          "vi": "lời nói và hành động"
                         }
                       ],
                       [
                         {
-                          "en": "encourage them patiently",
-                          "vi": "kiên nhẫn động viên chúng"
+                          "en": "tell the difference between A and B",
+                          "vi": "phân biệt giữa A và B"
                         },
                         {
-                          "en": "most effective way",
-                          "vi": "cách hiệu quả nhất"
+                          "en": "right and wrong behaviour",
+                          "vi": "hành vi đúng và sai"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "live with their children",
-                        "vi": "sống cùng con cái"
+                        "en": "moral values",
+                        "vi": "giá trị đạo đức"
                       },
                       {
-                        "en": "understand their kids' personalities",
-                        "vi": "hiểu rõ tính cách của con"
+                        "en": "good behaviour",
+                        "vi": "cách cư xử đúng đắn"
                       },
                       {
-                        "en": "dozens of students",
-                        "vi": "hàng chục học sinh"
+                        "en": "respect others",
+                        "vi": "tôn trọng người khác"
                       },
                       {
-                        "en": "focus closely on",
-                        "vi": "tập trung sát sao vào"
+                        "en": "behave politely",
+                        "vi": "cư xử lịch sự"
                       },
                       {
-                        "en": "know clearly",
-                        "vi": "hiểu rõ"
+                        "en": "honest",
+                        "vi": "trung thực"
                       },
                       {
-                        "en": "learn best",
-                        "vi": "học hiệu quả nhất"
+                        "en": "responsible",
+                        "vi": "có trách nhiệm"
                       },
                       {
-                        "en": "encourage them patiently",
-                        "vi": "kiên nhẫn động viên chúng"
+                        "en": "words and actions",
+                        "vi": "lời nói và hành động"
                       },
                       {
-                        "en": "most effective way",
-                        "vi": "cách hiệu quả nhất"
+                        "en": "tell the difference between A and B",
+                        "vi": "phân biệt giữa A và B"
+                      },
+                      {
+                        "en": "right and wrong behaviour",
+                        "vi": "hành vi đúng và sai"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 03: CHA MẸ DẠY CON BẰNG TÌNH YÊU THƯƠNG VÀ SỰ KIÊN NHẪN VÔ ĐIỀU KIỆN",
-                    "point_vi": "Cha mẹ luôn yêu thương vô điều kiện và sẵn sàng đồng hành cùng con qua mọi khó khăn.",
-                    "point_en": "Parents love their children unconditionally and are always ready to support them through difficulties.",
+                    "title": "LÝ DO ĐỒNG Ý 03: HỖ TRỢ TINH THẦN VÀ TẠO MÔI TRƯỜNG HỌC TẬP AN TOÀN",
+                    "point_vi": "Cha mẹ cung cấp sự hỗ trợ về mặt tinh thần và tạo ra một môi trường học tập an toàn.",
+                    "point_en": "Parents provide emotional support and create a safe learning environment.",
                     "point_collocations": [
                       {
-                        "en": "love their children unconditionally",
-                        "vi": "yêu thương con vô điều kiện"
+                        "en": "emotional support",
+                        "vi": "sự hỗ trợ về mặt tinh thần"
                       },
                       {
-                        "en": "support them through difficulties",
-                        "vi": "hỗ trợ con vượt qua khó khăn"
+                        "en": "a safe learning environment",
+                        "vi": "môi trường học tập an toàn"
                       }
                     ],
-                    "evidence_vi": "Khi trẻ mắc lỗi hoặc thất bại trong học tập, cha mẹ vẫn kiên nhẫn lắng nghe và giúp con sửa sai. Sự động viên ấm áp từ gia đình giúp trẻ cảm thấy an toàn và dám thử sức với những điều mới mẻ. Tình cảm gắn bó đặc biệt này là điều mà hiếm có người thầy nào bên ngoài có thể thay thế được.",
-                    "evidence_en": "When children make mistakes or fail at school, parents listen patiently and help them improve. Warm encouragement from family makes children feel safe and brave enough to try new things. This special loving bond is something very few outside teachers can ever replace.",
+                    "evidence_vi": "Trẻ thường cảm thấy thoải mái khi chia sẻ những vấn đề cá nhân với cha mẹ. Cha mẹ có thể động viên con khi các em gặp khó khăn trong học tập hoặc cuộc sống. Sự quan tâm của cha mẹ giúp trẻ cảm thấy được yêu thương và tự tin hơn.",
+                    "evidence_en": "Children often feel comfortable sharing personal problems with their parents. Parents can encourage their children when they face difficulties in their studies or lives. Parents' care helps children feel loved and more confident.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "make mistakes",
-                          "vi": "mắc lỗi"
+                          "en": "feel comfortable",
+                          "vi": "cảm thấy thoải mái"
                         },
                         {
-                          "en": "listen patiently",
-                          "vi": "kiên nhẫn lắng nghe"
+                          "en": "share personal problems",
+                          "vi": "chia sẻ vấn đề cá nhân"
                         }
                       ],
                       [
                         {
-                          "en": "warm encouragement",
-                          "vi": "sự động viên ấm áp"
+                          "en": "encourage",
+                          "vi": "động viên"
                         },
                         {
-                          "en": "feel safe",
-                          "vi": "cảm thấy an toàn"
-                        },
-                        {
-                          "en": "try new things",
-                          "vi": "thử những điều mới mẻ"
+                          "en": "face difficulties",
+                          "vi": "đối mặt với khó khăn"
                         }
                       ],
                       [
                         {
-                          "en": "special loving bond",
-                          "vi": "mối gắn kết yêu thương đặc biệt"
+                          "en": "care",
+                          "vi": "sự quan tâm"
                         },
                         {
-                          "en": "outside teachers",
-                          "vi": "giáo viên bên ngoài"
+                          "en": "feel loved",
+                          "vi": "cảm thấy được yêu thương"
+                        },
+                        {
+                          "en": "confident",
+                          "vi": "tự tin"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "love their children unconditionally",
-                        "vi": "yêu thương con vô điều kiện"
+                        "en": "emotional support",
+                        "vi": "sự hỗ trợ về mặt tinh thần"
                       },
                       {
-                        "en": "support them through difficulties",
-                        "vi": "hỗ trợ con vượt qua khó khăn"
+                        "en": "a safe learning environment",
+                        "vi": "môi trường học tập an toàn"
                       },
                       {
-                        "en": "make mistakes",
-                        "vi": "mắc lỗi"
+                        "en": "feel comfortable",
+                        "vi": "cảm thấy thoải mái"
                       },
                       {
-                        "en": "listen patiently",
-                        "vi": "kiên nhẫn lắng nghe"
+                        "en": "share personal problems",
+                        "vi": "chia sẻ vấn đề cá nhân"
                       },
                       {
-                        "en": "warm encouragement",
-                        "vi": "sự động viên ấm áp"
+                        "en": "encourage",
+                        "vi": "động viên"
                       },
                       {
-                        "en": "feel safe",
-                        "vi": "cảm thấy an toàn"
+                        "en": "face difficulties",
+                        "vi": "đối mặt với khó khăn"
                       },
                       {
-                        "en": "try new things",
-                        "vi": "thử những điều mới mẻ"
+                        "en": "care",
+                        "vi": "sự quan tâm"
                       },
                       {
-                        "en": "special loving bond",
-                        "vi": "mối gắn kết yêu thương đặc biệt"
+                        "en": "feel loved",
+                        "vi": "cảm thấy được yêu thương"
                       },
                       {
-                        "en": "outside teachers",
-                        "vi": "giáo viên bên ngoài"
+                        "en": "confident",
+                        "vi": "tự tin"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 04: CHA MẸ LÀ TẤM GƯƠNG THỰC TẾ TRONG CUỘC SỐNG HẰNG NGÀY",
-                    "point_vi": "Trẻ em học rất nhanh bằng cách quan sát và bắt chước hành vi hằng ngày của cha mẹ.",
-                    "point_en": "Children learn very fast by watching and copying their parents' daily actions.",
+                    "title": "LÝ DO ĐỒNG Ý 04: DẠY TRẺ NHỮNG KỸ NĂNG SỐNG THỰC TẾ TỪ NHỎ",
+                    "point_vi": "Cha mẹ có thể dạy trẻ những kỹ năng sống thực tế từ khi còn nhỏ.",
+                    "point_en": "Parents can teach children practical life skills from an early age.",
                     "point_collocations": [
                       {
-                        "en": "watching and copying",
-                        "vi": "quan sát và bắt chước"
+                        "en": "practical life skills",
+                        "vi": "kỹ năng sống thực tế"
                       },
                       {
-                        "en": "daily actions",
-                        "vi": "hành vi hằng ngày"
+                        "en": "from an early age",
+                        "vi": "từ khi còn nhỏ"
                       }
                     ],
-                    "evidence_vi": "Cách cha mẹ nói chuyện lịch sự, làm việc chăm chỉ và đối xử tốt với người khác là bài học sống động nhất. Trẻ cũng học được nhiều kỹ năng thiết thực tại nhà như quản lý tiền tiêu vặt, nấu ăn và giải quyết mâu thuẫn. Những bài học thực tế mỗi ngày như thế giúp trẻ trưởng thành vững vàng hơn cả lý thuyết trong sách vở.",
-                    "evidence_en": "How parents speak politely, work hard, and treat others kindly are the clearest real-life lessons. Children also learn useful skills at home like managing pocket money, cooking, and solving problems. Such everyday lessons help children grow up stronger than textbook theory alone.",
+                    "evidence_vi": "Cha mẹ có thể dạy con cách tự chăm sóc bản thân như mặc quần áo và giữ gìn vệ sinh cá nhân. Trẻ có thể học cách quản lý tiền bạc thông qua việc tiết kiệm tiền tiêu vặt. Những kỹ năng này giúp trẻ giải quyết các tình huống đơn giản trong cuộc sống.",
+                    "evidence_en": "Parents can teach their children to take care of themselves, such as getting dressed and maintaining personal hygiene. Children can learn how to manage money by saving their pocket money. These skills help children deal with simple situations in daily life.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "work hard",
-                          "vi": "làm việc chăm chỉ"
+                          "en": "take care of oneself",
+                          "vi": "tự chăm sóc bản thân"
                         },
                         {
-                          "en": "real-life lessons",
-                          "vi": "bài học thực tế"
+                          "en": "personal hygiene",
+                          "vi": "vệ sinh cá nhân"
                         }
                       ],
                       [
+                        {
+                          "en": "manage money",
+                          "vi": "quản lý tiền bạc"
+                        },
                         {
                           "en": "pocket money",
                           "vi": "tiền tiêu vặt"
-                        },
-                        {
-                          "en": "solving problems",
-                          "vi": "giải quyết vấn đề"
                         }
                       ],
                       [
                         {
-                          "en": "everyday lessons",
-                          "vi": "bài học mỗi ngày"
+                          "en": "deal with",
+                          "vi": "xử lý"
                         },
                         {
-                          "en": "textbook theory",
-                          "vi": "lý thuyết sách vở"
+                          "en": "daily life",
+                          "vi": "cuộc sống hằng ngày"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "watching and copying",
-                        "vi": "quan sát và bắt chước"
+                        "en": "practical life skills",
+                        "vi": "kỹ năng sống thực tế"
                       },
                       {
-                        "en": "daily actions",
-                        "vi": "hành vi hằng ngày"
+                        "en": "from an early age",
+                        "vi": "từ khi còn nhỏ"
                       },
                       {
-                        "en": "work hard",
-                        "vi": "làm việc chăm chỉ"
+                        "en": "take care of oneself",
+                        "vi": "tự chăm sóc bản thân"
                       },
                       {
-                        "en": "real-life lessons",
-                        "vi": "bài học thực tế"
+                        "en": "personal hygiene",
+                        "vi": "vệ sinh cá nhân"
+                      },
+                      {
+                        "en": "manage money",
+                        "vi": "quản lý tiền bạc"
                       },
                       {
                         "en": "pocket money",
                         "vi": "tiền tiêu vặt"
                       },
                       {
-                        "en": "solving problems",
-                        "vi": "giải quyết vấn đề"
+                        "en": "deal with",
+                        "vi": "xử lý"
                       },
                       {
-                        "en": "everyday lessons",
-                        "vi": "bài học mỗi ngày"
-                      },
-                      {
-                        "en": "textbook theory",
-                        "vi": "lý thuyết sách vở"
+                        "en": "daily life",
+                        "vi": "cuộc sống hằng ngày"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 05: CHA MẸ ĐỒNG HÀNH VÀ DẠY BẢO CON TRONG SUỐT CUỘC ĐỜI",
-                    "point_vi": "Khác với giáo viên ở trường chỉ dạy vài năm, cha mẹ đồng hành và định hướng cho con suốt cuộc đời.",
-                    "point_en": "Unlike school teachers, parents guide their children throughout their whole lives.",
+                    "title": "LÝ DO ĐỒNG Ý 05: CHA MẸ CÓ ẢNH HƯỞNG LÂU DÀI ĐẾN SỰ PHÁT TRIỂN CỦA CON",
+                    "point_vi": "Cha mẹ có ảnh hưởng lâu dài đến sự phát triển của con cái.",
+                    "point_en": "Parents have a long-term influence on their children's development.",
                     "point_collocations": [
                       {
-                        "en": "school teachers",
-                        "vi": "giáo viên ở trường"
+                        "en": "a long-term influence on",
+                        "vi": "ảnh hưởng lâu dài đến"
                       },
                       {
-                        "en": "guide their children",
-                        "vi": "định hướng con cái"
-                      },
-                      {
-                        "en": "their whole lives",
-                        "vi": "suốt cuộc đời của họ"
+                        "en": "children's development",
+                        "vi": "sự phát triển của con cái"
                       }
                     ],
-                    "evidence_vi": "Ở mỗi giai đoạn trưởng thành, trẻ đều gặp những thử thách mới từ chọn ngành học đến xây dựng gia đình. Cha mẹ luôn ở bên chia sẻ kinh nghiệm sống và đưa ra những lời khuyên chân thành nhất cho con. Nhờ sự dẫn dắt bền bỉ đó, cha mẹ xứng đáng được xem là những người thầy quan trọng nhất của mỗi người.",
-                    "evidence_en": "At each stage of life, children face new challenges from choosing a major to building a family. Parents are always there to share life experience and give the most honest advice. Because of this lifelong guidance, parents truly deserve to be called our best teachers.",
+                    "evidence_vi": "Trẻ thường ghi nhớ những lời khuyên và bài học từ cha mẹ trong nhiều năm. Cha mẹ có thể hướng dẫn con đưa ra những quyết định quan trọng trong cuộc sống. Những ảnh hưởng tích cực từ cha mẹ có thể giúp trẻ trở thành người trưởng thành tốt hơn.",
+                    "evidence_en": "Children often remember their parents' advice and lessons for many years. Parents can guide their children in making important decisions in life. Positive influences from parents can help children become better adults.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "stage of life",
-                          "vi": "giai đoạn cuộc đời"
+                          "en": "remember",
+                          "vi": "ghi nhớ"
                         },
                         {
-                          "en": "face new challenges",
-                          "vi": "đối mặt với những thử thách mới"
-                        },
-                        {
-                          "en": "choosing a major",
-                          "vi": "chọn ngành học"
+                          "en": "advice and lessons",
+                          "vi": "lời khuyên và bài học"
                         }
                       ],
                       [
                         {
-                          "en": "share life experience",
-                          "vi": "chia sẻ kinh nghiệm sống"
+                          "en": "guide",
+                          "vi": "hướng dẫn"
                         },
                         {
-                          "en": "honest advice",
-                          "vi": "lời khuyên chân thành"
+                          "en": "make decisions",
+                          "vi": "đưa ra quyết định"
                         }
                       ],
                       [
                         {
-                          "en": "lifelong guidance",
-                          "vi": "sự dẫn dắt suốt đời"
+                          "en": "positive influences",
+                          "vi": "những ảnh hưởng tích cực"
                         },
                         {
-                          "en": "best teachers",
-                          "vi": "những người thầy tốt nhất"
+                          "en": "adults",
+                          "vi": "người trưởng thành"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "school teachers",
-                        "vi": "giáo viên ở trường"
+                        "en": "a long-term influence on",
+                        "vi": "ảnh hưởng lâu dài đến"
                       },
                       {
-                        "en": "guide their children",
-                        "vi": "định hướng con cái"
+                        "en": "children's development",
+                        "vi": "sự phát triển của con cái"
                       },
                       {
-                        "en": "their whole lives",
-                        "vi": "suốt cuộc đời của họ"
+                        "en": "remember",
+                        "vi": "ghi nhớ"
                       },
                       {
-                        "en": "stage of life",
-                        "vi": "giai đoạn cuộc đời"
+                        "en": "advice and lessons",
+                        "vi": "lời khuyên và bài học"
                       },
                       {
-                        "en": "face new challenges",
-                        "vi": "đối mặt với những thử thách mới"
+                        "en": "guide",
+                        "vi": "hướng dẫn"
                       },
                       {
-                        "en": "choosing a major",
-                        "vi": "chọn ngành học"
+                        "en": "make decisions",
+                        "vi": "đưa ra quyết định"
                       },
                       {
-                        "en": "share life experience",
-                        "vi": "chia sẻ kinh nghiệm sống"
+                        "en": "positive influences",
+                        "vi": "những ảnh hưởng tích cực"
                       },
                       {
-                        "en": "honest advice",
-                        "vi": "lời khuyên chân thành"
-                      },
-                      {
-                        "en": "lifelong guidance",
-                        "vi": "sự dẫn dắt suốt đời"
-                      },
-                      {
-                        "en": "best teachers",
-                        "vi": "những người thầy tốt nhất"
+                        "en": "adults",
+                        "vi": "người trưởng thành"
                       }
                     ]
                   }
@@ -355938,253 +356304,635 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO 01: HÌNH THÀNH NHÂN CÁCH VÀ LỄ PHÉP NGAY TỪ NHỎ",
-                    "point_vi": "Cha mẹ là những người đầu tiên định hình nhân cách nền tảng và cách cư xử lễ phép cho trẻ.",
-                    "point_en": "Parents are the first people to shape a child's core character and everyday good manners.",
+                    "title": "LÝ DO ĐỒNG Ý 01: CHA MẸ HIỂU CON CÁI HƠN NHỮNG NGƯỜI KHÁC",
+                    "point_vi": "Cha mẹ hiểu con cái hơn những người khác.",
+                    "point_en": "Parents understand their children better than other people.",
                     "point_collocations": [
                       {
-                        "en": "core character",
-                        "vi": "nhân cách cốt lõi"
+                        "en": "understand their children",
+                        "vi": "hiểu con cái"
                       },
                       {
-                        "en": "everyday good manners",
-                        "vi": "cách cư xử lễ phép hằng ngày"
+                        "en": "better than other people",
+                        "vi": "hơn những người khác"
                       }
                     ],
-                    "evidence_vi": "Rất lâu trước khi bước vào mẫu giáo hay tiểu học, trẻ em học cách nói năng, chia sẻ và ứng xử thông qua việc quan sát cha mẹ mỗi ngày. Những giá trị đạo đức cốt lõi như sự trung thực, lịch sự, lòng tốt và sự tôn trọng người lớn tuổi được nuôi dưỡng tự nhiên trong gia đình và theo trẻ suốt cuộc đời.",
-                    "evidence_en": "Long before entering kindergarten or primary school, young children learn how to speak, share, and behave by watching their parents every day. Essential moral values such as honesty, politeness, kindness, and respect for elders grow naturally in family life and guide children into adulthood.",
+                    "evidence_vi": "Vì thường xuyên quan sát con trong các tình huống hằng ngày, cha mẹ có thể hiểu rõ tính cách, cảm xúc và cách phản ứng của con trước những vấn đề khác nhau. Sự thấu hiểu này giúp cha mẹ nhận ra những khó khăn mà trẻ đang gặp phải và lựa chọn cách hỗ trợ phù hợp. Không giống những người chỉ tiếp xúc với trẻ trong một khoảng thời gian nhất định, cha mẹ có thể theo dõi sự thay đổi và tiến bộ của con qua nhiều giai đoạn phát triển. Nhờ hiểu rõ hoàn cảnh và khả năng của con, cha mẹ có thể điều chỉnh lời khuyên và phương pháp giáo dục theo nhu cầu cá nhân của trẻ.",
+                    "evidence_en": "By observing their children in everyday situations, parents can gain a clear understanding of their personalities, emotions, and reactions to different problems. This understanding allows parents to recognize the difficulties their children are facing and choose suitable ways to support them. Unlike people who interact with children for limited periods, parents can follow their children's changes and progress through different stages of development. Because they understand their children's circumstances and abilities, parents can adjust their advice and teaching methods to meet their individual needs.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "entering kindergarten",
-                          "vi": "bước vào bậc mẫu giáo"
+                          "en": "observe",
+                          "vi": "quan sát"
                         },
                         {
-                          "en": "primary school",
-                          "vi": "trường tiểu học"
+                          "en": "gain a clear understanding of",
+                          "vi": "hiểu rõ"
                         },
                         {
-                          "en": "watching their parents",
-                          "vi": "quan sát cha mẹ"
+                          "en": "reactions to",
+                          "vi": "phản ứng trước"
                         }
                       ],
                       [
                         {
-                          "en": "essential moral values",
-                          "vi": "những giá trị đạo đức cốt lõi"
+                          "en": "recognize difficulties",
+                          "vi": "nhận ra khó khăn"
                         },
                         {
-                          "en": "respect for elders",
-                          "vi": "sự tôn trọng người lớn tuổi"
+                          "en": "suitable ways to support",
+                          "vi": "những cách hỗ trợ phù hợp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "interact with",
+                          "vi": "tương tác với"
                         },
                         {
-                          "en": "into adulthood",
-                          "vi": "cho đến tuổi trưởng thành"
+                          "en": "limited periods",
+                          "vi": "những khoảng thời gian giới hạn"
+                        },
+                        {
+                          "en": "stages of development",
+                          "vi": "các giai đoạn phát triển"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "circumstances",
+                          "vi": "hoàn cảnh"
+                        },
+                        {
+                          "en": "adjust",
+                          "vi": "điều chỉnh"
+                        },
+                        {
+                          "en": "individual needs",
+                          "vi": "nhu cầu cá nhân"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "core character",
-                        "vi": "nhân cách cốt lõi"
+                        "en": "understand their children",
+                        "vi": "hiểu con cái"
                       },
                       {
-                        "en": "everyday good manners",
-                        "vi": "cách cư xử lễ phép hằng ngày"
+                        "en": "better than other people",
+                        "vi": "hơn những người khác"
                       },
                       {
-                        "en": "entering kindergarten",
-                        "vi": "bước vào bậc mẫu giáo"
+                        "en": "observe",
+                        "vi": "quan sát"
                       },
                       {
-                        "en": "primary school",
-                        "vi": "trường tiểu học"
+                        "en": "gain a clear understanding of",
+                        "vi": "hiểu rõ"
                       },
                       {
-                        "en": "watching their parents",
-                        "vi": "quan sát cha mẹ"
+                        "en": "reactions to",
+                        "vi": "phản ứng trước"
                       },
                       {
-                        "en": "essential moral values",
-                        "vi": "những giá trị đạo đức cốt lõi"
+                        "en": "recognize difficulties",
+                        "vi": "nhận ra khó khăn"
                       },
                       {
-                        "en": "respect for elders",
-                        "vi": "sự tôn trọng người lớn tuổi"
+                        "en": "suitable ways to support",
+                        "vi": "những cách hỗ trợ phù hợp"
                       },
                       {
-                        "en": "into adulthood",
-                        "vi": "cho đến tuổi trưởng thành"
+                        "en": "interact with",
+                        "vi": "tương tác với"
+                      },
+                      {
+                        "en": "limited periods",
+                        "vi": "những khoảng thời gian giới hạn"
+                      },
+                      {
+                        "en": "stages of development",
+                        "vi": "các giai đoạn phát triển"
+                      },
+                      {
+                        "en": "circumstances",
+                        "vi": "hoàn cảnh"
+                      },
+                      {
+                        "en": "adjust",
+                        "vi": "điều chỉnh"
+                      },
+                      {
+                        "en": "individual needs",
+                        "vi": "nhu cầu cá nhân"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO 02: THẤU HIỂU SÂU SẮC TÍNH CÁCH VÀ ĐIỂM MẠNH, ĐIỂM YẾU CỦA CON",
-                    "point_vi": "Cha mẹ thấu hiểu tính cách, điểm mạnh và điểm yếu của con cái rõ ràng hơn bất kỳ ai khác.",
-                    "point_en": "Parents understand their children's unique personalities, strengths, and weaknesses far better than anyone else.",
+                    "title": "LÝ DO ĐỒNG Ý 02: DẠY TRẺ GIÁ TRỊ ĐẠO ĐỨC VÀ CÁCH CƯ XỬ ĐÚNG ĐẮN",
+                    "point_vi": "Cha mẹ dạy trẻ những giá trị đạo đức và cách cư xử đúng đắn.",
+                    "point_en": "Parents teach children important moral values and good behaviour.",
                     "point_collocations": [
                       {
-                        "en": "unique personalities",
-                        "vi": "tính cách riêng biệt"
+                        "en": "moral values",
+                        "vi": "giá trị đạo đức"
                       },
                       {
-                        "en": "better than anyone else",
-                        "vi": "tốt hơn bất kỳ ai khác"
+                        "en": "good behaviour",
+                        "vi": "cách cư xử đúng đắn"
                       }
                     ],
-                    "evidence_vi": "Trong các lớp học đông đúc, giáo viên phải quản lý hàng chục học sinh cùng lúc nên khó theo sát từng em thường xuyên. Ngược lại, cha mẹ sống gắn bó với con nhiều năm, sớm nhận ra những thay đổi nhỏ về tâm trạng hay thói quen học tập để chọn cách động viên phù hợp nhất.",
-                    "evidence_en": "In crowded classrooms, school teachers must manage dozens of students at once and cannot provide constant individual attention to every learner. By contrast, parents live closely with their children for years and notice subtle changes in mood or study habits right away so they can guide each child effectively.",
+                    "evidence_vi": "Cha mẹ có thể hình thành những giá trị đạo đức tích cực cho con bằng cách hướng dẫn các em cách tôn trọng người khác, trung thực và giữ lời hứa. Trẻ thường quan sát và bắt chước hành vi của cha mẹ, vì vậy cách người lớn cư xử có ảnh hưởng trực tiếp đến thái độ của trẻ. Khi cha mẹ giải thích hậu quả của những hành động sai trái, trẻ có thể hiểu rõ hơn tầm quan trọng của việc đưa ra những lựa chọn đúng đắn. Những giá trị được hình thành trong gia đình có thể trở thành nền tảng giúp trẻ xây dựng các mối quan hệ lành mạnh khi trưởng thành.",
+                    "evidence_en": "Parents can develop positive moral values in their children by teaching them to respect others, be honest, and keep their promises. Children often observe and imitate their parents' behaviour, so the way adults act has a direct influence on children's attitudes. When parents explain the consequences of wrong actions, children can better understand the importance of making good choices. Values developed within the family can become a foundation for children to build healthy relationships as they grow older.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "crowded classrooms",
-                          "vi": "lớp học đông đúc"
+                          "en": "moral values",
+                          "vi": "giá trị đạo đức"
                         },
                         {
-                          "en": "manage dozens of students",
-                          "vi": "quản lý hàng chục học sinh"
+                          "en": "keep promises",
+                          "vi": "giữ lời hứa"
                         },
                         {
-                          "en": "constant individual attention",
-                          "vi": "sự quan tâm sát sao cho từng cá nhân"
+                          "en": "positive",
+                          "vi": "tích cực"
                         }
                       ],
                       [
                         {
-                          "en": "notice subtle changes",
-                          "vi": "nhận ra những thay đổi tinh tế"
+                          "en": "imitate",
+                          "vi": "bắt chước"
                         },
                         {
-                          "en": "study habits",
-                          "vi": "thói quen học tập"
+                          "en": "have a direct influence on",
+                          "vi": "có ảnh hưởng trực tiếp đến"
                         },
                         {
-                          "en": "guide each child effectively",
-                          "vi": "hướng dẫn từng đứa trẻ hiệu quả"
+                          "en": "attitudes",
+                          "vi": "thái độ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "consequences",
+                          "vi": "hậu quả"
+                        },
+                        {
+                          "en": "wrong actions",
+                          "vi": "hành động sai trái"
+                        },
+                        {
+                          "en": "make good choices",
+                          "vi": "đưa ra những lựa chọn đúng đắn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "a foundation for",
+                          "vi": "nền tảng cho"
+                        },
+                        {
+                          "en": "healthy relationships",
+                          "vi": "các mối quan hệ lành mạnh"
+                        },
+                        {
+                          "en": "grow older",
+                          "vi": "trưởng thành hơn"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "unique personalities",
-                        "vi": "tính cách riêng biệt"
+                        "en": "moral values",
+                        "vi": "giá trị đạo đức"
                       },
                       {
-                        "en": "better than anyone else",
-                        "vi": "tốt hơn bất kỳ ai khác"
+                        "en": "good behaviour",
+                        "vi": "cách cư xử đúng đắn"
                       },
                       {
-                        "en": "crowded classrooms",
-                        "vi": "lớp học đông đúc"
+                        "en": "moral values",
+                        "vi": "giá trị đạo đức"
                       },
                       {
-                        "en": "manage dozens of students",
-                        "vi": "quản lý hàng chục học sinh"
+                        "en": "keep promises",
+                        "vi": "giữ lời hứa"
                       },
                       {
-                        "en": "constant individual attention",
-                        "vi": "sự quan tâm sát sao cho từng cá nhân"
+                        "en": "positive",
+                        "vi": "tích cực"
                       },
                       {
-                        "en": "notice subtle changes",
-                        "vi": "nhận ra những thay đổi tinh tế"
+                        "en": "imitate",
+                        "vi": "bắt chước"
                       },
                       {
-                        "en": "study habits",
-                        "vi": "thói quen học tập"
+                        "en": "have a direct influence on",
+                        "vi": "có ảnh hưởng trực tiếp đến"
                       },
                       {
-                        "en": "guide each child effectively",
-                        "vi": "hướng dẫn từng đứa trẻ hiệu quả"
+                        "en": "attitudes",
+                        "vi": "thái độ"
+                      },
+                      {
+                        "en": "consequences",
+                        "vi": "hậu quả"
+                      },
+                      {
+                        "en": "wrong actions",
+                        "vi": "hành động sai trái"
+                      },
+                      {
+                        "en": "make good choices",
+                        "vi": "đưa ra những lựa chọn đúng đắn"
+                      },
+                      {
+                        "en": "a foundation for",
+                        "vi": "nền tảng cho"
+                      },
+                      {
+                        "en": "healthy relationships",
+                        "vi": "các mối quan hệ lành mạnh"
+                      },
+                      {
+                        "en": "grow older",
+                        "vi": "trưởng thành hơn"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO 03: DẠY DỖ BẰNG TÌNH YÊU THƯƠNG, SỰ KIÊN NHẪN VÀ GẮN BÓ SUỐT ĐỜI",
-                    "point_vi": "Cha mẹ luôn dạy dỗ con cái bằng tình yêu thương bền bỉ, sự kiên nhẫn và tâm huyết trọn đời.",
-                    "point_en": "Parents guide their children with lifelong love, genuine patience, and personal dedication.",
+                    "title": "LÝ DO ĐỒNG Ý 03: HỖ TRỢ TINH THẦN VÀ TẠO MÔI TRƯỜNG HỌC TẬP AN TOÀN",
+                    "point_vi": "Cha mẹ cung cấp sự hỗ trợ về mặt tinh thần và tạo ra một môi trường học tập an toàn.",
+                    "point_en": "Parents provide emotional support and create a safe learning environment.",
                     "point_collocations": [
                       {
-                        "en": "lifelong love",
-                        "vi": "tình yêu thương trọn đời"
+                        "en": "emotional support",
+                        "vi": "sự hỗ trợ về mặt tinh thần"
                       },
                       {
-                        "en": "genuine patience",
-                        "vi": "sự kiên nhẫn chân thành"
-                      },
-                      {
-                        "en": "personal dedication",
-                        "vi": "sự tận tâm"
+                        "en": "a safe learning environment",
+                        "vi": "môi trường học tập an toàn"
                       }
                     ],
-                    "evidence_vi": "Giáo viên ở trường thường chỉ đồng hành cùng học sinh trong một hoặc hai năm học trước khi chuyển sang lớp mới. Trong khi đó, cha mẹ luôn sát cánh hỗ trợ con từ thời thơ ấu đến lúc trưởng thành, và sự đồng hành ấm áp này giúp trẻ an tâm đặt câu hỏi, sửa sai và không ngừng tiến bộ.",
-                    "evidence_en": "School teachers usually instruct a student for only one or two academic years before moving on to a new class. Meanwhile, parents remain devoted to their children's growth from childhood into adulthood, and this warm support helps young people feel safe to ask questions and keep improving.",
+                    "evidence_vi": "Một môi trường gia đình yêu thương giúp trẻ cảm thấy an toàn về mặt tinh thần và dễ dàng chia sẻ những lo lắng của mình. Khi trẻ gặp thất bại hoặc mắc sai lầm, cha mẹ có thể đưa ra sự động viên và hướng dẫn để các em vượt qua khó khăn. Sự hỗ trợ thường xuyên từ gia đình giúp trẻ xây dựng lòng tự trọng và phát triển sự tự tin khi đối mặt với những thử thách mới. Khi cảm thấy được lắng nghe và tôn trọng, trẻ có xu hướng cởi mở hơn trong việc tiếp nhận lời khuyên và học hỏi từ cha mẹ.",
+                    "evidence_en": "A loving family environment helps children feel emotionally secure and share their worries more easily. When children experience failure or make mistakes, parents can offer encouragement and guidance to help them overcome difficulties. Regular support from family helps children build self-esteem and develop confidence when facing new challenges. When children feel listened to and respected, they are more willing to accept advice and learn from their parents.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "school teachers",
-                          "vi": "giáo viên ở trường"
+                          "en": "emotionally secure",
+                          "vi": "an toàn về mặt tinh thần"
                         },
                         {
-                          "en": "academic years",
-                          "vi": "năm học"
-                        },
-                        {
-                          "en": "moving on to",
-                          "vi": "chuyển sang"
+                          "en": "worries",
+                          "vi": "những lo lắng"
                         }
                       ],
                       [
                         {
-                          "en": "remain devoted to",
-                          "vi": "luôn tận tụy với"
+                          "en": "experience failure",
+                          "vi": "trải qua thất bại"
                         },
                         {
-                          "en": "warm support",
-                          "vi": "sự hỗ trợ ấm áp"
+                          "en": "offer encouragement",
+                          "vi": "đưa ra sự động viên"
                         },
                         {
-                          "en": "keep improving",
-                          "vi": "không ngừng tiến bộ"
+                          "en": "overcome difficulties",
+                          "vi": "vượt qua khó khăn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "regular support",
+                          "vi": "sự hỗ trợ thường xuyên"
+                        },
+                        {
+                          "en": "self-esteem",
+                          "vi": "lòng tự trọng"
+                        },
+                        {
+                          "en": "face challenges",
+                          "vi": "đối mặt với thử thách"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "feel listened to",
+                          "vi": "cảm thấy được lắng nghe"
+                        },
+                        {
+                          "en": "be willing to",
+                          "vi": "sẵn sàng"
+                        },
+                        {
+                          "en": "accept advice",
+                          "vi": "tiếp nhận lời khuyên"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "lifelong love",
-                        "vi": "tình yêu thương trọn đời"
+                        "en": "emotional support",
+                        "vi": "sự hỗ trợ về mặt tinh thần"
                       },
                       {
-                        "en": "genuine patience",
-                        "vi": "sự kiên nhẫn chân thành"
+                        "en": "a safe learning environment",
+                        "vi": "môi trường học tập an toàn"
                       },
                       {
-                        "en": "personal dedication",
-                        "vi": "sự tận tâm"
+                        "en": "emotionally secure",
+                        "vi": "an toàn về mặt tinh thần"
                       },
                       {
-                        "en": "school teachers",
-                        "vi": "giáo viên ở trường"
+                        "en": "worries",
+                        "vi": "những lo lắng"
                       },
                       {
-                        "en": "academic years",
-                        "vi": "năm học"
+                        "en": "experience failure",
+                        "vi": "trải qua thất bại"
                       },
                       {
-                        "en": "moving on to",
-                        "vi": "chuyển sang"
+                        "en": "offer encouragement",
+                        "vi": "đưa ra sự động viên"
                       },
                       {
-                        "en": "remain devoted to",
-                        "vi": "luôn tận tụy với"
+                        "en": "overcome difficulties",
+                        "vi": "vượt qua khó khăn"
                       },
                       {
-                        "en": "warm support",
-                        "vi": "sự hỗ trợ ấm áp"
+                        "en": "regular support",
+                        "vi": "sự hỗ trợ thường xuyên"
                       },
                       {
-                        "en": "keep improving",
-                        "vi": "không ngừng tiến bộ"
+                        "en": "self-esteem",
+                        "vi": "lòng tự trọng"
+                      },
+                      {
+                        "en": "face challenges",
+                        "vi": "đối mặt với thử thách"
+                      },
+                      {
+                        "en": "feel listened to",
+                        "vi": "cảm thấy được lắng nghe"
+                      },
+                      {
+                        "en": "be willing to",
+                        "vi": "sẵn sàng"
+                      },
+                      {
+                        "en": "accept advice",
+                        "vi": "tiếp nhận lời khuyên"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: DẠY TRẺ NHỮNG KỸ NĂNG SỐNG THỰC TẾ TỪ NHỎ",
+                    "point_vi": "Cha mẹ có thể dạy trẻ những kỹ năng sống thực tế từ khi còn nhỏ.",
+                    "point_en": "Parents can teach children practical life skills from an early age.",
+                    "point_collocations": [
+                      {
+                        "en": "practical life skills",
+                        "vi": "kỹ năng sống thực tế"
+                      },
+                      {
+                        "en": "from an early age",
+                        "vi": "từ khi còn nhỏ"
+                      }
+                    ],
+                    "evidence_vi": "Cha mẹ có thể hướng dẫn trẻ những kỹ năng thiết thực như quản lý thời gian, chi tiêu hợp lý và tự chăm sóc sức khỏe. Thông qua những công việc hằng ngày, trẻ có cơ hội áp dụng kiến thức vào các tình huống thực tế thay vì chỉ học lý thuyết. Những bài học thực tế từ cha mẹ có thể giúp trẻ chuẩn bị tốt hơn cho cuộc sống tự lập trong tương lai. Vì cha mẹ có thể hướng dẫn trẻ trong những tình huống quen thuộc, các em dễ hiểu cách áp dụng những kỹ năng này vào cuộc sống thực tế.",
+                    "evidence_en": "Parents can guide children in practical skills such as time management, sensible spending, and personal healthcare. Through daily tasks, children have opportunities to apply their knowledge to real-life situations instead of only learning theories. Practical lessons from parents can better prepare children for independent living in the future. Since parents can guide children in familiar situations, children can more easily understand how to apply these skills in real life.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "practical skills",
+                          "vi": "kỹ năng thiết thực"
+                        },
+                        {
+                          "en": "time management",
+                          "vi": "quản lý thời gian"
+                        },
+                        {
+                          "en": "sensible spending",
+                          "vi": "chi tiêu hợp lý"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "apply knowledge",
+                          "vi": "áp dụng kiến thức"
+                        },
+                        {
+                          "en": "real-life situations",
+                          "vi": "tình huống thực tế"
+                        },
+                        {
+                          "en": "theories",
+                          "vi": "lý thuyết"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "prepare somebody for",
+                          "vi": "chuẩn bị cho ai"
+                        },
+                        {
+                          "en": "independent living",
+                          "vi": "cuộc sống tự lập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "familiar situations",
+                          "vi": "những tình huống quen thuộc"
+                        },
+                        {
+                          "en": "apply skills",
+                          "vi": "áp dụng kỹ năng"
+                        },
+                        {
+                          "en": "in real life",
+                          "vi": "trong cuộc sống thực tế"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "practical life skills",
+                        "vi": "kỹ năng sống thực tế"
+                      },
+                      {
+                        "en": "from an early age",
+                        "vi": "từ khi còn nhỏ"
+                      },
+                      {
+                        "en": "practical skills",
+                        "vi": "kỹ năng thiết thực"
+                      },
+                      {
+                        "en": "time management",
+                        "vi": "quản lý thời gian"
+                      },
+                      {
+                        "en": "sensible spending",
+                        "vi": "chi tiêu hợp lý"
+                      },
+                      {
+                        "en": "apply knowledge",
+                        "vi": "áp dụng kiến thức"
+                      },
+                      {
+                        "en": "real-life situations",
+                        "vi": "tình huống thực tế"
+                      },
+                      {
+                        "en": "theories",
+                        "vi": "lý thuyết"
+                      },
+                      {
+                        "en": "prepare somebody for",
+                        "vi": "chuẩn bị cho ai"
+                      },
+                      {
+                        "en": "independent living",
+                        "vi": "cuộc sống tự lập"
+                      },
+                      {
+                        "en": "familiar situations",
+                        "vi": "những tình huống quen thuộc"
+                      },
+                      {
+                        "en": "apply skills",
+                        "vi": "áp dụng kỹ năng"
+                      },
+                      {
+                        "en": "in real life",
+                        "vi": "trong cuộc sống thực tế"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: CHA MẸ CÓ ẢNH HƯỞNG LÂU DÀI ĐẾN SỰ PHÁT TRIỂN CỦA CON",
+                    "point_vi": "Cha mẹ có ảnh hưởng lâu dài đến sự phát triển của con cái.",
+                    "point_en": "Parents have a long-term influence on their children's development.",
+                    "point_collocations": [
+                      {
+                        "en": "a long-term influence on",
+                        "vi": "ảnh hưởng lâu dài đến"
+                      },
+                      {
+                        "en": "children's development",
+                        "vi": "sự phát triển của con cái"
+                      }
+                    ],
+                    "evidence_vi": "Những thói quen và giá trị mà trẻ tiếp nhận từ gia đình trong những năm đầu đời có thể tiếp tục ảnh hưởng đến hành vi của các em khi trưởng thành. Cha mẹ có thể đồng hành cùng con qua nhiều giai đoạn quan trọng, từ việc lựa chọn trường học đến định hướng nghề nghiệp. Mối quan hệ lâu dài giữa cha mẹ và con cái tạo điều kiện để cha mẹ liên tục điều chỉnh cách giáo dục theo sự trưởng thành của trẻ. Những định hướng nhất quán từ gia đình có thể giúp trẻ xây dựng mục tiêu rõ ràng và đưa ra những quyết định có trách nhiệm trong tương lai.",
+                    "evidence_en": "The habits and values children develop within their families during their early years can continue to influence their behaviour as adults. Parents can support their children through many important stages, from choosing schools to making career decisions. The long-term relationship between parents and children allows parents to continuously adjust their teaching methods as their children mature. Consistent guidance from family can help children set clear goals and make responsible decisions in the future.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "early years",
+                          "vi": "những năm đầu đời"
+                        },
+                        {
+                          "en": "continue to influence",
+                          "vi": "tiếp tục ảnh hưởng đến"
+                        },
+                        {
+                          "en": "behaviour",
+                          "vi": "hành vi"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "important stages",
+                          "vi": "những giai đoạn quan trọng"
+                        },
+                        {
+                          "en": "career decisions",
+                          "vi": "quyết định nghề nghiệp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "long-term relationship",
+                          "vi": "mối quan hệ lâu dài"
+                        },
+                        {
+                          "en": "continuously adjust",
+                          "vi": "liên tục điều chỉnh"
+                        },
+                        {
+                          "en": "mature",
+                          "vi": "trưởng thành"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "consistent guidance",
+                          "vi": "sự định hướng nhất quán"
+                        },
+                        {
+                          "en": "set clear goals",
+                          "vi": "đặt ra mục tiêu rõ ràng"
+                        },
+                        {
+                          "en": "responsible decisions",
+                          "vi": "những quyết định có trách nhiệm"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "a long-term influence on",
+                        "vi": "ảnh hưởng lâu dài đến"
+                      },
+                      {
+                        "en": "children's development",
+                        "vi": "sự phát triển của con cái"
+                      },
+                      {
+                        "en": "early years",
+                        "vi": "những năm đầu đời"
+                      },
+                      {
+                        "en": "continue to influence",
+                        "vi": "tiếp tục ảnh hưởng đến"
+                      },
+                      {
+                        "en": "behaviour",
+                        "vi": "hành vi"
+                      },
+                      {
+                        "en": "important stages",
+                        "vi": "những giai đoạn quan trọng"
+                      },
+                      {
+                        "en": "career decisions",
+                        "vi": "quyết định nghề nghiệp"
+                      },
+                      {
+                        "en": "long-term relationship",
+                        "vi": "mối quan hệ lâu dài"
+                      },
+                      {
+                        "en": "continuously adjust",
+                        "vi": "liên tục điều chỉnh"
+                      },
+                      {
+                        "en": "mature",
+                        "vi": "trưởng thành"
+                      },
+                      {
+                        "en": "consistent guidance",
+                        "vi": "sự định hướng nhất quán"
+                      },
+                      {
+                        "en": "set clear goals",
+                        "vi": "đặt ra mục tiêu rõ ràng"
+                      },
+                      {
+                        "en": "responsible decisions",
+                        "vi": "những quyết định có trách nhiệm"
                       }
                     ]
                   }
@@ -356753,449 +357501,425 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 01: CHA MẸ THIẾU KIẾN THỨC CHUYÊN MÔN VÀ KỸ NĂNG SƯ PHẠM",
-                    "point_vi": "Phần lớn cha mẹ không được đào tạo bài bản về chuyên môn học thuật hay phương pháp giảng dạy như giáo viên.",
-                    "point_en": "Most parents do not have formal training in academic subjects or teaching methods like school teachers.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: GIÁO VIÊN CHUYÊN NGHIỆP CÓ KIẾN THỨC VÀ KỸ NĂNG GIẢNG DẠY TỐT HƠN",
+                    "point_vi": "Giáo viên chuyên nghiệp có kiến thức và kỹ năng giảng dạy tốt hơn.",
+                    "point_en": "Professional teachers have better knowledge and teaching skills.",
                     "point_collocations": [
                       {
-                        "en": "formal training",
-                        "vi": "đào tạo bài bản"
+                        "en": "professional teachers",
+                        "vi": "giáo viên chuyên nghiệp"
                       },
                       {
-                        "en": "academic subjects",
-                        "vi": "các môn học thuật"
-                      },
-                      {
-                        "en": "teaching methods",
-                        "vi": "phương pháp giảng dạy"
+                        "en": "teaching skills",
+                        "vi": "kỹ năng giảng dạy"
                       }
                     ],
-                    "evidence_vi": "Khi trẻ lên cấp hai và cấp ba, các môn như toán, khoa học và ngoại ngữ trở nên rất khó và chuyên sâu. Giáo viên ở trường được học kỹ năng sư phạm nhiều năm nên biết cách giải thích kiến thức khó trở nên dễ hiểu. Do đó, cha mẹ khó có thể thay thế giáo viên chuyên nghiệp trong việc truyền đạt kiến thức hiện đại.",
-                    "evidence_en": "When children reach secondary and high school, subjects like math, science, and languages become very hard. School teachers study teaching skills for years, so they know how to explain hard topics simply. Therefore, parents can hardly replace professional teachers in teaching modern academic knowledge.",
+                    "evidence_vi": "Giáo viên được đào tạo để giảng dạy các môn học như Toán, Khoa học và Tiếng Anh. Họ biết cách giải thích những kiến thức khó bằng những ví dụ dễ hiểu. Giáo viên có thể giúp học sinh cải thiện kết quả học tập thông qua những bài học và hoạt động phù hợp.",
+                    "evidence_en": "Teachers are trained to teach subjects such as Mathematics, Science, and English. They know how to explain difficult knowledge through easy examples. Teachers can help students improve their academic results through suitable lessons and activities.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "secondary and high school",
-                          "vi": "cấp hai và cấp ba"
+                          "en": "be trained to",
+                          "vi": "được đào tạo để"
                         },
                         {
-                          "en": "become very hard",
-                          "vi": "trở nên rất khó"
+                          "en": "subjects",
+                          "vi": "môn học"
                         }
                       ],
                       [
                         {
-                          "en": "teaching skills",
-                          "vi": "kỹ năng giảng dạy"
+                          "en": "explain",
+                          "vi": "giải thích"
                         },
                         {
-                          "en": "explain hard topics simply",
-                          "vi": "giải thích chủ đề khó một cách dễ hiểu"
+                          "en": "difficult knowledge",
+                          "vi": "kiến thức khó"
                         }
                       ],
                       [
                         {
-                          "en": "professional teachers",
-                          "vi": "giáo viên chuyên nghiệp"
+                          "en": "improve academic results",
+                          "vi": "cải thiện kết quả học tập"
                         },
                         {
-                          "en": "modern academic knowledge",
-                          "vi": "kiến thức học thuật hiện đại"
+                          "en": "suitable activities",
+                          "vi": "hoạt động phù hợp"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "formal training",
-                        "vi": "đào tạo bài bản"
-                      },
-                      {
-                        "en": "academic subjects",
-                        "vi": "các môn học thuật"
-                      },
-                      {
-                        "en": "teaching methods",
-                        "vi": "phương pháp giảng dạy"
-                      },
-                      {
-                        "en": "secondary and high school",
-                        "vi": "cấp hai và cấp ba"
-                      },
-                      {
-                        "en": "become very hard",
-                        "vi": "trở nên rất khó"
+                        "en": "professional teachers",
+                        "vi": "giáo viên chuyên nghiệp"
                       },
                       {
                         "en": "teaching skills",
                         "vi": "kỹ năng giảng dạy"
                       },
                       {
-                        "en": "explain hard topics simply",
-                        "vi": "giải thích chủ đề khó một cách dễ hiểu"
+                        "en": "be trained to",
+                        "vi": "được đào tạo để"
+                      },
+                      {
+                        "en": "subjects",
+                        "vi": "môn học"
+                      },
+                      {
+                        "en": "explain",
+                        "vi": "giải thích"
+                      },
+                      {
+                        "en": "difficult knowledge",
+                        "vi": "kiến thức khó"
+                      },
+                      {
+                        "en": "improve academic results",
+                        "vi": "cải thiện kết quả học tập"
+                      },
+                      {
+                        "en": "suitable activities",
+                        "vi": "hoạt động phù hợp"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: TRẺ CẦN HỌC HỎI TỪ NHIỀU NGƯỜI VÀ MÔI TRƯỜNG XÃ HỘI KHÁC NHAU",
+                    "point_vi": "Trẻ em cần học hỏi từ nhiều người và những môi trường xã hội khác nhau.",
+                    "point_en": "Children need to learn from different people and social environments.",
+                    "point_collocations": [
+                      {
+                        "en": "learn from different people",
+                        "vi": "học hỏi từ nhiều người"
+                      },
+                      {
+                        "en": "social environments",
+                        "vi": "môi trường xã hội"
+                      }
+                    ],
+                    "evidence_vi": "Ở trường học, trẻ có cơ hội giao tiếp và học hỏi từ bạn bè. Trẻ có thể hiểu thêm về những lối sống và quan điểm khác nhau khi gặp gỡ nhiều người. Những trải nghiệm này giúp trẻ hòa nhập tốt hơn với xã hội.",
+                    "evidence_en": "At school, children have opportunities to communicate and learn from their friends. Children can understand different lifestyles and opinions when they meet different people. These experiences help children fit into society more easily.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "have opportunities to",
+                          "vi": "có cơ hội"
+                        },
+                        {
+                          "en": "communicate",
+                          "vi": "giao tiếp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lifestyles",
+                          "vi": "lối sống"
+                        },
+                        {
+                          "en": "opinions",
+                          "vi": "quan điểm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "experiences",
+                          "vi": "trải nghiệm"
+                        },
+                        {
+                          "en": "fit into society",
+                          "vi": "hòa nhập với xã hội"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "learn from different people",
+                        "vi": "học hỏi từ nhiều người"
+                      },
+                      {
+                        "en": "social environments",
+                        "vi": "môi trường xã hội"
+                      },
+                      {
+                        "en": "have opportunities to",
+                        "vi": "có cơ hội"
+                      },
+                      {
+                        "en": "communicate",
+                        "vi": "giao tiếp"
+                      },
+                      {
+                        "en": "lifestyles",
+                        "vi": "lối sống"
+                      },
+                      {
+                        "en": "opinions",
+                        "vi": "quan điểm"
+                      },
+                      {
+                        "en": "experiences",
+                        "vi": "trải nghiệm"
+                      },
+                      {
+                        "en": "fit into society",
+                        "vi": "hòa nhập với xã hội"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: CHA MẸ CÓ THỂ THIẾU KIẾN THỨC CHUYÊN MÔN Ở MỘT SỐ LĨNH VỰC",
+                    "point_vi": "Cha mẹ có thể thiếu kiến thức chuyên môn trong một số lĩnh vực.",
+                    "point_en": "Parents may lack professional knowledge in certain subjects.",
+                    "point_collocations": [
+                      {
+                        "en": "lack professional knowledge",
+                        "vi": "thiếu kiến thức chuyên môn"
+                      },
+                      {
+                        "en": "in certain subjects",
+                        "vi": "trong một số môn học/lĩnh vực"
+                      }
+                    ],
+                    "evidence_vi": "Không phải cha mẹ nào cũng có đủ kiến thức để dạy con những môn học khó. Một số cha mẹ có thể gặp khó khăn khi giải thích những vấn đề khoa học hoặc toán học phức tạp. Vì vậy, trẻ cần giáo viên có chuyên môn để học những kiến thức này một cách chính xác.",
+                    "evidence_en": "Not all parents have enough knowledge to teach their children difficult subjects. Some parents may have difficulty explaining complicated scientific or mathematical problems. Therefore, children need professional teachers to learn this knowledge accurately.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "have enough knowledge",
+                          "vi": "có đủ kiến thức"
+                        },
+                        {
+                          "en": "difficult subjects",
+                          "vi": "những môn học khó"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "have difficulty doing something",
+                          "vi": "gặp khó khăn khi làm gì"
+                        },
+                        {
+                          "en": "complicated",
+                          "vi": "phức tạp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "professional teachers",
+                          "vi": "giáo viên chuyên môn"
+                        },
+                        {
+                          "en": "accurately",
+                          "vi": "một cách chính xác"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "lack professional knowledge",
+                        "vi": "thiếu kiến thức chuyên môn"
+                      },
+                      {
+                        "en": "in certain subjects",
+                        "vi": "trong một số môn học/lĩnh vực"
+                      },
+                      {
+                        "en": "have enough knowledge",
+                        "vi": "có đủ kiến thức"
+                      },
+                      {
+                        "en": "difficult subjects",
+                        "vi": "những môn học khó"
+                      },
+                      {
+                        "en": "have difficulty doing something",
+                        "vi": "gặp khó khăn khi làm gì"
+                      },
+                      {
+                        "en": "complicated",
+                        "vi": "phức tạp"
                       },
                       {
                         "en": "professional teachers",
-                        "vi": "giáo viên chuyên nghiệp"
+                        "vi": "giáo viên chuyên môn"
                       },
                       {
-                        "en": "modern academic knowledge",
-                        "vi": "kiến thức học thuật hiện đại"
+                        "en": "accurately",
+                        "vi": "một cách chính xác"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 02: CHA MẸ THƯỜNG BẬN RỘN VÀ KHÔNG CÓ ĐỦ THỜI GIAN KÈM CON",
-                    "point_vi": "Nhiều cha mẹ phải đi làm cả ngày nên có rất ít thời gian để dạy dỗ con một cách đều đặn.",
-                    "point_en": "Many parents work all day, so they have very little time to teach their children regularly.",
+                    "title": "LÝ DO PHẢN ĐỐI 04: CHA MẸ CÓ THỂ KHÔNG CÓ ĐỦ THỜI GIAN DẠY DỖ CON CÁI",
+                    "point_vi": "Cha mẹ có thể không có đủ thời gian để dạy dỗ con cái.",
+                    "point_en": "Parents may not have enough time to teach their children.",
                     "point_collocations": [
                       {
-                        "en": "work all day",
-                        "vi": "làm việc cả ngày"
+                        "en": "have enough time",
+                        "vi": "có đủ thời gian"
                       },
                       {
-                        "en": "very little time",
-                        "vi": "rất ít thời gian"
+                        "en": "teach their children",
+                        "vi": "dạy dỗ con cái"
                       }
                     ],
-                    "evidence_vi": "Để lo tài chính cho gia đình, nhiều bậc phụ huynh thường về nhà muộn và đã rất mệt mỏi sau giờ làm. Vì áp lực công việc, đôi khi cha mẹ dễ mất bình tĩnh hoặc quát mắng khi hướng dẫn con làm bài tập. Trong khi đó, giáo viên dành toàn bộ thời gian làm việc để chuẩn bị bài giảng và hỗ trợ học sinh hiệu quả hơn.",
-                    "evidence_en": "To support the family financially, many parents come home late and feel very tired after work. Because of work stress, parents sometimes lose patience or get angry when helping with homework. Meanwhile, teachers devote their full working hours to preparing lessons and helping students properly.",
+                    "evidence_vi": "Nhiều cha mẹ phải làm việc nhiều giờ để kiếm tiền và chăm lo cho gia đình. Họ có thể cảm thấy mệt mỏi sau một ngày làm việc và không có nhiều thời gian dạy con. Giáo viên có thể dành thời gian trong lớp để hướng dẫn và hỗ trợ học sinh.",
+                    "evidence_en": "Many parents have to work long hours to earn money and support their families. They may feel tired after a working day and have little time to teach their children. Teachers can spend time guiding and supporting students in class.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "support the family financially",
-                          "vi": "lo tài chính cho gia đình"
+                          "en": "work long hours",
+                          "vi": "làm việc nhiều giờ"
                         },
                         {
-                          "en": "come home late",
-                          "vi": "về nhà muộn"
+                          "en": "earn money",
+                          "vi": "kiếm tiền"
+                        },
+                        {
+                          "en": "support their families",
+                          "vi": "chăm lo cho gia đình"
                         }
                       ],
                       [
                         {
-                          "en": "work stress",
-                          "vi": "áp lực công việc"
+                          "en": "feel tired",
+                          "vi": "cảm thấy mệt mỏi"
                         },
                         {
-                          "en": "lose patience",
-                          "vi": "mất kiên nhẫn"
-                        },
-                        {
-                          "en": "helping with homework",
-                          "vi": "hướng dẫn làm bài tập về nhà"
+                          "en": "have little time",
+                          "vi": "có ít thời gian"
                         }
                       ],
                       [
                         {
-                          "en": "full working hours",
-                          "vi": "toàn bộ giờ làm việc"
+                          "en": "guide",
+                          "vi": "hướng dẫn"
                         },
                         {
-                          "en": "preparing lessons",
-                          "vi": "chuẩn bị bài giảng"
+                          "en": "support students",
+                          "vi": "hỗ trợ học sinh"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "work all day",
-                        "vi": "làm việc cả ngày"
+                        "en": "have enough time",
+                        "vi": "có đủ thời gian"
                       },
                       {
-                        "en": "very little time",
-                        "vi": "rất ít thời gian"
+                        "en": "teach their children",
+                        "vi": "dạy dỗ con cái"
                       },
                       {
-                        "en": "support the family financially",
-                        "vi": "lo tài chính cho gia đình"
+                        "en": "work long hours",
+                        "vi": "làm việc nhiều giờ"
                       },
                       {
-                        "en": "come home late",
-                        "vi": "về nhà muộn"
+                        "en": "earn money",
+                        "vi": "kiếm tiền"
                       },
                       {
-                        "en": "work stress",
-                        "vi": "áp lực công việc"
+                        "en": "support their families",
+                        "vi": "chăm lo cho gia đình"
                       },
                       {
-                        "en": "lose patience",
-                        "vi": "mất kiên nhẫn"
+                        "en": "feel tired",
+                        "vi": "cảm thấy mệt mỏi"
                       },
                       {
-                        "en": "helping with homework",
-                        "vi": "hướng dẫn làm bài tập về nhà"
+                        "en": "have little time",
+                        "vi": "có ít thời gian"
                       },
                       {
-                        "en": "full working hours",
-                        "vi": "toàn bộ giờ làm việc"
+                        "en": "guide",
+                        "vi": "hướng dẫn"
                       },
                       {
-                        "en": "preparing lessons",
-                        "vi": "chuẩn bị bài giảng"
+                        "en": "support students",
+                        "vi": "hỗ trợ học sinh"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 03: CHA MẸ DỄ THIẾU KHÁCH QUAN HOẶC QUÁ NUÔNG CHIỀU CON",
-                    "point_vi": "Vì quá thương con, nhiều cha mẹ khó giữ được sự khách quan và kỷ luật nghiêm túc khi dạy học.",
-                    "point_en": "Because they love their kids too much, many parents find it hard to stay fair and strict when teaching.",
+                    "title": "LÝ DO PHẢN ĐỐI 05: TRẺ CẦN PHÁT TRIỂN TƯ DUY ĐỘC LẬP THAY VÌ LUÔN THEO Ý CHA MẸ",
+                    "point_vi": "Trẻ em cần phát triển tư duy độc lập thay vì luôn làm theo quan điểm của cha mẹ.",
+                    "point_en": "Children need to develop independent thinking rather than always following their parents' opinions.",
                     "point_collocations": [
                       {
-                        "en": "find it hard",
-                        "vi": "cảm thấy khó khăn"
+                        "en": "develop independent thinking",
+                        "vi": "phát triển tư duy độc lập"
                       },
                       {
-                        "en": "stay fair and strict",
-                        "vi": "giữ sự công bằng và nghiêm khắc"
+                        "en": "follow parents' opinions",
+                        "vi": "làm theo quan điểm của cha mẹ"
                       }
                     ],
-                    "evidence_vi": "Một số cha mẹ thường bỏ qua lỗi sai hoặc làm giúp bài tập thay vì để con tự suy nghĩ và chịu trách nhiệm. Ở chiều ngược lại, một số phụ huynh lại đặt kỳ vọng quá cao và gây áp lực nặng nề lên con cái. Giáo viên ở trường thường đánh giá công bằng hơn, giúp trẻ nhận ra đúng năng lực và tiến bộ nhanh hơn.",
-                    "evidence_en": "Some parents ignore mistakes or do homework for their kids instead of letting them think on their own. On the other hand, some parents set overly high expectations and put heavy pressure on their children. School teachers usually judge more fairly, so students see their real ability and improve faster.",
+                    "evidence_vi": "Trẻ cần có cơ hội tự đưa ra quyết định trong những tình huống phù hợp với độ tuổi. Việc tự giải quyết vấn đề giúp trẻ học cách suy nghĩ và tìm ra giải pháp. Trẻ có thể phát triển sự tự tin khi được tự do bày tỏ ý kiến.",
+                    "evidence_en": "Children need opportunities to make their own decisions in situations suitable for their age. Solving problems by themselves helps children learn to think and find solutions. Children can develop confidence when they are free to express their opinions.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "ignore mistakes",
-                          "vi": "bỏ qua lỗi sai"
+                          "en": "make their own decisions",
+                          "vi": "tự đưa ra quyết định"
                         },
                         {
-                          "en": "think on their own",
-                          "vi": "tự suy nghĩ"
+                          "en": "suitable for their age",
+                          "vi": "phù hợp với độ tuổi"
                         }
                       ],
                       [
                         {
-                          "en": "overly high expectations",
-                          "vi": "kỳ vọng quá cao"
+                          "en": "solve problems",
+                          "vi": "giải quyết vấn đề"
                         },
                         {
-                          "en": "put heavy pressure on",
-                          "vi": "đặt áp lực nặng nề lên"
+                          "en": "find solutions",
+                          "vi": "tìm giải pháp"
                         }
                       ],
                       [
                         {
-                          "en": "judge more fairly",
-                          "vi": "đánh giá công bằng hơn"
+                          "en": "develop confidence",
+                          "vi": "phát triển sự tự tin"
                         },
                         {
-                          "en": "real ability",
-                          "vi": "năng lực thực sự"
-                        },
-                        {
-                          "en": "improve faster",
-                          "vi": "tiến bộ nhanh hơn"
+                          "en": "express opinions",
+                          "vi": "bày tỏ ý kiến"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "find it hard",
-                        "vi": "cảm thấy khó khăn"
+                        "en": "develop independent thinking",
+                        "vi": "phát triển tư duy độc lập"
                       },
                       {
-                        "en": "stay fair and strict",
-                        "vi": "giữ sự công bằng và nghiêm khắc"
+                        "en": "follow parents' opinions",
+                        "vi": "làm theo quan điểm của cha mẹ"
                       },
                       {
-                        "en": "ignore mistakes",
-                        "vi": "bỏ qua lỗi sai"
+                        "en": "make their own decisions",
+                        "vi": "tự đưa ra quyết định"
                       },
                       {
-                        "en": "think on their own",
-                        "vi": "tự suy nghĩ"
+                        "en": "suitable for their age",
+                        "vi": "phù hợp với độ tuổi"
                       },
                       {
-                        "en": "overly high expectations",
-                        "vi": "kỳ vọng quá cao"
+                        "en": "solve problems",
+                        "vi": "giải quyết vấn đề"
                       },
                       {
-                        "en": "put heavy pressure on",
-                        "vi": "đặt áp lực nặng nề lên"
+                        "en": "find solutions",
+                        "vi": "tìm giải pháp"
                       },
                       {
-                        "en": "judge more fairly",
-                        "vi": "đánh giá công bằng hơn"
+                        "en": "develop confidence",
+                        "vi": "phát triển sự tự tin"
                       },
                       {
-                        "en": "real ability",
-                        "vi": "năng lực thực sự"
-                      },
-                      {
-                        "en": "improve faster",
-                        "vi": "tiến bộ nhanh hơn"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO PHẢN ĐỐI 04: TRẺ CẦN MÔI TRƯỜNG TẬP THỂ ĐỂ HỌC KỸ NĂNG XÃ HỘI",
-                    "point_vi": "Trường học và xã hội dạy cho trẻ nhiều kỹ năng tập thể mà cha mẹ ở nhà không thể cung cấp đủ.",
-                    "point_en": "Schools and society teach children many teamwork and social skills that parents alone cannot provide.",
-                    "point_collocations": [
-                      {
-                        "en": "teamwork and social skills",
-                        "vi": "kỹ năng làm việc nhóm và xã hội"
-                      },
-                      {
-                        "en": "parents alone",
-                        "vi": "chỉ riêng cha mẹ"
-                      }
-                    ],
-                    "evidence_vi": "Tại trường, học sinh được làm việc nhóm, thảo luận, tranh biện và học cách tôn trọng ý kiến khác biệt. Các em cũng học được nhiều điều bổ ích từ bạn bè, huấn luyện viên thể thao và những người hướng dẫn khác. Sự tương tác đa dạng này giúp trẻ tự tin hòa nhập và thích nghi tốt với cuộc sống thực tế bên ngoài.",
-                    "evidence_en": "At school, students work in groups, discuss ideas, and learn to respect different opinions. They also learn valuable lessons from classmates, sports coaches, and other mentors. This diverse interaction helps children feel confident and adapt well to real life outside the home.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "work in groups",
-                          "vi": "làm việc nhóm"
-                        },
-                        {
-                          "en": "different opinions",
-                          "vi": "ý kiến khác biệt"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "valuable lessons",
-                          "vi": "bài học bổ ích"
-                        },
-                        {
-                          "en": "sports coaches",
-                          "vi": "huấn luyện viên thể thao"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "diverse interaction",
-                          "vi": "tương tác đa dạng"
-                        },
-                        {
-                          "en": "adapt well",
-                          "vi": "thích nghi tốt"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "teamwork and social skills",
-                        "vi": "kỹ năng làm việc nhóm và xã hội"
-                      },
-                      {
-                        "en": "parents alone",
-                        "vi": "chỉ riêng cha mẹ"
-                      },
-                      {
-                        "en": "work in groups",
-                        "vi": "làm việc nhóm"
-                      },
-                      {
-                        "en": "different opinions",
-                        "vi": "ý kiến khác biệt"
-                      },
-                      {
-                        "en": "valuable lessons",
-                        "vi": "bài học bổ ích"
-                      },
-                      {
-                        "en": "sports coaches",
-                        "vi": "huấn luyện viên thể thao"
-                      },
-                      {
-                        "en": "diverse interaction",
-                        "vi": "tương tác đa dạng"
-                      },
-                      {
-                        "en": "adapt well",
-                        "vi": "thích nghi tốt"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO PHẢN ĐỐI 05: THÓI QUEN VÀ QUAN ĐIỂM CỦA CHA MẸ ĐÔI KHI ĐÃ LỖI THỜI",
-                    "point_vi": "Không phải cha mẹ nào cũng có lối sống gương mẫu hoặc theo kịp những thay đổi nhanh của thời đại.",
-                    "point_en": "Not all parents are good role models or able to keep up with rapid changes in the modern world.",
-                    "point_collocations": [
-                      {
-                        "en": "good role models",
-                        "vi": "tấm gương tốt"
-                      },
-                      {
-                        "en": "keep up with rapid changes",
-                        "vi": "theo kịp những thay đổi nhanh chóng"
-                      }
-                    ],
-                    "evidence_vi": "Một số phụ huynh vẫn giữ những quan điểm cũ kỹ hoặc có thói quen chưa tốt như nóng tính hay hút thuốc. Nếu trẻ chỉ học theo cha mẹ mà không có hướng dẫn từ nhà trường, các em có thể vô tình bắt chước thói quen xấu đó. Vì vậy, trẻ em cần được học hỏi từ cả giáo viên, sách vở và trải nghiệm xã hội để phát triển toàn diện.",
-                    "evidence_en": "Some parents still hold outdated views or have bad habits such as losing their temper or smoking. If children only learn from parents without school guidance, they might copy those bad habits. Therefore, children need to learn from teachers, books, and social experiences to grow well.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "hold outdated views",
-                          "vi": "giữ quan điểm lỗi thời"
-                        },
-                        {
-                          "en": "bad habits",
-                          "vi": "thói quen xấu"
-                        },
-                        {
-                          "en": "losing their temper",
-                          "vi": "nổi nóng, mất bình tĩnh"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "school guidance",
-                          "vi": "sự hướng dẫn từ nhà trường"
-                        },
-                        {
-                          "en": "copy those bad habits",
-                          "vi": "bắt chước những thói quen xấu đó"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "social experiences",
-                          "vi": "trải nghiệm xã hội"
-                        },
-                        {
-                          "en": "grow well",
-                          "vi": "phát triển tốt"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "good role models",
-                        "vi": "tấm gương tốt"
-                      },
-                      {
-                        "en": "keep up with rapid changes",
-                        "vi": "theo kịp những thay đổi nhanh chóng"
-                      },
-                      {
-                        "en": "hold outdated views",
-                        "vi": "giữ quan điểm lỗi thời"
-                      },
-                      {
-                        "en": "bad habits",
-                        "vi": "thói quen xấu"
-                      },
-                      {
-                        "en": "losing their temper",
-                        "vi": "nổi nóng, mất bình tĩnh"
-                      },
-                      {
-                        "en": "school guidance",
-                        "vi": "sự hướng dẫn từ nhà trường"
-                      },
-                      {
-                        "en": "copy those bad habits",
-                        "vi": "bắt chước những thói quen xấu đó"
-                      },
-                      {
-                        "en": "social experiences",
-                        "vi": "trải nghiệm xã hội"
-                      },
-                      {
-                        "en": "grow well",
-                        "vi": "phát triển tốt"
+                        "en": "express opinions",
+                        "vi": "bày tỏ ý kiến"
                       }
                     ]
                   }
@@ -357205,261 +357929,635 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO 01: THIẾU CHUYÊN MÔN HỌC THUẬT VÀ NGHIỆP VỤ SƯ PHẠM",
-                    "point_vi": "Phần lớn cha mẹ không được đào tạo bài bản về kiến thức học thuật chuyên sâu cũng như phương pháp giảng dạy chuyên nghiệp.",
-                    "point_en": "Most parents lack specialized academic knowledge and formal training in effective teaching methods.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: GIÁO VIÊN CHUYÊN NGHIỆP CÓ KIẾN THỨC VÀ KỸ NĂNG GIẢNG DẠY TỐT HƠN",
+                    "point_vi": "Giáo viên chuyên nghiệp có kiến thức và kỹ năng giảng dạy tốt hơn.",
+                    "point_en": "Professional teachers have better knowledge and teaching skills.",
                     "point_collocations": [
-                      {
-                        "en": "specialized academic knowledge",
-                        "vi": "kiến thức học thuật chuyên sâu"
-                      },
-                      {
-                        "en": "formal training",
-                        "vi": "đào tạo bài bản"
-                      },
-                      {
-                        "en": "effective teaching methods",
-                        "vi": "phương pháp giảng dạy hiệu quả"
-                      }
-                    ],
-                    "evidence_vi": "Khi học sinh lên bậc trung học, các môn học như toán học, hóa học và ngoại ngữ trở nên phức tạp hơn rất nhiều. Giáo viên chuyên nghiệp trải qua nhiều năm đào tạo để biết cách giải thích khái niệm khó một cách rõ ràng, có hệ thống và phù hợp với từng lứa tuổi.",
-                    "evidence_en": "Once students reach secondary school, subjects such as mathematics, chemistry, and foreign languages become far more complex. Professional teachers undergo years of formal training so they can explain difficult concepts clearly, systematically, and appropriately for each age group.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "secondary school",
-                          "vi": "bậc trung học"
-                        },
-                        {
-                          "en": "foreign languages",
-                          "vi": "ngoại ngữ"
-                        },
-                        {
-                          "en": "far more complex",
-                          "vi": "phức tạp hơn rất nhiều"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "professional teachers",
-                          "vi": "giáo viên chuyên nghiệp"
-                        },
-                        {
-                          "en": "explain difficult concepts clearly",
-                          "vi": "giải thích khái niệm khó một cách rõ ràng"
-                        },
-                        {
-                          "en": "each age group",
-                          "vi": "từng nhóm tuổi"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "specialized academic knowledge",
-                        "vi": "kiến thức học thuật chuyên sâu"
-                      },
-                      {
-                        "en": "formal training",
-                        "vi": "đào tạo bài bản"
-                      },
-                      {
-                        "en": "effective teaching methods",
-                        "vi": "phương pháp giảng dạy hiệu quả"
-                      },
-                      {
-                        "en": "secondary school",
-                        "vi": "bậc trung học"
-                      },
-                      {
-                        "en": "foreign languages",
-                        "vi": "ngoại ngữ"
-                      },
-                      {
-                        "en": "far more complex",
-                        "vi": "phức tạp hơn rất nhiều"
-                      },
                       {
                         "en": "professional teachers",
                         "vi": "giáo viên chuyên nghiệp"
                       },
                       {
-                        "en": "explain difficult concepts clearly",
-                        "vi": "giải thích khái niệm khó một cách rõ ràng"
-                      },
-                      {
-                        "en": "each age group",
-                        "vi": "từng nhóm tuổi"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO 02: THIẾU THỜI GIAN VÀ KHÓ GIỮ SỰ KHÁCH QUAN KHI DẠY CON",
-                    "point_vi": "Cha mẹ bận rộn với công việc thường thiếu thời gian, năng lượng và sự khách quan cần thiết để giảng dạy hiệu quả.",
-                    "point_en": "Busy working parents often lack the time, energy, and objectivity needed to teach their children effectively.",
-                    "point_collocations": [
-                      {
-                        "en": "busy working parents",
-                        "vi": "cha mẹ bận rộn đi làm"
-                      },
-                      {
-                        "en": "teach their children effectively",
-                        "vi": "dạy con cái hiệu quả"
+                        "en": "teaching skills",
+                        "vi": "kỹ năng giảng dạy"
                       }
                     ],
-                    "evidence_vi": "Sau một ngày làm việc dài và mệt mỏi, nhiều phụ huynh dễ mất bình tĩnh khi kèm con học bài hoặc vô tình bỏ qua lỗi sai vì quá thương con. Ngược lại, giáo viên ở trường đánh giá học sinh công bằng theo tiêu chuẩn chung và dành toàn bộ giờ làm việc cho việc hướng dẫn học tập.",
-                    "evidence_en": "After long and exhausting workdays, many parents quickly lose patience during homework sessions or overlook mistakes because of strong emotional attachment. In contrast, school teachers assess students fairly against clear standards and devote their full working hours to structured instruction.",
+                    "evidence_vi": "Giáo viên được đào tạo bài bản về chuyên môn và phương pháp giảng dạy, vì vậy họ có thể truyền đạt kiến thức một cách có hệ thống. Họ có thể thiết kế các hoạt động học tập phù hợp với trình độ và nhu cầu khác nhau của học sinh. Khi học sinh gặp khó khăn, giáo viên có thể xác định những phần kiến thức các em chưa hiểu và đưa ra hướng dẫn cụ thể. Nhờ kiến thức chuyên môn và kinh nghiệm sư phạm, giáo viên thường có khả năng giúp học sinh phát triển năng lực học thuật hiệu quả hơn.",
+                    "evidence_en": "Teachers receive formal training in their subjects and teaching methods, so they can deliver knowledge systematically. They can design learning activities that match students' different levels and needs. When students experience difficulties, teachers can identify the areas they do not understand and provide specific guidance. With their subject knowledge and teaching experience, teachers are often able to help students develop their academic abilities more effectively.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "exhausting workdays",
-                          "vi": "những ngày làm việc mệt mỏi"
+                          "en": "formal training",
+                          "vi": "đào tạo bài bản"
                         },
                         {
-                          "en": "lose patience",
-                          "vi": "mất kiên nhẫn"
+                          "en": "teaching methods",
+                          "vi": "phương pháp giảng dạy"
                         },
                         {
-                          "en": "strong emotional attachment",
-                          "vi": "tình cảm gắn bó sâu sắc"
+                          "en": "systematically",
+                          "vi": "một cách có hệ thống"
                         }
                       ],
                       [
                         {
-                          "en": "assess students fairly",
-                          "vi": "đánh giá học sinh công bằng"
+                          "en": "design learning activities",
+                          "vi": "thiết kế hoạt động học tập"
                         },
                         {
-                          "en": "clear standards",
-                          "vi": "tiêu chuẩn rõ ràng"
+                          "en": "match students' levels",
+                          "vi": "phù hợp với trình độ học sinh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "identify",
+                          "vi": "xác định"
                         },
                         {
-                          "en": "structured instruction",
-                          "vi": "việc giảng dạy có hệ thống"
+                          "en": "areas of knowledge",
+                          "vi": "những phần kiến thức"
+                        },
+                        {
+                          "en": "specific guidance",
+                          "vi": "hướng dẫn cụ thể"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "subject knowledge",
+                          "vi": "kiến thức chuyên môn"
+                        },
+                        {
+                          "en": "teaching experience",
+                          "vi": "kinh nghiệm giảng dạy"
+                        },
+                        {
+                          "en": "academic abilities",
+                          "vi": "năng lực học thuật"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "busy working parents",
-                        "vi": "cha mẹ bận rộn đi làm"
+                        "en": "professional teachers",
+                        "vi": "giáo viên chuyên nghiệp"
                       },
                       {
-                        "en": "teach their children effectively",
-                        "vi": "dạy con cái hiệu quả"
+                        "en": "teaching skills",
+                        "vi": "kỹ năng giảng dạy"
                       },
                       {
-                        "en": "exhausting workdays",
-                        "vi": "những ngày làm việc mệt mỏi"
+                        "en": "formal training",
+                        "vi": "đào tạo bài bản"
                       },
                       {
-                        "en": "lose patience",
-                        "vi": "mất kiên nhẫn"
+                        "en": "teaching methods",
+                        "vi": "phương pháp giảng dạy"
                       },
                       {
-                        "en": "strong emotional attachment",
-                        "vi": "tình cảm gắn bó sâu sắc"
+                        "en": "systematically",
+                        "vi": "một cách có hệ thống"
                       },
                       {
-                        "en": "assess students fairly",
-                        "vi": "đánh giá học sinh công bằng"
+                        "en": "design learning activities",
+                        "vi": "thiết kế hoạt động học tập"
                       },
                       {
-                        "en": "clear standards",
-                        "vi": "tiêu chuẩn rõ ràng"
+                        "en": "match students' levels",
+                        "vi": "phù hợp với trình độ học sinh"
                       },
                       {
-                        "en": "structured instruction",
-                        "vi": "việc giảng dạy có hệ thống"
+                        "en": "identify",
+                        "vi": "xác định"
+                      },
+                      {
+                        "en": "areas of knowledge",
+                        "vi": "những phần kiến thức"
+                      },
+                      {
+                        "en": "specific guidance",
+                        "vi": "hướng dẫn cụ thể"
+                      },
+                      {
+                        "en": "subject knowledge",
+                        "vi": "kiến thức chuyên môn"
+                      },
+                      {
+                        "en": "teaching experience",
+                        "vi": "kinh nghiệm giảng dạy"
+                      },
+                      {
+                        "en": "academic abilities",
+                        "vi": "năng lực học thuật"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO 03: TRƯỜNG HỌC CUNG CẤP KỸ NĂNG XÃ HỘI VÀ GÓC NHÌN ĐA DẠNG",
-                    "point_vi": "Môi trường trường học và xã hội giúp trẻ phát triển kỹ năng làm việc nhóm cùng góc nhìn đa dạng mà gia đình đơn lẻ khó đáp ứng.",
-                    "point_en": "Schools and wider social environments provide teamwork skills and diverse viewpoints that parents alone cannot offer.",
+                    "title": "LÝ DO PHẢN ĐỐI 02: TRẺ CẦN HỌC HỎI TỪ NHIỀU NGƯỜI VÀ MÔI TRƯỜNG XÃ HỘI KHÁC NHAU",
+                    "point_vi": "Trẻ em cần học hỏi từ nhiều người và những môi trường xã hội khác nhau.",
+                    "point_en": "Children need to learn from different people and social environments.",
                     "point_collocations": [
                       {
-                        "en": "wider social environments",
-                        "vi": "môi trường xã hội rộng lớn hơn"
+                        "en": "learn from different people",
+                        "vi": "học hỏi từ nhiều người"
                       },
                       {
-                        "en": "teamwork skills",
-                        "vi": "kỹ năng làm việc nhóm"
-                      },
-                      {
-                        "en": "diverse viewpoints",
-                        "vi": "góc nhìn đa dạng"
+                        "en": "social environments",
+                        "vi": "môi trường xã hội"
                       }
                     ],
-                    "evidence_vi": "Tại trường học, học sinh thường xuyên thảo luận nhóm, trao đổi ý tưởng và hợp tác với nhiều bạn bè có tính cách và hoàn cảnh khác nhau. Sự tiếp xúc phong phú với thầy cô, huấn luyện viên và bạn đồng trang lứa giúp trẻ tự tin hòa nhập tốt hơn vào xã hội thực tế.",
-                    "evidence_en": "At school, students regularly join group projects, exchange fresh ideas, and cooperate with classmates from different backgrounds and personalities. This rich interaction with teachers, coaches, and peers helps young people build confidence and adapt smoothly to real-world society.",
+                    "evidence_vi": "Việc tiếp xúc với những người có hoàn cảnh và quan điểm khác nhau giúp trẻ mở rộng hiểu biết về thế giới xung quanh. Môi trường học đường tạo cơ hội để trẻ hợp tác với bạn bè, giải quyết bất đồng và phát triển kỹ năng giao tiếp. Những tương tác xã hội này giúp trẻ học cách tôn trọng sự khác biệt và điều chỉnh hành vi khi tham gia vào cộng đồng. Nếu chỉ tiếp nhận quan điểm từ cha mẹ, trẻ có thể có ít cơ hội tiếp xúc với những cách suy nghĩ khác nhau và phát triển tư duy độc lập.",
+                    "evidence_en": "Interacting with people from different backgrounds and with different opinions helps children broaden their understanding of the world. The school environment provides opportunities for children to cooperate with classmates, resolve disagreements, and develop communication skills. These social interactions help children learn to respect differences and adjust their behaviour when participating in a community. If children only receive opinions from their parents, they may have fewer opportunities to encounter different ways of thinking and develop independent thinking.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "join group projects",
-                          "vi": "tham gia dự án nhóm"
-                        },
-                        {
-                          "en": "exchange fresh ideas",
-                          "vi": "trao đổi ý tưởng mới"
+                          "en": "interact with",
+                          "vi": "tiếp xúc với"
                         },
                         {
                           "en": "different backgrounds",
-                          "vi": "hoàn cảnh khác nhau"
+                          "vi": "những hoàn cảnh khác nhau"
+                        },
+                        {
+                          "en": "broaden their understanding",
+                          "vi": "mở rộng hiểu biết"
                         }
                       ],
                       [
                         {
-                          "en": "rich interaction",
-                          "vi": "sự tương tác phong phú"
+                          "en": "cooperate with",
+                          "vi": "hợp tác với"
                         },
                         {
-                          "en": "build confidence",
-                          "vi": "xây dựng sự tự tin"
+                          "en": "resolve disagreements",
+                          "vi": "giải quyết bất đồng"
                         },
                         {
-                          "en": "adapt smoothly",
-                          "vi": "thích nghi thuận lợi"
+                          "en": "communication skills",
+                          "vi": "kỹ năng giao tiếp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "social interactions",
+                          "vi": "tương tác xã hội"
+                        },
+                        {
+                          "en": "respect differences",
+                          "vi": "tôn trọng sự khác biệt"
+                        },
+                        {
+                          "en": "participate in a community",
+                          "vi": "tham gia cộng đồng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "encounter",
+                          "vi": "tiếp xúc với"
+                        },
+                        {
+                          "en": "ways of thinking",
+                          "vi": "cách suy nghĩ"
+                        },
+                        {
+                          "en": "independent thinking",
+                          "vi": "tư duy độc lập"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "wider social environments",
-                        "vi": "môi trường xã hội rộng lớn hơn"
+                        "en": "learn from different people",
+                        "vi": "học hỏi từ nhiều người"
                       },
                       {
-                        "en": "teamwork skills",
-                        "vi": "kỹ năng làm việc nhóm"
+                        "en": "social environments",
+                        "vi": "môi trường xã hội"
                       },
                       {
-                        "en": "diverse viewpoints",
-                        "vi": "góc nhìn đa dạng"
-                      },
-                      {
-                        "en": "join group projects",
-                        "vi": "tham gia dự án nhóm"
-                      },
-                      {
-                        "en": "exchange fresh ideas",
-                        "vi": "trao đổi ý tưởng mới"
+                        "en": "interact with",
+                        "vi": "tiếp xúc với"
                       },
                       {
                         "en": "different backgrounds",
-                        "vi": "hoàn cảnh khác nhau"
+                        "vi": "những hoàn cảnh khác nhau"
                       },
                       {
-                        "en": "rich interaction",
-                        "vi": "sự tương tác phong phú"
+                        "en": "broaden their understanding",
+                        "vi": "mở rộng hiểu biết"
                       },
                       {
-                        "en": "build confidence",
-                        "vi": "xây dựng sự tự tin"
+                        "en": "cooperate with",
+                        "vi": "hợp tác với"
                       },
                       {
-                        "en": "adapt smoothly",
-                        "vi": "thích nghi thuận lợi"
+                        "en": "resolve disagreements",
+                        "vi": "giải quyết bất đồng"
+                      },
+                      {
+                        "en": "communication skills",
+                        "vi": "kỹ năng giao tiếp"
+                      },
+                      {
+                        "en": "social interactions",
+                        "vi": "tương tác xã hội"
+                      },
+                      {
+                        "en": "respect differences",
+                        "vi": "tôn trọng sự khác biệt"
+                      },
+                      {
+                        "en": "participate in a community",
+                        "vi": "tham gia cộng đồng"
+                      },
+                      {
+                        "en": "encounter",
+                        "vi": "tiếp xúc với"
+                      },
+                      {
+                        "en": "ways of thinking",
+                        "vi": "cách suy nghĩ"
+                      },
+                      {
+                        "en": "independent thinking",
+                        "vi": "tư duy độc lập"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: CHA MẸ CÓ THỂ THIẾU KIẾN THỨC CHUYÊN MÔN Ở MỘT SỐ LĨNH VỰC",
+                    "point_vi": "Cha mẹ có thể thiếu kiến thức chuyên môn trong một số lĩnh vực.",
+                    "point_en": "Parents may lack professional knowledge in certain subjects.",
+                    "point_collocations": [
+                      {
+                        "en": "lack professional knowledge",
+                        "vi": "thiếu kiến thức chuyên môn"
+                      },
+                      {
+                        "en": "in certain subjects",
+                        "vi": "trong một số lĩnh vực"
+                      }
+                    ],
+                    "evidence_vi": "Trong một số lĩnh vực chuyên sâu như khoa học, công nghệ và ngoại ngữ, cha mẹ có thể không có đủ kiến thức cập nhật để hướng dẫn con hiệu quả. Việc truyền đạt kiến thức không chính xác có thể khiến trẻ hiểu sai những khái niệm quan trọng và gặp khó khăn trong quá trình học tập. Giáo viên có chuyên môn có thể cập nhật nội dung giảng dạy theo chương trình học và những yêu cầu giáo dục hiện hành. Do đó, việc kết hợp sự hướng dẫn của cha mẹ với kiến thức chuyên môn từ giáo viên sẽ giúp trẻ nhận được sự giáo dục toàn diện hơn.",
+                    "evidence_en": "In specialized fields such as science, technology, and foreign languages, parents may not have sufficient up-to-date knowledge to guide their children effectively. Providing inaccurate information may cause children to misunderstand important concepts and experience difficulties in their learning. Professional teachers can update their teaching content according to the curriculum and current educational requirements. Therefore, combining parental guidance with teachers' professional knowledge can provide children with a more comprehensive education.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "specialized fields",
+                          "vi": "lĩnh vực chuyên sâu"
+                        },
+                        {
+                          "en": "up-to-date knowledge",
+                          "vi": "kiến thức cập nhật"
+                        },
+                        {
+                          "en": "guide effectively",
+                          "vi": "hướng dẫn hiệu quả"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "inaccurate information",
+                          "vi": "thông tin không chính xác"
+                        },
+                        {
+                          "en": "misunderstand concepts",
+                          "vi": "hiểu sai khái niệm"
+                        },
+                        {
+                          "en": "learning process",
+                          "vi": "quá trình học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "update teaching content",
+                          "vi": "cập nhật nội dung giảng dạy"
+                        },
+                        {
+                          "en": "curriculum",
+                          "vi": "chương trình học"
+                        },
+                        {
+                          "en": "current educational requirements",
+                          "vi": "yêu cầu giáo dục hiện hành"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "combine A with B",
+                          "vi": "kết hợp A với B"
+                        },
+                        {
+                          "en": "parental guidance",
+                          "vi": "sự hướng dẫn của cha mẹ"
+                        },
+                        {
+                          "en": "comprehensive education",
+                          "vi": "nền giáo dục toàn diện"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "lack professional knowledge",
+                        "vi": "thiếu kiến thức chuyên môn"
+                      },
+                      {
+                        "en": "in certain subjects",
+                        "vi": "trong một số lĩnh vực"
+                      },
+                      {
+                        "en": "specialized fields",
+                        "vi": "lĩnh vực chuyên sâu"
+                      },
+                      {
+                        "en": "up-to-date knowledge",
+                        "vi": "kiến thức cập nhật"
+                      },
+                      {
+                        "en": "guide effectively",
+                        "vi": "hướng dẫn hiệu quả"
+                      },
+                      {
+                        "en": "inaccurate information",
+                        "vi": "thông tin không chính xác"
+                      },
+                      {
+                        "en": "misunderstand concepts",
+                        "vi": "hiểu sai khái niệm"
+                      },
+                      {
+                        "en": "learning process",
+                        "vi": "quá trình học tập"
+                      },
+                      {
+                        "en": "update teaching content",
+                        "vi": "cập nhật nội dung giảng dạy"
+                      },
+                      {
+                        "en": "curriculum",
+                        "vi": "chương trình học"
+                      },
+                      {
+                        "en": "current educational requirements",
+                        "vi": "yêu cầu giáo dục hiện hành"
+                      },
+                      {
+                        "en": "combine A with B",
+                        "vi": "kết hợp A với B"
+                      },
+                      {
+                        "en": "parental guidance",
+                        "vi": "sự hướng dẫn của cha mẹ"
+                      },
+                      {
+                        "en": "comprehensive education",
+                        "vi": "nền giáo dục toàn diện"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 04: CHA MẸ CÓ THỂ KHÔNG CÓ ĐỦ THỜI GIAN DẠY DỖ CON CÁI",
+                    "point_vi": "Cha mẹ có thể không có đủ thời gian để dạy dỗ con cái.",
+                    "point_en": "Parents may not have enough time to teach their children.",
+                    "point_collocations": [
+                      {
+                        "en": "have enough time",
+                        "vi": "có đủ thời gian"
+                      },
+                      {
+                        "en": "teach their children",
+                        "vi": "dạy dỗ con cái"
+                      }
+                    ],
+                    "evidence_vi": "Áp lực công việc và những trách nhiệm gia đình có thể khiến nhiều phụ huynh khó duy trì thời gian chất lượng để hướng dẫn con học tập mỗi ngày. Khi cha mẹ thường xuyên bận rộn, trẻ có thể không nhận được sự hướng dẫn kịp thời khi gặp khó khăn trong học tập. Trường học cung cấp một lịch trình học tập ổn định, giúp trẻ tiếp nhận kiến thức và nhận phản hồi thường xuyên từ giáo viên. Vì vậy, giáo viên có thể đảm nhận một phần quan trọng trong quá trình giáo dục, đặc biệt khi cha mẹ không thể dành đủ thời gian cho con.",
+                    "evidence_en": "Work pressure and family responsibilities can make it difficult for many parents to maintain quality time for guiding their children's learning every day. When parents are frequently busy, children may not receive timely guidance when they face learning difficulties. Schools provide a stable learning schedule, and this allows children to receive knowledge and regular feedback from teachers. Therefore, teachers can take on an important part of children's education, especially when parents cannot spend enough time with them.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "work pressure",
+                          "vi": "áp lực công việc"
+                        },
+                        {
+                          "en": "family responsibilities",
+                          "vi": "trách nhiệm gia đình"
+                        },
+                        {
+                          "en": "quality time",
+                          "vi": "thời gian chất lượng"
+                        },
+                        {
+                          "en": "maintain",
+                          "vi": "duy trì"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "frequently busy",
+                          "vi": "thường xuyên bận rộn"
+                        },
+                        {
+                          "en": "timely guidance",
+                          "vi": "sự hướng dẫn kịp thời"
+                        },
+                        {
+                          "en": "learning difficulties",
+                          "vi": "khó khăn trong học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "stable learning schedule",
+                          "vi": "lịch trình học tập ổn định"
+                        },
+                        {
+                          "en": "regular feedback",
+                          "vi": "phản hồi thường xuyên"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "take on a role",
+                          "vi": "đảm nhận vai trò"
+                        },
+                        {
+                          "en": "children's education",
+                          "vi": "việc giáo dục trẻ em"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "have enough time",
+                        "vi": "có đủ thời gian"
+                      },
+                      {
+                        "en": "teach their children",
+                        "vi": "dạy dỗ con cái"
+                      },
+                      {
+                        "en": "work pressure",
+                        "vi": "áp lực công việc"
+                      },
+                      {
+                        "en": "family responsibilities",
+                        "vi": "trách nhiệm gia đình"
+                      },
+                      {
+                        "en": "quality time",
+                        "vi": "thời gian chất lượng"
+                      },
+                      {
+                        "en": "maintain",
+                        "vi": "duy trì"
+                      },
+                      {
+                        "en": "frequently busy",
+                        "vi": "thường xuyên bận rộn"
+                      },
+                      {
+                        "en": "timely guidance",
+                        "vi": "sự hướng dẫn kịp thời"
+                      },
+                      {
+                        "en": "learning difficulties",
+                        "vi": "khó khăn trong học tập"
+                      },
+                      {
+                        "en": "stable learning schedule",
+                        "vi": "lịch trình học tập ổn định"
+                      },
+                      {
+                        "en": "regular feedback",
+                        "vi": "phản hồi thường xuyên"
+                      },
+                      {
+                        "en": "take on a role",
+                        "vi": "đảm nhận vai trò"
+                      },
+                      {
+                        "en": "children's education",
+                        "vi": "việc giáo dục trẻ em"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 05: TRẺ CẦN PHÁT TRIỂN TƯ DUY ĐỘC LẬP THAY VÌ LUÔN THEO Ý CHA MẸ",
+                    "point_vi": "Trẻ em cần phát triển tư duy độc lập thay vì luôn làm theo quan điểm của cha mẹ.",
+                    "point_en": "Children need to develop independent thinking rather than always following their parents' opinions.",
+                    "point_collocations": [
+                      {
+                        "en": "develop independent thinking",
+                        "vi": "phát triển tư duy độc lập"
+                      },
+                      {
+                        "en": "follow parents' opinions",
+                        "vi": "làm theo quan điểm của cha mẹ"
+                      }
+                    ],
+                    "evidence_vi": "Khi được khuyến khích đánh giá thông tin và đưa ra lựa chọn riêng, trẻ có thể phát triển khả năng tư duy phản biện. Việc tiếp xúc với nhiều quan điểm khác nhau giúp trẻ hiểu rằng một vấn đề có thể được nhìn nhận theo nhiều cách. Nếu cha mẹ luôn áp đặt quan điểm cá nhân, trẻ có thể trở nên thiếu tự tin khi phải đưa ra quyết định mà không có sự hỗ trợ. Giáo viên có thể khuyến khích trẻ đặt câu hỏi, trao đổi ý tưởng và tự tìm câu trả lời thay vì chỉ chấp nhận những gì người lớn nói.",
+                    "evidence_en": "When children are encouraged to evaluate information and make their own choices, they can develop critical thinking skills. Exposure to different opinions helps children understand that an issue can be viewed in various ways. If parents always impose their personal opinions, children may become less confident when making decisions without support. Teachers can encourage children to ask questions, exchange ideas, and find answers independently instead of simply accepting what adults say.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "evaluate information",
+                          "vi": "đánh giá thông tin"
+                        },
+                        {
+                          "en": "make their own choices",
+                          "vi": "đưa ra lựa chọn riêng"
+                        },
+                        {
+                          "en": "critical thinking skills",
+                          "vi": "kỹ năng tư duy phản biện"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "exposure to",
+                          "vi": "sự tiếp xúc với"
+                        },
+                        {
+                          "en": "be viewed in various ways",
+                          "vi": "được nhìn nhận theo nhiều cách"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "impose opinions",
+                          "vi": "áp đặt quan điểm"
+                        },
+                        {
+                          "en": "become less confident",
+                          "vi": "trở nên thiếu tự tin"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "ask questions",
+                          "vi": "đặt câu hỏi"
+                        },
+                        {
+                          "en": "exchange ideas",
+                          "vi": "trao đổi ý tưởng"
+                        },
+                        {
+                          "en": "find answers independently",
+                          "vi": "tự tìm câu trả lời"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "develop independent thinking",
+                        "vi": "phát triển tư duy độc lập"
+                      },
+                      {
+                        "en": "follow parents' opinions",
+                        "vi": "làm theo quan điểm của cha mẹ"
+                      },
+                      {
+                        "en": "evaluate information",
+                        "vi": "đánh giá thông tin"
+                      },
+                      {
+                        "en": "make their own choices",
+                        "vi": "đưa ra lựa chọn riêng"
+                      },
+                      {
+                        "en": "critical thinking skills",
+                        "vi": "kỹ năng tư duy phản biện"
+                      },
+                      {
+                        "en": "exposure to",
+                        "vi": "sự tiếp xúc với"
+                      },
+                      {
+                        "en": "be viewed in various ways",
+                        "vi": "được nhìn nhận theo nhiều cách"
+                      },
+                      {
+                        "en": "impose opinions",
+                        "vi": "áp đặt quan điểm"
+                      },
+                      {
+                        "en": "become less confident",
+                        "vi": "trở nên thiếu tự tin"
+                      },
+                      {
+                        "en": "ask questions",
+                        "vi": "đặt câu hỏi"
+                      },
+                      {
+                        "en": "exchange ideas",
+                        "vi": "trao đổi ý tưởng"
+                      },
+                      {
+                        "en": "find answers independently",
+                        "vi": "tự tìm câu trả lời"
                       }
                     ]
                   }
