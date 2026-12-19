@@ -375370,145 +375370,193 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: PHÁT TRIỂN CÁC KỸ NĂNG THỰC HÀNH CHO CÔNG VIỆC TƯƠNG LAI",
-                    "point_vi": "Trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cần thiết cho công việc trong tương lai.",
+                    "title": "LÝ DO ĐỒNG Ý 01: PHÁT TRIỂN KỸ NĂNG THỰC TẾ CHO CÔNG VIỆC TƯƠNG LAI",
+                    "point_vi": "Các trường dạy nghề giúp học sinh phát triển những kỹ năng thực tế cần thiết cho công việc trong tương lai.",
                     "point_en": "Vocational schools help students develop practical skills for their future jobs.",
                     "point_collocations": [
                       {
                         "en": "vocational schools",
-                        "vi": "trường dạy nghề"
+                        "vi": "các trường dạy nghề"
                       },
                       {
                         "en": "develop practical skills",
-                        "vi": "phát triển kỹ năng thực hành"
+                        "vi": "phát triển kỹ năng thực tế"
                       },
                       {
                         "en": "future jobs",
                         "vi": "công việc trong tương lai"
                       }
                     ],
-                    "evidence_vi": "Sinh viên có thể học cách sử dụng các công cụ và thiết bị chuyên môn. Họ có thể thực hành các nhiệm vụ thực tế trong quá trình đào tạo. Họ có thể tự tin hơn khi bắt đầu đi làm.",
-                    "evidence_en": "Students can learn how to use professional tools and equipment. They can practise real tasks during their training. They can become more confident when they start working.",
+                    "evidence_vi": "Học sinh có cơ hội thực hành thường xuyên thay vì chỉ học lý thuyết trong lớp. Các em có thể học cách sử dụng máy móc và thiết bị cần thiết trong công việc. Những kỹ năng này giúp học sinh tự tin hơn khi bắt đầu làm việc.",
+                    "evidence_en": "Students have opportunities to practise regularly instead of only studying theories in the classroom. They can learn how to use machines and equipment needed for their jobs. These skills help students feel more confident when they start working.",
                     "evidence_collocations": [
+                      [
+                        {
+                          "en": "have opportunities to V",
+                          "vi": "có cơ hội làm gì"
+                        },
+                        {
+                          "en": "practise regularly",
+                          "vi": "thực hành thường xuyên"
+                        },
+                        {
+                          "en": "instead of",
+                          "vi": "thay vì"
+                        },
+                        {
+                          "en": "study theories",
+                          "vi": "học lý thuyết"
+                        }
+                      ],
                       [
                         {
                           "en": "learn how to use",
                           "vi": "học cách sử dụng"
                         },
                         {
-                          "en": "professional tools and equipment",
-                          "vi": "công cụ và thiết bị chuyên môn"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "practise real tasks",
-                          "vi": "thực hành các nhiệm vụ thực tế"
+                          "en": "machines and equipment",
+                          "vi": "máy móc và thiết bị"
                         },
                         {
-                          "en": "during their training",
-                          "vi": "trong quá trình đào tạo"
+                          "en": "be needed for",
+                          "vi": "cần thiết cho"
                         }
                       ],
                       [
                         {
-                          "en": "become more confident",
-                          "vi": "trở nên tự tin hơn"
+                          "en": "these skills",
+                          "vi": "những kỹ năng này"
+                        },
+                        {
+                          "en": "feel confident",
+                          "vi": "cảm thấy tự tin"
                         },
                         {
                           "en": "start working",
-                          "vi": "bắt đầu đi làm"
+                          "vi": "bắt đầu làm việc"
                         }
                       ]
                     ],
                     "collocations": [
                       {
                         "en": "vocational schools",
-                        "vi": "trường dạy nghề"
+                        "vi": "các trường dạy nghề"
                       },
                       {
                         "en": "develop practical skills",
-                        "vi": "phát triển kỹ năng thực hành"
+                        "vi": "phát triển kỹ năng thực tế"
                       },
                       {
                         "en": "future jobs",
                         "vi": "công việc trong tương lai"
                       },
                       {
+                        "en": "have opportunities to V",
+                        "vi": "có cơ hội làm gì"
+                      },
+                      {
+                        "en": "practise regularly",
+                        "vi": "thực hành thường xuyên"
+                      },
+                      {
+                        "en": "instead of",
+                        "vi": "thay vì"
+                      },
+                      {
+                        "en": "study theories",
+                        "vi": "học lý thuyết"
+                      },
+                      {
                         "en": "learn how to use",
                         "vi": "học cách sử dụng"
                       },
                       {
-                        "en": "professional tools and equipment",
-                        "vi": "công cụ và thiết bị chuyên môn"
+                        "en": "machines and equipment",
+                        "vi": "máy móc và thiết bị"
                       },
                       {
-                        "en": "practise real tasks",
-                        "vi": "thực hành các nhiệm vụ thực tế"
+                        "en": "be needed for",
+                        "vi": "cần thiết cho"
                       },
                       {
-                        "en": "during their training",
-                        "vi": "trong quá trình đào tạo"
+                        "en": "these skills",
+                        "vi": "những kỹ năng này"
                       },
                       {
-                        "en": "become more confident",
-                        "vi": "trở nên tự tin hơn"
+                        "en": "feel confident",
+                        "vi": "cảm thấy tự tin"
                       },
                       {
                         "en": "start working",
-                        "vi": "bắt đầu đi làm"
+                        "vi": "bắt đầu làm việc"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CƠ HỘI TÌM KIẾM VIỆC LÀM",
-                    "point_vi": "Giáo dục nghề nghiệp có thể cải thiện cơ hội tìm kiếm việc làm của sinh viên.",
-                    "point_en": "Vocational education can improve students' employment opportunities.",
+                    "title": "LÝ DO ĐỒNG Ý 02: TĂNG CƠ HỘI TÌM ĐƯỢC VIỆC LÀM SAU KHI TỐT NGHIỆP",
+                    "point_vi": "Học nghề giúp học sinh có nhiều cơ hội tìm được việc làm hơn sau khi tốt nghiệp.",
+                    "point_en": "Vocational education gives students more job opportunities after graduation.",
                     "point_collocations": [
                       {
                         "en": "vocational education",
                         "vi": "giáo dục nghề nghiệp"
                       },
                       {
-                        "en": "employment opportunities",
+                        "en": "job opportunities",
                         "vi": "cơ hội việc làm"
+                      },
+                      {
+                        "en": "after graduation",
+                        "vi": "sau khi tốt nghiệp"
                       }
                     ],
-                    "evidence_vi": "Sinh viên có thể học những kỹ năng mà nhà tuyển dụng cần. Họ có thể ứng tuyển vào các công việc trong những ngành nghề cụ thể sau khi tốt nghiệp. Họ có thể tìm được việc làm nhanh hơn nhờ có kinh nghiệm thực hành.",
-                    "evidence_en": "Students can learn skills that employers need. They can apply for jobs in specific industries after graduation. They may find jobs more quickly because they have practical experience.",
+                    "evidence_vi": "Nhiều công ty cần những nhân viên có kỹ năng chuyên môn trong các lĩnh vực như nấu ăn, sửa chữa và xây dựng. Học sinh có thể ứng tuyển vào những công việc phù hợp với chuyên ngành đã học. Điều này giúp các em có cơ hội tìm được việc làm ngay sau khi hoàn thành khóa học.",
+                    "evidence_en": "Many companies need skilled workers in fields such as cooking, repairing, and construction. Students can apply for jobs related to their fields of study. This gives them a chance to find a job soon after completing their courses.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "learn skills",
-                          "vi": "học các kỹ năng"
+                          "en": "skilled workers",
+                          "vi": "lao động có tay nghề"
                         },
                         {
-                          "en": "employers need",
-                          "vi": "nhà tuyển dụng cần"
+                          "en": "fields",
+                          "vi": "lĩnh vực"
+                        },
+                        {
+                          "en": "repairing",
+                          "vi": "sửa chữa"
+                        },
+                        {
+                          "en": "construction",
+                          "vi": "xây dựng"
                         }
                       ],
                       [
                         {
-                          "en": "apply for jobs",
-                          "vi": "ứng tuyển việc làm"
+                          "en": "apply for a job",
+                          "vi": "ứng tuyển công việc"
                         },
                         {
-                          "en": "specific industries",
-                          "vi": "các ngành nghề cụ thể"
+                          "en": "be related to",
+                          "vi": "có liên quan đến"
                         },
                         {
-                          "en": "after graduation",
-                          "vi": "sau khi tốt nghiệp"
+                          "en": "field of study",
+                          "vi": "lĩnh vực học tập"
                         }
                       ],
                       [
                         {
-                          "en": "find jobs more quickly",
-                          "vi": "tìm việc làm nhanh hơn"
+                          "en": "have a chance to V",
+                          "vi": "có cơ hội làm gì"
                         },
                         {
-                          "en": "practical experience",
-                          "vi": "kinh nghiệm thực hành"
+                          "en": "find a job",
+                          "vi": "tìm việc làm"
+                        },
+                        {
+                          "en": "complete a course",
+                          "vi": "hoàn thành khóa học"
                         }
                       ]
                     ],
@@ -375518,64 +375566,84 @@ const ESSAY_DATA = [
                         "vi": "giáo dục nghề nghiệp"
                       },
                       {
-                        "en": "employment opportunities",
+                        "en": "job opportunities",
                         "vi": "cơ hội việc làm"
-                      },
-                      {
-                        "en": "learn skills",
-                        "vi": "học các kỹ năng"
-                      },
-                      {
-                        "en": "employers need",
-                        "vi": "nhà tuyển dụng cần"
-                      },
-                      {
-                        "en": "apply for jobs",
-                        "vi": "ứng tuyển việc làm"
-                      },
-                      {
-                        "en": "specific industries",
-                        "vi": "các ngành nghề cụ thể"
                       },
                       {
                         "en": "after graduation",
                         "vi": "sau khi tốt nghiệp"
                       },
                       {
-                        "en": "find jobs more quickly",
-                        "vi": "tìm việc làm nhanh hơn"
+                        "en": "skilled workers",
+                        "vi": "lao động có tay nghề"
                       },
                       {
-                        "en": "practical experience",
-                        "vi": "kinh nghiệm thực hành"
+                        "en": "fields",
+                        "vi": "lĩnh vực"
+                      },
+                      {
+                        "en": "repairing",
+                        "vi": "sửa chữa"
+                      },
+                      {
+                        "en": "construction",
+                        "vi": "xây dựng"
+                      },
+                      {
+                        "en": "apply for a job",
+                        "vi": "ứng tuyển công việc"
+                      },
+                      {
+                        "en": "be related to",
+                        "vi": "có liên quan đến"
+                      },
+                      {
+                        "en": "field of study",
+                        "vi": "lĩnh vực học tập"
+                      },
+                      {
+                        "en": "have a chance to V",
+                        "vi": "có cơ hội làm gì"
+                      },
+                      {
+                        "en": "find a job",
+                        "vi": "tìm việc làm"
+                      },
+                      {
+                        "en": "complete a course",
+                        "vi": "hoàn thành khóa học"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 03: GIẢM GÁNH NẶNG TÀI CHÍNH CHO SINH VIÊN VÀ GIA ĐÌNH",
-                    "point_vi": "Trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình.",
-                    "point_en": "Vocational schools can reduce the financial burden on students and their families.",
+                    "title": "LÝ DO ĐỒNG Ý 03: TIẾT KIỆM THỜI GIAN VÀ CHI PHÍ HỌC TẬP",
+                    "point_vi": "Các trường dạy nghề giúp học sinh tiết kiệm thời gian và chi phí học tập.",
+                    "point_en": "Vocational schools help students save time and money on education.",
                     "point_collocations": [
                       {
                         "en": "vocational schools",
-                        "vi": "trường dạy nghề"
+                        "vi": "các trường dạy nghề"
                       },
                       {
-                        "en": "reduce the financial burden",
-                        "vi": "giảm gánh nặng tài chính"
+                        "en": "save time and money",
+                        "vi": "tiết kiệm thời gian và tiền bạc"
+                      },
+                      {
+                        "en": "education",
+                        "vi": "việc học tập, giáo dục"
                       }
                     ],
-                    "evidence_vi": "Các khóa học nghề thường mất ít thời gian hơn chương trình đại học. Sinh viên có thể phải trả học phí thấp hơn. Họ có thể bắt đầu kiếm tiền sớm hơn.",
-                    "evidence_en": "Vocational courses often take less time than university programmes. Students may pay lower tuition fees. They can start earning money earlier.",
+                    "evidence_vi": "Nhiều chương trình nghề có thời gian đào tạo ngắn hơn so với các chương trình đại học. Học sinh có thể hoàn thành khóa học và bắt đầu đi làm sớm hơn. Các em có thể tiết kiệm tiền học phí và giảm gánh nặng tài chính cho gia đình.",
+                    "evidence_en": "Many vocational courses are shorter than university programmes. Students can complete their courses and start working earlier. They can save money on tuition fees and reduce the financial burden on their families.",
                     "evidence_collocations": [
                       [
                         {
                           "en": "vocational courses",
-                          "vi": "các khóa học nghề"
+                          "vi": "khóa học nghề"
                         },
                         {
-                          "en": "take less time",
-                          "vi": "mất ít thời gian hơn"
+                          "en": "be shorter than",
+                          "vi": "ngắn hơn"
                         },
                         {
                           "en": "university programmes",
@@ -375584,61 +375652,319 @@ const ESSAY_DATA = [
                       ],
                       [
                         {
-                          "en": "pay lower tuition fees",
-                          "vi": "trả học phí thấp hơn"
+                          "en": "complete a course",
+                          "vi": "hoàn thành khóa học"
                         },
                         {
-                          "en": "tuition fees",
-                          "vi": "học phí"
+                          "en": "start working earlier",
+                          "vi": "bắt đầu làm việc sớm hơn"
+                        },
+                        {
+                          "en": "earn money earlier",
+                          "vi": "kiếm tiền sớm hơn"
                         }
                       ],
                       [
                         {
-                          "en": "start earning money",
-                          "vi": "bắt đầu kiếm tiền"
+                          "en": "save money on",
+                          "vi": "tiết kiệm tiền cho"
                         },
                         {
-                          "en": "earning money earlier",
-                          "vi": "kiếm tiền sớm hơn"
+                          "en": "tuition fees",
+                          "vi": "học phí"
+                        },
+                        {
+                          "en": "financial burden",
+                          "vi": "gánh nặng tài chính"
+                        },
+                        {
+                          "en": "reduce the burden",
+                          "vi": "giảm gánh nặng"
                         }
                       ]
                     ],
                     "collocations": [
                       {
                         "en": "vocational schools",
-                        "vi": "trường dạy nghề"
+                        "vi": "các trường dạy nghề"
                       },
                       {
-                        "en": "reduce the financial burden",
-                        "vi": "giảm gánh nặng tài chính"
+                        "en": "save time and money",
+                        "vi": "tiết kiệm thời gian và tiền bạc"
+                      },
+                      {
+                        "en": "education",
+                        "vi": "việc học tập, giáo dục"
                       },
                       {
                         "en": "vocational courses",
-                        "vi": "các khóa học nghề"
+                        "vi": "khóa học nghề"
                       },
                       {
-                        "en": "take less time",
-                        "vi": "mất ít thời gian hơn"
+                        "en": "be shorter than",
+                        "vi": "ngắn hơn"
                       },
                       {
                         "en": "university programmes",
                         "vi": "chương trình đại học"
                       },
                       {
-                        "en": "pay lower tuition fees",
-                        "vi": "trả học phí thấp hơn"
+                        "en": "complete a course",
+                        "vi": "hoàn thành khóa học"
+                      },
+                      {
+                        "en": "start working earlier",
+                        "vi": "bắt đầu làm việc sớm hơn"
+                      },
+                      {
+                        "en": "earn money earlier",
+                        "vi": "kiếm tiền sớm hơn"
+                      },
+                      {
+                        "en": "save money on",
+                        "vi": "tiết kiệm tiền cho"
                       },
                       {
                         "en": "tuition fees",
                         "vi": "học phí"
                       },
                       {
-                        "en": "start earning money",
-                        "vi": "bắt đầu kiếm tiền"
+                        "en": "financial burden",
+                        "vi": "gánh nặng tài chính"
                       },
                       {
-                        "en": "earning money earlier",
-                        "vi": "kiếm tiền sớm hơn"
+                        "en": "reduce the burden",
+                        "vi": "giảm gánh nặng"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: MANG ĐẾN KINH NGHIỆM LÀM VIỆC CÓ GIÁ TRỊ",
+                    "point_vi": "Các trường dạy nghề mang đến cho học sinh những kinh nghiệm làm việc có giá trị.",
+                    "point_en": "Vocational schools provide students with valuable work experience.",
+                    "point_collocations": [
+                      {
+                        "en": "provide somebody with",
+                        "vi": "cung cấp cho ai cái gì"
+                      },
+                      {
+                        "en": "valuable",
+                        "vi": "có giá trị"
+                      },
+                      {
+                        "en": "work experience",
+                        "vi": "kinh nghiệm làm việc"
+                      }
+                    ],
+                    "evidence_vi": "Một số trường tổ chức các chương trình thực tập tại công ty hoặc nhà máy. Học sinh có thể quan sát cách nhân viên thực hiện công việc hằng ngày. Những trải nghiệm này giúp các em hiểu rõ hơn về môi trường làm việc thực tế.",
+                    "evidence_en": "Some schools organise internships at companies or factories. Students can observe how employees do their daily tasks. These experiences help them understand the real working environment better.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "organise internships",
+                          "vi": "tổ chức thực tập"
+                        },
+                        {
+                          "en": "internship programmes",
+                          "vi": "chương trình thực tập"
+                        },
+                        {
+                          "en": "companies or factories",
+                          "vi": "công ty hoặc nhà máy"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "observe",
+                          "vi": "quan sát"
+                        },
+                        {
+                          "en": "employees",
+                          "vi": "nhân viên"
+                        },
+                        {
+                          "en": "daily tasks",
+                          "vi": "công việc hằng ngày"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "experiences",
+                          "vi": "trải nghiệm"
+                        },
+                        {
+                          "en": "understand ... better",
+                          "vi": "hiểu rõ hơn về"
+                        },
+                        {
+                          "en": "real working environment",
+                          "vi": "môi trường làm việc thực tế"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "provide somebody with",
+                        "vi": "cung cấp cho ai cái gì"
+                      },
+                      {
+                        "en": "valuable",
+                        "vi": "có giá trị"
+                      },
+                      {
+                        "en": "work experience",
+                        "vi": "kinh nghiệm làm việc"
+                      },
+                      {
+                        "en": "organise internships",
+                        "vi": "tổ chức thực tập"
+                      },
+                      {
+                        "en": "internship programmes",
+                        "vi": "chương trình thực tập"
+                      },
+                      {
+                        "en": "companies or factories",
+                        "vi": "công ty hoặc nhà máy"
+                      },
+                      {
+                        "en": "observe",
+                        "vi": "quan sát"
+                      },
+                      {
+                        "en": "employees",
+                        "vi": "nhân viên"
+                      },
+                      {
+                        "en": "daily tasks",
+                        "vi": "công việc hằng ngày"
+                      },
+                      {
+                        "en": "experiences",
+                        "vi": "trải nghiệm"
+                      },
+                      {
+                        "en": "understand ... better",
+                        "vi": "hiểu rõ hơn về"
+                      },
+                      {
+                        "en": "real working environment",
+                        "vi": "môi trường làm việc thực tế"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: LỰA CHỌN PHÙ HỢP CHO HỌC SINH CÓ NĂNG LỰC VÀ SỞ THÍCH KHÁC NHAU",
+                    "point_vi": "Các trường dạy nghề mang đến lựa chọn phù hợp cho những học sinh có năng lực và sở thích khác nhau.",
+                    "point_en": "Vocational schools offer suitable choices for students with different abilities and interests.",
+                    "point_collocations": [
+                      {
+                        "en": "offer suitable choices",
+                        "vi": "mang đến lựa chọn phù hợp"
+                      },
+                      {
+                        "en": "different abilities",
+                        "vi": "năng lực khác nhau"
+                      },
+                      {
+                        "en": "interests",
+                        "vi": "sở thích"
+                      }
+                    ],
+                    "evidence_vi": "Không phải học sinh nào cũng yêu thích các môn học mang tính học thuật. Một số em học tốt hơn khi được thực hành và làm việc trực tiếp. Các trường nghề giúp những học sinh này phát huy điểm mạnh của bản thân.",
+                    "evidence_en": "Not all students enjoy academic subjects. Some students learn better when they practise and work directly. Vocational schools help these students develop their strengths.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "not all students",
+                          "vi": "không phải tất cả học sinh"
+                        },
+                        {
+                          "en": "enjoy",
+                          "vi": "yêu thích"
+                        },
+                        {
+                          "en": "academic subjects",
+                          "vi": "các môn học thuật"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "learn better",
+                          "vi": "học tốt hơn"
+                        },
+                        {
+                          "en": "practise",
+                          "vi": "thực hành"
+                        },
+                        {
+                          "en": "work directly",
+                          "vi": "trực tiếp làm việc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "vocational schools",
+                          "vi": "các trường nghề"
+                        },
+                        {
+                          "en": "develop their strengths",
+                          "vi": "phát huy điểm mạnh"
+                        },
+                        {
+                          "en": "personal strengths",
+                          "vi": "thế mạnh cá nhân"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "offer suitable choices",
+                        "vi": "mang đến lựa chọn phù hợp"
+                      },
+                      {
+                        "en": "different abilities",
+                        "vi": "năng lực khác nhau"
+                      },
+                      {
+                        "en": "interests",
+                        "vi": "sở thích"
+                      },
+                      {
+                        "en": "not all students",
+                        "vi": "không phải tất cả học sinh"
+                      },
+                      {
+                        "en": "enjoy",
+                        "vi": "yêu thích"
+                      },
+                      {
+                        "en": "academic subjects",
+                        "vi": "các môn học thuật"
+                      },
+                      {
+                        "en": "learn better",
+                        "vi": "học tốt hơn"
+                      },
+                      {
+                        "en": "practise",
+                        "vi": "thực hành"
+                      },
+                      {
+                        "en": "work directly",
+                        "vi": "trực tiếp làm việc"
+                      },
+                      {
+                        "en": "vocational schools",
+                        "vi": "các trường nghề"
+                      },
+                      {
+                        "en": "develop their strengths",
+                        "vi": "phát huy điểm mạnh"
+                      },
+                      {
+                        "en": "personal strengths",
+                        "vi": "thế mạnh cá nhân"
                       }
                     ]
                   }
@@ -375648,329 +375974,747 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: PHÁT TRIỂN CÁC KỸ NĂNG THỰC HÀNH CHO CÔNG VIỆC TƯƠNG LAI",
-                    "point_vi": "Trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cần thiết cho công việc trong tương lai.",
-                    "point_en": "Vocational schools help students develop practical skills for their future jobs.",
+                    "title": "LÝ DO ĐỒNG Ý 01: TRANG BỊ KỸ NĂNG THỰC HÀNH ÁP DỤNG TRỰC TIẾP VÀO NƠI LÀM VIỆC",
+                    "point_vi": "Giáo dục nghề nghiệp cung cấp cho học sinh những kỹ năng thực hành có thể áp dụng trực tiếp vào môi trường làm việc.",
+                    "point_en": "Vocational education provides students with practical skills that they can directly apply in the workplace.",
                     "point_collocations": [
                       {
-                        "en": "vocational schools",
-                        "vi": "trường dạy nghề"
+                        "en": "practical skills",
+                        "vi": "kỹ năng thực hành"
                       },
                       {
-                        "en": "develop practical skills",
-                        "vi": "phát triển kỹ năng thực hành"
+                        "en": "directly apply",
+                        "vi": "áp dụng trực tiếp"
                       },
                       {
-                        "en": "future jobs",
-                        "vi": "công việc tương lai"
+                        "en": "in the workplace",
+                        "vi": "trong môi trường làm việc"
                       }
                     ],
-                    "evidence_vi": "Sinh viên được đào tạo thực hành trong những ngành nghề cụ thể như nấu ăn, cơ khí và làm tóc. Họ có cơ hội thường xuyên sử dụng các công cụ và thiết bị chuyên môn. Họ có thể thực hành các nhiệm vụ tại nơi làm việc trước khi tham gia thị trường lao động. Họ có thể thích nghi với môi trường làm việc trong tương lai dễ dàng hơn.",
-                    "evidence_en": "Students receive practical training in specific occupations, such as cooking, mechanics, and hairdressing. They have opportunities to use professional tools and equipment regularly. They can practise workplace tasks before entering the job market. They can adapt to their future working environments more easily.",
+                    "evidence_vi": "Các chương trình đào tạo thường tập trung vào những nhiệm vụ thực tế thay vì chỉ cung cấp kiến thức học thuật. Học sinh có thể sử dụng các công cụ và thiết bị chuyên môn trong quá trình thực hành. Việc thường xuyên thực hiện những nhiệm vụ liên quan đến nghề nghiệp giúp các em hiểu rõ yêu cầu của công việc. Nhờ được chuẩn bị về mặt thực hành, học sinh có thể thích nghi tốt hơn với môi trường làm việc sau khi tốt nghiệp.",
+                    "evidence_en": "Training programmes often focus on real job tasks instead of simply providing academic knowledge. Students can gain experience in using professional tools and equipment during practical lessons. Regularly carrying out job-related tasks helps students understand workplace requirements. With practical preparation, students can adapt more easily to the working environment after graduation.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "receive practical training",
-                          "vi": "được đào tạo thực hành"
+                          "en": "training programmes",
+                          "vi": "chương trình đào tạo"
                         },
                         {
-                          "en": "specific occupations",
-                          "vi": "những ngành nghề cụ thể"
+                          "en": "focus on",
+                          "vi": "tập trung vào"
+                        },
+                        {
+                          "en": "real job tasks",
+                          "vi": "nhiệm vụ công việc thực tế"
+                        },
+                        {
+                          "en": "academic knowledge",
+                          "vi": "kiến thức học thuật"
                         }
                       ],
                       [
                         {
-                          "en": "have opportunities",
-                          "vi": "có cơ hội"
+                          "en": "gain experience in",
+                          "vi": "tích lũy kinh nghiệm trong việc"
                         },
                         {
-                          "en": "professional tools and equipment",
-                          "vi": "công cụ và thiết bị chuyên môn"
+                          "en": "professional tools",
+                          "vi": "công cụ chuyên môn"
+                        },
+                        {
+                          "en": "practical lessons",
+                          "vi": "các buổi học thực hành"
                         }
                       ],
                       [
                         {
-                          "en": "practise workplace tasks",
-                          "vi": "thực hành các nhiệm vụ tại nơi làm việc"
+                          "en": "carry out tasks",
+                          "vi": "thực hiện nhiệm vụ"
                         },
                         {
-                          "en": "entering the job market",
-                          "vi": "gia nhập thị trường lao động"
+                          "en": "job-related tasks",
+                          "vi": "nhiệm vụ liên quan đến công việc"
+                        },
+                        {
+                          "en": "workplace requirements",
+                          "vi": "yêu cầu tại nơi làm việc"
                         }
                       ],
                       [
+                        {
+                          "en": "practical preparation",
+                          "vi": "sự chuẩn bị về mặt thực hành"
+                        },
                         {
                           "en": "adapt to",
                           "vi": "thích nghi với"
                         },
                         {
-                          "en": "future working environments",
-                          "vi": "môi trường làm việc trong tương lai"
+                          "en": "working environment",
+                          "vi": "môi trường làm việc"
+                        },
+                        {
+                          "en": "after graduation",
+                          "vi": "sau khi tốt nghiệp"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "vocational schools",
-                        "vi": "trường dạy nghề"
+                        "en": "practical skills",
+                        "vi": "kỹ năng thực hành"
                       },
                       {
-                        "en": "develop practical skills",
-                        "vi": "phát triển kỹ năng thực hành"
+                        "en": "directly apply",
+                        "vi": "áp dụng trực tiếp"
                       },
                       {
-                        "en": "future jobs",
-                        "vi": "công việc tương lai"
+                        "en": "in the workplace",
+                        "vi": "trong môi trường làm việc"
                       },
                       {
-                        "en": "receive practical training",
-                        "vi": "được đào tạo thực hành"
+                        "en": "training programmes",
+                        "vi": "chương trình đào tạo"
                       },
                       {
-                        "en": "specific occupations",
-                        "vi": "những ngành nghề cụ thể"
+                        "en": "focus on",
+                        "vi": "tập trung vào"
                       },
                       {
-                        "en": "have opportunities",
-                        "vi": "có cơ hội"
+                        "en": "real job tasks",
+                        "vi": "nhiệm vụ công việc thực tế"
                       },
                       {
-                        "en": "professional tools and equipment",
-                        "vi": "công cụ và thiết bị chuyên môn"
+                        "en": "academic knowledge",
+                        "vi": "kiến thức học thuật"
                       },
                       {
-                        "en": "practise workplace tasks",
-                        "vi": "thực hành các nhiệm vụ tại nơi làm việc"
+                        "en": "gain experience in",
+                        "vi": "tích lũy kinh nghiệm trong việc"
                       },
                       {
-                        "en": "entering the job market",
-                        "vi": "gia nhập thị trường lao động"
+                        "en": "professional tools",
+                        "vi": "công cụ chuyên môn"
+                      },
+                      {
+                        "en": "practical lessons",
+                        "vi": "các buổi học thực hành"
+                      },
+                      {
+                        "en": "carry out tasks",
+                        "vi": "thực hiện nhiệm vụ"
+                      },
+                      {
+                        "en": "job-related tasks",
+                        "vi": "nhiệm vụ liên quan đến công việc"
+                      },
+                      {
+                        "en": "workplace requirements",
+                        "vi": "yêu cầu tại nơi làm việc"
+                      },
+                      {
+                        "en": "practical preparation",
+                        "vi": "sự chuẩn bị về mặt thực hành"
                       },
                       {
                         "en": "adapt to",
                         "vi": "thích nghi với"
                       },
                       {
-                        "en": "future working environments",
-                        "vi": "môi trường làm việc trong tương lai"
+                        "en": "working environment",
+                        "vi": "môi trường làm việc"
+                      },
+                      {
+                        "en": "after graduation",
+                        "vi": "sau khi tốt nghiệp"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CƠ HỘI TÌM KIẾM VIỆC LÀM",
-                    "point_vi": "Giáo dục nghề nghiệp có thể cải thiện cơ hội tìm kiếm việc làm của sinh viên.",
-                    "point_en": "Vocational education can improve students' employment opportunities.",
+                    "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN TRIỂN VỌNG VIỆC LÀM PHÙ HỢP NHU CẦU TUYỂN DỤNG",
+                    "point_vi": "Các chương trình đào tạo nghề có thể cải thiện khả năng tìm việc của học sinh bằng cách trang bị những kỹ năng phù hợp với nhu cầu tuyển dụng.",
+                    "point_en": "Vocational programmes can improve students' employment prospects by equipping them with skills that match employers' needs.",
                     "point_collocations": [
                       {
-                        "en": "vocational education",
-                        "vi": "giáo dục nghề nghiệp"
+                        "en": "employment prospects",
+                        "vi": "triển vọng việc làm"
                       },
                       {
-                        "en": "employment opportunities",
-                        "vi": "cơ hội việc làm"
+                        "en": "equip somebody with",
+                        "vi": "trang bị cho ai"
+                      },
+                      {
+                        "en": "match employers' needs",
+                        "vi": "phù hợp với nhu cầu tuyển dụng"
                       }
                     ],
-                    "evidence_vi": "Nhiều công ty cần nhân viên có kỹ năng chuyên môn và kỹ thuật. Bằng cấp nghề có thể giúp sinh viên đáp ứng yêu cầu của một số ngành nghề. Kinh nghiệm thực hành có thể giúp hồ sơ xin việc của họ thu hút nhà tuyển dụng hơn. Họ có thể tham gia lực lượng lao động sớm hơn và tích lũy kinh nghiệm chuyên môn sớm hơn.",
-                    "evidence_en": "Many companies need workers with specialized technical skills. Vocational qualifications can help students meet the requirements of certain occupations. Practical experience can make their job applications more attractive to employers. They can enter the workforce earlier and gain professional experience sooner.",
+                    "evidence_vi": "Nhiều ngành nghề cần nhân viên có kỹ năng thực hành cụ thể, chẳng hạn như điện, cơ khí, chăm sóc sức khỏe và dịch vụ khách sạn. Các khóa học nghề thường được thiết kế dựa trên những yêu cầu thực tế của thị trường lao động. Khi sở hữu những kỹ năng mà nhà tuyển dụng đang tìm kiếm, học sinh có thể trở thành ứng viên cạnh tranh hơn. Vì vậy, các em có thể tiếp cận nhiều vị trí công việc phù hợp và giảm thời gian tìm kiếm việc làm.",
+                    "evidence_en": "Many industries require employees with specific practical skills, such as electrical work, mechanics, healthcare, and hospitality. Vocational courses are often designed around the actual requirements of the labour market. When students possess the skills employers are looking for, they can become more competitive candidates. As a result, they can access suitable job positions and spend less time looking for employment.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "need workers",
-                          "vi": "cần người lao động"
+                          "en": "industries",
+                          "vi": "các ngành công nghiệp"
                         },
                         {
-                          "en": "specialized technical skills",
-                          "vi": "kỹ năng kỹ thuật chuyên sâu"
+                          "en": "require employees",
+                          "vi": "cần nhân viên"
+                        },
+                        {
+                          "en": "specific practical skills",
+                          "vi": "kỹ năng thực hành cụ thể"
+                        },
+                        {
+                          "en": "hospitality",
+                          "vi": "ngành dịch vụ khách sạn"
                         }
                       ],
                       [
                         {
-                          "en": "vocational qualifications",
-                          "vi": "bằng cấp nghề"
+                          "en": "be designed around",
+                          "vi": "được thiết kế dựa trên"
                         },
                         {
-                          "en": "meet the requirements",
-                          "vi": "đáp ứng yêu cầu"
+                          "en": "actual requirements",
+                          "vi": "những yêu cầu thực tế"
+                        },
+                        {
+                          "en": "labour market",
+                          "vi": "thị trường lao động"
                         }
                       ],
                       [
                         {
-                          "en": "practical experience",
-                          "vi": "kinh nghiệm thực hành"
+                          "en": "possess skills",
+                          "vi": "sở hữu kỹ năng"
                         },
                         {
-                          "en": "job applications",
-                          "vi": "hồ sơ xin việc"
+                          "en": "employers",
+                          "vi": "nhà tuyển dụng"
                         },
                         {
-                          "en": "attractive to employers",
-                          "vi": "thu hút nhà tuyển dụng"
+                          "en": "competitive candidates",
+                          "vi": "những ứng viên có tính cạnh tranh"
                         }
                       ],
                       [
                         {
-                          "en": "enter the workforce earlier",
-                          "vi": "tham gia lực lượng lao động sớm hơn"
+                          "en": "access job positions",
+                          "vi": "tiếp cận các vị trí việc làm"
                         },
                         {
-                          "en": "gain professional experience",
-                          "vi": "tích lũy kinh nghiệm chuyên môn"
+                          "en": "suitable positions",
+                          "vi": "vị trí phù hợp"
+                        },
+                        {
+                          "en": "look for employment",
+                          "vi": "tìm kiếm việc làm"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "vocational education",
-                        "vi": "giáo dục nghề nghiệp"
+                        "en": "employment prospects",
+                        "vi": "triển vọng việc làm"
                       },
                       {
-                        "en": "employment opportunities",
-                        "vi": "cơ hội việc làm"
+                        "en": "equip somebody with",
+                        "vi": "trang bị cho ai"
                       },
                       {
-                        "en": "need workers",
-                        "vi": "cần người lao động"
+                        "en": "match employers' needs",
+                        "vi": "phù hợp với nhu cầu tuyển dụng"
                       },
                       {
-                        "en": "specialized technical skills",
-                        "vi": "kỹ năng kỹ thuật chuyên sâu"
+                        "en": "industries",
+                        "vi": "các ngành công nghiệp"
                       },
                       {
-                        "en": "vocational qualifications",
-                        "vi": "bằng cấp nghề"
+                        "en": "require employees",
+                        "vi": "cần nhân viên"
                       },
                       {
-                        "en": "meet the requirements",
-                        "vi": "đáp ứng yêu cầu"
+                        "en": "specific practical skills",
+                        "vi": "kỹ năng thực hành cụ thể"
                       },
                       {
-                        "en": "practical experience",
-                        "vi": "kinh nghiệm thực hành"
+                        "en": "hospitality",
+                        "vi": "ngành dịch vụ khách sạn"
                       },
                       {
-                        "en": "job applications",
-                        "vi": "hồ sơ xin việc"
+                        "en": "be designed around",
+                        "vi": "được thiết kế dựa trên"
                       },
                       {
-                        "en": "attractive to employers",
-                        "vi": "thu hút nhà tuyển dụng"
+                        "en": "actual requirements",
+                        "vi": "những yêu cầu thực tế"
                       },
                       {
-                        "en": "enter the workforce earlier",
-                        "vi": "tham gia lực lượng lao động sớm hơn"
+                        "en": "labour market",
+                        "vi": "thị trường lao động"
                       },
                       {
-                        "en": "gain professional experience",
-                        "vi": "tích lũy kinh nghiệm chuyên môn"
+                        "en": "possess skills",
+                        "vi": "sở hữu kỹ năng"
+                      },
+                      {
+                        "en": "employers",
+                        "vi": "nhà tuyển dụng"
+                      },
+                      {
+                        "en": "competitive candidates",
+                        "vi": "những ứng viên có tính cạnh tranh"
+                      },
+                      {
+                        "en": "access job positions",
+                        "vi": "tiếp cận các vị trí việc làm"
+                      },
+                      {
+                        "en": "suitable positions",
+                        "vi": "vị trí phù hợp"
+                      },
+                      {
+                        "en": "look for employment",
+                        "vi": "tìm kiếm việc làm"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 03: GIẢM GÁNH NẶNG TÀI CHÍNH CHO SINH VIÊN VÀ GIA ĐÌNH",
-                    "point_vi": "Trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình.",
-                    "point_en": "Vocational schools can reduce the financial burden on students and their families.",
+                    "title": "LÝ DO ĐỒNG Ý 03: RÚT NGẮN THỜI GIAN ĐÀO TẠO VÀ GIẢM CHI PHÍ HỌC TẬP",
+                    "point_vi": "Giáo dục nghề nghiệp có thể giúp học sinh tiết kiệm nguồn lực bằng cách rút ngắn thời gian đào tạo và giảm chi phí học tập.",
+                    "point_en": "Vocational education can help students save resources by shortening training periods and reducing educational expenses.",
                     "point_collocations": [
                       {
-                        "en": "vocational schools",
-                        "vi": "trường dạy nghề"
+                        "en": "save resources",
+                        "vi": "tiết kiệm nguồn lực"
                       },
                       {
-                        "en": "reduce the financial burden",
-                        "vi": "giảm gánh nặng tài chính"
+                        "en": "shorten training periods",
+                        "vi": "rút ngắn thời gian đào tạo"
+                      },
+                      {
+                        "en": "reduce educational expenses",
+                        "vi": "giảm chi phí học tập"
                       }
                     ],
-                    "evidence_vi": "Nhiều chương trình đào tạo nghề có thời gian học ngắn hơn các khóa học đại học truyền thống. Học phí thấp hơn có thể giảm áp lực tài chính cho các gia đình. Sinh viên có thể tránh dành quá nhiều năm cho giáo dục học thuật. Việc tham gia thị trường lao động sớm hơn giúp họ tự chủ tài chính sớm hơn.",
-                    "evidence_en": "Many vocational programmes have shorter training periods than traditional university courses. Lower tuition fees can reduce the financial pressure on families. Students can avoid spending too many years on academic education. An earlier entry into the workforce allows them to become financially independent sooner.",
+                    "evidence_vi": "Một số chương trình nghề tập trung vào những kiến thức và kỹ năng cần thiết cho một công việc cụ thể. Nhờ không phải dành nhiều năm cho những môn học không liên quan trực tiếp đến nghề nghiệp, học sinh có thể rút ngắn quá trình đào tạo. Các em cũng có thể giảm chi phí liên quan đến học phí, tài liệu và sinh hoạt trong thời gian học tập. Việc bắt đầu kiếm thu nhập sớm hơn giúp các em tự chủ tài chính và hỗ trợ gia đình.",
+                    "evidence_en": "Some vocational programmes concentrate on the knowledge and skills required for a particular occupation. By spending less time on subjects that are not directly connected to their future occupations, students can shorten their training period. They can also reduce expenses related to tuition, learning materials, and living costs during their studies. Starting to earn an income earlier allows them to become financially independent and support their families.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "vocational programmes",
-                          "vi": "chương trình đào tạo nghề"
+                          "en": "concentrate on",
+                          "vi": "tập trung vào"
                         },
                         {
-                          "en": "shorter training periods",
-                          "vi": "thời gian đào tạo ngắn hơn"
+                          "en": "required for",
+                          "vi": "cần thiết cho"
                         },
                         {
-                          "en": "traditional university courses",
-                          "vi": "các khóa học đại học truyền thống"
+                          "en": "particular occupation",
+                          "vi": "nghề nghiệp cụ thể"
                         }
                       ],
                       [
                         {
-                          "en": "lower tuition fees",
-                          "vi": "học phí thấp hơn"
+                          "en": "be directly connected to",
+                          "vi": "có liên quan trực tiếp đến"
                         },
                         {
-                          "en": "reduce the financial pressure",
-                          "vi": "giảm áp lực tài chính"
+                          "en": "future occupations",
+                          "vi": "nghề nghiệp tương lai"
+                        },
+                        {
+                          "en": "shorten the training period",
+                          "vi": "rút ngắn thời gian đào tạo"
                         }
                       ],
                       [
                         {
-                          "en": "too many years",
-                          "vi": "quá nhiều năm"
+                          "en": "expenses related to",
+                          "vi": "chi phí liên quan đến"
                         },
                         {
-                          "en": "academic education",
-                          "vi": "giáo dục học thuật"
+                          "en": "learning materials",
+                          "vi": "tài liệu học tập"
+                        },
+                        {
+                          "en": "living costs",
+                          "vi": "chi phí sinh hoạt"
                         }
                       ],
                       [
                         {
-                          "en": "entry into the workforce",
-                          "vi": "gia nhập thị trường lao động"
+                          "en": "earn an income",
+                          "vi": "kiếm thu nhập"
                         },
                         {
-                          "en": "become financially independent",
-                          "vi": "trở nên tự chủ tài chính"
+                          "en": "financially independent",
+                          "vi": "độc lập về tài chính"
+                        },
+                        {
+                          "en": "support their families",
+                          "vi": "hỗ trợ gia đình"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "vocational schools",
-                        "vi": "trường dạy nghề"
+                        "en": "save resources",
+                        "vi": "tiết kiệm nguồn lực"
                       },
                       {
-                        "en": "reduce the financial burden",
-                        "vi": "giảm gánh nặng tài chính"
+                        "en": "shorten training periods",
+                        "vi": "rút ngắn thời gian đào tạo"
                       },
                       {
-                        "en": "vocational programmes",
-                        "vi": "chương trình đào tạo nghề"
+                        "en": "reduce educational expenses",
+                        "vi": "giảm chi phí học tập"
                       },
                       {
-                        "en": "shorter training periods",
-                        "vi": "thời gian đào tạo ngắn hơn"
+                        "en": "concentrate on",
+                        "vi": "tập trung vào"
                       },
                       {
-                        "en": "traditional university courses",
-                        "vi": "các khóa học đại học truyền thống"
+                        "en": "required for",
+                        "vi": "cần thiết cho"
                       },
                       {
-                        "en": "lower tuition fees",
-                        "vi": "học phí thấp hơn"
+                        "en": "particular occupation",
+                        "vi": "nghề nghiệp cụ thể"
                       },
                       {
-                        "en": "reduce the financial pressure",
-                        "vi": "giảm áp lực tài chính"
+                        "en": "be directly connected to",
+                        "vi": "có liên quan trực tiếp đến"
                       },
                       {
-                        "en": "too many years",
-                        "vi": "quá nhiều năm"
+                        "en": "future occupations",
+                        "vi": "nghề nghiệp tương lai"
                       },
                       {
-                        "en": "academic education",
-                        "vi": "giáo dục học thuật"
+                        "en": "shorten the training period",
+                        "vi": "rút ngắn thời gian đào tạo"
                       },
                       {
-                        "en": "entry into the workforce",
-                        "vi": "gia nhập thị trường lao động"
+                        "en": "expenses related to",
+                        "vi": "chi phí liên quan đến"
                       },
                       {
-                        "en": "become financially independent",
-                        "vi": "trở nên tự chủ tài chính"
+                        "en": "learning materials",
+                        "vi": "tài liệu học tập"
+                      },
+                      {
+                        "en": "living costs",
+                        "vi": "chi phí sinh hoạt"
+                      },
+                      {
+                        "en": "earn an income",
+                        "vi": "kiếm thu nhập"
+                      },
+                      {
+                        "en": "financially independent",
+                        "vi": "độc lập về tài chính"
+                      },
+                      {
+                        "en": "support their families",
+                        "vi": "hỗ trợ gia đình"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: KẾT HỢP ĐÀO TẠO VỚI TRẢI NGHIỆM NƠI LÀM VIỆC",
+                    "point_vi": "Việc kết hợp đào tạo với trải nghiệm tại nơi làm việc giúp học sinh chuẩn bị tốt hơn cho quá trình chuyển tiếp từ trường học sang công việc.",
+                    "point_en": "Combining training with workplace experience helps students prepare more effectively for the transition from education to employment.",
+                    "point_collocations": [
+                      {
+                        "en": "workplace experience",
+                        "vi": "trải nghiệm tại nơi làm việc"
+                      },
+                      {
+                        "en": "prepare more effectively",
+                        "vi": "chuẩn bị hiệu quả hơn"
+                      },
+                      {
+                        "en": "transition from education to employment",
+                        "vi": "quá trình chuyển tiếp từ trường học sang công việc"
+                      }
+                    ],
+                    "evidence_vi": "Thông qua các chương trình thực tập, học sinh có thể làm quen với quy trình làm việc và trách nhiệm của nhân viên. Các em có cơ hội làm việc cùng những người có kinh nghiệm và học hỏi cách giải quyết các vấn đề thực tế. Những trải nghiệm này cũng giúp học sinh phát triển kỹ năng giao tiếp, làm việc nhóm và quản lý thời gian. Nhờ đó, các em có thể bước vào thị trường lao động với sự chuẩn bị tốt hơn và ít bỡ ngỡ hơn.",
+                    "evidence_en": "Through internships, students can become familiar with work procedures and employees' responsibilities. They have opportunities to work alongside experienced employees and learn how to deal with practical problems. These experiences also help students develop communication, teamwork, and time-management skills. As a result, they can enter the labour market with better preparation and feel less unfamiliar with workplace expectations.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "through internships",
+                          "vi": "thông qua các chương trình thực tập"
+                        },
+                        {
+                          "en": "become familiar with",
+                          "vi": "làm quen với"
+                        },
+                        {
+                          "en": "work procedures",
+                          "vi": "quy trình làm việc"
+                        },
+                        {
+                          "en": "responsibilities",
+                          "vi": "trách nhiệm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "work alongside",
+                          "vi": "làm việc cùng"
+                        },
+                        {
+                          "en": "experienced employees",
+                          "vi": "nhân viên giàu kinh nghiệm"
+                        },
+                        {
+                          "en": "deal with problems",
+                          "vi": "giải quyết vấn đề"
+                        },
+                        {
+                          "en": "practical problems",
+                          "vi": "vấn đề thực tế"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "communication skills",
+                          "vi": "kỹ năng giao tiếp"
+                        },
+                        {
+                          "en": "teamwork skills",
+                          "vi": "kỹ năng làm việc nhóm"
+                        },
+                        {
+                          "en": "time-management skills",
+                          "vi": "kỹ năng quản lý thời gian"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "enter the labour market",
+                          "vi": "tham gia thị trường lao động"
+                        },
+                        {
+                          "en": "better preparation",
+                          "vi": "sự chuẩn bị tốt hơn"
+                        },
+                        {
+                          "en": "workplace expectations",
+                          "vi": "những yêu cầu tại nơi làm việc"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "workplace experience",
+                        "vi": "trải nghiệm tại nơi làm việc"
+                      },
+                      {
+                        "en": "prepare more effectively",
+                        "vi": "chuẩn bị hiệu quả hơn"
+                      },
+                      {
+                        "en": "transition from education to employment",
+                        "vi": "quá trình chuyển tiếp từ trường học sang công việc"
+                      },
+                      {
+                        "en": "through internships",
+                        "vi": "thông qua các chương trình thực tập"
+                      },
+                      {
+                        "en": "become familiar with",
+                        "vi": "làm quen với"
+                      },
+                      {
+                        "en": "work procedures",
+                        "vi": "quy trình làm việc"
+                      },
+                      {
+                        "en": "responsibilities",
+                        "vi": "trách nhiệm"
+                      },
+                      {
+                        "en": "work alongside",
+                        "vi": "làm việc cùng"
+                      },
+                      {
+                        "en": "experienced employees",
+                        "vi": "nhân viên giàu kinh nghiệm"
+                      },
+                      {
+                        "en": "deal with problems",
+                        "vi": "giải quyết vấn đề"
+                      },
+                      {
+                        "en": "practical problems",
+                        "vi": "vấn đề thực tế"
+                      },
+                      {
+                        "en": "communication skills",
+                        "vi": "kỹ năng giao tiếp"
+                      },
+                      {
+                        "en": "teamwork skills",
+                        "vi": "kỹ năng làm việc nhóm"
+                      },
+                      {
+                        "en": "time-management skills",
+                        "vi": "kỹ năng quản lý thời gian"
+                      },
+                      {
+                        "en": "enter the labour market",
+                        "vi": "tham gia thị trường lao động"
+                      },
+                      {
+                        "en": "better preparation",
+                        "vi": "sự chuẩn bị tốt hơn"
+                      },
+                      {
+                        "en": "workplace expectations",
+                        "vi": "những yêu cầu tại nơi làm việc"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: TẠO NHIỀU CON ĐƯỜNG HỌC TẬP PHÙ HỢP NĂNG LỰC VÀ ĐỊNH HƯỚNG",
+                    "point_vi": "Giáo dục nghề nghiệp tạo ra nhiều con đường học tập khác nhau, giúp học sinh lựa chọn hướng đi phù hợp với năng lực và định hướng nghề nghiệp của bản thân.",
+                    "point_en": "Vocational education creates different learning pathways, and this allows students to choose options that suit their abilities and career goals.",
+                    "point_collocations": [
+                      {
+                        "en": "learning pathways",
+                        "vi": "con đường học tập"
+                      },
+                      {
+                        "en": "suit their abilities",
+                        "vi": "phù hợp với năng lực"
+                      },
+                      {
+                        "en": "career goals",
+                        "vi": "mục tiêu nghề nghiệp"
+                      }
+                    ],
+                    "evidence_vi": "Một số học sinh có thế mạnh về kỹ năng thực hành hơn là nghiên cứu lý thuyết hoặc học các môn học thuật. Các chương trình nghề cho phép những học sinh này phát triển năng lực thông qua các hoạt động phù hợp với sở trường. Các em có thể theo đuổi những nghề nghiệp yêu thích như thiết kế, nấu ăn, làm đẹp hoặc sửa chữa kỹ thuật. Khi được học tập theo đúng sở trường, học sinh có thể duy trì động lực và đạt kết quả tốt hơn.",
+                    "evidence_en": "Some students are stronger in practical activities than in theoretical studies or academic subjects. Vocational programmes allow these students to develop their abilities through activities suited to their strengths. They can pursue careers they are interested in, such as design, cooking, beauty services, or technical repair. When students study in areas that match their strengths, they can maintain their motivation and achieve better results.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "be stronger in",
+                          "vi": "có thế mạnh về"
+                        },
+                        {
+                          "en": "practical activities",
+                          "vi": "hoạt động thực hành"
+                        },
+                        {
+                          "en": "theoretical studies",
+                          "vi": "việc học lý thuyết"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "develop their abilities",
+                          "vi": "phát triển năng lực"
+                        },
+                        {
+                          "en": "be suited to",
+                          "vi": "phù hợp với"
+                        },
+                        {
+                          "en": "strengths",
+                          "vi": "sở trường"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "pursue a career",
+                          "vi": "theo đuổi nghề nghiệp"
+                        },
+                        {
+                          "en": "be interested in",
+                          "vi": "yêu thích"
+                        },
+                        {
+                          "en": "technical repair",
+                          "vi": "sửa chữa kỹ thuật"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "match their strengths",
+                          "vi": "phù hợp với sở trường"
+                        },
+                        {
+                          "en": "maintain motivation",
+                          "vi": "duy trì động lực"
+                        },
+                        {
+                          "en": "achieve better results",
+                          "vi": "đạt kết quả tốt hơn"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "learning pathways",
+                        "vi": "con đường học tập"
+                      },
+                      {
+                        "en": "suit their abilities",
+                        "vi": "phù hợp với năng lực"
+                      },
+                      {
+                        "en": "career goals",
+                        "vi": "mục tiêu nghề nghiệp"
+                      },
+                      {
+                        "en": "be stronger in",
+                        "vi": "có thế mạnh về"
+                      },
+                      {
+                        "en": "practical activities",
+                        "vi": "hoạt động thực hành"
+                      },
+                      {
+                        "en": "theoretical studies",
+                        "vi": "việc học lý thuyết"
+                      },
+                      {
+                        "en": "develop their abilities",
+                        "vi": "phát triển năng lực"
+                      },
+                      {
+                        "en": "be suited to",
+                        "vi": "phù hợp với"
+                      },
+                      {
+                        "en": "strengths",
+                        "vi": "sở trường"
+                      },
+                      {
+                        "en": "pursue a career",
+                        "vi": "theo đuổi nghề nghiệp"
+                      },
+                      {
+                        "en": "be interested in",
+                        "vi": "yêu thích"
+                      },
+                      {
+                        "en": "technical repair",
+                        "vi": "sửa chữa kỹ thuật"
+                      },
+                      {
+                        "en": "match their strengths",
+                        "vi": "phù hợp với sở trường"
+                      },
+                      {
+                        "en": "maintain motivation",
+                        "vi": "duy trì động lực"
+                      },
+                      {
+                        "en": "achieve better results",
+                        "vi": "đạt kết quả tốt hơn"
                       }
                     ]
                   }
@@ -376524,259 +377268,585 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 01: GIÁO DỤC HỌC THUẬT CUNG CẤP KIẾN THỨC VÀ KỸ NĂNG RỘNG HƠN",
-                    "point_vi": "Giáo dục học thuật truyền thống cung cấp cho sinh viên kiến thức và kỹ năng rộng hơn.",
-                    "point_en": "Traditional academic education provides students with broader knowledge and skills.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: HỌC NGHỀ CÓ THỂ HẠN CHẾ LỰA CHỌN NGHỀ NGHIỆP TƯƠNG LAI",
+                    "point_vi": "Học nghề có thể hạn chế những lựa chọn nghề nghiệp của học sinh trong tương lai.",
+                    "point_en": "Vocational education may limit students' future career choices.",
                     "point_collocations": [
                       {
-                        "en": "traditional academic education",
-                        "vi": "giáo dục học thuật truyền thống"
+                        "en": "vocational education",
+                        "vi": "học nghề"
                       },
                       {
-                        "en": "broader knowledge and skills",
-                        "vi": "kiến thức và kỹ năng rộng hơn"
+                        "en": "limit",
+                        "vi": "hạn chế"
+                      },
+                      {
+                        "en": "future career choices",
+                        "vi": "lựa chọn nghề nghiệp trong tương lai"
                       }
                     ],
-                    "evidence_vi": "Sinh viên có thể học nhiều môn khác nhau như khoa học, lịch sử và toán học. Họ có thể cải thiện tư duy phản biện và kỹ năng giải quyết vấn đề. Họ có thể sử dụng kiến thức này trong nhiều lĩnh vực của cuộc sống và công việc.",
-                    "evidence_en": "Students can learn about different subjects, such as science, history, and mathematics. They can improve their critical thinking and problem-solving skills. They can use this knowledge in different areas of life and work.",
+                    "evidence_vi": "Các chương trình nghề thường tập trung vào một lĩnh vực cụ thể. Vì vậy, học sinh có thể gặp khó khăn khi muốn chuyển sang một ngành nghề khác. Điều này có thể ảnh hưởng đến cơ hội phát triển nghề nghiệp của các em sau này.",
+                    "evidence_en": "Vocational programmes often focus on one specific field. Therefore, students may have difficulty changing to another occupation. This may affect their career development opportunities in the future.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "learn about",
-                          "vi": "tìm hiểu về"
+                          "en": "vocational programmes",
+                          "vi": "các chương trình nghề"
                         },
                         {
-                          "en": "different subjects",
-                          "vi": "nhiều môn học khác nhau"
+                          "en": "focus on",
+                          "vi": "tập trung vào"
+                        },
+                        {
+                          "en": "specific field",
+                          "vi": "lĩnh vực cụ thể"
                         }
                       ],
                       [
                         {
-                          "en": "critical thinking",
-                          "vi": "tư duy phản biện"
+                          "en": "therefore",
+                          "vi": "vì vậy"
                         },
                         {
-                          "en": "problem-solving skills",
-                          "vi": "kỹ năng giải quyết vấn đề"
+                          "en": "have difficulty V-ing",
+                          "vi": "gặp khó khăn khi"
+                        },
+                        {
+                          "en": "change to another occupation",
+                          "vi": "chuyển sang nghề khác"
                         }
                       ],
                       [
                         {
-                          "en": "use this knowledge",
-                          "vi": "áp dụng kiến thức này"
+                          "en": "affect",
+                          "vi": "ảnh hưởng đến"
                         },
                         {
-                          "en": "different areas",
-                          "vi": "nhiều lĩnh vực khác nhau"
+                          "en": "career development",
+                          "vi": "sự phát triển nghề nghiệp"
+                        },
+                        {
+                          "en": "in the future",
+                          "vi": "trong tương lai"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "traditional academic education",
-                        "vi": "giáo dục học thuật truyền thống"
+                        "en": "vocational education",
+                        "vi": "học nghề"
                       },
                       {
-                        "en": "broader knowledge and skills",
-                        "vi": "kiến thức và kỹ năng rộng hơn"
+                        "en": "limit",
+                        "vi": "hạn chế"
                       },
                       {
-                        "en": "learn about",
-                        "vi": "tìm hiểu về"
+                        "en": "future career choices",
+                        "vi": "lựa chọn nghề nghiệp trong tương lai"
+                      },
+                      {
+                        "en": "vocational programmes",
+                        "vi": "các chương trình nghề"
+                      },
+                      {
+                        "en": "focus on",
+                        "vi": "tập trung vào"
+                      },
+                      {
+                        "en": "specific field",
+                        "vi": "lĩnh vực cụ thể"
+                      },
+                      {
+                        "en": "therefore",
+                        "vi": "vì vậy"
+                      },
+                      {
+                        "en": "have difficulty V-ing",
+                        "vi": "gặp khó khăn khi"
+                      },
+                      {
+                        "en": "change to another occupation",
+                        "vi": "chuyển sang nghề khác"
+                      },
+                      {
+                        "en": "affect",
+                        "vi": "ảnh hưởng đến"
+                      },
+                      {
+                        "en": "career development",
+                        "vi": "sự phát triển nghề nghiệp"
+                      },
+                      {
+                        "en": "in the future",
+                        "vi": "trong tương lai"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: GIÁO DỤC HỌC THUẬT CUNG CẤP KIẾN THỨC RỘNG VÀ TƯ DUY PHẢN BIỆN",
+                    "point_vi": "Giáo dục học thuật cung cấp kiến thức rộng hơn và giúp học sinh phát triển tư duy phản biện.",
+                    "point_en": "Academic education provides broader knowledge and helps students develop critical thinking.",
+                    "point_collocations": [
+                      {
+                        "en": "academic education",
+                        "vi": "giáo dục học thuật"
+                      },
+                      {
+                        "en": "broader knowledge",
+                        "vi": "kiến thức rộng hơn"
+                      },
+                      {
+                        "en": "develop critical thinking",
+                        "vi": "phát triển tư duy phản biện"
+                      }
+                    ],
+                    "evidence_vi": "Học sinh được học nhiều môn khác nhau như toán học, khoa học và ngôn ngữ. Những môn học này giúp các em hiểu biết nhiều lĩnh vực trong cuộc sống. Học sinh cũng có thể học cách phân tích thông tin và giải quyết vấn đề.",
+                    "evidence_en": "Students study different subjects such as mathematics, science, and languages. These subjects help them understand many areas of life. Students can also learn how to analyse information and solve problems.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "different subjects",
+                          "vi": "các môn học khác nhau"
+                        },
+                        {
+                          "en": "mathematics",
+                          "vi": "toán học"
+                        },
+                        {
+                          "en": "science",
+                          "vi": "khoa học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "these subjects",
+                          "vi": "những môn học này"
+                        },
+                        {
+                          "en": "understand",
+                          "vi": "hiểu"
+                        },
+                        {
+                          "en": "areas of life",
+                          "vi": "các lĩnh vực trong cuộc sống"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "learn how to",
+                          "vi": "học cách"
+                        },
+                        {
+                          "en": "analyse information",
+                          "vi": "phân tích thông tin"
+                        },
+                        {
+                          "en": "solve problems",
+                          "vi": "giải quyết vấn đề"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "academic education",
+                        "vi": "giáo dục học thuật"
+                      },
+                      {
+                        "en": "broader knowledge",
+                        "vi": "kiến thức rộng hơn"
+                      },
+                      {
+                        "en": "develop critical thinking",
+                        "vi": "phát triển tư duy phản biện"
                       },
                       {
                         "en": "different subjects",
-                        "vi": "nhiều môn học khác nhau"
+                        "vi": "các môn học khác nhau"
                       },
                       {
-                        "en": "critical thinking",
-                        "vi": "tư duy phản biện"
+                        "en": "mathematics",
+                        "vi": "toán học"
                       },
                       {
-                        "en": "problem-solving skills",
-                        "vi": "kỹ năng giải quyết vấn đề"
+                        "en": "science",
+                        "vi": "khoa học"
                       },
                       {
-                        "en": "use this knowledge",
-                        "vi": "áp dụng kiến thức này"
+                        "en": "these subjects",
+                        "vi": "những môn học này"
                       },
                       {
-                        "en": "different areas",
-                        "vi": "nhiều lĩnh vực khác nhau"
+                        "en": "understand",
+                        "vi": "hiểu"
+                      },
+                      {
+                        "en": "areas of life",
+                        "vi": "các lĩnh vực trong cuộc sống"
+                      },
+                      {
+                        "en": "learn how to",
+                        "vi": "học cách"
+                      },
+                      {
+                        "en": "analyse information",
+                        "vi": "phân tích thông tin"
+                      },
+                      {
+                        "en": "solve problems",
+                        "vi": "giải quyết vấn đề"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 02: BẰNG CẤP NGHỀ CÓ THỂ HẠN CHẾ LỰA CHỌN NGHỀ NGHIỆP TƯƠNG LAI",
-                    "point_vi": "Bằng cấp nghề có thể hạn chế những lựa chọn nghề nghiệp trong tương lai của sinh viên.",
-                    "point_en": "A vocational qualification may limit students' future career choices.",
+                    "title": "LÝ DO PHẢN ĐỐI 03: KHÔNG PHẢI BẰNG CẤP NGHỀ NÀO CŨNG ĐƯỢC CÔNG NHẬN NHƯ NHAU",
+                    "point_vi": "Không phải tất cả bằng cấp nghề đều được các nhà tuyển dụng công nhận như nhau.",
+                    "point_en": "Not all vocational qualifications are equally recognised by employers.",
                     "point_collocations": [
                       {
-                        "en": "vocational qualification",
+                        "en": "vocational qualifications",
                         "vi": "bằng cấp nghề"
                       },
                       {
-                        "en": "future career choices",
-                        "vi": "lựa chọn nghề nghiệp trong tương lai"
+                        "en": "be equally recognised",
+                        "vi": "được công nhận như nhau"
+                      },
+                      {
+                        "en": "employers",
+                        "vi": "các nhà tuyển dụng"
                       }
                     ],
-                    "evidence_vi": "Sinh viên chủ yếu học các kỹ năng cho một nghề cụ thể. Họ có thể gặp khó khăn khi chuyển sang một nghề khác. Họ có thể cần học thêm để ứng tuyển vào một số vị trí chuyên môn.",
-                    "evidence_en": "Students mainly learn skills for one specific occupation. They may find it difficult to change to a different career. They may need more education to apply for some professional positions.",
+                    "evidence_vi": "Một số trường nghề có cơ sở vật chất và chất lượng giảng dạy chưa tốt. Học sinh tốt nghiệp từ những trường này có thể thiếu kỹ năng cần thiết. Điều này có thể khiến các em gặp khó khăn khi tìm việc làm.",
+                    "evidence_en": "Some vocational schools do not have good facilities or teaching quality. When students graduate from these schools, they may lack necessary skills. This may make it difficult for them to find jobs.",
                     "evidence_collocations": [
-                      [
-                        {
-                          "en": "learn skills",
-                          "vi": "học kỹ năng"
-                        },
-                        {
-                          "en": "one specific occupation",
-                          "vi": "một nghề cụ thể"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "find it difficult",
-                          "vi": "gặp khó khăn"
-                        },
-                        {
-                          "en": "different career",
-                          "vi": "nghề nghiệp khác"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "apply for",
-                          "vi": "ứng tuyển vào"
-                        },
-                        {
-                          "en": "professional positions",
-                          "vi": "các vị trí chuyên môn"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "vocational qualification",
-                        "vi": "bằng cấp nghề"
-                      },
-                      {
-                        "en": "future career choices",
-                        "vi": "lựa chọn nghề nghiệp trong tương lai"
-                      },
-                      {
-                        "en": "learn skills",
-                        "vi": "học kỹ năng"
-                      },
-                      {
-                        "en": "one specific occupation",
-                        "vi": "một nghề cụ thể"
-                      },
-                      {
-                        "en": "find it difficult",
-                        "vi": "gặp khó khăn"
-                      },
-                      {
-                        "en": "different career",
-                        "vi": "nghề nghiệp khác"
-                      },
-                      {
-                        "en": "apply for",
-                        "vi": "ứng tuyển vào"
-                      },
-                      {
-                        "en": "professional positions",
-                        "vi": "các vị trí chuyên môn"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO PHẢN ĐỐI 03: SINH VIÊN NÊN TỰ DO CHỌN CON ĐƯỜNG HỌC TẬP THEO SỞ THÍCH VÀ NĂNG LỰC",
-                    "point_vi": "Sinh viên nên có quyền tự do lựa chọn con đường học tập dựa trên sở thích và năng lực của bản thân.",
-                    "point_en": "Students should have the freedom to choose an educational path based on their interests and abilities.",
-                    "point_collocations": [
-                      {
-                        "en": "have the freedom",
-                        "vi": "có quyền tự do"
-                      },
-                      {
-                        "en": "educational path",
-                        "vi": "con đường học tập"
-                      },
-                      {
-                        "en": "interests and abilities",
-                        "vi": "sở thích và năng lực"
-                      }
-                    ],
-                    "evidence_vi": "Một số sinh viên yêu thích các môn học thuật hơn là đào tạo thực hành. Họ có thể muốn trở thành bác sĩ, giáo viên hoặc nhà khoa học. Việc buộc họ theo học trường nghề có thể làm giảm động lực học tập.",
-                    "evidence_en": "Some students are interested in academic subjects rather than practical training. They may want to become doctors, teachers, or scientists. Pushing all students toward vocational schools may reduce their motivation to study.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "academic subjects",
-                          "vi": "các môn học thuật"
-                        },
-                        {
-                          "en": "practical training",
-                          "vi": "đào tạo thực hành"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "want to become",
-                          "vi": "muốn trở thành"
-                        },
-                        {
-                          "en": "become doctors",
-                          "vi": "trở thành bác sĩ"
-                        }
-                      ],
                       [
                         {
                           "en": "vocational schools",
-                          "vi": "trường dạy nghề"
+                          "vi": "các trường nghề"
                         },
                         {
-                          "en": "reduce their motivation",
-                          "vi": "làm giảm động lực"
+                          "en": "facilities",
+                          "vi": "cơ sở vật chất"
+                        },
+                        {
+                          "en": "teaching quality",
+                          "vi": "chất lượng giảng dạy"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "graduate from",
+                          "vi": "tốt nghiệp từ"
+                        },
+                        {
+                          "en": "lack skills",
+                          "vi": "thiếu kỹ năng"
+                        },
+                        {
+                          "en": "necessary skills",
+                          "vi": "kỹ năng cần thiết"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "make it difficult for somebody to V",
+                          "vi": "khiến ai gặp khó khăn khi làm gì"
+                        },
+                        {
+                          "en": "find jobs",
+                          "vi": "tìm việc làm"
+                        },
+                        {
+                          "en": "good jobs",
+                          "vi": "công việc tốt"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "have the freedom",
-                        "vi": "có quyền tự do"
+                        "en": "vocational qualifications",
+                        "vi": "bằng cấp nghề"
                       },
                       {
-                        "en": "educational path",
-                        "vi": "con đường học tập"
+                        "en": "be equally recognised",
+                        "vi": "được công nhận như nhau"
                       },
                       {
-                        "en": "interests and abilities",
-                        "vi": "sở thích và năng lực"
-                      },
-                      {
-                        "en": "academic subjects",
-                        "vi": "các môn học thuật"
-                      },
-                      {
-                        "en": "practical training",
-                        "vi": "đào tạo thực hành"
-                      },
-                      {
-                        "en": "want to become",
-                        "vi": "muốn trở thành"
-                      },
-                      {
-                        "en": "become doctors",
-                        "vi": "trở thành bác sĩ"
+                        "en": "employers",
+                        "vi": "các nhà tuyển dụng"
                       },
                       {
                         "en": "vocational schools",
-                        "vi": "trường dạy nghề"
+                        "vi": "các trường nghề"
                       },
                       {
-                        "en": "reduce their motivation",
-                        "vi": "làm giảm động lực"
+                        "en": "facilities",
+                        "vi": "cơ sở vật chất"
+                      },
+                      {
+                        "en": "teaching quality",
+                        "vi": "chất lượng giảng dạy"
+                      },
+                      {
+                        "en": "graduate from",
+                        "vi": "tốt nghiệp từ"
+                      },
+                      {
+                        "en": "lack skills",
+                        "vi": "thiếu kỹ năng"
+                      },
+                      {
+                        "en": "necessary skills",
+                        "vi": "kỹ năng cần thiết"
+                      },
+                      {
+                        "en": "make it difficult for somebody to V",
+                        "vi": "khiến ai gặp khó khăn khi làm gì"
+                      },
+                      {
+                        "en": "find jobs",
+                        "vi": "tìm việc làm"
+                      },
+                      {
+                        "en": "good jobs",
+                        "vi": "công việc tốt"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 04: MỘT SỐ HỌC SINH CHƯA ĐỦ TRƯỞNG THÀNH ĐỂ CHỌN NGHỀ CỤ THỂ",
+                    "point_vi": "Một số học sinh chưa đủ trưởng thành để lựa chọn một nghề nghiệp cụ thể.",
+                    "point_en": "Some students are not mature enough to choose a specific occupation.",
+                    "point_collocations": [
+                      {
+                        "en": "mature enough to",
+                        "vi": "đủ trưởng thành để"
+                      },
+                      {
+                        "en": "choose an occupation",
+                        "vi": "lựa chọn nghề nghiệp"
+                      },
+                      {
+                        "en": "specific occupation",
+                        "vi": "nghề nghiệp cụ thể"
+                      }
+                    ],
+                    "evidence_vi": "Ở độ tuổi còn trẻ, nhiều em chưa hiểu rõ sở thích và khả năng của bản thân. Các em có thể chọn một ngành nghề chỉ vì bạn bè hoặc gia đình khuyên bảo. Sau này, các em có thể cảm thấy không hài lòng với lựa chọn của mình.",
+                    "evidence_en": "At a young age, many students do not fully understand their interests and abilities. They may choose an occupation simply because their friends or family members advise them to do so. Later, they may feel unhappy with their choices.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "at a young age",
+                          "vi": "ở độ tuổi còn trẻ"
+                        },
+                        {
+                          "en": "interests",
+                          "vi": "sở thích"
+                        },
+                        {
+                          "en": "abilities",
+                          "vi": "năng lực"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "choose an occupation",
+                          "vi": "chọn nghề nghiệp"
+                        },
+                        {
+                          "en": "family members",
+                          "vi": "thành viên gia đình"
+                        },
+                        {
+                          "en": "advise somebody to do something",
+                          "vi": "khuyên ai làm gì"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "later",
+                          "vi": "sau này"
+                        },
+                        {
+                          "en": "feel unhappy with",
+                          "vi": "cảm thấy không hài lòng với"
+                        },
+                        {
+                          "en": "choices",
+                          "vi": "những lựa chọn"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "mature enough to",
+                        "vi": "đủ trưởng thành để"
+                      },
+                      {
+                        "en": "choose an occupation",
+                        "vi": "lựa chọn nghề nghiệp"
+                      },
+                      {
+                        "en": "specific occupation",
+                        "vi": "nghề nghiệp cụ thể"
+                      },
+                      {
+                        "en": "at a young age",
+                        "vi": "ở độ tuổi còn trẻ"
+                      },
+                      {
+                        "en": "interests",
+                        "vi": "sở thích"
+                      },
+                      {
+                        "en": "abilities",
+                        "vi": "năng lực"
+                      },
+                      {
+                        "en": "choose an occupation",
+                        "vi": "chọn nghề nghiệp"
+                      },
+                      {
+                        "en": "family members",
+                        "vi": "thành viên gia đình"
+                      },
+                      {
+                        "en": "advise somebody to do something",
+                        "vi": "khuyên ai làm gì"
+                      },
+                      {
+                        "en": "later",
+                        "vi": "sau này"
+                      },
+                      {
+                        "en": "feel unhappy with",
+                        "vi": "cảm thấy không hài lòng với"
+                      },
+                      {
+                        "en": "choices",
+                        "vi": "những lựa chọn"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 05: GIÁO DỤC NGHỀ KHÔNG NÊN THAY THẾ GIÁO DỤC HỌC THUẬT",
+                    "point_vi": "Giáo dục nghề nghiệp không nên thay thế giáo dục học thuật vì xã hội cần cả hai hình thức đào tạo.",
+                    "point_en": "Vocational education should not replace academic education because society needs both types of training.",
+                    "point_collocations": [
+                      {
+                        "en": "replace",
+                        "vi": "thay thế"
+                      },
+                      {
+                        "en": "academic education",
+                        "vi": "giáo dục học thuật"
+                      },
+                      {
+                        "en": "both types of training",
+                        "vi": "cả hai hình thức đào tạo"
+                      }
+                    ],
+                    "evidence_vi": "Xã hội cần những người lao động có tay nghề như thợ điện, đầu bếp và kỹ thuật viên. Tuy nhiên, xã hội cũng cần bác sĩ, giáo viên, kỹ sư và nhà nghiên cứu. Những công việc này thường đòi hỏi kiến thức học thuật và thời gian đào tạo chuyên sâu.",
+                    "evidence_en": "Society needs skilled workers such as electricians, chefs, and technicians. However, society also needs doctors, teachers, engineers, and researchers. These jobs often require academic knowledge and specialised training.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "skilled workers",
+                          "vi": "người lao động có tay nghề"
+                        },
+                        {
+                          "en": "electricians",
+                          "vi": "thợ điện"
+                        },
+                        {
+                          "en": "chefs",
+                          "vi": "đầu bếp"
+                        },
+                        {
+                          "en": "technicians",
+                          "vi": "kỹ thuật viên"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "doctors and teachers",
+                          "vi": "bác sĩ và giáo viên"
+                        },
+                        {
+                          "en": "engineers",
+                          "vi": "kỹ sư"
+                        },
+                        {
+                          "en": "researchers",
+                          "vi": "nhà nghiên cứu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "require",
+                          "vi": "đòi hỏi"
+                        },
+                        {
+                          "en": "academic knowledge",
+                          "vi": "kiến thức học thuật"
+                        },
+                        {
+                          "en": "specialised training",
+                          "vi": "đào tạo chuyên sâu"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "replace",
+                        "vi": "thay thế"
+                      },
+                      {
+                        "en": "academic education",
+                        "vi": "giáo dục học thuật"
+                      },
+                      {
+                        "en": "both types of training",
+                        "vi": "cả hai hình thức đào tạo"
+                      },
+                      {
+                        "en": "skilled workers",
+                        "vi": "người lao động có tay nghề"
+                      },
+                      {
+                        "en": "electricians",
+                        "vi": "thợ điện"
+                      },
+                      {
+                        "en": "chefs",
+                        "vi": "đầu bếp"
+                      },
+                      {
+                        "en": "technicians",
+                        "vi": "kỹ thuật viên"
+                      },
+                      {
+                        "en": "doctors and teachers",
+                        "vi": "bác sĩ và giáo viên"
+                      },
+                      {
+                        "en": "engineers",
+                        "vi": "kỹ sư"
+                      },
+                      {
+                        "en": "researchers",
+                        "vi": "nhà nghiên cứu"
+                      },
+                      {
+                        "en": "require",
+                        "vi": "đòi hỏi"
+                      },
+                      {
+                        "en": "academic knowledge",
+                        "vi": "kiến thức học thuật"
+                      },
+                      {
+                        "en": "specialised training",
+                        "vi": "đào tạo chuyên sâu"
                       }
                     ]
                   }
@@ -376786,130 +377856,25 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 01: GIÁO DỤC HỌC THUẬT CUNG CẤP KIẾN THỨC VÀ KỸ NĂNG RỘNG HƠN",
-                    "point_vi": "Giáo dục học thuật truyền thống cung cấp cho sinh viên kiến thức và kỹ năng rộng hơn.",
-                    "point_en": "Traditional academic education provides students with broader knowledge and skills.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: CHUYÊN MÔN HÓA QUÁ SỚM GÂY KHÓ KHĂN KHI ĐỔI HƯỚNG NGHỀ NGHIỆP",
+                    "point_vi": "Việc chuyên môn hóa quá sớm có thể khiến học sinh gặp khó khăn khi muốn thay đổi định hướng nghề nghiệp trong tương lai.",
+                    "point_en": "Specialising too early may make it difficult for students to change their career paths in the future.",
                     "point_collocations": [
                       {
-                        "en": "traditional academic education",
-                        "vi": "giáo dục học thuật truyền thống"
+                        "en": "specialising too early",
+                        "vi": "chuyên môn hóa quá sớm"
                       },
                       {
-                        "en": "broader knowledge and skills",
-                        "vi": "kiến thức và kỹ năng rộng hơn"
+                        "en": "make it difficult for somebody to",
+                        "vi": "khiến ai gặp khó khăn khi"
+                      },
+                      {
+                        "en": "change their career paths",
+                        "vi": "thay đổi định hướng nghề nghiệp"
                       }
                     ],
-                    "evidence_vi": "Các chương trình học thuật cung cấp kiến thức trong nhiều lĩnh vực thay vì chỉ tập trung vào một nghề cụ thể. Sinh viên có thể phát triển những kỹ năng quan trọng như tư duy phản biện, giao tiếp và nghiên cứu. Nền tảng giáo dục rộng giúp họ hiểu các vấn đề phức tạp trong xã hội. Những kỹ năng này có thể hỗ trợ sự phát triển nghề nghiệp của họ trong nhiều ngành khác nhau.",
-                    "evidence_en": "Academic programmes provide knowledge in various fields rather than focusing on one specific occupation. Students can develop important skills such as critical thinking, communication, and research. A broad educational background helps them understand complex issues in society. These skills can support their career development in different industries.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "academic programmes",
-                          "vi": "chương trình học thuật"
-                        },
-                        {
-                          "en": "various fields",
-                          "vi": "nhiều lĩnh vực khác nhau"
-                        },
-                        {
-                          "en": "one specific occupation",
-                          "vi": "một nghề cụ thể"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "develop important skills",
-                          "vi": "phát triển kỹ năng quan trọng"
-                        },
-                        {
-                          "en": "critical thinking",
-                          "vi": "tư duy phản biện"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "broad educational background",
-                          "vi": "nền tảng giáo dục rộng"
-                        },
-                        {
-                          "en": "complex issues",
-                          "vi": "các vấn đề phức tạp"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "career development",
-                          "vi": "phát triển nghề nghiệp"
-                        },
-                        {
-                          "en": "different industries",
-                          "vi": "nhiều ngành nghề khác nhau"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "traditional academic education",
-                        "vi": "giáo dục học thuật truyền thống"
-                      },
-                      {
-                        "en": "broader knowledge and skills",
-                        "vi": "kiến thức và kỹ năng rộng hơn"
-                      },
-                      {
-                        "en": "academic programmes",
-                        "vi": "chương trình học thuật"
-                      },
-                      {
-                        "en": "various fields",
-                        "vi": "nhiều lĩnh vực khác nhau"
-                      },
-                      {
-                        "en": "one specific occupation",
-                        "vi": "một nghề cụ thể"
-                      },
-                      {
-                        "en": "develop important skills",
-                        "vi": "phát triển kỹ năng quan trọng"
-                      },
-                      {
-                        "en": "critical thinking",
-                        "vi": "tư duy phản biện"
-                      },
-                      {
-                        "en": "broad educational background",
-                        "vi": "nền tảng giáo dục rộng"
-                      },
-                      {
-                        "en": "complex issues",
-                        "vi": "các vấn đề phức tạp"
-                      },
-                      {
-                        "en": "career development",
-                        "vi": "phát triển nghề nghiệp"
-                      },
-                      {
-                        "en": "different industries",
-                        "vi": "nhiều ngành nghề khác nhau"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO PHẢN ĐỐI 02: BẰNG CẤP NGHỀ CÓ THỂ HẠN CHẾ LỰA CHỌN NGHỀ NGHIỆP TƯƠNG LAI",
-                    "point_vi": "Bằng cấp nghề có thể hạn chế những lựa chọn nghề nghiệp trong tương lai của sinh viên.",
-                    "point_en": "A vocational qualification may limit students' future career choices.",
-                    "point_collocations": [
-                      {
-                        "en": "vocational qualification",
-                        "vi": "bằng cấp nghề"
-                      },
-                      {
-                        "en": "future career choices",
-                        "vi": "lựa chọn nghề nghiệp tương lai"
-                      }
-                    ],
-                    "evidence_vi": "Các chương trình đào tạo nghề thường tập trung vào một phạm vi kỹ năng nghề nghiệp hạn chế. Sinh viên có thể thiếu bằng cấp học thuật cần thiết cho một số nghề chuyên môn. Việc chuyển đổi nghề nghiệp có thể đòi hỏi đào tạo bổ sung và chi phí phát sinh. Sự phát triển nghề nghiệp của họ có thể trở nên khó khăn hơn nếu nghề ban đầu không còn nhiều nhu cầu.",
-                    "evidence_en": "Vocational programmes usually focus on a limited range of occupational skills. Students may lack the academic qualifications for certain professional careers. Changing careers may require additional training and extra expenses. Their career development may become more difficult if their original occupation loses demand.",
+                    "evidence_vi": "Một số chương trình đào tạo nghề chủ yếu trang bị kỹ năng cho một ngành nghề cụ thể. Nếu sở thích hoặc nhu cầu của thị trường lao động thay đổi, những kỹ năng này có thể không còn phù hợp. Học sinh có thể phải tham gia các khóa đào tạo bổ sung nếu muốn chuyển sang một lĩnh vực khác. Do đó, việc lựa chọn nghề nghiệp quá sớm có thể làm giảm tính linh hoạt trong con đường phát triển của các em.",
+                    "evidence_en": "Some vocational programmes mainly equip students with skills for a particular occupation. If students' interests or labour market demands change, these skills may no longer be suitable. Students may need to take additional training courses if they want to move into another field. Therefore, choosing an occupation too early may reduce flexibility in their future career development.",
                     "evidence_collocations": [
                       [
                         {
@@ -376917,230 +377882,689 @@ const ESSAY_DATA = [
                           "vi": "chương trình đào tạo nghề"
                         },
                         {
-                          "en": "limited range",
-                          "vi": "phạm vi hạn chế"
+                          "en": "mainly equip students with",
+                          "vi": "chủ yếu trang bị cho học sinh"
                         },
                         {
-                          "en": "occupational skills",
-                          "vi": "kỹ năng nghề nghiệp"
+                          "en": "particular occupation",
+                          "vi": "nghề nghiệp cụ thể"
                         }
                       ],
                       [
                         {
-                          "en": "academic qualifications",
-                          "vi": "bằng cấp học thuật"
+                          "en": "labour market demands",
+                          "vi": "nhu cầu thị trường lao động"
                         },
                         {
-                          "en": "professional careers",
-                          "vi": "ngành nghề chuyên môn"
+                          "en": "no longer",
+                          "vi": "không còn"
+                        },
+                        {
+                          "en": "be suitable",
+                          "vi": "phù hợp"
                         }
                       ],
                       [
                         {
-                          "en": "changing careers",
-                          "vi": "chuyển đổi nghề nghiệp"
+                          "en": "take courses",
+                          "vi": "tham gia các khóa học"
                         },
                         {
-                          "en": "additional training",
-                          "vi": "đào tạo bổ sung"
+                          "en": "additional training courses",
+                          "vi": "các khóa đào tạo bổ sung"
                         },
                         {
-                          "en": "extra expenses",
-                          "vi": "chi phí phát sinh"
+                          "en": "move into another field",
+                          "vi": "chuyển sang lĩnh vực khác"
                         }
                       ],
                       [
+                        {
+                          "en": "choose an occupation too early",
+                          "vi": "chọn nghề quá sớm"
+                        },
+                        {
+                          "en": "reduce flexibility",
+                          "vi": "giảm tính linh hoạt"
+                        },
                         {
                           "en": "career development",
-                          "vi": "sự phát triển nghề nghiệp"
-                        },
-                        {
-                          "en": "original occupation",
-                          "vi": "nghề nghiệp ban đầu"
-                        },
-                        {
-                          "en": "loses demand",
-                          "vi": "không còn nhiều nhu cầu"
+                          "vi": "phát triển nghề nghiệp"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "vocational qualification",
-                        "vi": "bằng cấp nghề"
+                        "en": "specialising too early",
+                        "vi": "chuyên môn hóa quá sớm"
                       },
                       {
-                        "en": "future career choices",
-                        "vi": "lựa chọn nghề nghiệp tương lai"
+                        "en": "make it difficult for somebody to",
+                        "vi": "khiến ai gặp khó khăn khi"
+                      },
+                      {
+                        "en": "change their career paths",
+                        "vi": "thay đổi định hướng nghề nghiệp"
                       },
                       {
                         "en": "vocational programmes",
                         "vi": "chương trình đào tạo nghề"
                       },
                       {
-                        "en": "limited range",
-                        "vi": "phạm vi hạn chế"
+                        "en": "mainly equip students with",
+                        "vi": "chủ yếu trang bị cho học sinh"
                       },
                       {
-                        "en": "occupational skills",
-                        "vi": "kỹ năng nghề nghiệp"
+                        "en": "particular occupation",
+                        "vi": "nghề nghiệp cụ thể"
                       },
                       {
-                        "en": "academic qualifications",
-                        "vi": "bằng cấp học thuật"
+                        "en": "labour market demands",
+                        "vi": "nhu cầu thị trường lao động"
                       },
                       {
-                        "en": "professional careers",
-                        "vi": "ngành nghề chuyên môn"
+                        "en": "no longer",
+                        "vi": "không còn"
                       },
                       {
-                        "en": "changing careers",
-                        "vi": "chuyển đổi nghề nghiệp"
+                        "en": "be suitable",
+                        "vi": "phù hợp"
                       },
                       {
-                        "en": "additional training",
-                        "vi": "đào tạo bổ sung"
+                        "en": "take courses",
+                        "vi": "tham gia các khóa học"
                       },
                       {
-                        "en": "extra expenses",
-                        "vi": "chi phí phát sinh"
+                        "en": "additional training courses",
+                        "vi": "các khóa đào tạo bổ sung"
+                      },
+                      {
+                        "en": "move into another field",
+                        "vi": "chuyển sang lĩnh vực khác"
+                      },
+                      {
+                        "en": "choose an occupation too early",
+                        "vi": "chọn nghề quá sớm"
+                      },
+                      {
+                        "en": "reduce flexibility",
+                        "vi": "giảm tính linh hoạt"
                       },
                       {
                         "en": "career development",
-                        "vi": "sự phát triển nghề nghiệp"
-                      },
-                      {
-                        "en": "original occupation",
-                        "vi": "nghề nghiệp ban đầu"
-                      },
-                      {
-                        "en": "loses demand",
-                        "vi": "không còn nhiều nhu cầu"
+                        "vi": "phát triển nghề nghiệp"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 03: SINH VIÊN NÊN TỰ DO CHỌN CON ĐƯỜNG HỌC TẬP THEO SỞ THÍCH VÀ NĂNG LỰC",
-                    "point_vi": "Sinh viên nên có quyền tự do lựa chọn con đường học tập dựa trên sở thích và năng lực của bản thân.",
-                    "point_en": "Students should have the freedom to choose an educational path based on their interests and abilities.",
+                    "title": "LÝ DO PHẢN ĐỐI 02: GIÁO DỤC HỌC THUẬT XÂY DỰNG NỀN TẢNG KIẾN THỨC TOÀN DIỆN VÀ TƯ DUY",
+                    "point_vi": "Giáo dục học thuật giúp học sinh xây dựng nền tảng kiến thức toàn diện và phát triển những năng lực tư duy cần thiết cho nhiều lĩnh vực nghề nghiệp.",
+                    "point_en": "Academic education helps students build a broad knowledge base and develop thinking skills needed in various professional fields.",
                     "point_collocations": [
                       {
-                        "en": "have the freedom",
-                        "vi": "có quyền tự do"
+                        "en": "broad knowledge base",
+                        "vi": "nền tảng kiến thức rộng"
                       },
                       {
-                        "en": "educational path",
-                        "vi": "con đường học tập"
+                        "en": "develop thinking skills",
+                        "vi": "phát triển kỹ năng tư duy"
                       },
                       {
-                        "en": "interests and abilities",
-                        "vi": "sở thích và năng lực"
+                        "en": "various professional fields",
+                        "vi": "nhiều lĩnh vực nghề nghiệp"
                       }
                     ],
-                    "evidence_vi": "Sinh viên có sở thích, thế mạnh và mục tiêu nghề nghiệp dài hạn khác nhau. Một số ngành nghề yêu cầu bằng đại học và kiến thức học thuật chuyên sâu. Sinh viên có thể học tập tốt hơn khi được lựa chọn con đường học tập phù hợp với năng lực. Trao cho sinh viên quyền lựa chọn có thể nâng cao động lực và sự cam kết đối với việc học.",
-                    "evidence_en": "Students have different interests, strengths, and long-term career goals. Some professions require university degrees and extensive academic knowledge. Students may perform better when they can choose a learning path that matches their abilities. Giving students the freedom to choose can increase their motivation and commitment to education.",
+                    "evidence_vi": "Việc tiếp xúc với nhiều môn học giúp học sinh hiểu được các vấn đề từ nhiều góc độ khác nhau. Các hoạt động như nghiên cứu, thảo luận và giải quyết tình huống giúp các em cải thiện khả năng tư duy độc lập. Những năng lực này có thể được sử dụng trong nhiều ngành nghề, kể cả những công việc đòi hỏi kiến thức chuyên môn cao. Vì thế, nền tảng học thuật rộng có thể giúp học sinh thích nghi với những thay đổi trong công việc và xã hội.",
+                    "evidence_en": "Studying a wide range of subjects helps students understand issues from different perspectives. Activities such as research, discussion, and problem-solving help students improve their independent thinking skills. These abilities can be used in various occupations, including jobs that require advanced professional knowledge. Therefore, a broad academic foundation can help students adapt to changes in the workplace and society.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "different interests",
-                          "vi": "sở thích khác nhau"
+                          "en": "a wide range of subjects",
+                          "vi": "nhiều môn học đa dạng"
                         },
                         {
-                          "en": "long-term career goals",
-                          "vi": "mục tiêu nghề nghiệp dài hạn"
+                          "en": "understand issues",
+                          "vi": "hiểu các vấn đề"
+                        },
+                        {
+                          "en": "from different perspectives",
+                          "vi": "từ nhiều góc độ khác nhau"
                         }
                       ],
                       [
                         {
-                          "en": "university degrees",
-                          "vi": "bằng đại học"
+                          "en": "research",
+                          "vi": "nghiên cứu"
                         },
                         {
-                          "en": "extensive academic knowledge",
-                          "vi": "kiến thức học thuật sâu rộng"
+                          "en": "problem-solving",
+                          "vi": "giải quyết vấn đề"
+                        },
+                        {
+                          "en": "independent thinking",
+                          "vi": "tư duy độc lập"
                         }
                       ],
                       [
                         {
-                          "en": "perform better",
-                          "vi": "học tập hiệu quả hơn"
+                          "en": "various occupations",
+                          "vi": "nhiều ngành nghề"
                         },
                         {
-                          "en": "learning path",
-                          "vi": "con đường học tập"
+                          "en": "require",
+                          "vi": "đòi hỏi"
                         },
                         {
-                          "en": "matches their abilities",
-                          "vi": "phù hợp với năng lực"
+                          "en": "advanced professional knowledge",
+                          "vi": "kiến thức chuyên môn nâng cao"
                         }
                       ],
                       [
                         {
-                          "en": "freedom to choose",
-                          "vi": "quyền tự do lựa chọn"
+                          "en": "academic foundation",
+                          "vi": "nền tảng học thuật"
                         },
                         {
-                          "en": "increase their motivation",
-                          "vi": "nâng cao động lực"
+                          "en": "adapt to changes",
+                          "vi": "thích nghi với những thay đổi"
                         },
                         {
-                          "en": "commitment to education",
-                          "vi": "sự cam kết đối với việc học"
+                          "en": "the workplace",
+                          "vi": "môi trường làm việc"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "have the freedom",
-                        "vi": "có quyền tự do"
+                        "en": "broad knowledge base",
+                        "vi": "nền tảng kiến thức rộng"
                       },
                       {
-                        "en": "educational path",
-                        "vi": "con đường học tập"
+                        "en": "develop thinking skills",
+                        "vi": "phát triển kỹ năng tư duy"
                       },
                       {
-                        "en": "interests and abilities",
-                        "vi": "sở thích và năng lực"
+                        "en": "various professional fields",
+                        "vi": "nhiều lĩnh vực nghề nghiệp"
                       },
                       {
-                        "en": "different interests",
-                        "vi": "sở thích khác nhau"
+                        "en": "a wide range of subjects",
+                        "vi": "nhiều môn học đa dạng"
                       },
                       {
-                        "en": "long-term career goals",
-                        "vi": "mục tiêu nghề nghiệp dài hạn"
+                        "en": "understand issues",
+                        "vi": "hiểu các vấn đề"
                       },
                       {
-                        "en": "university degrees",
-                        "vi": "bằng đại học"
+                        "en": "from different perspectives",
+                        "vi": "từ nhiều góc độ khác nhau"
                       },
                       {
-                        "en": "extensive academic knowledge",
-                        "vi": "kiến thức học thuật sâu rộng"
+                        "en": "research",
+                        "vi": "nghiên cứu"
                       },
                       {
-                        "en": "perform better",
-                        "vi": "học tập hiệu quả hơn"
+                        "en": "problem-solving",
+                        "vi": "giải quyết vấn đề"
                       },
                       {
-                        "en": "learning path",
-                        "vi": "con đường học tập"
+                        "en": "independent thinking",
+                        "vi": "tư duy độc lập"
                       },
                       {
-                        "en": "matches their abilities",
-                        "vi": "phù hợp với năng lực"
+                        "en": "various occupations",
+                        "vi": "nhiều ngành nghề"
                       },
                       {
-                        "en": "freedom to choose",
-                        "vi": "quyền tự do lựa chọn"
+                        "en": "require",
+                        "vi": "đòi hỏi"
                       },
                       {
-                        "en": "increase their motivation",
-                        "vi": "nâng cao động lực"
+                        "en": "advanced professional knowledge",
+                        "vi": "kiến thức chuyên môn nâng cao"
                       },
                       {
-                        "en": "commitment to education",
-                        "vi": "sự cam kết đối với việc học"
+                        "en": "academic foundation",
+                        "vi": "nền tảng học thuật"
+                      },
+                      {
+                        "en": "adapt to changes",
+                        "vi": "thích nghi với những thay đổi"
+                      },
+                      {
+                        "en": "the workplace",
+                        "vi": "môi trường làm việc"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: CHÊNH LỆCH CHẤT LƯỢNG ĐÀO TẠO VÀ GIÁ TRỊ BẰNG CẤP NGHỀ",
+                    "point_vi": "Sự khác biệt về chất lượng đào tạo và giá trị bằng cấp giữa các cơ sở dạy nghề có thể ảnh hưởng đến khả năng cạnh tranh của học sinh trên thị trường lao động.",
+                    "point_en": "Differences in training quality and qualification recognition among vocational institutions may affect students' competitiveness in the labour market.",
+                    "point_collocations": [
+                      {
+                        "en": "training quality",
+                        "vi": "chất lượng đào tạo"
+                      },
+                      {
+                        "en": "qualification recognition",
+                        "vi": "sự công nhận bằng cấp"
+                      },
+                      {
+                        "en": "competitiveness in the labour market",
+                        "vi": "khả năng cạnh tranh trên thị trường lao động"
+                      }
+                    ],
+                    "evidence_vi": "Một số cơ sở đào tạo có thể thiếu trang thiết bị hiện đại và đội ngũ giảng viên có kinh nghiệm thực tế. Vì vậy, học sinh có thể không được trang bị đầy đủ kỹ năng mà doanh nghiệp yêu cầu. Một số nhà tuyển dụng cũng có thể ưu tiên ứng viên đến từ những cơ sở đào tạo có uy tín. Do đó, học sinh cần cân nhắc kỹ chất lượng của trường trước khi quyết định theo học nghề.",
+                    "evidence_en": "Some institutions may lack modern equipment and instructors with practical experience. As a result, students may not receive all the skills required by employers. Some employers may also prefer candidates from well-established training institutions. Therefore, students need to carefully consider the quality of a school before choosing vocational education.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "institutions",
+                          "vi": "cơ sở đào tạo"
+                        },
+                        {
+                          "en": "modern equipment",
+                          "vi": "trang thiết bị hiện đại"
+                        },
+                        {
+                          "en": "instructors",
+                          "vi": "giảng viên"
+                        },
+                        {
+                          "en": "practical experience",
+                          "vi": "kinh nghiệm thực tế"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "be equipped with",
+                          "vi": "được trang bị"
+                        },
+                        {
+                          "en": "fully",
+                          "vi": "đầy đủ"
+                        },
+                        {
+                          "en": "be required by",
+                          "vi": "được yêu cầu bởi"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "prefer candidates",
+                          "vi": "ưu tiên ứng viên"
+                        },
+                        {
+                          "en": "well-established",
+                          "vi": "có uy tín, được công nhận rộng rãi"
+                        },
+                        {
+                          "en": "training institutions",
+                          "vi": "cơ sở đào tạo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "carefully consider",
+                          "vi": "cân nhắc kỹ"
+                        },
+                        {
+                          "en": "quality of a school",
+                          "vi": "chất lượng của trường"
+                        },
+                        {
+                          "en": "choose vocational education",
+                          "vi": "lựa chọn giáo dục nghề nghiệp"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "training quality",
+                        "vi": "chất lượng đào tạo"
+                      },
+                      {
+                        "en": "qualification recognition",
+                        "vi": "sự công nhận bằng cấp"
+                      },
+                      {
+                        "en": "competitiveness in the labour market",
+                        "vi": "khả năng cạnh tranh trên thị trường lao động"
+                      },
+                      {
+                        "en": "institutions",
+                        "vi": "cơ sở đào tạo"
+                      },
+                      {
+                        "en": "modern equipment",
+                        "vi": "trang thiết bị hiện đại"
+                      },
+                      {
+                        "en": "instructors",
+                        "vi": "giảng viên"
+                      },
+                      {
+                        "en": "practical experience",
+                        "vi": "kinh nghiệm thực tế"
+                      },
+                      {
+                        "en": "be equipped with",
+                        "vi": "được trang bị"
+                      },
+                      {
+                        "en": "fully",
+                        "vi": "đầy đủ"
+                      },
+                      {
+                        "en": "be required by",
+                        "vi": "được yêu cầu bởi"
+                      },
+                      {
+                        "en": "prefer candidates",
+                        "vi": "ưu tiên ứng viên"
+                      },
+                      {
+                        "en": "well-established",
+                        "vi": "có uy tín, được công nhận rộng rãi"
+                      },
+                      {
+                        "en": "training institutions",
+                        "vi": "cơ sở đào tạo"
+                      },
+                      {
+                        "en": "carefully consider",
+                        "vi": "cân nhắc kỹ"
+                      },
+                      {
+                        "en": "quality of a school",
+                        "vi": "chất lượng của trường"
+                      },
+                      {
+                        "en": "choose vocational education",
+                        "vi": "lựa chọn giáo dục nghề nghiệp"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 04: CHỌN NGHỀ QUÁ SỚM DỄ DẪN ĐẾN QUYẾT ĐỊNH KHÔNG PHÙ HỢP LÂU DÀI",
+                    "point_vi": "Việc khuyến khích học sinh lựa chọn một ngành nghề cụ thể quá sớm có thể dẫn đến những quyết định không phù hợp với sở thích và năng lực lâu dài của các em.",
+                    "point_en": "Encouraging students to choose a specific occupation too early may lead to decisions that do not match their long-term interests and abilities.",
+                    "point_collocations": [
+                      {
+                        "en": "choose a specific occupation",
+                        "vi": "chọn một nghề nghiệp cụ thể"
+                      },
+                      {
+                        "en": "lead to decisions",
+                        "vi": "dẫn đến những quyết định"
+                      },
+                      {
+                        "en": "long-term interests and abilities",
+                        "vi": "sở thích và năng lực lâu dài"
+                      }
+                    ],
+                    "evidence_vi": "Ở giai đoạn đầu của quá trình trưởng thành, học sinh vẫn đang khám phá sở thích và điểm mạnh của bản thân. Nếu phải đưa ra quyết định nghề nghiệp khi chưa có đủ thông tin, các em có thể lựa chọn một lĩnh vực không thực sự phù hợp. Việc thay đổi ngành học sau đó có thể khiến các em mất thêm thời gian và chi phí. Vì vậy, học sinh nên có thời gian tìm hiểu nhiều lựa chọn giáo dục trước khi đưa ra quyết định cuối cùng.",
+                    "evidence_en": "During the early stages of adulthood, students are still exploring their interests and personal strengths. If they make career decisions without enough information, they may choose a field that is not truly suitable for them. Changing their field of study later may cost them additional time and money. Therefore, students should have time to explore different educational options before making a final decision.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "early stages",
+                          "vi": "những giai đoạn đầu"
+                        },
+                        {
+                          "en": "explore",
+                          "vi": "khám phá"
+                        },
+                        {
+                          "en": "personal strengths",
+                          "vi": "điểm mạnh cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "career decisions",
+                          "vi": "quyết định nghề nghiệp"
+                        },
+                        {
+                          "en": "without enough information",
+                          "vi": "khi không có đủ thông tin"
+                        },
+                        {
+                          "en": "truly suitable",
+                          "vi": "thực sự phù hợp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "field of study",
+                          "vi": "ngành học"
+                        },
+                        {
+                          "en": "cost somebody",
+                          "vi": "khiến ai mất"
+                        },
+                        {
+                          "en": "additional time and money",
+                          "vi": "thêm thời gian và tiền bạc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "explore different options",
+                          "vi": "tìm hiểu các lựa chọn khác nhau"
+                        },
+                        {
+                          "en": "educational options",
+                          "vi": "các lựa chọn giáo dục"
+                        },
+                        {
+                          "en": "make a final decision",
+                          "vi": "đưa ra quyết định cuối cùng"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "choose a specific occupation",
+                        "vi": "chọn một nghề nghiệp cụ thể"
+                      },
+                      {
+                        "en": "lead to decisions",
+                        "vi": "dẫn đến những quyết định"
+                      },
+                      {
+                        "en": "long-term interests and abilities",
+                        "vi": "sở thích và năng lực lâu dài"
+                      },
+                      {
+                        "en": "early stages",
+                        "vi": "những giai đoạn đầu"
+                      },
+                      {
+                        "en": "explore",
+                        "vi": "khám phá"
+                      },
+                      {
+                        "en": "personal strengths",
+                        "vi": "điểm mạnh cá nhân"
+                      },
+                      {
+                        "en": "career decisions",
+                        "vi": "quyết định nghề nghiệp"
+                      },
+                      {
+                        "en": "without enough information",
+                        "vi": "khi không có đủ thông tin"
+                      },
+                      {
+                        "en": "truly suitable",
+                        "vi": "thực sự phù hợp"
+                      },
+                      {
+                        "en": "field of study",
+                        "vi": "ngành học"
+                      },
+                      {
+                        "en": "cost somebody",
+                        "vi": "khiến ai mất"
+                      },
+                      {
+                        "en": "additional time and money",
+                        "vi": "thêm thời gian và tiền bạc"
+                      },
+                      {
+                        "en": "explore different options",
+                        "vi": "tìm hiểu các lựa chọn khác nhau"
+                      },
+                      {
+                        "en": "educational options",
+                        "vi": "các lựa chọn giáo dục"
+                      },
+                      {
+                        "en": "make a final decision",
+                        "vi": "đưa ra quyết định cuối cùng"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 05: HỆ THỐNG GIÁO DỤC CÂN BẰNG CẦN CẢ HỌC THUẬT VÀ ĐÀO TẠO NGHỀ",
+                    "point_vi": "Một hệ thống giáo dục cân bằng cần duy trì cả chương trình học thuật và đào tạo nghề để đáp ứng nhu cầu nhân lực đa dạng của xã hội.",
+                    "point_en": "A balanced education system needs to maintain both academic programmes and vocational training to meet society's diverse workforce needs.",
+                    "point_collocations": [
+                      {
+                        "en": "balanced education system",
+                        "vi": "hệ thống giáo dục cân bằng"
+                      },
+                      {
+                        "en": "academic programmes and vocational training",
+                        "vi": "chương trình học thuật và đào tạo nghề"
+                      },
+                      {
+                        "en": "diverse workforce needs",
+                        "vi": "nhu cầu nhân lực đa dạng"
+                      }
+                    ],
+                    "evidence_vi": "Các ngành nghề khác nhau đòi hỏi những loại kiến thức và kỹ năng khác nhau. Trong khi một số công việc cần kỹ năng thực hành, những lĩnh vực như y khoa, khoa học và kỹ thuật đòi hỏi nền tảng học thuật vững chắc. Nếu quá nhiều học sinh được hướng đến giáo dục nghề nghiệp, xã hội có thể thiếu những người được đào tạo chuyên sâu trong các lĩnh vực học thuật. Vì vậy, học sinh nên được tiếp cận cả hai con đường giáo dục và tự lựa chọn dựa trên mục tiêu cá nhân.",
+                    "evidence_en": "Different occupations require different types of knowledge and skills. While some jobs require practical skills, fields such as medicine, science, and engineering demand a strong academic foundation. If too many students are directed towards vocational education, society may lack professionals with advanced academic training. Therefore, students should have access to both educational pathways and make choices based on their personal goals.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "different occupations",
+                          "vi": "các nghề nghiệp khác nhau"
+                        },
+                        {
+                          "en": "require",
+                          "vi": "đòi hỏi"
+                        },
+                        {
+                          "en": "types of knowledge",
+                          "vi": "các loại kiến thức"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "practical skills",
+                          "vi": "kỹ năng thực hành"
+                        },
+                        {
+                          "en": "demand",
+                          "vi": "đòi hỏi"
+                        },
+                        {
+                          "en": "a strong academic foundation",
+                          "vi": "nền tảng học thuật vững chắc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "be directed towards",
+                          "vi": "được định hướng đến"
+                        },
+                        {
+                          "en": "lack professionals",
+                          "vi": "thiếu chuyên gia"
+                        },
+                        {
+                          "en": "advanced academic training",
+                          "vi": "đào tạo học thuật chuyên sâu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "have access to",
+                          "vi": "có cơ hội tiếp cận"
+                        },
+                        {
+                          "en": "educational pathways",
+                          "vi": "con đường giáo dục"
+                        },
+                        {
+                          "en": "personal goals",
+                          "vi": "mục tiêu cá nhân"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "balanced education system",
+                        "vi": "hệ thống giáo dục cân bằng"
+                      },
+                      {
+                        "en": "academic programmes and vocational training",
+                        "vi": "chương trình học thuật và đào tạo nghề"
+                      },
+                      {
+                        "en": "diverse workforce needs",
+                        "vi": "nhu cầu nhân lực đa dạng"
+                      },
+                      {
+                        "en": "different occupations",
+                        "vi": "các nghề nghiệp khác nhau"
+                      },
+                      {
+                        "en": "require",
+                        "vi": "đòi hỏi"
+                      },
+                      {
+                        "en": "types of knowledge",
+                        "vi": "các loại kiến thức"
+                      },
+                      {
+                        "en": "practical skills",
+                        "vi": "kỹ năng thực hành"
+                      },
+                      {
+                        "en": "demand",
+                        "vi": "đòi hỏi"
+                      },
+                      {
+                        "en": "a strong academic foundation",
+                        "vi": "nền tảng học thuật vững chắc"
+                      },
+                      {
+                        "en": "be directed towards",
+                        "vi": "được định hướng đến"
+                      },
+                      {
+                        "en": "lack professionals",
+                        "vi": "thiếu chuyên gia"
+                      },
+                      {
+                        "en": "advanced academic training",
+                        "vi": "đào tạo học thuật chuyên sâu"
+                      },
+                      {
+                        "en": "have access to",
+                        "vi": "có cơ hội tiếp cận"
+                      },
+                      {
+                        "en": "educational pathways",
+                        "vi": "con đường giáo dục"
+                      },
+                      {
+                        "en": "personal goals",
+                        "vi": "mục tiêu cá nhân"
                       }
                     ]
                   }
@@ -377690,145 +379114,193 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO ĐỒNG Ý 01: PHÁT TRIỂN CÁC KỸ NĂNG THỰC HÀNH CHO CÔNG VIỆC TƯƠNG LAI",
-                "point_vi": "Trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cần thiết cho công việc trong tương lai.",
+                "title": "LÝ DO ĐỒNG Ý 01: PHÁT TRIỂN KỸ NĂNG THỰC TẾ CHO CÔNG VIỆC TƯƠNG LAI",
+                "point_vi": "Các trường dạy nghề giúp học sinh phát triển những kỹ năng thực tế cần thiết cho công việc trong tương lai.",
                 "point_en": "Vocational schools help students develop practical skills for their future jobs.",
                 "point_collocations": [
                   {
                     "en": "vocational schools",
-                    "vi": "trường dạy nghề"
+                    "vi": "các trường dạy nghề"
                   },
                   {
                     "en": "develop practical skills",
-                    "vi": "phát triển kỹ năng thực hành"
+                    "vi": "phát triển kỹ năng thực tế"
                   },
                   {
                     "en": "future jobs",
                     "vi": "công việc trong tương lai"
                   }
                 ],
-                "evidence_vi": "Sinh viên có thể học cách sử dụng các công cụ và thiết bị chuyên môn. Họ có thể thực hành các nhiệm vụ thực tế trong quá trình đào tạo. Họ có thể tự tin hơn khi bắt đầu đi làm.",
-                "evidence_en": "Students can learn how to use professional tools and equipment. They can practise real tasks during their training. They can become more confident when they start working.",
+                "evidence_vi": "Học sinh có cơ hội thực hành thường xuyên thay vì chỉ học lý thuyết trong lớp. Các em có thể học cách sử dụng máy móc và thiết bị cần thiết trong công việc. Những kỹ năng này giúp học sinh tự tin hơn khi bắt đầu làm việc.",
+                "evidence_en": "Students have opportunities to practise regularly instead of only studying theories in the classroom. They can learn how to use machines and equipment needed for their jobs. These skills help students feel more confident when they start working.",
                 "evidence_collocations": [
+                  [
+                    {
+                      "en": "have opportunities to V",
+                      "vi": "có cơ hội làm gì"
+                    },
+                    {
+                      "en": "practise regularly",
+                      "vi": "thực hành thường xuyên"
+                    },
+                    {
+                      "en": "instead of",
+                      "vi": "thay vì"
+                    },
+                    {
+                      "en": "study theories",
+                      "vi": "học lý thuyết"
+                    }
+                  ],
                   [
                     {
                       "en": "learn how to use",
                       "vi": "học cách sử dụng"
                     },
                     {
-                      "en": "professional tools and equipment",
-                      "vi": "công cụ và thiết bị chuyên môn"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "practise real tasks",
-                      "vi": "thực hành các nhiệm vụ thực tế"
+                      "en": "machines and equipment",
+                      "vi": "máy móc và thiết bị"
                     },
                     {
-                      "en": "during their training",
-                      "vi": "trong quá trình đào tạo"
+                      "en": "be needed for",
+                      "vi": "cần thiết cho"
                     }
                   ],
                   [
                     {
-                      "en": "become more confident",
-                      "vi": "trở nên tự tin hơn"
+                      "en": "these skills",
+                      "vi": "những kỹ năng này"
+                    },
+                    {
+                      "en": "feel confident",
+                      "vi": "cảm thấy tự tin"
                     },
                     {
                       "en": "start working",
-                      "vi": "bắt đầu đi làm"
+                      "vi": "bắt đầu làm việc"
                     }
                   ]
                 ],
                 "collocations": [
                   {
                     "en": "vocational schools",
-                    "vi": "trường dạy nghề"
+                    "vi": "các trường dạy nghề"
                   },
                   {
                     "en": "develop practical skills",
-                    "vi": "phát triển kỹ năng thực hành"
+                    "vi": "phát triển kỹ năng thực tế"
                   },
                   {
                     "en": "future jobs",
                     "vi": "công việc trong tương lai"
                   },
                   {
+                    "en": "have opportunities to V",
+                    "vi": "có cơ hội làm gì"
+                  },
+                  {
+                    "en": "practise regularly",
+                    "vi": "thực hành thường xuyên"
+                  },
+                  {
+                    "en": "instead of",
+                    "vi": "thay vì"
+                  },
+                  {
+                    "en": "study theories",
+                    "vi": "học lý thuyết"
+                  },
+                  {
                     "en": "learn how to use",
                     "vi": "học cách sử dụng"
                   },
                   {
-                    "en": "professional tools and equipment",
-                    "vi": "công cụ và thiết bị chuyên môn"
+                    "en": "machines and equipment",
+                    "vi": "máy móc và thiết bị"
                   },
                   {
-                    "en": "practise real tasks",
-                    "vi": "thực hành các nhiệm vụ thực tế"
+                    "en": "be needed for",
+                    "vi": "cần thiết cho"
                   },
                   {
-                    "en": "during their training",
-                    "vi": "trong quá trình đào tạo"
+                    "en": "these skills",
+                    "vi": "những kỹ năng này"
                   },
                   {
-                    "en": "become more confident",
-                    "vi": "trở nên tự tin hơn"
+                    "en": "feel confident",
+                    "vi": "cảm thấy tự tin"
                   },
                   {
                     "en": "start working",
-                    "vi": "bắt đầu đi làm"
+                    "vi": "bắt đầu làm việc"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CƠ HỘI TÌM KIẾM VIỆC LÀM",
-                "point_vi": "Giáo dục nghề nghiệp có thể cải thiện cơ hội tìm kiếm việc làm của sinh viên.",
-                "point_en": "Vocational education can improve students' employment opportunities.",
+                "title": "LÝ DO ĐỒNG Ý 02: TĂNG CƠ HỘI TÌM ĐƯỢC VIỆC LÀM SAU KHI TỐT NGHIỆP",
+                "point_vi": "Học nghề giúp học sinh có nhiều cơ hội tìm được việc làm hơn sau khi tốt nghiệp.",
+                "point_en": "Vocational education gives students more job opportunities after graduation.",
                 "point_collocations": [
                   {
                     "en": "vocational education",
                     "vi": "giáo dục nghề nghiệp"
                   },
                   {
-                    "en": "employment opportunities",
+                    "en": "job opportunities",
                     "vi": "cơ hội việc làm"
+                  },
+                  {
+                    "en": "after graduation",
+                    "vi": "sau khi tốt nghiệp"
                   }
                 ],
-                "evidence_vi": "Sinh viên có thể học những kỹ năng mà nhà tuyển dụng cần. Họ có thể ứng tuyển vào các công việc trong những ngành nghề cụ thể sau khi tốt nghiệp. Họ có thể tìm được việc làm nhanh hơn nhờ có kinh nghiệm thực hành.",
-                "evidence_en": "Students can learn skills that employers need. They can apply for jobs in specific industries after graduation. They may find jobs more quickly because they have practical experience.",
+                "evidence_vi": "Nhiều công ty cần những nhân viên có kỹ năng chuyên môn trong các lĩnh vực như nấu ăn, sửa chữa và xây dựng. Học sinh có thể ứng tuyển vào những công việc phù hợp với chuyên ngành đã học. Điều này giúp các em có cơ hội tìm được việc làm ngay sau khi hoàn thành khóa học.",
+                "evidence_en": "Many companies need skilled workers in fields such as cooking, repairing, and construction. Students can apply for jobs related to their fields of study. This gives them a chance to find a job soon after completing their courses.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "learn skills",
-                      "vi": "học các kỹ năng"
+                      "en": "skilled workers",
+                      "vi": "lao động có tay nghề"
                     },
                     {
-                      "en": "employers need",
-                      "vi": "nhà tuyển dụng cần"
+                      "en": "fields",
+                      "vi": "lĩnh vực"
+                    },
+                    {
+                      "en": "repairing",
+                      "vi": "sửa chữa"
+                    },
+                    {
+                      "en": "construction",
+                      "vi": "xây dựng"
                     }
                   ],
                   [
                     {
-                      "en": "apply for jobs",
-                      "vi": "ứng tuyển việc làm"
+                      "en": "apply for a job",
+                      "vi": "ứng tuyển công việc"
                     },
                     {
-                      "en": "specific industries",
-                      "vi": "các ngành nghề cụ thể"
+                      "en": "be related to",
+                      "vi": "có liên quan đến"
                     },
                     {
-                      "en": "after graduation",
-                      "vi": "sau khi tốt nghiệp"
+                      "en": "field of study",
+                      "vi": "lĩnh vực học tập"
                     }
                   ],
                   [
                     {
-                      "en": "find jobs more quickly",
-                      "vi": "tìm việc làm nhanh hơn"
+                      "en": "have a chance to V",
+                      "vi": "có cơ hội làm gì"
                     },
                     {
-                      "en": "practical experience",
-                      "vi": "kinh nghiệm thực hành"
+                      "en": "find a job",
+                      "vi": "tìm việc làm"
+                    },
+                    {
+                      "en": "complete a course",
+                      "vi": "hoàn thành khóa học"
                     }
                   ]
                 ],
@@ -377838,64 +379310,84 @@ const ESSAY_DATA = [
                     "vi": "giáo dục nghề nghiệp"
                   },
                   {
-                    "en": "employment opportunities",
+                    "en": "job opportunities",
                     "vi": "cơ hội việc làm"
-                  },
-                  {
-                    "en": "learn skills",
-                    "vi": "học các kỹ năng"
-                  },
-                  {
-                    "en": "employers need",
-                    "vi": "nhà tuyển dụng cần"
-                  },
-                  {
-                    "en": "apply for jobs",
-                    "vi": "ứng tuyển việc làm"
-                  },
-                  {
-                    "en": "specific industries",
-                    "vi": "các ngành nghề cụ thể"
                   },
                   {
                     "en": "after graduation",
                     "vi": "sau khi tốt nghiệp"
                   },
                   {
-                    "en": "find jobs more quickly",
-                    "vi": "tìm việc làm nhanh hơn"
+                    "en": "skilled workers",
+                    "vi": "lao động có tay nghề"
                   },
                   {
-                    "en": "practical experience",
-                    "vi": "kinh nghiệm thực hành"
+                    "en": "fields",
+                    "vi": "lĩnh vực"
+                  },
+                  {
+                    "en": "repairing",
+                    "vi": "sửa chữa"
+                  },
+                  {
+                    "en": "construction",
+                    "vi": "xây dựng"
+                  },
+                  {
+                    "en": "apply for a job",
+                    "vi": "ứng tuyển công việc"
+                  },
+                  {
+                    "en": "be related to",
+                    "vi": "có liên quan đến"
+                  },
+                  {
+                    "en": "field of study",
+                    "vi": "lĩnh vực học tập"
+                  },
+                  {
+                    "en": "have a chance to V",
+                    "vi": "có cơ hội làm gì"
+                  },
+                  {
+                    "en": "find a job",
+                    "vi": "tìm việc làm"
+                  },
+                  {
+                    "en": "complete a course",
+                    "vi": "hoàn thành khóa học"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 03: GIẢM GÁNH NẶNG TÀI CHÍNH CHO SINH VIÊN VÀ GIA ĐÌNH",
-                "point_vi": "Trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình.",
-                "point_en": "Vocational schools can reduce the financial burden on students and their families.",
+                "title": "LÝ DO ĐỒNG Ý 03: TIẾT KIỆM THỜI GIAN VÀ CHI PHÍ HỌC TẬP",
+                "point_vi": "Các trường dạy nghề giúp học sinh tiết kiệm thời gian và chi phí học tập.",
+                "point_en": "Vocational schools help students save time and money on education.",
                 "point_collocations": [
                   {
                     "en": "vocational schools",
-                    "vi": "trường dạy nghề"
+                    "vi": "các trường dạy nghề"
                   },
                   {
-                    "en": "reduce the financial burden",
-                    "vi": "giảm gánh nặng tài chính"
+                    "en": "save time and money",
+                    "vi": "tiết kiệm thời gian và tiền bạc"
+                  },
+                  {
+                    "en": "education",
+                    "vi": "việc học tập, giáo dục"
                   }
                 ],
-                "evidence_vi": "Các khóa học nghề thường mất ít thời gian hơn chương trình đại học. Sinh viên có thể phải trả học phí thấp hơn. Họ có thể bắt đầu kiếm tiền sớm hơn.",
-                "evidence_en": "Vocational courses often take less time than university programmes. Students may pay lower tuition fees. They can start earning money earlier.",
+                "evidence_vi": "Nhiều chương trình nghề có thời gian đào tạo ngắn hơn so với các chương trình đại học. Học sinh có thể hoàn thành khóa học và bắt đầu đi làm sớm hơn. Các em có thể tiết kiệm tiền học phí và giảm gánh nặng tài chính cho gia đình.",
+                "evidence_en": "Many vocational courses are shorter than university programmes. Students can complete their courses and start working earlier. They can save money on tuition fees and reduce the financial burden on their families.",
                 "evidence_collocations": [
                   [
                     {
                       "en": "vocational courses",
-                      "vi": "các khóa học nghề"
+                      "vi": "khóa học nghề"
                     },
                     {
-                      "en": "take less time",
-                      "vi": "mất ít thời gian hơn"
+                      "en": "be shorter than",
+                      "vi": "ngắn hơn"
                     },
                     {
                       "en": "university programmes",
@@ -377904,61 +379396,319 @@ const ESSAY_DATA = [
                   ],
                   [
                     {
-                      "en": "pay lower tuition fees",
-                      "vi": "trả học phí thấp hơn"
+                      "en": "complete a course",
+                      "vi": "hoàn thành khóa học"
                     },
                     {
-                      "en": "tuition fees",
-                      "vi": "học phí"
+                      "en": "start working earlier",
+                      "vi": "bắt đầu làm việc sớm hơn"
+                    },
+                    {
+                      "en": "earn money earlier",
+                      "vi": "kiếm tiền sớm hơn"
                     }
                   ],
                   [
                     {
-                      "en": "start earning money",
-                      "vi": "bắt đầu kiếm tiền"
+                      "en": "save money on",
+                      "vi": "tiết kiệm tiền cho"
                     },
                     {
-                      "en": "earning money earlier",
-                      "vi": "kiếm tiền sớm hơn"
+                      "en": "tuition fees",
+                      "vi": "học phí"
+                    },
+                    {
+                      "en": "financial burden",
+                      "vi": "gánh nặng tài chính"
+                    },
+                    {
+                      "en": "reduce the burden",
+                      "vi": "giảm gánh nặng"
                     }
                   ]
                 ],
                 "collocations": [
                   {
                     "en": "vocational schools",
-                    "vi": "trường dạy nghề"
+                    "vi": "các trường dạy nghề"
                   },
                   {
-                    "en": "reduce the financial burden",
-                    "vi": "giảm gánh nặng tài chính"
+                    "en": "save time and money",
+                    "vi": "tiết kiệm thời gian và tiền bạc"
+                  },
+                  {
+                    "en": "education",
+                    "vi": "việc học tập, giáo dục"
                   },
                   {
                     "en": "vocational courses",
-                    "vi": "các khóa học nghề"
+                    "vi": "khóa học nghề"
                   },
                   {
-                    "en": "take less time",
-                    "vi": "mất ít thời gian hơn"
+                    "en": "be shorter than",
+                    "vi": "ngắn hơn"
                   },
                   {
                     "en": "university programmes",
                     "vi": "chương trình đại học"
                   },
                   {
-                    "en": "pay lower tuition fees",
-                    "vi": "trả học phí thấp hơn"
+                    "en": "complete a course",
+                    "vi": "hoàn thành khóa học"
+                  },
+                  {
+                    "en": "start working earlier",
+                    "vi": "bắt đầu làm việc sớm hơn"
+                  },
+                  {
+                    "en": "earn money earlier",
+                    "vi": "kiếm tiền sớm hơn"
+                  },
+                  {
+                    "en": "save money on",
+                    "vi": "tiết kiệm tiền cho"
                   },
                   {
                     "en": "tuition fees",
                     "vi": "học phí"
                   },
                   {
-                    "en": "start earning money",
-                    "vi": "bắt đầu kiếm tiền"
+                    "en": "financial burden",
+                    "vi": "gánh nặng tài chính"
                   },
                   {
-                    "en": "earning money earlier",
-                    "vi": "kiếm tiền sớm hơn"
+                    "en": "reduce the burden",
+                    "vi": "giảm gánh nặng"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 04: MANG ĐẾN KINH NGHIỆM LÀM VIỆC CÓ GIÁ TRỊ",
+                "point_vi": "Các trường dạy nghề mang đến cho học sinh những kinh nghiệm làm việc có giá trị.",
+                "point_en": "Vocational schools provide students with valuable work experience.",
+                "point_collocations": [
+                  {
+                    "en": "provide somebody with",
+                    "vi": "cung cấp cho ai cái gì"
+                  },
+                  {
+                    "en": "valuable",
+                    "vi": "có giá trị"
+                  },
+                  {
+                    "en": "work experience",
+                    "vi": "kinh nghiệm làm việc"
+                  }
+                ],
+                "evidence_vi": "Một số trường tổ chức các chương trình thực tập tại công ty hoặc nhà máy. Học sinh có thể quan sát cách nhân viên thực hiện công việc hằng ngày. Những trải nghiệm này giúp các em hiểu rõ hơn về môi trường làm việc thực tế.",
+                "evidence_en": "Some schools organise internships at companies or factories. Students can observe how employees do their daily tasks. These experiences help them understand the real working environment better.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "organise internships",
+                      "vi": "tổ chức thực tập"
+                    },
+                    {
+                      "en": "internship programmes",
+                      "vi": "chương trình thực tập"
+                    },
+                    {
+                      "en": "companies or factories",
+                      "vi": "công ty hoặc nhà máy"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "observe",
+                      "vi": "quan sát"
+                    },
+                    {
+                      "en": "employees",
+                      "vi": "nhân viên"
+                    },
+                    {
+                      "en": "daily tasks",
+                      "vi": "công việc hằng ngày"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "experiences",
+                      "vi": "trải nghiệm"
+                    },
+                    {
+                      "en": "understand ... better",
+                      "vi": "hiểu rõ hơn về"
+                    },
+                    {
+                      "en": "real working environment",
+                      "vi": "môi trường làm việc thực tế"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "provide somebody with",
+                    "vi": "cung cấp cho ai cái gì"
+                  },
+                  {
+                    "en": "valuable",
+                    "vi": "có giá trị"
+                  },
+                  {
+                    "en": "work experience",
+                    "vi": "kinh nghiệm làm việc"
+                  },
+                  {
+                    "en": "organise internships",
+                    "vi": "tổ chức thực tập"
+                  },
+                  {
+                    "en": "internship programmes",
+                    "vi": "chương trình thực tập"
+                  },
+                  {
+                    "en": "companies or factories",
+                    "vi": "công ty hoặc nhà máy"
+                  },
+                  {
+                    "en": "observe",
+                    "vi": "quan sát"
+                  },
+                  {
+                    "en": "employees",
+                    "vi": "nhân viên"
+                  },
+                  {
+                    "en": "daily tasks",
+                    "vi": "công việc hằng ngày"
+                  },
+                  {
+                    "en": "experiences",
+                    "vi": "trải nghiệm"
+                  },
+                  {
+                    "en": "understand ... better",
+                    "vi": "hiểu rõ hơn về"
+                  },
+                  {
+                    "en": "real working environment",
+                    "vi": "môi trường làm việc thực tế"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 05: LỰA CHỌN PHÙ HỢP CHO HỌC SINH CÓ NĂNG LỰC VÀ SỞ THÍCH KHÁC NHAU",
+                "point_vi": "Các trường dạy nghề mang đến lựa chọn phù hợp cho những học sinh có năng lực và sở thích khác nhau.",
+                "point_en": "Vocational schools offer suitable choices for students with different abilities and interests.",
+                "point_collocations": [
+                  {
+                    "en": "offer suitable choices",
+                    "vi": "mang đến lựa chọn phù hợp"
+                  },
+                  {
+                    "en": "different abilities",
+                    "vi": "năng lực khác nhau"
+                  },
+                  {
+                    "en": "interests",
+                    "vi": "sở thích"
+                  }
+                ],
+                "evidence_vi": "Không phải học sinh nào cũng yêu thích các môn học mang tính học thuật. Một số em học tốt hơn khi được thực hành và làm việc trực tiếp. Các trường nghề giúp những học sinh này phát huy điểm mạnh của bản thân.",
+                "evidence_en": "Not all students enjoy academic subjects. Some students learn better when they practise and work directly. Vocational schools help these students develop their strengths.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "not all students",
+                      "vi": "không phải tất cả học sinh"
+                    },
+                    {
+                      "en": "enjoy",
+                      "vi": "yêu thích"
+                    },
+                    {
+                      "en": "academic subjects",
+                      "vi": "các môn học thuật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "learn better",
+                      "vi": "học tốt hơn"
+                    },
+                    {
+                      "en": "practise",
+                      "vi": "thực hành"
+                    },
+                    {
+                      "en": "work directly",
+                      "vi": "trực tiếp làm việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "vocational schools",
+                      "vi": "các trường nghề"
+                    },
+                    {
+                      "en": "develop their strengths",
+                      "vi": "phát huy điểm mạnh"
+                    },
+                    {
+                      "en": "personal strengths",
+                      "vi": "thế mạnh cá nhân"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "offer suitable choices",
+                    "vi": "mang đến lựa chọn phù hợp"
+                  },
+                  {
+                    "en": "different abilities",
+                    "vi": "năng lực khác nhau"
+                  },
+                  {
+                    "en": "interests",
+                    "vi": "sở thích"
+                  },
+                  {
+                    "en": "not all students",
+                    "vi": "không phải tất cả học sinh"
+                  },
+                  {
+                    "en": "enjoy",
+                    "vi": "yêu thích"
+                  },
+                  {
+                    "en": "academic subjects",
+                    "vi": "các môn học thuật"
+                  },
+                  {
+                    "en": "learn better",
+                    "vi": "học tốt hơn"
+                  },
+                  {
+                    "en": "practise",
+                    "vi": "thực hành"
+                  },
+                  {
+                    "en": "work directly",
+                    "vi": "trực tiếp làm việc"
+                  },
+                  {
+                    "en": "vocational schools",
+                    "vi": "các trường nghề"
+                  },
+                  {
+                    "en": "develop their strengths",
+                    "vi": "phát huy điểm mạnh"
+                  },
+                  {
+                    "en": "personal strengths",
+                    "vi": "thế mạnh cá nhân"
                   }
                 ]
               }
@@ -377968,329 +379718,747 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO ĐỒNG Ý 01: PHÁT TRIỂN CÁC KỸ NĂNG THỰC HÀNH CHO CÔNG VIỆC TƯƠNG LAI",
-                "point_vi": "Trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cần thiết cho công việc trong tương lai.",
-                "point_en": "Vocational schools help students develop practical skills for their future jobs.",
+                "title": "LÝ DO ĐỒNG Ý 01: TRANG BỊ KỸ NĂNG THỰC HÀNH ÁP DỤNG TRỰC TIẾP VÀO NƠI LÀM VIỆC",
+                "point_vi": "Giáo dục nghề nghiệp cung cấp cho học sinh những kỹ năng thực hành có thể áp dụng trực tiếp vào môi trường làm việc.",
+                "point_en": "Vocational education provides students with practical skills that they can directly apply in the workplace.",
                 "point_collocations": [
                   {
-                    "en": "vocational schools",
-                    "vi": "trường dạy nghề"
+                    "en": "practical skills",
+                    "vi": "kỹ năng thực hành"
                   },
                   {
-                    "en": "develop practical skills",
-                    "vi": "phát triển kỹ năng thực hành"
+                    "en": "directly apply",
+                    "vi": "áp dụng trực tiếp"
                   },
                   {
-                    "en": "future jobs",
-                    "vi": "công việc tương lai"
+                    "en": "in the workplace",
+                    "vi": "trong môi trường làm việc"
                   }
                 ],
-                "evidence_vi": "Sinh viên được đào tạo thực hành trong những ngành nghề cụ thể như nấu ăn, cơ khí và làm tóc. Họ có cơ hội thường xuyên sử dụng các công cụ và thiết bị chuyên môn. Họ có thể thực hành các nhiệm vụ tại nơi làm việc trước khi tham gia thị trường lao động. Họ có thể thích nghi với môi trường làm việc trong tương lai dễ dàng hơn.",
-                "evidence_en": "Students receive practical training in specific occupations, such as cooking, mechanics, and hairdressing. They have opportunities to use professional tools and equipment regularly. They can practise workplace tasks before entering the job market. They can adapt to their future working environments more easily.",
+                "evidence_vi": "Các chương trình đào tạo thường tập trung vào những nhiệm vụ thực tế thay vì chỉ cung cấp kiến thức học thuật. Học sinh có thể sử dụng các công cụ và thiết bị chuyên môn trong quá trình thực hành. Việc thường xuyên thực hiện những nhiệm vụ liên quan đến nghề nghiệp giúp các em hiểu rõ yêu cầu của công việc. Nhờ được chuẩn bị về mặt thực hành, học sinh có thể thích nghi tốt hơn với môi trường làm việc sau khi tốt nghiệp.",
+                "evidence_en": "Training programmes often focus on real job tasks instead of simply providing academic knowledge. Students can gain experience in using professional tools and equipment during practical lessons. Regularly carrying out job-related tasks helps students understand workplace requirements. With practical preparation, students can adapt more easily to the working environment after graduation.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "receive practical training",
-                      "vi": "được đào tạo thực hành"
+                      "en": "training programmes",
+                      "vi": "chương trình đào tạo"
                     },
                     {
-                      "en": "specific occupations",
-                      "vi": "những ngành nghề cụ thể"
+                      "en": "focus on",
+                      "vi": "tập trung vào"
+                    },
+                    {
+                      "en": "real job tasks",
+                      "vi": "nhiệm vụ công việc thực tế"
+                    },
+                    {
+                      "en": "academic knowledge",
+                      "vi": "kiến thức học thuật"
                     }
                   ],
                   [
                     {
-                      "en": "have opportunities",
-                      "vi": "có cơ hội"
+                      "en": "gain experience in",
+                      "vi": "tích lũy kinh nghiệm trong việc"
                     },
                     {
-                      "en": "professional tools and equipment",
-                      "vi": "công cụ và thiết bị chuyên môn"
+                      "en": "professional tools",
+                      "vi": "công cụ chuyên môn"
+                    },
+                    {
+                      "en": "practical lessons",
+                      "vi": "các buổi học thực hành"
                     }
                   ],
                   [
                     {
-                      "en": "practise workplace tasks",
-                      "vi": "thực hành các nhiệm vụ tại nơi làm việc"
+                      "en": "carry out tasks",
+                      "vi": "thực hiện nhiệm vụ"
                     },
                     {
-                      "en": "entering the job market",
-                      "vi": "gia nhập thị trường lao động"
+                      "en": "job-related tasks",
+                      "vi": "nhiệm vụ liên quan đến công việc"
+                    },
+                    {
+                      "en": "workplace requirements",
+                      "vi": "yêu cầu tại nơi làm việc"
                     }
                   ],
                   [
+                    {
+                      "en": "practical preparation",
+                      "vi": "sự chuẩn bị về mặt thực hành"
+                    },
                     {
                       "en": "adapt to",
                       "vi": "thích nghi với"
                     },
                     {
-                      "en": "future working environments",
-                      "vi": "môi trường làm việc trong tương lai"
+                      "en": "working environment",
+                      "vi": "môi trường làm việc"
+                    },
+                    {
+                      "en": "after graduation",
+                      "vi": "sau khi tốt nghiệp"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "vocational schools",
-                    "vi": "trường dạy nghề"
+                    "en": "practical skills",
+                    "vi": "kỹ năng thực hành"
                   },
                   {
-                    "en": "develop practical skills",
-                    "vi": "phát triển kỹ năng thực hành"
+                    "en": "directly apply",
+                    "vi": "áp dụng trực tiếp"
                   },
                   {
-                    "en": "future jobs",
-                    "vi": "công việc tương lai"
+                    "en": "in the workplace",
+                    "vi": "trong môi trường làm việc"
                   },
                   {
-                    "en": "receive practical training",
-                    "vi": "được đào tạo thực hành"
+                    "en": "training programmes",
+                    "vi": "chương trình đào tạo"
                   },
                   {
-                    "en": "specific occupations",
-                    "vi": "những ngành nghề cụ thể"
+                    "en": "focus on",
+                    "vi": "tập trung vào"
                   },
                   {
-                    "en": "have opportunities",
-                    "vi": "có cơ hội"
+                    "en": "real job tasks",
+                    "vi": "nhiệm vụ công việc thực tế"
                   },
                   {
-                    "en": "professional tools and equipment",
-                    "vi": "công cụ và thiết bị chuyên môn"
+                    "en": "academic knowledge",
+                    "vi": "kiến thức học thuật"
                   },
                   {
-                    "en": "practise workplace tasks",
-                    "vi": "thực hành các nhiệm vụ tại nơi làm việc"
+                    "en": "gain experience in",
+                    "vi": "tích lũy kinh nghiệm trong việc"
                   },
                   {
-                    "en": "entering the job market",
-                    "vi": "gia nhập thị trường lao động"
+                    "en": "professional tools",
+                    "vi": "công cụ chuyên môn"
+                  },
+                  {
+                    "en": "practical lessons",
+                    "vi": "các buổi học thực hành"
+                  },
+                  {
+                    "en": "carry out tasks",
+                    "vi": "thực hiện nhiệm vụ"
+                  },
+                  {
+                    "en": "job-related tasks",
+                    "vi": "nhiệm vụ liên quan đến công việc"
+                  },
+                  {
+                    "en": "workplace requirements",
+                    "vi": "yêu cầu tại nơi làm việc"
+                  },
+                  {
+                    "en": "practical preparation",
+                    "vi": "sự chuẩn bị về mặt thực hành"
                   },
                   {
                     "en": "adapt to",
                     "vi": "thích nghi với"
                   },
                   {
-                    "en": "future working environments",
-                    "vi": "môi trường làm việc trong tương lai"
+                    "en": "working environment",
+                    "vi": "môi trường làm việc"
+                  },
+                  {
+                    "en": "after graduation",
+                    "vi": "sau khi tốt nghiệp"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CƠ HỘI TÌM KIẾM VIỆC LÀM",
-                "point_vi": "Giáo dục nghề nghiệp có thể cải thiện cơ hội tìm kiếm việc làm của sinh viên.",
-                "point_en": "Vocational education can improve students' employment opportunities.",
+                "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN TRIỂN VỌNG VIỆC LÀM PHÙ HỢP NHU CẦU TUYỂN DỤNG",
+                "point_vi": "Các chương trình đào tạo nghề có thể cải thiện khả năng tìm việc của học sinh bằng cách trang bị những kỹ năng phù hợp với nhu cầu tuyển dụng.",
+                "point_en": "Vocational programmes can improve students' employment prospects by equipping them with skills that match employers' needs.",
                 "point_collocations": [
                   {
-                    "en": "vocational education",
-                    "vi": "giáo dục nghề nghiệp"
+                    "en": "employment prospects",
+                    "vi": "triển vọng việc làm"
                   },
                   {
-                    "en": "employment opportunities",
-                    "vi": "cơ hội việc làm"
+                    "en": "equip somebody with",
+                    "vi": "trang bị cho ai"
+                  },
+                  {
+                    "en": "match employers' needs",
+                    "vi": "phù hợp với nhu cầu tuyển dụng"
                   }
                 ],
-                "evidence_vi": "Nhiều công ty cần nhân viên có kỹ năng chuyên môn và kỹ thuật. Bằng cấp nghề có thể giúp sinh viên đáp ứng yêu cầu của một số ngành nghề. Kinh nghiệm thực hành có thể giúp hồ sơ xin việc của họ thu hút nhà tuyển dụng hơn. Họ có thể tham gia lực lượng lao động sớm hơn và tích lũy kinh nghiệm chuyên môn sớm hơn.",
-                "evidence_en": "Many companies need workers with specialized technical skills. Vocational qualifications can help students meet the requirements of certain occupations. Practical experience can make their job applications more attractive to employers. They can enter the workforce earlier and gain professional experience sooner.",
+                "evidence_vi": "Nhiều ngành nghề cần nhân viên có kỹ năng thực hành cụ thể, chẳng hạn như điện, cơ khí, chăm sóc sức khỏe và dịch vụ khách sạn. Các khóa học nghề thường được thiết kế dựa trên những yêu cầu thực tế của thị trường lao động. Khi sở hữu những kỹ năng mà nhà tuyển dụng đang tìm kiếm, học sinh có thể trở thành ứng viên cạnh tranh hơn. Vì vậy, các em có thể tiếp cận nhiều vị trí công việc phù hợp và giảm thời gian tìm kiếm việc làm.",
+                "evidence_en": "Many industries require employees with specific practical skills, such as electrical work, mechanics, healthcare, and hospitality. Vocational courses are often designed around the actual requirements of the labour market. When students possess the skills employers are looking for, they can become more competitive candidates. As a result, they can access suitable job positions and spend less time looking for employment.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "need workers",
-                      "vi": "cần người lao động"
+                      "en": "industries",
+                      "vi": "các ngành công nghiệp"
                     },
                     {
-                      "en": "specialized technical skills",
-                      "vi": "kỹ năng kỹ thuật chuyên sâu"
+                      "en": "require employees",
+                      "vi": "cần nhân viên"
+                    },
+                    {
+                      "en": "specific practical skills",
+                      "vi": "kỹ năng thực hành cụ thể"
+                    },
+                    {
+                      "en": "hospitality",
+                      "vi": "ngành dịch vụ khách sạn"
                     }
                   ],
                   [
                     {
-                      "en": "vocational qualifications",
-                      "vi": "bằng cấp nghề"
+                      "en": "be designed around",
+                      "vi": "được thiết kế dựa trên"
                     },
                     {
-                      "en": "meet the requirements",
-                      "vi": "đáp ứng yêu cầu"
+                      "en": "actual requirements",
+                      "vi": "những yêu cầu thực tế"
+                    },
+                    {
+                      "en": "labour market",
+                      "vi": "thị trường lao động"
                     }
                   ],
                   [
                     {
-                      "en": "practical experience",
-                      "vi": "kinh nghiệm thực hành"
+                      "en": "possess skills",
+                      "vi": "sở hữu kỹ năng"
                     },
                     {
-                      "en": "job applications",
-                      "vi": "hồ sơ xin việc"
+                      "en": "employers",
+                      "vi": "nhà tuyển dụng"
                     },
                     {
-                      "en": "attractive to employers",
-                      "vi": "thu hút nhà tuyển dụng"
+                      "en": "competitive candidates",
+                      "vi": "những ứng viên có tính cạnh tranh"
                     }
                   ],
                   [
                     {
-                      "en": "enter the workforce earlier",
-                      "vi": "tham gia lực lượng lao động sớm hơn"
+                      "en": "access job positions",
+                      "vi": "tiếp cận các vị trí việc làm"
                     },
                     {
-                      "en": "gain professional experience",
-                      "vi": "tích lũy kinh nghiệm chuyên môn"
+                      "en": "suitable positions",
+                      "vi": "vị trí phù hợp"
+                    },
+                    {
+                      "en": "look for employment",
+                      "vi": "tìm kiếm việc làm"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "vocational education",
-                    "vi": "giáo dục nghề nghiệp"
+                    "en": "employment prospects",
+                    "vi": "triển vọng việc làm"
                   },
                   {
-                    "en": "employment opportunities",
-                    "vi": "cơ hội việc làm"
+                    "en": "equip somebody with",
+                    "vi": "trang bị cho ai"
                   },
                   {
-                    "en": "need workers",
-                    "vi": "cần người lao động"
+                    "en": "match employers' needs",
+                    "vi": "phù hợp với nhu cầu tuyển dụng"
                   },
                   {
-                    "en": "specialized technical skills",
-                    "vi": "kỹ năng kỹ thuật chuyên sâu"
+                    "en": "industries",
+                    "vi": "các ngành công nghiệp"
                   },
                   {
-                    "en": "vocational qualifications",
-                    "vi": "bằng cấp nghề"
+                    "en": "require employees",
+                    "vi": "cần nhân viên"
                   },
                   {
-                    "en": "meet the requirements",
-                    "vi": "đáp ứng yêu cầu"
+                    "en": "specific practical skills",
+                    "vi": "kỹ năng thực hành cụ thể"
                   },
                   {
-                    "en": "practical experience",
-                    "vi": "kinh nghiệm thực hành"
+                    "en": "hospitality",
+                    "vi": "ngành dịch vụ khách sạn"
                   },
                   {
-                    "en": "job applications",
-                    "vi": "hồ sơ xin việc"
+                    "en": "be designed around",
+                    "vi": "được thiết kế dựa trên"
                   },
                   {
-                    "en": "attractive to employers",
-                    "vi": "thu hút nhà tuyển dụng"
+                    "en": "actual requirements",
+                    "vi": "những yêu cầu thực tế"
                   },
                   {
-                    "en": "enter the workforce earlier",
-                    "vi": "tham gia lực lượng lao động sớm hơn"
+                    "en": "labour market",
+                    "vi": "thị trường lao động"
                   },
                   {
-                    "en": "gain professional experience",
-                    "vi": "tích lũy kinh nghiệm chuyên môn"
+                    "en": "possess skills",
+                    "vi": "sở hữu kỹ năng"
+                  },
+                  {
+                    "en": "employers",
+                    "vi": "nhà tuyển dụng"
+                  },
+                  {
+                    "en": "competitive candidates",
+                    "vi": "những ứng viên có tính cạnh tranh"
+                  },
+                  {
+                    "en": "access job positions",
+                    "vi": "tiếp cận các vị trí việc làm"
+                  },
+                  {
+                    "en": "suitable positions",
+                    "vi": "vị trí phù hợp"
+                  },
+                  {
+                    "en": "look for employment",
+                    "vi": "tìm kiếm việc làm"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 03: GIẢM GÁNH NẶNG TÀI CHÍNH CHO SINH VIÊN VÀ GIA ĐÌNH",
-                "point_vi": "Trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình.",
-                "point_en": "Vocational schools can reduce the financial burden on students and their families.",
+                "title": "LÝ DO ĐỒNG Ý 03: RÚT NGẮN THỜI GIAN ĐÀO TẠO VÀ GIẢM CHI PHÍ HỌC TẬP",
+                "point_vi": "Giáo dục nghề nghiệp có thể giúp học sinh tiết kiệm nguồn lực bằng cách rút ngắn thời gian đào tạo và giảm chi phí học tập.",
+                "point_en": "Vocational education can help students save resources by shortening training periods and reducing educational expenses.",
                 "point_collocations": [
                   {
-                    "en": "vocational schools",
-                    "vi": "trường dạy nghề"
+                    "en": "save resources",
+                    "vi": "tiết kiệm nguồn lực"
                   },
                   {
-                    "en": "reduce the financial burden",
-                    "vi": "giảm gánh nặng tài chính"
+                    "en": "shorten training periods",
+                    "vi": "rút ngắn thời gian đào tạo"
+                  },
+                  {
+                    "en": "reduce educational expenses",
+                    "vi": "giảm chi phí học tập"
                   }
                 ],
-                "evidence_vi": "Nhiều chương trình đào tạo nghề có thời gian học ngắn hơn các khóa học đại học truyền thống. Học phí thấp hơn có thể giảm áp lực tài chính cho các gia đình. Sinh viên có thể tránh dành quá nhiều năm cho giáo dục học thuật. Việc tham gia thị trường lao động sớm hơn giúp họ tự chủ tài chính sớm hơn.",
-                "evidence_en": "Many vocational programmes have shorter training periods than traditional university courses. Lower tuition fees can reduce the financial pressure on families. Students can avoid spending too many years on academic education. An earlier entry into the workforce allows them to become financially independent sooner.",
+                "evidence_vi": "Một số chương trình nghề tập trung vào những kiến thức và kỹ năng cần thiết cho một công việc cụ thể. Nhờ không phải dành nhiều năm cho những môn học không liên quan trực tiếp đến nghề nghiệp, học sinh có thể rút ngắn quá trình đào tạo. Các em cũng có thể giảm chi phí liên quan đến học phí, tài liệu và sinh hoạt trong thời gian học tập. Việc bắt đầu kiếm thu nhập sớm hơn giúp các em tự chủ tài chính và hỗ trợ gia đình.",
+                "evidence_en": "Some vocational programmes concentrate on the knowledge and skills required for a particular occupation. By spending less time on subjects that are not directly connected to their future occupations, students can shorten their training period. They can also reduce expenses related to tuition, learning materials, and living costs during their studies. Starting to earn an income earlier allows them to become financially independent and support their families.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "vocational programmes",
-                      "vi": "chương trình đào tạo nghề"
+                      "en": "concentrate on",
+                      "vi": "tập trung vào"
                     },
                     {
-                      "en": "shorter training periods",
-                      "vi": "thời gian đào tạo ngắn hơn"
+                      "en": "required for",
+                      "vi": "cần thiết cho"
                     },
                     {
-                      "en": "traditional university courses",
-                      "vi": "các khóa học đại học truyền thống"
+                      "en": "particular occupation",
+                      "vi": "nghề nghiệp cụ thể"
                     }
                   ],
                   [
                     {
-                      "en": "lower tuition fees",
-                      "vi": "học phí thấp hơn"
+                      "en": "be directly connected to",
+                      "vi": "có liên quan trực tiếp đến"
                     },
                     {
-                      "en": "reduce the financial pressure",
-                      "vi": "giảm áp lực tài chính"
+                      "en": "future occupations",
+                      "vi": "nghề nghiệp tương lai"
+                    },
+                    {
+                      "en": "shorten the training period",
+                      "vi": "rút ngắn thời gian đào tạo"
                     }
                   ],
                   [
                     {
-                      "en": "too many years",
-                      "vi": "quá nhiều năm"
+                      "en": "expenses related to",
+                      "vi": "chi phí liên quan đến"
                     },
                     {
-                      "en": "academic education",
-                      "vi": "giáo dục học thuật"
+                      "en": "learning materials",
+                      "vi": "tài liệu học tập"
+                    },
+                    {
+                      "en": "living costs",
+                      "vi": "chi phí sinh hoạt"
                     }
                   ],
                   [
                     {
-                      "en": "entry into the workforce",
-                      "vi": "gia nhập thị trường lao động"
+                      "en": "earn an income",
+                      "vi": "kiếm thu nhập"
                     },
                     {
-                      "en": "become financially independent",
-                      "vi": "trở nên tự chủ tài chính"
+                      "en": "financially independent",
+                      "vi": "độc lập về tài chính"
+                    },
+                    {
+                      "en": "support their families",
+                      "vi": "hỗ trợ gia đình"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "vocational schools",
-                    "vi": "trường dạy nghề"
+                    "en": "save resources",
+                    "vi": "tiết kiệm nguồn lực"
                   },
                   {
-                    "en": "reduce the financial burden",
-                    "vi": "giảm gánh nặng tài chính"
+                    "en": "shorten training periods",
+                    "vi": "rút ngắn thời gian đào tạo"
                   },
                   {
-                    "en": "vocational programmes",
-                    "vi": "chương trình đào tạo nghề"
+                    "en": "reduce educational expenses",
+                    "vi": "giảm chi phí học tập"
                   },
                   {
-                    "en": "shorter training periods",
-                    "vi": "thời gian đào tạo ngắn hơn"
+                    "en": "concentrate on",
+                    "vi": "tập trung vào"
                   },
                   {
-                    "en": "traditional university courses",
-                    "vi": "các khóa học đại học truyền thống"
+                    "en": "required for",
+                    "vi": "cần thiết cho"
                   },
                   {
-                    "en": "lower tuition fees",
-                    "vi": "học phí thấp hơn"
+                    "en": "particular occupation",
+                    "vi": "nghề nghiệp cụ thể"
                   },
                   {
-                    "en": "reduce the financial pressure",
-                    "vi": "giảm áp lực tài chính"
+                    "en": "be directly connected to",
+                    "vi": "có liên quan trực tiếp đến"
                   },
                   {
-                    "en": "too many years",
-                    "vi": "quá nhiều năm"
+                    "en": "future occupations",
+                    "vi": "nghề nghiệp tương lai"
                   },
                   {
-                    "en": "academic education",
-                    "vi": "giáo dục học thuật"
+                    "en": "shorten the training period",
+                    "vi": "rút ngắn thời gian đào tạo"
                   },
                   {
-                    "en": "entry into the workforce",
-                    "vi": "gia nhập thị trường lao động"
+                    "en": "expenses related to",
+                    "vi": "chi phí liên quan đến"
                   },
                   {
-                    "en": "become financially independent",
-                    "vi": "trở nên tự chủ tài chính"
+                    "en": "learning materials",
+                    "vi": "tài liệu học tập"
+                  },
+                  {
+                    "en": "living costs",
+                    "vi": "chi phí sinh hoạt"
+                  },
+                  {
+                    "en": "earn an income",
+                    "vi": "kiếm thu nhập"
+                  },
+                  {
+                    "en": "financially independent",
+                    "vi": "độc lập về tài chính"
+                  },
+                  {
+                    "en": "support their families",
+                    "vi": "hỗ trợ gia đình"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 04: KẾT HỢP ĐÀO TẠO VỚI TRẢI NGHIỆM NƠI LÀM VIỆC",
+                "point_vi": "Việc kết hợp đào tạo với trải nghiệm tại nơi làm việc giúp học sinh chuẩn bị tốt hơn cho quá trình chuyển tiếp từ trường học sang công việc.",
+                "point_en": "Combining training with workplace experience helps students prepare more effectively for the transition from education to employment.",
+                "point_collocations": [
+                  {
+                    "en": "workplace experience",
+                    "vi": "trải nghiệm tại nơi làm việc"
+                  },
+                  {
+                    "en": "prepare more effectively",
+                    "vi": "chuẩn bị hiệu quả hơn"
+                  },
+                  {
+                    "en": "transition from education to employment",
+                    "vi": "quá trình chuyển tiếp từ trường học sang công việc"
+                  }
+                ],
+                "evidence_vi": "Thông qua các chương trình thực tập, học sinh có thể làm quen với quy trình làm việc và trách nhiệm của nhân viên. Các em có cơ hội làm việc cùng những người có kinh nghiệm và học hỏi cách giải quyết các vấn đề thực tế. Những trải nghiệm này cũng giúp học sinh phát triển kỹ năng giao tiếp, làm việc nhóm và quản lý thời gian. Nhờ đó, các em có thể bước vào thị trường lao động với sự chuẩn bị tốt hơn và ít bỡ ngỡ hơn.",
+                "evidence_en": "Through internships, students can become familiar with work procedures and employees' responsibilities. They have opportunities to work alongside experienced employees and learn how to deal with practical problems. These experiences also help students develop communication, teamwork, and time-management skills. As a result, they can enter the labour market with better preparation and feel less unfamiliar with workplace expectations.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "through internships",
+                      "vi": "thông qua các chương trình thực tập"
+                    },
+                    {
+                      "en": "become familiar with",
+                      "vi": "làm quen với"
+                    },
+                    {
+                      "en": "work procedures",
+                      "vi": "quy trình làm việc"
+                    },
+                    {
+                      "en": "responsibilities",
+                      "vi": "trách nhiệm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "work alongside",
+                      "vi": "làm việc cùng"
+                    },
+                    {
+                      "en": "experienced employees",
+                      "vi": "nhân viên giàu kinh nghiệm"
+                    },
+                    {
+                      "en": "deal with problems",
+                      "vi": "giải quyết vấn đề"
+                    },
+                    {
+                      "en": "practical problems",
+                      "vi": "vấn đề thực tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
+                    },
+                    {
+                      "en": "teamwork skills",
+                      "vi": "kỹ năng làm việc nhóm"
+                    },
+                    {
+                      "en": "time-management skills",
+                      "vi": "kỹ năng quản lý thời gian"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "enter the labour market",
+                      "vi": "tham gia thị trường lao động"
+                    },
+                    {
+                      "en": "better preparation",
+                      "vi": "sự chuẩn bị tốt hơn"
+                    },
+                    {
+                      "en": "workplace expectations",
+                      "vi": "những yêu cầu tại nơi làm việc"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "workplace experience",
+                    "vi": "trải nghiệm tại nơi làm việc"
+                  },
+                  {
+                    "en": "prepare more effectively",
+                    "vi": "chuẩn bị hiệu quả hơn"
+                  },
+                  {
+                    "en": "transition from education to employment",
+                    "vi": "quá trình chuyển tiếp từ trường học sang công việc"
+                  },
+                  {
+                    "en": "through internships",
+                    "vi": "thông qua các chương trình thực tập"
+                  },
+                  {
+                    "en": "become familiar with",
+                    "vi": "làm quen với"
+                  },
+                  {
+                    "en": "work procedures",
+                    "vi": "quy trình làm việc"
+                  },
+                  {
+                    "en": "responsibilities",
+                    "vi": "trách nhiệm"
+                  },
+                  {
+                    "en": "work alongside",
+                    "vi": "làm việc cùng"
+                  },
+                  {
+                    "en": "experienced employees",
+                    "vi": "nhân viên giàu kinh nghiệm"
+                  },
+                  {
+                    "en": "deal with problems",
+                    "vi": "giải quyết vấn đề"
+                  },
+                  {
+                    "en": "practical problems",
+                    "vi": "vấn đề thực tế"
+                  },
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp"
+                  },
+                  {
+                    "en": "teamwork skills",
+                    "vi": "kỹ năng làm việc nhóm"
+                  },
+                  {
+                    "en": "time-management skills",
+                    "vi": "kỹ năng quản lý thời gian"
+                  },
+                  {
+                    "en": "enter the labour market",
+                    "vi": "tham gia thị trường lao động"
+                  },
+                  {
+                    "en": "better preparation",
+                    "vi": "sự chuẩn bị tốt hơn"
+                  },
+                  {
+                    "en": "workplace expectations",
+                    "vi": "những yêu cầu tại nơi làm việc"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 05: TẠO NHIỀU CON ĐƯỜNG HỌC TẬP PHÙ HỢP NĂNG LỰC VÀ ĐỊNH HƯỚNG",
+                "point_vi": "Giáo dục nghề nghiệp tạo ra nhiều con đường học tập khác nhau, giúp học sinh lựa chọn hướng đi phù hợp với năng lực và định hướng nghề nghiệp của bản thân.",
+                "point_en": "Vocational education creates different learning pathways, and this allows students to choose options that suit their abilities and career goals.",
+                "point_collocations": [
+                  {
+                    "en": "learning pathways",
+                    "vi": "con đường học tập"
+                  },
+                  {
+                    "en": "suit their abilities",
+                    "vi": "phù hợp với năng lực"
+                  },
+                  {
+                    "en": "career goals",
+                    "vi": "mục tiêu nghề nghiệp"
+                  }
+                ],
+                "evidence_vi": "Một số học sinh có thế mạnh về kỹ năng thực hành hơn là nghiên cứu lý thuyết hoặc học các môn học thuật. Các chương trình nghề cho phép những học sinh này phát triển năng lực thông qua các hoạt động phù hợp với sở trường. Các em có thể theo đuổi những nghề nghiệp yêu thích như thiết kế, nấu ăn, làm đẹp hoặc sửa chữa kỹ thuật. Khi được học tập theo đúng sở trường, học sinh có thể duy trì động lực và đạt kết quả tốt hơn.",
+                "evidence_en": "Some students are stronger in practical activities than in theoretical studies or academic subjects. Vocational programmes allow these students to develop their abilities through activities suited to their strengths. They can pursue careers they are interested in, such as design, cooking, beauty services, or technical repair. When students study in areas that match their strengths, they can maintain their motivation and achieve better results.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "be stronger in",
+                      "vi": "có thế mạnh về"
+                    },
+                    {
+                      "en": "practical activities",
+                      "vi": "hoạt động thực hành"
+                    },
+                    {
+                      "en": "theoretical studies",
+                      "vi": "việc học lý thuyết"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "develop their abilities",
+                      "vi": "phát triển năng lực"
+                    },
+                    {
+                      "en": "be suited to",
+                      "vi": "phù hợp với"
+                    },
+                    {
+                      "en": "strengths",
+                      "vi": "sở trường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "pursue a career",
+                      "vi": "theo đuổi nghề nghiệp"
+                    },
+                    {
+                      "en": "be interested in",
+                      "vi": "yêu thích"
+                    },
+                    {
+                      "en": "technical repair",
+                      "vi": "sửa chữa kỹ thuật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "match their strengths",
+                      "vi": "phù hợp với sở trường"
+                    },
+                    {
+                      "en": "maintain motivation",
+                      "vi": "duy trì động lực"
+                    },
+                    {
+                      "en": "achieve better results",
+                      "vi": "đạt kết quả tốt hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "learning pathways",
+                    "vi": "con đường học tập"
+                  },
+                  {
+                    "en": "suit their abilities",
+                    "vi": "phù hợp với năng lực"
+                  },
+                  {
+                    "en": "career goals",
+                    "vi": "mục tiêu nghề nghiệp"
+                  },
+                  {
+                    "en": "be stronger in",
+                    "vi": "có thế mạnh về"
+                  },
+                  {
+                    "en": "practical activities",
+                    "vi": "hoạt động thực hành"
+                  },
+                  {
+                    "en": "theoretical studies",
+                    "vi": "việc học lý thuyết"
+                  },
+                  {
+                    "en": "develop their abilities",
+                    "vi": "phát triển năng lực"
+                  },
+                  {
+                    "en": "be suited to",
+                    "vi": "phù hợp với"
+                  },
+                  {
+                    "en": "strengths",
+                    "vi": "sở trường"
+                  },
+                  {
+                    "en": "pursue a career",
+                    "vi": "theo đuổi nghề nghiệp"
+                  },
+                  {
+                    "en": "be interested in",
+                    "vi": "yêu thích"
+                  },
+                  {
+                    "en": "technical repair",
+                    "vi": "sửa chữa kỹ thuật"
+                  },
+                  {
+                    "en": "match their strengths",
+                    "vi": "phù hợp với sở trường"
+                  },
+                  {
+                    "en": "maintain motivation",
+                    "vi": "duy trì động lực"
+                  },
+                  {
+                    "en": "achieve better results",
+                    "vi": "đạt kết quả tốt hơn"
                   }
                 ]
               }
