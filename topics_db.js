@@ -327621,36 +327621,28 @@ const ESSAY_DATA = [
               {
                 "title": "LÝ DO ĐỒNG Ý 01: ĐIỆN THOẠI GÂY MẤT TẬP TRUNG TRONG GIỜ HỌC",
                 "point_vi": "Điện thoại di động khiến học sinh mất tập trung trong giờ học.",
-                "point_en": "Mobile phones distract primary school students during lessons.",
+                "point_en": "Mobile phones distract students during lessons.",
                 "point_collocations": [
                   {
                     "en": "mobile phones",
                     "vi": "điện thoại di động"
                   },
                   {
-                    "en": "distract somebody",
-                    "vi": "làm ai mất tập trung"
-                  },
-                  {
-                    "en": "primary school students",
-                    "vi": "học sinh tiểu học"
+                    "en": "distract students",
+                    "vi": "làm học sinh mất tập trung"
                   },
                   {
                     "en": "during lessons",
                     "vi": "trong giờ học"
                   }
                 ],
-                "evidence_vi": "Học sinh có thể dành thời gian chơi trò chơi hoặc xem video thay vì chú ý đến bài giảng của giáo viên. Những thông báo từ điện thoại có thể làm gián đoạn quá trình học tập và khiến các em khó tập trung trở lại. Khi không chú ý trong lớp, học sinh có thể bỏ lỡ những kiến thức quan trọng và gặp khó khăn khi làm bài tập.",
-                "evidence_en": "Students may spend time playing online games or watching videos instead of paying attention to the lesson. Phone notifications can interrupt the learning process and make it difficult for students to concentrate again. When students do not pay attention in class, they may miss important information and have difficulty doing their homework.",
+                "evidence_vi": "Học sinh có thể chơi trò chơi hoặc xem video thay vì chú ý nghe giáo viên giảng bài. Những thông báo trên điện thoại có thể làm gián đoạn sự tập trung của các em. Vì không chú ý trong lớp, học sinh có thể bỏ lỡ những kiến thức quan trọng và gặp khó khăn khi làm bài tập.",
+                "evidence_en": "Students may play games or watch videos instead of listening to their teachers. Notifications on mobile phones can interrupt their concentration. Students may miss important information and have difficulty doing their homework because they do not pay attention in class.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "spend time doing something",
-                      "vi": "dành thời gian làm gì"
-                    },
-                    {
-                      "en": "play online games",
-                      "vi": "chơi trò chơi trực tuyến"
+                      "en": "play games",
+                      "vi": "chơi trò chơi"
                     },
                     {
                       "en": "watch videos",
@@ -327661,48 +327653,40 @@ const ESSAY_DATA = [
                       "vi": "thay vì"
                     },
                     {
-                      "en": "pay attention to the lesson",
-                      "vi": "chú ý đến bài học"
+                      "en": "listen to the teacher",
+                      "vi": "nghe giáo viên giảng bài"
                     }
                   ],
                   [
                     {
-                      "en": "phone notifications",
-                      "vi": "thông báo điện thoại"
+                      "en": "notifications",
+                      "vi": "các thông báo"
                     },
                     {
                       "en": "interrupt",
                       "vi": "làm gián đoạn"
                     },
                     {
-                      "en": "the learning process",
-                      "vi": "quá trình học tập"
-                    },
-                    {
-                      "en": "make it difficult for somebody to do something",
-                      "vi": "khiến ai khó làm gì"
-                    },
-                    {
-                      "en": "concentrate again",
-                      "vi": "tập trung trở lại"
+                      "en": "concentration",
+                      "vi": "sự tập trung"
                     }
                   ],
                   [
                     {
-                      "en": "pay attention in class",
-                      "vi": "chú ý trong lớp"
-                    },
-                    {
                       "en": "miss important information",
                       "vi": "bỏ lỡ thông tin quan trọng"
+                    },
+                    {
+                      "en": "pay attention",
+                      "vi": "chú ý"
                     },
                     {
                       "en": "have difficulty doing something",
                       "vi": "gặp khó khăn khi làm gì"
                     },
                     {
-                      "en": "do homework",
-                      "vi": "làm bài tập về nhà"
+                      "en": "homework",
+                      "vi": "bài tập về nhà"
                     }
                   ]
                 ],
@@ -327712,24 +327696,16 @@ const ESSAY_DATA = [
                     "vi": "điện thoại di động"
                   },
                   {
-                    "en": "distract somebody",
-                    "vi": "làm ai mất tập trung"
-                  },
-                  {
-                    "en": "primary school students",
-                    "vi": "học sinh tiểu học"
+                    "en": "distract students",
+                    "vi": "làm học sinh mất tập trung"
                   },
                   {
                     "en": "during lessons",
                     "vi": "trong giờ học"
                   },
                   {
-                    "en": "spend time doing something",
-                    "vi": "dành thời gian làm gì"
-                  },
-                  {
-                    "en": "play online games",
-                    "vi": "chơi trò chơi trực tuyến"
+                    "en": "play games",
+                    "vi": "chơi trò chơi"
                   },
                   {
                     "en": "watch videos",
@@ -327740,90 +327716,78 @@ const ESSAY_DATA = [
                     "vi": "thay vì"
                   },
                   {
-                    "en": "pay attention to the lesson",
-                    "vi": "chú ý đến bài học"
+                    "en": "listen to the teacher",
+                    "vi": "nghe giáo viên giảng bài"
                   },
                   {
-                    "en": "phone notifications",
-                    "vi": "thông báo điện thoại"
+                    "en": "notifications",
+                    "vi": "các thông báo"
                   },
                   {
                     "en": "interrupt",
                     "vi": "làm gián đoạn"
                   },
                   {
-                    "en": "the learning process",
-                    "vi": "quá trình học tập"
-                  },
-                  {
-                    "en": "make it difficult for somebody to do something",
-                    "vi": "khiến ai khó làm gì"
-                  },
-                  {
-                    "en": "concentrate again",
-                    "vi": "tập trung trở lại"
-                  },
-                  {
-                    "en": "pay attention in class",
-                    "vi": "chú ý trong lớp"
+                    "en": "concentration",
+                    "vi": "sự tập trung"
                   },
                   {
                     "en": "miss important information",
                     "vi": "bỏ lỡ thông tin quan trọng"
                   },
                   {
+                    "en": "pay attention",
+                    "vi": "chú ý"
+                  },
+                  {
                     "en": "have difficulty doing something",
                     "vi": "gặp khó khăn khi làm gì"
                   },
                   {
-                    "en": "do homework",
-                    "vi": "làm bài tập về nhà"
+                    "en": "homework",
+                    "vi": "bài tập về nhà"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 02: ẢNH HƯỞNG ĐẾN SỨC KHỎE CỦA TRẺ",
-                "point_vi": "Việc sử dụng điện thoại quá nhiều có thể ảnh hưởng đến sức khỏe của trẻ.",
-                "point_en": "Excessive mobile phone use can negatively affect children's health.",
+                "title": "LÝ DO ĐỒNG Ý 02: ẢNH HƯỞNG ĐẾN SỨC KHỎE CỦA TRẺ EM",
+                "point_vi": "Sử dụng điện thoại quá nhiều có thể ảnh hưởng đến sức khỏe của trẻ em.",
+                "point_en": "Using mobile phones too much can affect children's health.",
                 "point_collocations": [
                   {
-                    "en": "excessive mobile phone use",
-                    "vi": "việc sử dụng điện thoại quá mức"
+                    "en": "use mobile phones too much",
+                    "vi": "sử dụng điện thoại quá nhiều"
                   },
                   {
-                    "en": "negatively affect",
-                    "vi": "ảnh hưởng tiêu cực đến"
+                    "en": "affect",
+                    "vi": "ảnh hưởng đến"
                   },
                   {
                     "en": "children's health",
-                    "vi": "sức khỏe của trẻ"
+                    "vi": "sức khỏe của trẻ em"
                   }
                 ],
-                "evidence_vi": "Nhìn vào màn hình điện thoại trong thời gian dài có thể khiến mắt trẻ bị mỏi. Nếu sử dụng điện thoại thường xuyên, trẻ có thể ít tham gia các hoạt động thể chất như chạy, nhảy hoặc chơi thể thao. Thiếu vận động có thể làm tăng nguy cơ thừa cân và khiến trẻ không phát triển thể chất một cách khỏe mạnh.",
-                "evidence_en": "Looking at a phone screen for a long time can cause eye strain and make children feel tired. If children use mobile phones frequently, they may take part in fewer physical activities, such as running, jumping, or playing sports. A lack of physical activity can increase the risk of becoming overweight and prevent children from developing in a healthy way.",
+                "evidence_vi": "Nhìn vào màn hình điện thoại trong thời gian dài có thể khiến mắt trẻ bị mỏi. Trẻ em có thể dành nhiều thời gian sử dụng điện thoại thay vì tham gia các hoạt động thể chất. Điều này có thể khiến trẻ ít vận động và làm tăng nguy cơ thừa cân.",
+                "evidence_en": "Looking at phone screens for a long time can make children's eyes tired. Children may spend a lot of time using phones instead of taking part in physical activities. This may make children less active and increase the risk of being overweight.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "look at a phone screen",
-                      "vi": "nhìn vào màn hình điện thoại"
+                      "en": "phone screens",
+                      "vi": "màn hình điện thoại"
                     },
                     {
                       "en": "for a long time",
                       "vi": "trong thời gian dài"
                     },
                     {
-                      "en": "cause eye strain",
-                      "vi": "gây mỏi mắt"
-                    },
-                    {
-                      "en": "feel tired",
-                      "vi": "cảm thấy mệt mỏi"
+                      "en": "make someone's eyes tired",
+                      "vi": "khiến mắt ai mỏi"
                     }
                   ],
                   [
                     {
-                      "en": "use mobile phones frequently",
-                      "vi": "sử dụng điện thoại thường xuyên"
+                      "en": "spend time doing something",
+                      "vi": "dành thời gian làm gì"
                     },
                     {
                       "en": "take part in",
@@ -327831,72 +327795,52 @@ const ESSAY_DATA = [
                     },
                     {
                       "en": "physical activities",
-                      "vi": "hoạt động thể chất"
-                    },
-                    {
-                      "en": "running and jumping",
-                      "vi": "chạy và nhảy"
-                    },
-                    {
-                      "en": "play sports",
-                      "vi": "chơi thể thao"
+                      "vi": "các hoạt động thể chất"
                     }
                   ],
                   [
                     {
-                      "en": "a lack of physical activity",
-                      "vi": "sự thiếu hụt hoạt động thể chất"
+                      "en": "less active",
+                      "vi": "ít vận động hơn"
                     },
                     {
                       "en": "increase the risk of",
                       "vi": "làm tăng nguy cơ"
                     },
                     {
-                      "en": "become overweight",
-                      "vi": "trở nên thừa cân"
-                    },
-                    {
-                      "en": "physical development",
-                      "vi": "sự phát triển thể chất"
-                    },
-                    {
-                      "en": "develop in a healthy way",
-                      "vi": "phát triển một cách khỏe mạnh"
+                      "en": "overweight",
+                      "vi": "thừa cân"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "excessive mobile phone use",
-                    "vi": "việc sử dụng điện thoại quá mức"
+                    "en": "use mobile phones too much",
+                    "vi": "sử dụng điện thoại quá nhiều"
                   },
                   {
-                    "en": "negatively affect",
-                    "vi": "ảnh hưởng tiêu cực đến"
+                    "en": "affect",
+                    "vi": "ảnh hưởng đến"
                   },
                   {
                     "en": "children's health",
-                    "vi": "sức khỏe của trẻ"
+                    "vi": "sức khỏe của trẻ em"
                   },
                   {
-                    "en": "look at a phone screen",
-                    "vi": "nhìn vào màn hình điện thoại"
+                    "en": "phone screens",
+                    "vi": "màn hình điện thoại"
                   },
                   {
                     "en": "for a long time",
                     "vi": "trong thời gian dài"
                   },
                   {
-                    "en": "cause eye strain",
-                    "vi": "gây mỏi mắt"
+                    "en": "make someone's eyes tired",
+                    "vi": "khiến mắt ai mỏi"
                   },
                   {
-                    "en": "feel tired",
-                    "vi": "cảm thấy mệt mỏi"
-                  },
-                  {
-                    "en": "use mobile phones frequently",
-                    "vi": "sử dụng điện thoại thường xuyên"
+                    "en": "spend time doing something",
+                    "vi": "dành thời gian làm gì"
                   },
                   {
                     "en": "take part in",
@@ -327904,63 +327848,47 @@ const ESSAY_DATA = [
                   },
                   {
                     "en": "physical activities",
-                    "vi": "hoạt động thể chất"
+                    "vi": "các hoạt động thể chất"
                   },
                   {
-                    "en": "running and jumping",
-                    "vi": "chạy và nhảy"
-                  },
-                  {
-                    "en": "play sports",
-                    "vi": "chơi thể thao"
-                  },
-                  {
-                    "en": "a lack of physical activity",
-                    "vi": "sự thiếu hụt hoạt động thể chất"
+                    "en": "less active",
+                    "vi": "ít vận động hơn"
                   },
                   {
                     "en": "increase the risk of",
                     "vi": "làm tăng nguy cơ"
                   },
                   {
-                    "en": "become overweight",
-                    "vi": "trở nên thừa cân"
-                  },
-                  {
-                    "en": "physical development",
-                    "vi": "sự phát triển thể chất"
-                  },
-                  {
-                    "en": "develop in a healthy way",
-                    "vi": "phát triển một cách khỏe mạnh"
+                    "en": "overweight",
+                    "vi": "thừa cân"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 03: LÀM GIẢM SỰ TƯƠNG TÁC TRỰC TIẾP GIỮA HỌC SINH",
-                "point_vi": "Điện thoại có thể làm giảm sự tương tác trực tiếp giữa học sinh.",
-                "point_en": "Mobile phones can reduce face-to-face interaction among students.",
+                "title": "LÝ DO ĐỒNG Ý 03: LÀM GIẢM CƠ HỘI GIAO TIẾP TRỰC TIẾP",
+                "point_vi": "Điện thoại làm giảm cơ hội giao tiếp trực tiếp của học sinh.",
+                "point_en": "Mobile phones reduce students' opportunities for face-to-face communication.",
                 "point_collocations": [
                   {
                     "en": "reduce",
                     "vi": "làm giảm"
                   },
                   {
-                    "en": "face-to-face interaction",
-                    "vi": "sự tương tác trực tiếp"
+                    "en": "opportunities for",
+                    "vi": "cơ hội cho"
                   },
                   {
-                    "en": "among students",
-                    "vi": "giữa học sinh"
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp"
                   }
                 ],
-                "evidence_vi": "Một số học sinh có thể dành thời gian sử dụng điện thoại thay vì trò chuyện với bạn bè trong giờ giải lao. Khi ít giao tiếp trực tiếp, các em có ít cơ hội luyện tập cách diễn đạt suy nghĩ và cảm xúc của mình. Điều này có thể khiến trẻ gặp khó khăn trong việc kết bạn và xây dựng các mối quan hệ tốt với bạn cùng lớp.",
-                "evidence_en": "Some students may spend time using mobile phones instead of talking to friends during breaks. When children have less face-to-face communication, they have fewer opportunities to practise expressing their thoughts and feelings. This can cause children to have difficulty making friends and building good relationships with their classmates.",
+                "evidence_vi": "Một số học sinh có thể sử dụng điện thoại trong giờ nghỉ thay vì trò chuyện với bạn bè. Các em sẽ có ít cơ hội chia sẻ suy nghĩ và cảm xúc với những người xung quanh. Vì vậy, trẻ có thể gặp khó khăn trong việc kết bạn và xây dựng các mối quan hệ tốt.",
+                "evidence_en": "Some students may use their phones during breaks instead of talking to their friends. They will have fewer opportunities to share their thoughts and feelings with people around them. As a result, children may find it difficult to make friends and build good relationships.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "spend time using mobile phones",
-                      "vi": "dành thời gian sử dụng điện thoại"
+                      "en": "during breaks",
+                      "vi": "trong giờ giải lao"
                     },
                     {
                       "en": "instead of",
@@ -327969,46 +327897,38 @@ const ESSAY_DATA = [
                     {
                       "en": "talk to friends",
                       "vi": "trò chuyện với bạn bè"
-                    },
-                    {
-                      "en": "during breaks",
-                      "vi": "trong giờ giải lao"
                     }
                   ],
                   [
                     {
-                      "en": "have less face-to-face communication",
-                      "vi": "ít giao tiếp trực tiếp hơn"
+                      "en": "have fewer opportunities",
+                      "vi": "có ít cơ hội hơn"
                     },
                     {
-                      "en": "have fewer opportunities to",
-                      "vi": "có ít cơ hội để"
+                      "en": "share thoughts and feelings",
+                      "vi": "chia sẻ suy nghĩ và cảm xúc"
                     },
                     {
-                      "en": "practise expressing",
-                      "vi": "luyện tập diễn đạt"
-                    },
-                    {
-                      "en": "thoughts and feelings",
-                      "vi": "suy nghĩ và cảm xúc"
+                      "en": "people around them",
+                      "vi": "những người xung quanh"
                     }
                   ],
                   [
                     {
-                      "en": "have difficulty doing something",
-                      "vi": "gặp khó khăn khi làm gì"
+                      "en": "as a result",
+                      "vi": "kết quả là"
+                    },
+                    {
+                      "en": "find it difficult to",
+                      "vi": "cảm thấy khó khăn khi"
                     },
                     {
                       "en": "make friends",
                       "vi": "kết bạn"
                     },
                     {
-                      "en": "build good relationships",
-                      "vi": "xây dựng các mối quan hệ tốt"
-                    },
-                    {
-                      "en": "classmates",
-                      "vi": "bạn cùng lớp"
+                      "en": "build relationships",
+                      "vi": "xây dựng các mối quan hệ"
                     }
                   ]
                 ],
@@ -328018,16 +327938,16 @@ const ESSAY_DATA = [
                     "vi": "làm giảm"
                   },
                   {
-                    "en": "face-to-face interaction",
-                    "vi": "sự tương tác trực tiếp"
+                    "en": "opportunities for",
+                    "vi": "cơ hội cho"
                   },
                   {
-                    "en": "among students",
-                    "vi": "giữa học sinh"
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp"
                   },
                   {
-                    "en": "spend time using mobile phones",
-                    "vi": "dành thời gian sử dụng điện thoại"
+                    "en": "during breaks",
+                    "vi": "trong giờ giải lao"
                   },
                   {
                     "en": "instead of",
@@ -328038,40 +327958,32 @@ const ESSAY_DATA = [
                     "vi": "trò chuyện với bạn bè"
                   },
                   {
-                    "en": "during breaks",
-                    "vi": "trong giờ giải lao"
+                    "en": "have fewer opportunities",
+                    "vi": "có ít cơ hội hơn"
                   },
                   {
-                    "en": "have less face-to-face communication",
-                    "vi": "ít giao tiếp trực tiếp hơn"
+                    "en": "share thoughts and feelings",
+                    "vi": "chia sẻ suy nghĩ và cảm xúc"
                   },
                   {
-                    "en": "have fewer opportunities to",
-                    "vi": "có ít cơ hội để"
+                    "en": "people around them",
+                    "vi": "những người xung quanh"
                   },
                   {
-                    "en": "practise expressing",
-                    "vi": "luyện tập diễn đạt"
+                    "en": "as a result",
+                    "vi": "kết quả là"
                   },
                   {
-                    "en": "thoughts and feelings",
-                    "vi": "suy nghĩ và cảm xúc"
-                  },
-                  {
-                    "en": "have difficulty doing something",
-                    "vi": "gặp khó khăn khi làm gì"
+                    "en": "find it difficult to",
+                    "vi": "cảm thấy khó khăn khi"
                   },
                   {
                     "en": "make friends",
                     "vi": "kết bạn"
                   },
                   {
-                    "en": "build good relationships",
-                    "vi": "xây dựng các mối quan hệ tốt"
-                  },
-                  {
-                    "en": "classmates",
-                    "vi": "bạn cùng lớp"
+                    "en": "build relationships",
+                    "vi": "xây dựng các mối quan hệ"
                   }
                 ]
               },
@@ -328085,73 +327997,57 @@ const ESSAY_DATA = [
                     "vi": "học sinh tiểu học"
                   },
                   {
-                    "en": "be mature enough to",
+                    "en": "mature enough to",
                     "vi": "đủ trưởng thành để"
                   },
                   {
                     "en": "use mobile phones responsibly",
-                    "vi": "sử dụng điện thoại có trách nhiệm"
+                    "vi": "sử dụng điện thoại một cách có trách nhiệm"
                   }
                 ],
-                "evidence_vi": "Trẻ nhỏ thường chưa biết cách kiểm soát thời gian sử dụng điện thoại và dễ dành quá nhiều thời gian cho các ứng dụng giải trí. Các em cũng có thể truy cập những nội dung không phù hợp với độ tuổi của mình. Vì vậy, việc hạn chế sử dụng điện thoại ở trường có thể giúp bảo vệ trẻ khỏi những rủi ro không cần thiết.",
-                "evidence_en": "Young children often do not know how to control screen time and easily spend too much time on entertainment applications. They may also access inappropriate online content instead of content suitable for their age. Therefore, limiting mobile phone use at school can protect children from unnecessary risks and keep them safe.",
+                "evidence_vi": "Các em có thể chưa biết cách kiểm soát thời gian sử dụng điện thoại. Trẻ có thể vô tình tiếp cận những nội dung không phù hợp với lứa tuổi. Vì vậy, việc cấm sử dụng điện thoại ở trường có thể giúp bảo vệ trẻ khỏi những rủi ro trên Internet.",
+                "evidence_en": "They may not know how to control the time they spend using mobile phones. Children may accidentally access content that is not suitable for their age. Therefore, banning mobile phones at school can help protect children from online risks.",
                 "evidence_collocations": [
                   [
-                    {
-                      "en": "young children",
-                      "vi": "trẻ nhỏ"
-                    },
                     {
                       "en": "know how to",
                       "vi": "biết cách"
                     },
                     {
-                      "en": "control screen time",
-                      "vi": "kiểm soát thời gian sử dụng màn hình"
+                      "en": "control",
+                      "vi": "kiểm soát"
                     },
                     {
-                      "en": "spend too much time on",
-                      "vi": "dành quá nhiều thời gian cho"
-                    },
-                    {
-                      "en": "entertainment applications",
-                      "vi": "ứng dụng giải trí"
+                      "en": "spend time doing something",
+                      "vi": "dành thời gian làm gì"
                     }
                   ],
                   [
                     {
-                      "en": "access",
-                      "vi": "truy cập"
+                      "en": "accidentally",
+                      "vi": "vô tình"
                     },
                     {
-                      "en": "inappropriate content",
-                      "vi": "nội dung không phù hợp"
+                      "en": "access content",
+                      "vi": "tiếp cận nội dung"
                     },
                     {
-                      "en": "content suitable for their age",
-                      "vi": "nội dung phù hợp với độ tuổi"
-                    },
-                    {
-                      "en": "online content",
-                      "vi": "nội dung trực tuyến"
+                      "en": "suitable for their age",
+                      "vi": "phù hợp với độ tuổi"
                     }
                   ],
                   [
                     {
-                      "en": "limit mobile phone use",
-                      "vi": "hạn chế việc sử dụng điện thoại"
+                      "en": "ban",
+                      "vi": "cấm"
                     },
                     {
-                      "en": "protect somebody from",
-                      "vi": "bảo vệ ai khỏi"
+                      "en": "protect someone from something",
+                      "vi": "bảo vệ ai khỏi điều gì"
                     },
                     {
-                      "en": "unnecessary risks",
-                      "vi": "những rủi ro không cần thiết"
-                    },
-                    {
-                      "en": "keep children safe",
-                      "vi": "giữ an toàn cho trẻ"
+                      "en": "online risks",
+                      "vi": "những rủi ro trên Internet"
                     }
                   ]
                 ],
@@ -328161,211 +328057,171 @@ const ESSAY_DATA = [
                     "vi": "học sinh tiểu học"
                   },
                   {
-                    "en": "be mature enough to",
+                    "en": "mature enough to",
                     "vi": "đủ trưởng thành để"
                   },
                   {
                     "en": "use mobile phones responsibly",
-                    "vi": "sử dụng điện thoại có trách nhiệm"
-                  },
-                  {
-                    "en": "young children",
-                    "vi": "trẻ nhỏ"
+                    "vi": "sử dụng điện thoại một cách có trách nhiệm"
                   },
                   {
                     "en": "know how to",
                     "vi": "biết cách"
                   },
                   {
-                    "en": "control screen time",
-                    "vi": "kiểm soát thời gian sử dụng màn hình"
-                  },
-                  {
-                    "en": "spend too much time on",
-                    "vi": "dành quá nhiều thời gian cho"
-                  },
-                  {
-                    "en": "entertainment applications",
-                    "vi": "ứng dụng giải trí"
-                  },
-                  {
-                    "en": "access",
-                    "vi": "truy cập"
-                  },
-                  {
-                    "en": "inappropriate content",
-                    "vi": "nội dung không phù hợp"
-                  },
-                  {
-                    "en": "content suitable for their age",
-                    "vi": "nội dung phù hợp với độ tuổi"
-                  },
-                  {
-                    "en": "online content",
-                    "vi": "nội dung trực tuyến"
-                  },
-                  {
-                    "en": "limit mobile phone use",
-                    "vi": "hạn chế việc sử dụng điện thoại"
-                  },
-                  {
-                    "en": "protect somebody from",
-                    "vi": "bảo vệ ai khỏi"
-                  },
-                  {
-                    "en": "unnecessary risks",
-                    "vi": "những rủi ro không cần thiết"
-                  },
-                  {
-                    "en": "keep children safe",
-                    "vi": "giữ an toàn cho trẻ"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO ĐỒNG Ý 05: GIÚP GIÁO VIÊN QUẢN LÝ LỚP HỌC HIỆU QUẢ HƠN",
-                "point_vi": "Lệnh cấm giúp giáo viên quản lý lớp học hiệu quả hơn.",
-                "point_en": "A ban on mobile phones helps teachers manage their classrooms more effectively.",
-                "point_collocations": [
-                  {
-                    "en": "a ban on mobile phones",
-                    "vi": "lệnh cấm điện thoại di động"
-                  },
-                  {
-                    "en": "manage their classrooms",
-                    "vi": "quản lý lớp học"
-                  },
-                  {
-                    "en": "more effectively",
-                    "vi": "hiệu quả hơn"
-                  }
-                ],
-                "evidence_vi": "Giáo viên không phải dành quá nhiều thời gian nhắc nhở học sinh ngừng sử dụng điện thoại trong giờ học. Nhờ đó, họ có thể tập trung hơn vào việc giảng dạy và hỗ trợ những học sinh cần giúp đỡ. Các quy định rõ ràng về điện thoại cũng giúp tạo ra một môi trường học tập nghiêm túc và có trật tự hơn.",
-                "evidence_en": "Teachers do not have to spend too much time reminding students to stop using mobile phones during lessons. As a result, they can focus on teaching and provide support for students in need of help. Clear rules about mobile phones also help create a serious and orderly learning environment with good classroom discipline.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "spend time doing something",
-                      "vi": "dành thời gian làm gì"
-                    },
-                    {
-                      "en": "remind somebody to do something",
-                      "vi": "nhắc nhở ai làm gì"
-                    },
-                    {
-                      "en": "stop using mobile phones",
-                      "vi": "ngừng sử dụng điện thoại"
-                    },
-                    {
-                      "en": "during lessons",
-                      "vi": "trong giờ học"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "as a result",
-                      "vi": "kết quả là"
-                    },
-                    {
-                      "en": "focus on teaching",
-                      "vi": "tập trung vào việc giảng dạy"
-                    },
-                    {
-                      "en": "provide support",
-                      "vi": "cung cấp sự hỗ trợ"
-                    },
-                    {
-                      "en": "students in need of help",
-                      "vi": "học sinh cần giúp đỡ"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "clear rules",
-                      "vi": "các quy định rõ ràng"
-                    },
-                    {
-                      "en": "create an environment",
-                      "vi": "tạo ra một môi trường"
-                    },
-                    {
-                      "en": "serious learning environment",
-                      "vi": "môi trường học tập nghiêm túc"
-                    },
-                    {
-                      "en": "orderly",
-                      "vi": "có trật tự"
-                    },
-                    {
-                      "en": "classroom discipline",
-                      "vi": "kỷ luật lớp học"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "a ban on mobile phones",
-                    "vi": "lệnh cấm điện thoại di động"
-                  },
-                  {
-                    "en": "manage their classrooms",
-                    "vi": "quản lý lớp học"
-                  },
-                  {
-                    "en": "more effectively",
-                    "vi": "hiệu quả hơn"
+                    "en": "control",
+                    "vi": "kiểm soát"
                   },
                   {
                     "en": "spend time doing something",
                     "vi": "dành thời gian làm gì"
                   },
                   {
-                    "en": "remind somebody to do something",
+                    "en": "accidentally",
+                    "vi": "vô tình"
+                  },
+                  {
+                    "en": "access content",
+                    "vi": "tiếp cận nội dung"
+                  },
+                  {
+                    "en": "suitable for their age",
+                    "vi": "phù hợp với độ tuổi"
+                  },
+                  {
+                    "en": "ban",
+                    "vi": "cấm"
+                  },
+                  {
+                    "en": "protect someone from something",
+                    "vi": "bảo vệ ai khỏi điều gì"
+                  },
+                  {
+                    "en": "online risks",
+                    "vi": "những rủi ro trên Internet"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 05: GIÚP GIÁO VIÊN QUẢN LÝ LỚP HỌC DỄ DÀNG HƠN",
+                "point_vi": "Việc cấm điện thoại giúp giáo viên quản lý lớp học dễ dàng hơn.",
+                "point_en": "Banning mobile phones helps teachers manage their classes more easily.",
+                "point_collocations": [
+                  {
+                    "en": "banning mobile phones",
+                    "vi": "việc cấm điện thoại"
+                  },
+                  {
+                    "en": "manage their classes",
+                    "vi": "quản lý lớp học"
+                  },
+                  {
+                    "en": "more easily",
+                    "vi": "dễ dàng hơn"
+                  }
+                ],
+                "evidence_vi": "Giáo viên sẽ không phải thường xuyên nhắc nhở học sinh ngừng sử dụng điện thoại. Nhờ đó, giáo viên có thể dành nhiều thời gian hơn cho việc giảng dạy và hỗ trợ học sinh. Những quy định rõ ràng về điện thoại cũng giúp tạo ra môi trường học tập nghiêm túc hơn.",
+                "evidence_en": "Teachers will not have to remind students to stop using their phones frequently. As a result, teachers can spend more time teaching and supporting their students. Clear rules about mobile phones can also create a more serious learning environment.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "remind someone to do something",
+                      "vi": "nhắc nhở ai làm gì"
+                    },
+                    {
+                      "en": "stop doing something",
+                      "vi": "ngừng làm gì"
+                    },
+                    {
+                      "en": "frequently",
+                      "vi": "thường xuyên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "as a result",
+                      "vi": "nhờ đó"
+                    },
+                    {
+                      "en": "spend time doing something",
+                      "vi": "dành thời gian làm gì"
+                    },
+                    {
+                      "en": "support students",
+                      "vi": "hỗ trợ học sinh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "clear rules",
+                      "vi": "những quy định rõ ràng"
+                    },
+                    {
+                      "en": "create an environment",
+                      "vi": "tạo ra môi trường"
+                    },
+                    {
+                      "en": "learning environment",
+                      "vi": "môi trường học tập"
+                    },
+                    {
+                      "en": "serious",
+                      "vi": "nghiêm túc"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "banning mobile phones",
+                    "vi": "việc cấm điện thoại"
+                  },
+                  {
+                    "en": "manage their classes",
+                    "vi": "quản lý lớp học"
+                  },
+                  {
+                    "en": "more easily",
+                    "vi": "dễ dàng hơn"
+                  },
+                  {
+                    "en": "remind someone to do something",
                     "vi": "nhắc nhở ai làm gì"
                   },
                   {
-                    "en": "stop using mobile phones",
-                    "vi": "ngừng sử dụng điện thoại"
+                    "en": "stop doing something",
+                    "vi": "ngừng làm gì"
                   },
                   {
-                    "en": "during lessons",
-                    "vi": "trong giờ học"
+                    "en": "frequently",
+                    "vi": "thường xuyên"
                   },
                   {
                     "en": "as a result",
-                    "vi": "kết quả là"
+                    "vi": "nhờ đó"
                   },
                   {
-                    "en": "focus on teaching",
-                    "vi": "tập trung vào việc giảng dạy"
+                    "en": "spend time doing something",
+                    "vi": "dành thời gian làm gì"
                   },
                   {
-                    "en": "provide support",
-                    "vi": "cung cấp sự hỗ trợ"
-                  },
-                  {
-                    "en": "students in need of help",
-                    "vi": "học sinh cần giúp đỡ"
+                    "en": "support students",
+                    "vi": "hỗ trợ học sinh"
                   },
                   {
                     "en": "clear rules",
-                    "vi": "các quy định rõ ràng"
+                    "vi": "những quy định rõ ràng"
                   },
                   {
                     "en": "create an environment",
-                    "vi": "tạo ra một môi trường"
+                    "vi": "tạo ra môi trường"
                   },
                   {
-                    "en": "serious learning environment",
-                    "vi": "môi trường học tập nghiêm túc"
+                    "en": "learning environment",
+                    "vi": "môi trường học tập"
                   },
                   {
-                    "en": "orderly",
-                    "vi": "có trật tự"
-                  },
-                  {
-                    "en": "classroom discipline",
-                    "vi": "kỷ luật lớp học"
+                    "en": "serious",
+                    "vi": "nghiêm túc"
                   }
                 ]
               }
@@ -328375,321 +328231,249 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO ĐỒNG Ý 01: ĐIỆN THOẠI GÂY MẤT TẬP TRUNG TRONG GIỜ HỌC",
-                "point_vi": "Điện thoại di động khiến học sinh mất tập trung trong giờ học.",
-                "point_en": "Mobile phones distract primary school students during lessons.",
+                "title": "LÝ DO ĐỒNG Ý 01: LÀM GIÁN ĐOẠN QUÁ TRÌNH HỌC TẬP VÀ ẢNH HƯỞNG KẾT QUẢ HỌC TẬP",
+                "point_vi": "Điện thoại di động làm gián đoạn quá trình học tập và ảnh hưởng đến kết quả học tập của học sinh.",
+                "point_en": "Mobile phones disrupt the learning process and affect students' academic performance.",
                 "point_collocations": [
                   {
-                    "en": "mobile phones",
-                    "vi": "điện thoại di động"
+                    "en": "disrupt the learning process",
+                    "vi": "làm gián đoạn quá trình học tập"
                   },
                   {
-                    "en": "distract somebody",
-                    "vi": "làm ai mất tập trung"
-                  },
-                  {
-                    "en": "primary school students",
-                    "vi": "học sinh tiểu học"
-                  },
-                  {
-                    "en": "during lessons",
-                    "vi": "trong giờ học"
+                    "en": "academic performance",
+                    "vi": "kết quả học tập"
                   }
                 ],
-                "evidence_vi": "Trò chơi, video và các ứng dụng giải trí trên điện thoại có thể thu hút sự chú ý của trẻ hơn những hoạt động học tập trên lớp. Việc thường xuyên kiểm tra điện thoại khiến học sinh khó duy trì sự tập trung trong các nhiệm vụ đòi hỏi sự chú ý liên tục. Khi bị phân tâm bởi thiết bị cá nhân, các em có thể không theo kịp hướng dẫn của giáo viên và không hiểu đầy đủ nội dung bài học. Về lâu dài, thói quen sử dụng điện thoại trong lớp có thể làm giảm hiệu quả học tập và ảnh hưởng đến kết quả học tập của các em.",
-                "evidence_en": "Games, videos, and entertainment applications on phones can attract children's attention because they are often more attractive than classroom learning activities. Frequently checking their phones makes it hard for students to maintain concentration on learning tasks that require continuous attention. When students are distracted by personal devices, they may fail to follow the teacher's instructions, keep up with the class, and fully understand the lesson. In the long term, developing a habit of using phones in class can reduce learning effectiveness and negatively affect academic performance.",
+                "evidence_vi": "Các ứng dụng giải trí như trò chơi và mạng xã hội có thể thu hút sự chú ý của học sinh, khiến các em khó tập trung vào bài học. Việc thường xuyên kiểm tra điện thoại có thể phá vỡ khả năng tập trung liên tục của trẻ trong quá trình tiếp thu kiến thức. Khi bị phân tâm, học sinh có thể không theo kịp hướng dẫn của giáo viên và không hiểu đầy đủ nội dung bài học. Nếu tình trạng này diễn ra thường xuyên, kết quả học tập của các em có thể bị ảnh hưởng tiêu cực.",
+                "evidence_en": "Entertainment applications such as games and social media can attract students' attention and make it difficult for them to concentrate on their lessons. Frequently checking mobile phones can interrupt children's ability to concentrate continuously while learning. When students are distracted, they may fail to follow their teachers' instructions and understand the lesson fully. If this happens regularly, students' academic performance may be negatively affected.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "games and entertainment applications",
-                      "vi": "trò chơi và ứng dụng giải trí"
+                      "en": "entertainment applications",
+                      "vi": "các ứng dụng giải trí"
+                    },
+                    {
+                      "en": "social media",
+                      "vi": "mạng xã hội"
                     },
                     {
                       "en": "attract someone's attention",
                       "vi": "thu hút sự chú ý của ai"
                     },
                     {
-                      "en": "be more attractive than",
-                      "vi": "hấp dẫn hơn"
-                    },
-                    {
-                      "en": "classroom activities",
-                      "vi": "hoạt động trong lớp"
-                    },
-                    {
-                      "en": "learning activities",
-                      "vi": "hoạt động học tập"
+                      "en": "concentrate on",
+                      "vi": "tập trung vào"
                     }
                   ],
                   [
                     {
-                      "en": "frequently check their phones",
-                      "vi": "thường xuyên kiểm tra điện thoại"
+                      "en": "frequently check",
+                      "vi": "thường xuyên kiểm tra"
                     },
                     {
-                      "en": "maintain concentration",
-                      "vi": "duy trì sự tập trung"
+                      "en": "interrupt",
+                      "vi": "làm gián đoạn"
                     },
                     {
-                      "en": "learning tasks",
-                      "vi": "nhiệm vụ học tập"
+                      "en": "ability to concentrate",
+                      "vi": "khả năng tập trung"
                     },
                     {
-                      "en": "require continuous attention",
-                      "vi": "đòi hỏi sự chú ý liên tục"
+                      "en": "while learning",
+                      "vi": "trong quá trình học"
                     }
                   ],
                   [
                     {
-                      "en": "be distracted by",
-                      "vi": "bị phân tâm bởi"
+                      "en": "be distracted",
+                      "vi": "bị phân tâm"
                     },
                     {
-                      "en": "personal devices",
-                      "vi": "thiết bị cá nhân"
+                      "en": "fail to do something",
+                      "vi": "không thể làm được điều gì"
                     },
                     {
-                      "en": "follow the teacher's instructions",
-                      "vi": "làm theo hướng dẫn của giáo viên"
+                      "en": "follow instructions",
+                      "vi": "làm theo hướng dẫn"
                     },
                     {
-                      "en": "keep up with",
-                      "vi": "theo kịp"
-                    },
-                    {
-                      "en": "fully understand the lesson",
-                      "vi": "hiểu đầy đủ bài học"
+                      "en": "fully understand",
+                      "vi": "hiểu đầy đủ"
                     }
                   ],
                   [
                     {
-                      "en": "in the long term",
-                      "vi": "về lâu dài"
-                    },
-                    {
-                      "en": "develop a habit of doing something",
-                      "vi": "hình thành thói quen làm gì"
-                    },
-                    {
-                      "en": "reduce learning effectiveness",
-                      "vi": "làm giảm hiệu quả học tập"
-                    },
-                    {
-                      "en": "negatively affect",
-                      "vi": "ảnh hưởng tiêu cực đến"
+                      "en": "regularly",
+                      "vi": "thường xuyên"
                     },
                     {
                       "en": "academic performance",
                       "vi": "kết quả học tập"
+                    },
+                    {
+                      "en": "be negatively affected",
+                      "vi": "bị ảnh hưởng tiêu cực"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "mobile phones",
-                    "vi": "điện thoại di động"
+                    "en": "disrupt the learning process",
+                    "vi": "làm gián đoạn quá trình học tập"
                   },
                   {
-                    "en": "distract somebody",
-                    "vi": "làm ai mất tập trung"
+                    "en": "academic performance",
+                    "vi": "kết quả học tập"
                   },
                   {
-                    "en": "primary school students",
-                    "vi": "học sinh tiểu học"
+                    "en": "entertainment applications",
+                    "vi": "các ứng dụng giải trí"
                   },
                   {
-                    "en": "during lessons",
-                    "vi": "trong giờ học"
-                  },
-                  {
-                    "en": "games and entertainment applications",
-                    "vi": "trò chơi và ứng dụng giải trí"
+                    "en": "social media",
+                    "vi": "mạng xã hội"
                   },
                   {
                     "en": "attract someone's attention",
                     "vi": "thu hút sự chú ý của ai"
                   },
                   {
-                    "en": "be more attractive than",
-                    "vi": "hấp dẫn hơn"
+                    "en": "concentrate on",
+                    "vi": "tập trung vào"
                   },
                   {
-                    "en": "classroom activities",
-                    "vi": "hoạt động trong lớp"
+                    "en": "frequently check",
+                    "vi": "thường xuyên kiểm tra"
                   },
                   {
-                    "en": "learning activities",
-                    "vi": "hoạt động học tập"
+                    "en": "interrupt",
+                    "vi": "làm gián đoạn"
                   },
                   {
-                    "en": "frequently check their phones",
-                    "vi": "thường xuyên kiểm tra điện thoại"
+                    "en": "ability to concentrate",
+                    "vi": "khả năng tập trung"
                   },
                   {
-                    "en": "maintain concentration",
-                    "vi": "duy trì sự tập trung"
+                    "en": "while learning",
+                    "vi": "trong quá trình học"
                   },
                   {
-                    "en": "learning tasks",
-                    "vi": "nhiệm vụ học tập"
+                    "en": "be distracted",
+                    "vi": "bị phân tâm"
                   },
                   {
-                    "en": "require continuous attention",
-                    "vi": "đòi hỏi sự chú ý liên tục"
+                    "en": "fail to do something",
+                    "vi": "không thể làm được điều gì"
                   },
                   {
-                    "en": "be distracted by",
-                    "vi": "bị phân tâm bởi"
+                    "en": "follow instructions",
+                    "vi": "làm theo hướng dẫn"
                   },
                   {
-                    "en": "personal devices",
-                    "vi": "thiết bị cá nhân"
+                    "en": "fully understand",
+                    "vi": "hiểu đầy đủ"
                   },
                   {
-                    "en": "follow the teacher's instructions",
-                    "vi": "làm theo hướng dẫn của giáo viên"
-                  },
-                  {
-                    "en": "keep up with",
-                    "vi": "theo kịp"
-                  },
-                  {
-                    "en": "fully understand the lesson",
-                    "vi": "hiểu đầy đủ bài học"
-                  },
-                  {
-                    "en": "in the long term",
-                    "vi": "về lâu dài"
-                  },
-                  {
-                    "en": "develop a habit of doing something",
-                    "vi": "hình thành thói quen làm gì"
-                  },
-                  {
-                    "en": "reduce learning effectiveness",
-                    "vi": "làm giảm hiệu quả học tập"
-                  },
-                  {
-                    "en": "negatively affect",
-                    "vi": "ảnh hưởng tiêu cực đến"
+                    "en": "regularly",
+                    "vi": "thường xuyên"
                   },
                   {
                     "en": "academic performance",
                     "vi": "kết quả học tập"
+                  },
+                  {
+                    "en": "be negatively affected",
+                    "vi": "bị ảnh hưởng tiêu cực"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 02: ẢNH HƯỞNG ĐẾN SỨC KHỎE CỦA TRẺ",
-                "point_vi": "Việc sử dụng điện thoại quá nhiều có thể ảnh hưởng đến sức khỏe của trẻ.",
-                "point_en": "Excessive mobile phone use can negatively affect children's health.",
+                "title": "LÝ DO ĐỒNG Ý 02: GÂY VẤN ĐỀ VỀ SỨC KHỎE VÀ LỐI SỐNG CỦA TRẺ",
+                "point_vi": "Việc sử dụng điện thoại quá mức có thể gây ra những vấn đề về sức khỏe và lối sống của trẻ.",
+                "point_en": "Excessive mobile phone use can cause health problems and unhealthy lifestyles among children.",
                 "point_collocations": [
                   {
                     "en": "excessive mobile phone use",
                     "vi": "việc sử dụng điện thoại quá mức"
                   },
                   {
-                    "en": "negatively affect",
-                    "vi": "ảnh hưởng tiêu cực đến"
+                    "en": "health problems",
+                    "vi": "các vấn đề về sức khỏe"
                   },
                   {
-                    "en": "children's health",
-                    "vi": "sức khỏe của trẻ"
+                    "en": "unhealthy lifestyles",
+                    "vi": "lối sống không lành mạnh"
                   }
                 ],
-                "evidence_vi": "Việc tiếp xúc với màn hình trong thời gian dài có thể gây mỏi mắt và tạo ra những thói quen sử dụng thiết bị điện tử không lành mạnh. Khi dành quá nhiều thời gian cho điện thoại, trẻ có ít cơ hội tham gia các hoạt động ngoài trời và rèn luyện thể chất. Lối sống ít vận động có thể góp phần làm tăng nguy cơ béo phì và các vấn đề sức khỏe liên quan đến cân nặng. Việc hình thành thói quen sử dụng thiết bị điện tử thiếu kiểm soát từ sớm có thể ảnh hưởng đến cách trẻ quản lý thời gian và chăm sóc sức khỏe sau này.",
-                "evidence_en": "Spending long periods in front of screens can cause eye strain and lead children to develop unhealthy habits with electronic devices. When children spend too much time on mobile phones, they have fewer opportunities to enjoy outdoor activities, do physical exercise, and stay physically active. An inactive lifestyle can contribute to an increased risk of obesity and other weight-related health problems. Developing a habit of using electronic devices without control at an early age can affect how children manage their time and look after their health later in life.",
+                "evidence_vi": "Tiếp xúc với màn hình trong thời gian dài có thể gây mỏi mắt và khiến trẻ hình thành thói quen sử dụng thiết bị điện tử không lành mạnh. Khi dành quá nhiều thời gian cho điện thoại, trẻ có ít thời gian hơn để chơi thể thao hoặc tham gia các hoạt động ngoài trời. Lối sống ít vận động có thể làm tăng nguy cơ thừa cân và ảnh hưởng đến sự phát triển thể chất của trẻ. Nếu không được hướng dẫn đúng cách, trẻ có thể hình thành thói quen phụ thuộc vào điện thoại từ khi còn nhỏ.",
+                "evidence_en": "Long periods of screen exposure can cause eye strain and encourage children to develop unhealthy digital habits. When children spend too much time on their phones, they have less time to play sports or take part in outdoor activities. A sedentary lifestyle can increase the risk of obesity and affect children's physical development. Without proper guidance, children may develop a dependence on mobile phones at an early age.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "spend long periods in front of screens",
-                      "vi": "dành thời gian dài trước màn hình"
-                    },
-                    {
-                      "en": "exposure to screens",
+                      "en": "screen exposure",
                       "vi": "sự tiếp xúc với màn hình"
                     },
                     {
-                      "en": "cause eye strain",
-                      "vi": "gây mỏi mắt"
+                      "en": "eye strain",
+                      "vi": "tình trạng mỏi mắt"
                     },
                     {
-                      "en": "develop unhealthy habits",
-                      "vi": "hình thành thói quen không lành mạnh"
+                      "en": "encourage someone to do something",
+                      "vi": "khuyến khích ai làm gì"
                     },
                     {
-                      "en": "electronic devices",
-                      "vi": "thiết bị điện tử"
+                      "en": "unhealthy digital habits",
+                      "vi": "thói quen sử dụng thiết bị điện tử không lành mạnh"
                     }
                   ],
                   [
                     {
-                      "en": "spend too much time on mobile phones",
-                      "vi": "dành quá nhiều thời gian cho điện thoại"
+                      "en": "spend time on something",
+                      "vi": "dành thời gian cho việc gì"
                     },
                     {
-                      "en": "have fewer opportunities to",
-                      "vi": "có ít cơ hội để"
+                      "en": "play sports",
+                      "vi": "chơi thể thao"
                     },
                     {
                       "en": "outdoor activities",
                       "vi": "hoạt động ngoài trời"
                     },
                     {
-                      "en": "do physical exercise",
-                      "vi": "tập thể dục"
-                    },
-                    {
-                      "en": "stay physically active",
-                      "vi": "duy trì hoạt động thể chất"
+                      "en": "have less time to",
+                      "vi": "có ít thời gian hơn để"
                     }
                   ],
                   [
                     {
-                      "en": "an inactive lifestyle",
+                      "en": "sedentary lifestyle",
                       "vi": "lối sống ít vận động"
                     },
                     {
-                      "en": "contribute to",
-                      "vi": "góp phần dẫn đến"
+                      "en": "increase the risk of",
+                      "vi": "làm tăng nguy cơ"
                     },
                     {
-                      "en": "increase the risk of obesity",
-                      "vi": "làm tăng nguy cơ béo phì"
+                      "en": "obesity",
+                      "vi": "bệnh béo phì"
                     },
                     {
-                      "en": "health problems",
-                      "vi": "các vấn đề sức khỏe"
-                    },
-                    {
-                      "en": "weight-related problems",
-                      "vi": "các vấn đề liên quan đến cân nặng"
+                      "en": "physical development",
+                      "vi": "sự phát triển thể chất"
                     }
                   ],
                   [
                     {
-                      "en": "develop a habit of using something",
-                      "vi": "hình thành thói quen sử dụng thứ gì"
+                      "en": "proper guidance",
+                      "vi": "sự hướng dẫn phù hợp"
                     },
                     {
-                      "en": "electronic devices",
-                      "vi": "thiết bị điện tử"
-                    },
-                    {
-                      "en": "lack control over",
-                      "vi": "thiếu sự kiểm soát đối với"
-                    },
-                    {
-                      "en": "manage their time",
-                      "vi": "quản lý thời gian"
-                    },
-                    {
-                      "en": "look after their health",
-                      "vi": "chăm sóc sức khỏe"
+                      "en": "develop a dependence on",
+                      "vi": "hình thành sự phụ thuộc vào"
                     },
                     {
                       "en": "at an early age",
-                      "vi": "ở độ tuổi còn nhỏ"
+                      "vi": "từ khi còn nhỏ"
                     }
                   ]
                 ],
@@ -328699,150 +328483,110 @@ const ESSAY_DATA = [
                     "vi": "việc sử dụng điện thoại quá mức"
                   },
                   {
-                    "en": "negatively affect",
-                    "vi": "ảnh hưởng tiêu cực đến"
+                    "en": "health problems",
+                    "vi": "các vấn đề về sức khỏe"
                   },
                   {
-                    "en": "children's health",
-                    "vi": "sức khỏe của trẻ"
+                    "en": "unhealthy lifestyles",
+                    "vi": "lối sống không lành mạnh"
                   },
                   {
-                    "en": "spend long periods in front of screens",
-                    "vi": "dành thời gian dài trước màn hình"
-                  },
-                  {
-                    "en": "exposure to screens",
+                    "en": "screen exposure",
                     "vi": "sự tiếp xúc với màn hình"
                   },
                   {
-                    "en": "cause eye strain",
-                    "vi": "gây mỏi mắt"
+                    "en": "eye strain",
+                    "vi": "tình trạng mỏi mắt"
                   },
                   {
-                    "en": "develop unhealthy habits",
-                    "vi": "hình thành thói quen không lành mạnh"
+                    "en": "encourage someone to do something",
+                    "vi": "khuyến khích ai làm gì"
                   },
                   {
-                    "en": "electronic devices",
-                    "vi": "thiết bị điện tử"
+                    "en": "unhealthy digital habits",
+                    "vi": "thói quen sử dụng thiết bị điện tử không lành mạnh"
                   },
                   {
-                    "en": "spend too much time on mobile phones",
-                    "vi": "dành quá nhiều thời gian cho điện thoại"
+                    "en": "spend time on something",
+                    "vi": "dành thời gian cho việc gì"
                   },
                   {
-                    "en": "have fewer opportunities to",
-                    "vi": "có ít cơ hội để"
+                    "en": "play sports",
+                    "vi": "chơi thể thao"
                   },
                   {
                     "en": "outdoor activities",
                     "vi": "hoạt động ngoài trời"
                   },
                   {
-                    "en": "do physical exercise",
-                    "vi": "tập thể dục"
+                    "en": "have less time to",
+                    "vi": "có ít thời gian hơn để"
                   },
                   {
-                    "en": "stay physically active",
-                    "vi": "duy trì hoạt động thể chất"
-                  },
-                  {
-                    "en": "an inactive lifestyle",
+                    "en": "sedentary lifestyle",
                     "vi": "lối sống ít vận động"
                   },
                   {
-                    "en": "contribute to",
-                    "vi": "góp phần dẫn đến"
+                    "en": "increase the risk of",
+                    "vi": "làm tăng nguy cơ"
                   },
                   {
-                    "en": "increase the risk of obesity",
-                    "vi": "làm tăng nguy cơ béo phì"
+                    "en": "obesity",
+                    "vi": "bệnh béo phì"
                   },
                   {
-                    "en": "health problems",
-                    "vi": "các vấn đề sức khỏe"
+                    "en": "physical development",
+                    "vi": "sự phát triển thể chất"
                   },
                   {
-                    "en": "weight-related problems",
-                    "vi": "các vấn đề liên quan đến cân nặng"
+                    "en": "proper guidance",
+                    "vi": "sự hướng dẫn phù hợp"
                   },
                   {
-                    "en": "develop a habit of using something",
-                    "vi": "hình thành thói quen sử dụng thứ gì"
-                  },
-                  {
-                    "en": "electronic devices",
-                    "vi": "thiết bị điện tử"
-                  },
-                  {
-                    "en": "lack control over",
-                    "vi": "thiếu sự kiểm soát đối với"
-                  },
-                  {
-                    "en": "manage their time",
-                    "vi": "quản lý thời gian"
-                  },
-                  {
-                    "en": "look after their health",
-                    "vi": "chăm sóc sức khỏe"
+                    "en": "develop a dependence on",
+                    "vi": "hình thành sự phụ thuộc vào"
                   },
                   {
                     "en": "at an early age",
-                    "vi": "ở độ tuổi còn nhỏ"
+                    "vi": "từ khi còn nhỏ"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 03: LÀM GIẢM SỰ TƯƠNG TÁC TRỰC TIẾP GIỮA HỌC SINH",
-                "point_vi": "Điện thoại có thể làm giảm sự tương tác trực tiếp giữa học sinh.",
-                "point_en": "Mobile phones can reduce face-to-face interaction among students.",
+                "title": "LÝ DO ĐỒNG Ý 03: HẠN CHẾ SỰ PHÁT TRIỂN KỸ NĂNG GIAO TIẾP VÀ XÃ HỘI",
+                "point_vi": "Việc sử dụng điện thoại làm hạn chế sự phát triển kỹ năng giao tiếp và kỹ năng xã hội.",
+                "point_en": "Mobile phone use limits the development of communication and social skills.",
                 "point_collocations": [
                   {
-                    "en": "reduce",
-                    "vi": "làm giảm"
+                    "en": "limit the development of",
+                    "vi": "hạn chế sự phát triển của"
                   },
                   {
-                    "en": "face-to-face interaction",
-                    "vi": "sự tương tác trực tiếp"
-                  },
-                  {
-                    "en": "among students",
-                    "vi": "giữa học sinh"
+                    "en": "communication and social skills",
+                    "vi": "kỹ năng giao tiếp và kỹ năng xã hội"
                   }
                 ],
-                "evidence_vi": "Việc tập trung vào màn hình điện thoại có thể khiến học sinh ít tham gia vào các cuộc trò chuyện và hoạt động chung với bạn bè. Giao tiếp trực tiếp giúp trẻ học cách lắng nghe, chia sẻ ý kiến và phản ứng phù hợp trong những tình huống xã hội khác nhau. Nếu thiếu những cơ hội giao tiếp như vậy, các em có thể chậm phát triển những kỹ năng xã hội cần thiết. Môi trường học đường nên khuyến khích trẻ tương tác với bạn bè và giáo viên thay vì phụ thuộc quá nhiều vào các thiết bị cá nhân.",
-                "evidence_en": "Focusing on phone screens may prevent students from taking part in conversations and group activities or spending time with friends. Face-to-face communication helps children learn how to listen, share opinions, and respond appropriately in different social situations. If children lack opportunities to communicate, they may develop essential social skills more slowly. The school environment should encourage children to interact with classmates and teachers instead of depending too much on personal devices.",
+                "evidence_vi": "Khi quá chú trọng vào màn hình, học sinh có thể ít tham gia các cuộc trò chuyện trực tiếp với bạn bè và giáo viên. Những tương tác trực tiếp giúp trẻ học cách lắng nghe, chia sẻ ý kiến và phản hồi phù hợp trong các tình huống giao tiếp. Nếu thiếu những cơ hội giao tiếp này, trẻ có thể gặp khó khăn khi làm việc nhóm hoặc giải quyết những bất đồng với bạn bè. Do đó, trường học nên khuyến khích các hoạt động tương tác trực tiếp thay vì để học sinh dành quá nhiều thời gian cho thiết bị cá nhân.",
+                "evidence_en": "When students focus too much on screens, they may take part in fewer face-to-face conversations with their friends and teachers. Face-to-face interactions help children learn how to listen, share opinions, and respond appropriately in different communication situations. Without these opportunities, children may struggle to work in groups or deal with disagreements with their classmates. Therefore, schools should encourage face-to-face activities instead of allowing students to spend too much time on personal devices.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "focus on phone screens",
-                      "vi": "tập trung vào màn hình điện thoại"
+                      "en": "focus on",
+                      "vi": "tập trung vào"
                     },
                     {
                       "en": "take part in",
                       "vi": "tham gia"
                     },
                     {
-                      "en": "conversations",
-                      "vi": "các cuộc trò chuyện"
-                    },
-                    {
-                      "en": "group activities",
-                      "vi": "hoạt động nhóm"
-                    },
-                    {
-                      "en": "spend time with friends",
-                      "vi": "dành thời gian với bạn bè"
+                      "en": "face-to-face conversations",
+                      "vi": "các cuộc trò chuyện trực tiếp"
                     }
                   ],
                   [
                     {
-                      "en": "face-to-face communication",
-                      "vi": "giao tiếp trực tiếp"
-                    },
-                    {
-                      "en": "learn how to listen",
-                      "vi": "học cách lắng nghe"
+                      "en": "face-to-face interactions",
+                      "vi": "sự tương tác trực tiếp"
                     },
                     {
                       "en": "share opinions",
@@ -328850,94 +328594,74 @@ const ESSAY_DATA = [
                     },
                     {
                       "en": "respond appropriately",
-                      "vi": "phản ứng phù hợp"
+                      "vi": "phản hồi phù hợp"
                     },
                     {
-                      "en": "social situations",
-                      "vi": "các tình huống xã hội"
+                      "en": "communication situations",
+                      "vi": "các tình huống giao tiếp"
                     }
                   ],
                   [
                     {
-                      "en": "lack opportunities to communicate",
-                      "vi": "thiếu cơ hội giao tiếp"
+                      "en": "lack opportunities",
+                      "vi": "thiếu cơ hội"
                     },
                     {
-                      "en": "develop social skills",
-                      "vi": "phát triển kỹ năng xã hội"
+                      "en": "struggle to do something",
+                      "vi": "gặp khó khăn khi làm gì"
                     },
                     {
-                      "en": "essential skills",
-                      "vi": "những kỹ năng thiết yếu"
+                      "en": "work in groups",
+                      "vi": "làm việc nhóm"
                     },
                     {
-                      "en": "develop more slowly",
-                      "vi": "phát triển chậm hơn"
+                      "en": "deal with disagreements",
+                      "vi": "giải quyết những bất đồng"
                     }
                   ],
                   [
                     {
-                      "en": "school environment",
-                      "vi": "môi trường học đường"
+                      "en": "encourage",
+                      "vi": "khuyến khích"
                     },
                     {
-                      "en": "encourage somebody to do something",
-                      "vi": "khuyến khích ai làm gì"
-                    },
-                    {
-                      "en": "interact with",
-                      "vi": "tương tác với"
-                    },
-                    {
-                      "en": "depend too much on",
-                      "vi": "phụ thuộc quá nhiều vào"
+                      "en": "face-to-face activities",
+                      "vi": "các hoạt động tương tác trực tiếp"
                     },
                     {
                       "en": "personal devices",
                       "vi": "thiết bị cá nhân"
+                    },
+                    {
+                      "en": "allow someone to do something",
+                      "vi": "cho phép ai làm gì"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "reduce",
-                    "vi": "làm giảm"
+                    "en": "limit the development of",
+                    "vi": "hạn chế sự phát triển của"
                   },
                   {
-                    "en": "face-to-face interaction",
-                    "vi": "sự tương tác trực tiếp"
+                    "en": "communication and social skills",
+                    "vi": "kỹ năng giao tiếp và kỹ năng xã hội"
                   },
                   {
-                    "en": "among students",
-                    "vi": "giữa học sinh"
-                  },
-                  {
-                    "en": "focus on phone screens",
-                    "vi": "tập trung vào màn hình điện thoại"
+                    "en": "focus on",
+                    "vi": "tập trung vào"
                   },
                   {
                     "en": "take part in",
                     "vi": "tham gia"
                   },
                   {
-                    "en": "conversations",
-                    "vi": "các cuộc trò chuyện"
+                    "en": "face-to-face conversations",
+                    "vi": "các cuộc trò chuyện trực tiếp"
                   },
                   {
-                    "en": "group activities",
-                    "vi": "hoạt động nhóm"
-                  },
-                  {
-                    "en": "spend time with friends",
-                    "vi": "dành thời gian với bạn bè"
-                  },
-                  {
-                    "en": "face-to-face communication",
-                    "vi": "giao tiếp trực tiếp"
-                  },
-                  {
-                    "en": "learn how to listen",
-                    "vi": "học cách lắng nghe"
+                    "en": "face-to-face interactions",
+                    "vi": "sự tương tác trực tiếp"
                   },
                   {
                     "en": "share opinions",
@@ -328945,97 +328669,85 @@ const ESSAY_DATA = [
                   },
                   {
                     "en": "respond appropriately",
-                    "vi": "phản ứng phù hợp"
+                    "vi": "phản hồi phù hợp"
                   },
                   {
-                    "en": "social situations",
-                    "vi": "các tình huống xã hội"
+                    "en": "communication situations",
+                    "vi": "các tình huống giao tiếp"
                   },
                   {
-                    "en": "lack opportunities to communicate",
-                    "vi": "thiếu cơ hội giao tiếp"
+                    "en": "lack opportunities",
+                    "vi": "thiếu cơ hội"
                   },
                   {
-                    "en": "develop social skills",
-                    "vi": "phát triển kỹ năng xã hội"
+                    "en": "struggle to do something",
+                    "vi": "gặp khó khăn khi làm gì"
                   },
                   {
-                    "en": "essential skills",
-                    "vi": "những kỹ năng thiết yếu"
+                    "en": "work in groups",
+                    "vi": "làm việc nhóm"
                   },
                   {
-                    "en": "develop more slowly",
-                    "vi": "phát triển chậm hơn"
+                    "en": "deal with disagreements",
+                    "vi": "giải quyết những bất đồng"
                   },
                   {
-                    "en": "school environment",
-                    "vi": "môi trường học đường"
+                    "en": "encourage",
+                    "vi": "khuyến khích"
                   },
                   {
-                    "en": "encourage somebody to do something",
-                    "vi": "khuyến khích ai làm gì"
-                  },
-                  {
-                    "en": "interact with",
-                    "vi": "tương tác với"
-                  },
-                  {
-                    "en": "depend too much on",
-                    "vi": "phụ thuộc quá nhiều vào"
+                    "en": "face-to-face activities",
+                    "vi": "các hoạt động tương tác trực tiếp"
                   },
                   {
                     "en": "personal devices",
                     "vi": "thiết bị cá nhân"
+                  },
+                  {
+                    "en": "allow someone to do something",
+                    "vi": "cho phép ai làm gì"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 04: HỌC SINH TIỂU HỌC CHƯA ĐỦ TRƯỞNG THÀNH ĐỂ DÙNG CÓ TRÁCH NHIỆM",
-                "point_vi": "Học sinh tiểu học chưa đủ trưởng thành để sử dụng điện thoại một cách có trách nhiệm.",
-                "point_en": "Primary school students are not mature enough to use mobile phones responsibly.",
+                "title": "LÝ DO ĐỒNG Ý 04: CHƯA ĐỦ KHẢ NĂNG TỰ KIỂM SOÁT ĐỂ DÙNG ĐIỆN THOẠI AN TOÀN",
+                "point_vi": "Học sinh tiểu học chưa có đủ khả năng tự kiểm soát để sử dụng điện thoại an toàn.",
+                "point_en": "Primary school students do not have sufficient self-control to use mobile phones safely.",
                 "point_collocations": [
                   {
-                    "en": "primary school students",
-                    "vi": "học sinh tiểu học"
+                    "en": "sufficient self-control",
+                    "vi": "đủ khả năng tự kiểm soát"
                   },
                   {
-                    "en": "be mature enough to",
-                    "vi": "đủ trưởng thành để"
-                  },
-                  {
-                    "en": "use mobile phones responsibly",
-                    "vi": "sử dụng điện thoại có trách nhiệm"
+                    "en": "use mobile phones safely",
+                    "vi": "sử dụng điện thoại an toàn"
                   }
                 ],
-                "evidence_vi": "Học sinh tiểu học vẫn đang phát triển khả năng tự kiểm soát và chưa thể đánh giá đầy đủ hậu quả của hành vi sử dụng công nghệ. Các em có thể vô tình tiếp xúc với nội dung bạo lực, thông tin sai lệch hoặc những trang web không phù hợp với lứa tuổi. Trẻ nhỏ cũng có thể chia sẻ thông tin cá nhân hoặc hình ảnh mà không nhận thức được những nguy cơ liên quan đến quyền riêng tư. Do đó, môi trường học đường cần có những quy định rõ ràng để hạn chế việc trẻ tiếp xúc với các rủi ro trực tuyến khi chưa có đủ kỹ năng cần thiết.",
-                "evidence_en": "Primary school students are still developing self-control and cannot fully understand or evaluate the consequences of technology use to make responsible decisions. They may accidentally come across violent content, misleading information, or inappropriate websites that are unsuitable for their age. Young children may also share personal information or upload photos without being aware of privacy risks and online safety. Therefore, the school environment needs to establish clear rules to limit exposure to online risks before children develop necessary skills.",
+                "evidence_vi": "Ở độ tuổi này, trẻ vẫn đang phát triển khả năng kiểm soát hành vi và đánh giá hậu quả từ những lựa chọn của mình. Vì vậy, các em có thể dễ dàng tiếp cận những nội dung bạo lực, sai lệch hoặc không phù hợp với lứa tuổi trên Internet. Trẻ cũng có thể chia sẻ thông tin cá nhân hoặc hình ảnh mà không nhận thức được những nguy cơ về quyền riêng tư. Việc hạn chế điện thoại tại trường có thể giúp giảm nguy cơ trẻ gặp phải những vấn đề trực tuyến trong môi trường học đường.",
+                "evidence_en": "At this age, children are still developing their ability to control their behaviour and judge the consequences of their choices. As a result, they may easily access violent, misleading, or age-inappropriate content online. Children may also share personal information or photos without understanding the risks to their privacy. Restricting mobile phone use at school can reduce the risk of children facing online problems in the school environment.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "develop self-control",
-                      "vi": "phát triển khả năng tự kiểm soát"
+                      "en": "self-control",
+                      "vi": "khả năng tự kiểm soát"
                     },
                     {
-                      "en": "evaluate the consequences",
+                      "en": "control their behaviour",
+                      "vi": "kiểm soát hành vi"
+                    },
+                    {
+                      "en": "judge the consequences",
                       "vi": "đánh giá hậu quả"
                     },
                     {
-                      "en": "technology use",
-                      "vi": "việc sử dụng công nghệ"
-                    },
-                    {
-                      "en": "fully understand",
-                      "vi": "hiểu đầy đủ"
-                    },
-                    {
-                      "en": "make responsible decisions",
-                      "vi": "đưa ra quyết định có trách nhiệm"
+                      "en": "choices",
+                      "vi": "những lựa chọn"
                     }
                   ],
                   [
                     {
-                      "en": "accidentally come across",
-                      "vi": "vô tình bắt gặp"
+                      "en": "access content",
+                      "vi": "tiếp cận nội dung"
                     },
                     {
                       "en": "violent content",
@@ -329046,22 +328758,18 @@ const ESSAY_DATA = [
                       "vi": "thông tin sai lệch"
                     },
                     {
-                      "en": "inappropriate websites",
-                      "vi": "các trang web không phù hợp"
-                    },
-                    {
-                      "en": "unsuitable for their age",
-                      "vi": "không phù hợp với độ tuổi"
+                      "en": "age-inappropriate content",
+                      "vi": "nội dung không phù hợp với lứa tuổi"
                     }
                   ],
                   [
                     {
-                      "en": "share personal information",
-                      "vi": "chia sẻ thông tin cá nhân"
+                      "en": "personal information",
+                      "vi": "thông tin cá nhân"
                     },
                     {
-                      "en": "upload photos",
-                      "vi": "đăng tải hình ảnh"
+                      "en": "share photos",
+                      "vi": "chia sẻ hình ảnh"
                     },
                     {
                       "en": "be aware of",
@@ -329069,72 +328777,56 @@ const ESSAY_DATA = [
                     },
                     {
                       "en": "privacy risks",
-                      "vi": "những rủi ro về quyền riêng tư"
-                    },
-                    {
-                      "en": "online safety",
-                      "vi": "an toàn trên mạng"
+                      "vi": "những nguy cơ về quyền riêng tư"
                     }
                   ],
                   [
                     {
+                      "en": "restrict",
+                      "vi": "hạn chế"
+                    },
+                    {
+                      "en": "reduce the risk of",
+                      "vi": "giảm nguy cơ"
+                    },
+                    {
+                      "en": "face problems",
+                      "vi": "đối mặt với vấn đề"
+                    },
+                    {
                       "en": "school environment",
                       "vi": "môi trường học đường"
-                    },
-                    {
-                      "en": "establish clear rules",
-                      "vi": "thiết lập quy định rõ ràng"
-                    },
-                    {
-                      "en": "limit exposure to",
-                      "vi": "hạn chế sự tiếp xúc với"
-                    },
-                    {
-                      "en": "online risks",
-                      "vi": "rủi ro trực tuyến"
-                    },
-                    {
-                      "en": "develop necessary skills",
-                      "vi": "phát triển những kỹ năng cần thiết"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "primary school students",
-                    "vi": "học sinh tiểu học"
+                    "en": "sufficient self-control",
+                    "vi": "đủ khả năng tự kiểm soát"
                   },
                   {
-                    "en": "be mature enough to",
-                    "vi": "đủ trưởng thành để"
+                    "en": "use mobile phones safely",
+                    "vi": "sử dụng điện thoại an toàn"
                   },
                   {
-                    "en": "use mobile phones responsibly",
-                    "vi": "sử dụng điện thoại có trách nhiệm"
+                    "en": "self-control",
+                    "vi": "khả năng tự kiểm soát"
                   },
                   {
-                    "en": "develop self-control",
-                    "vi": "phát triển khả năng tự kiểm soát"
+                    "en": "control their behaviour",
+                    "vi": "kiểm soát hành vi"
                   },
                   {
-                    "en": "evaluate the consequences",
+                    "en": "judge the consequences",
                     "vi": "đánh giá hậu quả"
                   },
                   {
-                    "en": "technology use",
-                    "vi": "việc sử dụng công nghệ"
+                    "en": "choices",
+                    "vi": "những lựa chọn"
                   },
                   {
-                    "en": "fully understand",
-                    "vi": "hiểu đầy đủ"
-                  },
-                  {
-                    "en": "make responsible decisions",
-                    "vi": "đưa ra quyết định có trách nhiệm"
-                  },
-                  {
-                    "en": "accidentally come across",
-                    "vi": "vô tình bắt gặp"
+                    "en": "access content",
+                    "vi": "tiếp cận nội dung"
                   },
                   {
                     "en": "violent content",
@@ -329145,20 +328837,16 @@ const ESSAY_DATA = [
                     "vi": "thông tin sai lệch"
                   },
                   {
-                    "en": "inappropriate websites",
-                    "vi": "các trang web không phù hợp"
+                    "en": "age-inappropriate content",
+                    "vi": "nội dung không phù hợp với lứa tuổi"
                   },
                   {
-                    "en": "unsuitable for their age",
-                    "vi": "không phù hợp với độ tuổi"
+                    "en": "personal information",
+                    "vi": "thông tin cá nhân"
                   },
                   {
-                    "en": "share personal information",
-                    "vi": "chia sẻ thông tin cá nhân"
-                  },
-                  {
-                    "en": "upload photos",
-                    "vi": "đăng tải hình ảnh"
+                    "en": "share photos",
+                    "vi": "chia sẻ hình ảnh"
                   },
                   {
                     "en": "be aware of",
@@ -329166,220 +328854,188 @@ const ESSAY_DATA = [
                   },
                   {
                     "en": "privacy risks",
-                    "vi": "những rủi ro về quyền riêng tư"
+                    "vi": "những nguy cơ về quyền riêng tư"
                   },
                   {
-                    "en": "online safety",
-                    "vi": "an toàn trên mạng"
+                    "en": "restrict",
+                    "vi": "hạn chế"
+                  },
+                  {
+                    "en": "reduce the risk of",
+                    "vi": "giảm nguy cơ"
+                  },
+                  {
+                    "en": "face problems",
+                    "vi": "đối mặt với vấn đề"
                   },
                   {
                     "en": "school environment",
                     "vi": "môi trường học đường"
-                  },
-                  {
-                    "en": "establish clear rules",
-                    "vi": "thiết lập quy định rõ ràng"
-                  },
-                  {
-                    "en": "limit exposure to",
-                    "vi": "hạn chế sự tiếp xúc với"
-                  },
-                  {
-                    "en": "online risks",
-                    "vi": "rủi ro trực tuyến"
-                  },
-                  {
-                    "en": "develop necessary skills",
-                    "vi": "phát triển những kỹ năng cần thiết"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 05: GIÚP GIÁO VIÊN QUẢN LÝ LỚP HỌC HIỆU QUẢ HƠN",
-                "point_vi": "Lệnh cấm giúp giáo viên quản lý lớp học hiệu quả hơn.",
-                "point_en": "A ban on mobile phones helps teachers manage their classrooms more effectively.",
+                "title": "LÝ DO ĐỒNG Ý 05: DUY TRÌ KỶ LUẬT VÀ NÂNG CAO HIỆU QUẢ GIẢNG DẠY",
+                "point_vi": "Lệnh cấm điện thoại giúp nhà trường duy trì kỷ luật và nâng cao hiệu quả giảng dạy.",
+                "point_en": "Banning mobile phones helps schools maintain discipline and improve teaching effectiveness.",
                 "point_collocations": [
                   {
-                    "en": "a ban on mobile phones",
-                    "vi": "lệnh cấm điện thoại di động"
+                    "en": "maintain discipline",
+                    "vi": "duy trì kỷ luật"
                   },
                   {
-                    "en": "manage their classrooms",
-                    "vi": "quản lý lớp học"
-                  },
-                  {
-                    "en": "more effectively",
-                    "vi": "hiệu quả hơn"
+                    "en": "improve teaching effectiveness",
+                    "vi": "nâng cao hiệu quả giảng dạy"
                   }
                 ],
-                "evidence_vi": "Khi học sinh không sử dụng điện thoại tùy ý, giáo viên có thể kiểm soát các hoạt động trong lớp dễ dàng hơn. Giáo viên có thể giảm thời gian xử lý các vấn đề liên quan đến trò chơi, tin nhắn và những hành vi sử dụng thiết bị không đúng mục đích. Điều này giúp họ dành nhiều thời gian hơn cho việc giải thích kiến thức, tổ chức hoạt động học tập và hỗ trợ từng học sinh. Một môi trường ít bị gián đoạn cũng giúp cả lớp duy trì nề nếp và đạt được các mục tiêu học tập tốt hơn.",
-                "evidence_en": "When students cannot use mobile phones freely, teachers can manage classroom activities and maintain control over classroom management more easily. Teachers can reduce the time spent dealing with problems related to games, messages, and inappropriate device use for entertainment purposes. This allows them to spend more time explaining lesson content, organizing learning activities, and supporting individual students. A less disruptive environment also helps the whole class maintain classroom discipline, achieve learning goals, and improve learning outcomes.",
+                "evidence_vi": "Khi học sinh không sử dụng điện thoại tùy ý, giáo viên có thể kiểm soát lớp học và duy trì sự chú ý của các em tốt hơn. Giáo viên sẽ không phải dành quá nhiều thời gian xử lý các trường hợp học sinh chơi trò chơi hoặc nhắn tin trong giờ học. Nhờ giảm bớt những gián đoạn không cần thiết, giáo viên có thể tập trung hơn vào việc truyền đạt kiến thức và hỗ trợ từng học sinh. Một môi trường học tập có kỷ luật sẽ giúp các hoạt động trên lớp diễn ra hiệu quả và có tổ chức hơn.",
+                "evidence_en": "When students are not allowed to use mobile phones freely, teachers can manage their classes and maintain students' attention more effectively. Teachers will not have to spend too much time dealing with students who play games or send messages during lessons. By reducing unnecessary interruptions, teachers can focus more on delivering lessons and supporting individual students. A disciplined learning environment can make classroom activities more effective and well-organised.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "use mobile phones freely",
-                      "vi": "tự do sử dụng điện thoại"
+                      "en": "be allowed to do something",
+                      "vi": "được phép làm gì"
                     },
                     {
-                      "en": "manage classroom activities",
-                      "vi": "quản lý các hoạt động trong lớp"
+                      "en": "freely",
+                      "vi": "một cách tự do"
                     },
                     {
-                      "en": "maintain control over",
-                      "vi": "duy trì sự kiểm soát đối với"
+                      "en": "manage a class",
+                      "vi": "quản lý lớp học"
                     },
                     {
-                      "en": "classroom management",
-                      "vi": "việc quản lý lớp học"
+                      "en": "maintain someone's attention",
+                      "vi": "duy trì sự chú ý của ai"
                     }
                   ],
                   [
                     {
-                      "en": "reduce the time spent on",
-                      "vi": "giảm thời gian dành cho"
+                      "en": "deal with",
+                      "vi": "xử lý"
                     },
                     {
-                      "en": "deal with problems",
-                      "vi": "giải quyết vấn đề"
+                      "en": "send messages",
+                      "vi": "nhắn tin"
                     },
                     {
-                      "en": "related to",
-                      "vi": "liên quan đến"
+                      "en": "during lessons",
+                      "vi": "trong giờ học"
                     },
                     {
-                      "en": "inappropriate device use",
-                      "vi": "việc sử dụng thiết bị không phù hợp"
-                    },
-                    {
-                      "en": "for entertainment purposes",
-                      "vi": "cho mục đích giải trí"
+                      "en": "spend time doing something",
+                      "vi": "dành thời gian làm gì"
                     }
                   ],
                   [
                     {
-                      "en": "allow somebody to do something",
-                      "vi": "cho phép ai làm gì"
+                      "en": "unnecessary interruptions",
+                      "vi": "những gián đoạn không cần thiết"
                     },
                     {
-                      "en": "spend more time doing something",
-                      "vi": "dành nhiều thời gian hơn làm gì"
+                      "en": "focus on",
+                      "vi": "tập trung vào"
                     },
                     {
-                      "en": "explain lesson content",
-                      "vi": "giải thích nội dung bài học"
+                      "en": "deliver lessons",
+                      "vi": "giảng dạy"
                     },
                     {
-                      "en": "organize learning activities",
-                      "vi": "tổ chức hoạt động học tập"
-                    },
-                    {
-                      "en": "support individual students",
-                      "vi": "hỗ trợ từng học sinh"
+                      "en": "individual students",
+                      "vi": "từng học sinh"
                     }
                   ],
                   [
                     {
-                      "en": "a less disruptive environment",
-                      "vi": "môi trường ít bị gián đoạn hơn"
+                      "en": "disciplined learning environment",
+                      "vi": "môi trường học tập có kỷ luật"
                     },
                     {
-                      "en": "maintain classroom discipline",
-                      "vi": "duy trì kỷ luật lớp học"
+                      "en": "classroom activities",
+                      "vi": "các hoạt động trên lớp"
                     },
                     {
-                      "en": "achieve learning goals",
-                      "vi": "đạt mục tiêu học tập"
+                      "en": "effective",
+                      "vi": "hiệu quả"
                     },
                     {
-                      "en": "improve learning outcomes",
-                      "vi": "cải thiện kết quả học tập"
+                      "en": "well-organised",
+                      "vi": "có tổ chức tốt"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "a ban on mobile phones",
-                    "vi": "lệnh cấm điện thoại di động"
+                    "en": "maintain discipline",
+                    "vi": "duy trì kỷ luật"
                   },
                   {
-                    "en": "manage their classrooms",
+                    "en": "improve teaching effectiveness",
+                    "vi": "nâng cao hiệu quả giảng dạy"
+                  },
+                  {
+                    "en": "be allowed to do something",
+                    "vi": "được phép làm gì"
+                  },
+                  {
+                    "en": "freely",
+                    "vi": "một cách tự do"
+                  },
+                  {
+                    "en": "manage a class",
                     "vi": "quản lý lớp học"
                   },
                   {
-                    "en": "more effectively",
-                    "vi": "hiệu quả hơn"
+                    "en": "maintain someone's attention",
+                    "vi": "duy trì sự chú ý của ai"
                   },
                   {
-                    "en": "use mobile phones freely",
-                    "vi": "tự do sử dụng điện thoại"
+                    "en": "deal with",
+                    "vi": "xử lý"
                   },
                   {
-                    "en": "manage classroom activities",
-                    "vi": "quản lý các hoạt động trong lớp"
+                    "en": "send messages",
+                    "vi": "nhắn tin"
                   },
                   {
-                    "en": "maintain control over",
-                    "vi": "duy trì sự kiểm soát đối với"
+                    "en": "during lessons",
+                    "vi": "trong giờ học"
                   },
                   {
-                    "en": "classroom management",
-                    "vi": "việc quản lý lớp học"
+                    "en": "spend time doing something",
+                    "vi": "dành thời gian làm gì"
                   },
                   {
-                    "en": "reduce the time spent on",
-                    "vi": "giảm thời gian dành cho"
+                    "en": "unnecessary interruptions",
+                    "vi": "những gián đoạn không cần thiết"
                   },
                   {
-                    "en": "deal with problems",
-                    "vi": "giải quyết vấn đề"
+                    "en": "focus on",
+                    "vi": "tập trung vào"
                   },
                   {
-                    "en": "related to",
-                    "vi": "liên quan đến"
+                    "en": "deliver lessons",
+                    "vi": "giảng dạy"
                   },
                   {
-                    "en": "inappropriate device use",
-                    "vi": "việc sử dụng thiết bị không phù hợp"
+                    "en": "individual students",
+                    "vi": "từng học sinh"
                   },
                   {
-                    "en": "for entertainment purposes",
-                    "vi": "cho mục đích giải trí"
+                    "en": "disciplined learning environment",
+                    "vi": "môi trường học tập có kỷ luật"
                   },
                   {
-                    "en": "allow somebody to do something",
-                    "vi": "cho phép ai làm gì"
+                    "en": "classroom activities",
+                    "vi": "các hoạt động trên lớp"
                   },
                   {
-                    "en": "spend more time doing something",
-                    "vi": "dành nhiều thời gian hơn làm gì"
+                    "en": "effective",
+                    "vi": "hiệu quả"
                   },
                   {
-                    "en": "explain lesson content",
-                    "vi": "giải thích nội dung bài học"
-                  },
-                  {
-                    "en": "organize learning activities",
-                    "vi": "tổ chức hoạt động học tập"
-                  },
-                  {
-                    "en": "support individual students",
-                    "vi": "hỗ trợ từng học sinh"
-                  },
-                  {
-                    "en": "a less disruptive environment",
-                    "vi": "môi trường ít bị gián đoạn hơn"
-                  },
-                  {
-                    "en": "maintain classroom discipline",
-                    "vi": "duy trì kỷ luật lớp học"
-                  },
-                  {
-                    "en": "achieve learning goals",
-                    "vi": "đạt mục tiêu học tập"
-                  },
-                  {
-                    "en": "improve learning outcomes",
-                    "vi": "cải thiện kết quả học tập"
+                    "en": "well-organised",
+                    "vi": "có tổ chức tốt"
                   }
                 ]
               }
@@ -330587,36 +330243,28 @@ const ESSAY_DATA = [
                   {
                     "title": "LÝ DO ĐỒNG Ý 01: ĐIỆN THOẠI GÂY MẤT TẬP TRUNG TRONG GIỜ HỌC",
                     "point_vi": "Điện thoại di động khiến học sinh mất tập trung trong giờ học.",
-                    "point_en": "Mobile phones distract primary school students during lessons.",
+                    "point_en": "Mobile phones distract students during lessons.",
                     "point_collocations": [
                       {
                         "en": "mobile phones",
                         "vi": "điện thoại di động"
                       },
                       {
-                        "en": "distract somebody",
-                        "vi": "làm ai mất tập trung"
-                      },
-                      {
-                        "en": "primary school students",
-                        "vi": "học sinh tiểu học"
+                        "en": "distract students",
+                        "vi": "làm học sinh mất tập trung"
                       },
                       {
                         "en": "during lessons",
                         "vi": "trong giờ học"
                       }
                     ],
-                    "evidence_vi": "Học sinh có thể dành thời gian chơi trò chơi hoặc xem video thay vì chú ý đến bài giảng của giáo viên. Những thông báo từ điện thoại có thể làm gián đoạn quá trình học tập và khiến các em khó tập trung trở lại. Khi không chú ý trong lớp, học sinh có thể bỏ lỡ những kiến thức quan trọng và gặp khó khăn khi làm bài tập.",
-                    "evidence_en": "Students may spend time playing online games or watching videos instead of paying attention to the lesson. Phone notifications can interrupt the learning process and make it difficult for students to concentrate again. When students do not pay attention in class, they may miss important information and have difficulty doing their homework.",
+                    "evidence_vi": "Học sinh có thể chơi trò chơi hoặc xem video thay vì chú ý nghe giáo viên giảng bài. Những thông báo trên điện thoại có thể làm gián đoạn sự tập trung của các em. Vì không chú ý trong lớp, học sinh có thể bỏ lỡ những kiến thức quan trọng và gặp khó khăn khi làm bài tập.",
+                    "evidence_en": "Students may play games or watch videos instead of listening to their teachers. Notifications on mobile phones can interrupt their concentration. Students may miss important information and have difficulty doing their homework because they do not pay attention in class.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "spend time doing something",
-                          "vi": "dành thời gian làm gì"
-                        },
-                        {
-                          "en": "play online games",
-                          "vi": "chơi trò chơi trực tuyến"
+                          "en": "play games",
+                          "vi": "chơi trò chơi"
                         },
                         {
                           "en": "watch videos",
@@ -330627,48 +330275,40 @@ const ESSAY_DATA = [
                           "vi": "thay vì"
                         },
                         {
-                          "en": "pay attention to the lesson",
-                          "vi": "chú ý đến bài học"
+                          "en": "listen to the teacher",
+                          "vi": "nghe giáo viên giảng bài"
                         }
                       ],
                       [
                         {
-                          "en": "phone notifications",
-                          "vi": "thông báo điện thoại"
+                          "en": "notifications",
+                          "vi": "các thông báo"
                         },
                         {
                           "en": "interrupt",
                           "vi": "làm gián đoạn"
                         },
                         {
-                          "en": "the learning process",
-                          "vi": "quá trình học tập"
-                        },
-                        {
-                          "en": "make it difficult for somebody to do something",
-                          "vi": "khiến ai khó làm gì"
-                        },
-                        {
-                          "en": "concentrate again",
-                          "vi": "tập trung trở lại"
+                          "en": "concentration",
+                          "vi": "sự tập trung"
                         }
                       ],
                       [
                         {
-                          "en": "pay attention in class",
-                          "vi": "chú ý trong lớp"
-                        },
-                        {
                           "en": "miss important information",
                           "vi": "bỏ lỡ thông tin quan trọng"
+                        },
+                        {
+                          "en": "pay attention",
+                          "vi": "chú ý"
                         },
                         {
                           "en": "have difficulty doing something",
                           "vi": "gặp khó khăn khi làm gì"
                         },
                         {
-                          "en": "do homework",
-                          "vi": "làm bài tập về nhà"
+                          "en": "homework",
+                          "vi": "bài tập về nhà"
                         }
                       ]
                     ],
@@ -330678,24 +330318,16 @@ const ESSAY_DATA = [
                         "vi": "điện thoại di động"
                       },
                       {
-                        "en": "distract somebody",
-                        "vi": "làm ai mất tập trung"
-                      },
-                      {
-                        "en": "primary school students",
-                        "vi": "học sinh tiểu học"
+                        "en": "distract students",
+                        "vi": "làm học sinh mất tập trung"
                       },
                       {
                         "en": "during lessons",
                         "vi": "trong giờ học"
                       },
                       {
-                        "en": "spend time doing something",
-                        "vi": "dành thời gian làm gì"
-                      },
-                      {
-                        "en": "play online games",
-                        "vi": "chơi trò chơi trực tuyến"
+                        "en": "play games",
+                        "vi": "chơi trò chơi"
                       },
                       {
                         "en": "watch videos",
@@ -330706,90 +330338,78 @@ const ESSAY_DATA = [
                         "vi": "thay vì"
                       },
                       {
-                        "en": "pay attention to the lesson",
-                        "vi": "chú ý đến bài học"
+                        "en": "listen to the teacher",
+                        "vi": "nghe giáo viên giảng bài"
                       },
                       {
-                        "en": "phone notifications",
-                        "vi": "thông báo điện thoại"
+                        "en": "notifications",
+                        "vi": "các thông báo"
                       },
                       {
                         "en": "interrupt",
                         "vi": "làm gián đoạn"
                       },
                       {
-                        "en": "the learning process",
-                        "vi": "quá trình học tập"
-                      },
-                      {
-                        "en": "make it difficult for somebody to do something",
-                        "vi": "khiến ai khó làm gì"
-                      },
-                      {
-                        "en": "concentrate again",
-                        "vi": "tập trung trở lại"
-                      },
-                      {
-                        "en": "pay attention in class",
-                        "vi": "chú ý trong lớp"
+                        "en": "concentration",
+                        "vi": "sự tập trung"
                       },
                       {
                         "en": "miss important information",
                         "vi": "bỏ lỡ thông tin quan trọng"
                       },
                       {
+                        "en": "pay attention",
+                        "vi": "chú ý"
+                      },
+                      {
                         "en": "have difficulty doing something",
                         "vi": "gặp khó khăn khi làm gì"
                       },
                       {
-                        "en": "do homework",
-                        "vi": "làm bài tập về nhà"
+                        "en": "homework",
+                        "vi": "bài tập về nhà"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 02: ẢNH HƯỞNG ĐẾN SỨC KHỎE CỦA TRẺ",
-                    "point_vi": "Việc sử dụng điện thoại quá nhiều có thể ảnh hưởng đến sức khỏe của trẻ.",
-                    "point_en": "Excessive mobile phone use can negatively affect children's health.",
+                    "title": "LÝ DO ĐỒNG Ý 02: ẢNH HƯỞNG ĐẾN SỨC KHỎE CỦA TRẺ EM",
+                    "point_vi": "Sử dụng điện thoại quá nhiều có thể ảnh hưởng đến sức khỏe của trẻ em.",
+                    "point_en": "Using mobile phones too much can affect children's health.",
                     "point_collocations": [
                       {
-                        "en": "excessive mobile phone use",
-                        "vi": "việc sử dụng điện thoại quá mức"
+                        "en": "use mobile phones too much",
+                        "vi": "sử dụng điện thoại quá nhiều"
                       },
                       {
-                        "en": "negatively affect",
-                        "vi": "ảnh hưởng tiêu cực đến"
+                        "en": "affect",
+                        "vi": "ảnh hưởng đến"
                       },
                       {
                         "en": "children's health",
-                        "vi": "sức khỏe của trẻ"
+                        "vi": "sức khỏe của trẻ em"
                       }
                     ],
-                    "evidence_vi": "Nhìn vào màn hình điện thoại trong thời gian dài có thể khiến mắt trẻ bị mỏi. Nếu sử dụng điện thoại thường xuyên, trẻ có thể ít tham gia các hoạt động thể chất như chạy, nhảy hoặc chơi thể thao. Thiếu vận động có thể làm tăng nguy cơ thừa cân và khiến trẻ không phát triển thể chất một cách khỏe mạnh.",
-                    "evidence_en": "Looking at a phone screen for a long time can cause eye strain and make children feel tired. If children use mobile phones frequently, they may take part in fewer physical activities, such as running, jumping, or playing sports. A lack of physical activity can increase the risk of becoming overweight and prevent children from developing in a healthy way.",
+                    "evidence_vi": "Nhìn vào màn hình điện thoại trong thời gian dài có thể khiến mắt trẻ bị mỏi. Trẻ em có thể dành nhiều thời gian sử dụng điện thoại thay vì tham gia các hoạt động thể chất. Điều này có thể khiến trẻ ít vận động và làm tăng nguy cơ thừa cân.",
+                    "evidence_en": "Looking at phone screens for a long time can make children's eyes tired. Children may spend a lot of time using phones instead of taking part in physical activities. This may make children less active and increase the risk of being overweight.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "look at a phone screen",
-                          "vi": "nhìn vào màn hình điện thoại"
+                          "en": "phone screens",
+                          "vi": "màn hình điện thoại"
                         },
                         {
                           "en": "for a long time",
                           "vi": "trong thời gian dài"
                         },
                         {
-                          "en": "cause eye strain",
-                          "vi": "gây mỏi mắt"
-                        },
-                        {
-                          "en": "feel tired",
-                          "vi": "cảm thấy mệt mỏi"
+                          "en": "make someone's eyes tired",
+                          "vi": "khiến mắt ai mỏi"
                         }
                       ],
                       [
                         {
-                          "en": "use mobile phones frequently",
-                          "vi": "sử dụng điện thoại thường xuyên"
+                          "en": "spend time doing something",
+                          "vi": "dành thời gian làm gì"
                         },
                         {
                           "en": "take part in",
@@ -330797,72 +330417,52 @@ const ESSAY_DATA = [
                         },
                         {
                           "en": "physical activities",
-                          "vi": "hoạt động thể chất"
-                        },
-                        {
-                          "en": "running and jumping",
-                          "vi": "chạy và nhảy"
-                        },
-                        {
-                          "en": "play sports",
-                          "vi": "chơi thể thao"
+                          "vi": "các hoạt động thể chất"
                         }
                       ],
                       [
                         {
-                          "en": "a lack of physical activity",
-                          "vi": "sự thiếu hụt hoạt động thể chất"
+                          "en": "less active",
+                          "vi": "ít vận động hơn"
                         },
                         {
                           "en": "increase the risk of",
                           "vi": "làm tăng nguy cơ"
                         },
                         {
-                          "en": "become overweight",
-                          "vi": "trở nên thừa cân"
-                        },
-                        {
-                          "en": "physical development",
-                          "vi": "sự phát triển thể chất"
-                        },
-                        {
-                          "en": "develop in a healthy way",
-                          "vi": "phát triển một cách khỏe mạnh"
+                          "en": "overweight",
+                          "vi": "thừa cân"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "excessive mobile phone use",
-                        "vi": "việc sử dụng điện thoại quá mức"
+                        "en": "use mobile phones too much",
+                        "vi": "sử dụng điện thoại quá nhiều"
                       },
                       {
-                        "en": "negatively affect",
-                        "vi": "ảnh hưởng tiêu cực đến"
+                        "en": "affect",
+                        "vi": "ảnh hưởng đến"
                       },
                       {
                         "en": "children's health",
-                        "vi": "sức khỏe của trẻ"
+                        "vi": "sức khỏe của trẻ em"
                       },
                       {
-                        "en": "look at a phone screen",
-                        "vi": "nhìn vào màn hình điện thoại"
+                        "en": "phone screens",
+                        "vi": "màn hình điện thoại"
                       },
                       {
                         "en": "for a long time",
                         "vi": "trong thời gian dài"
                       },
                       {
-                        "en": "cause eye strain",
-                        "vi": "gây mỏi mắt"
+                        "en": "make someone's eyes tired",
+                        "vi": "khiến mắt ai mỏi"
                       },
                       {
-                        "en": "feel tired",
-                        "vi": "cảm thấy mệt mỏi"
-                      },
-                      {
-                        "en": "use mobile phones frequently",
-                        "vi": "sử dụng điện thoại thường xuyên"
+                        "en": "spend time doing something",
+                        "vi": "dành thời gian làm gì"
                       },
                       {
                         "en": "take part in",
@@ -330870,63 +330470,47 @@ const ESSAY_DATA = [
                       },
                       {
                         "en": "physical activities",
-                        "vi": "hoạt động thể chất"
+                        "vi": "các hoạt động thể chất"
                       },
                       {
-                        "en": "running and jumping",
-                        "vi": "chạy và nhảy"
-                      },
-                      {
-                        "en": "play sports",
-                        "vi": "chơi thể thao"
-                      },
-                      {
-                        "en": "a lack of physical activity",
-                        "vi": "sự thiếu hụt hoạt động thể chất"
+                        "en": "less active",
+                        "vi": "ít vận động hơn"
                       },
                       {
                         "en": "increase the risk of",
                         "vi": "làm tăng nguy cơ"
                       },
                       {
-                        "en": "become overweight",
-                        "vi": "trở nên thừa cân"
-                      },
-                      {
-                        "en": "physical development",
-                        "vi": "sự phát triển thể chất"
-                      },
-                      {
-                        "en": "develop in a healthy way",
-                        "vi": "phát triển một cách khỏe mạnh"
+                        "en": "overweight",
+                        "vi": "thừa cân"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 03: LÀM GIẢM SỰ TƯƠNG TÁC TRỰC TIẾP GIỮA HỌC SINH",
-                    "point_vi": "Điện thoại có thể làm giảm sự tương tác trực tiếp giữa học sinh.",
-                    "point_en": "Mobile phones can reduce face-to-face interaction among students.",
+                    "title": "LÝ DO ĐỒNG Ý 03: LÀM GIẢM CƠ HỘI GIAO TIẾP TRỰC TIẾP",
+                    "point_vi": "Điện thoại làm giảm cơ hội giao tiếp trực tiếp của học sinh.",
+                    "point_en": "Mobile phones reduce students' opportunities for face-to-face communication.",
                     "point_collocations": [
                       {
                         "en": "reduce",
                         "vi": "làm giảm"
                       },
                       {
-                        "en": "face-to-face interaction",
-                        "vi": "sự tương tác trực tiếp"
+                        "en": "opportunities for",
+                        "vi": "cơ hội cho"
                       },
                       {
-                        "en": "among students",
-                        "vi": "giữa học sinh"
+                        "en": "face-to-face communication",
+                        "vi": "giao tiếp trực tiếp"
                       }
                     ],
-                    "evidence_vi": "Một số học sinh có thể dành thời gian sử dụng điện thoại thay vì trò chuyện với bạn bè trong giờ giải lao. Khi ít giao tiếp trực tiếp, các em có ít cơ hội luyện tập cách diễn đạt suy nghĩ và cảm xúc của mình. Điều này có thể khiến trẻ gặp khó khăn trong việc kết bạn và xây dựng các mối quan hệ tốt với bạn cùng lớp.",
-                    "evidence_en": "Some students may spend time using mobile phones instead of talking to friends during breaks. When children have less face-to-face communication, they have fewer opportunities to practise expressing their thoughts and feelings. This can cause children to have difficulty making friends and building good relationships with their classmates.",
+                    "evidence_vi": "Một số học sinh có thể sử dụng điện thoại trong giờ nghỉ thay vì trò chuyện với bạn bè. Các em sẽ có ít cơ hội chia sẻ suy nghĩ và cảm xúc với những người xung quanh. Vì vậy, trẻ có thể gặp khó khăn trong việc kết bạn và xây dựng các mối quan hệ tốt.",
+                    "evidence_en": "Some students may use their phones during breaks instead of talking to their friends. They will have fewer opportunities to share their thoughts and feelings with people around them. As a result, children may find it difficult to make friends and build good relationships.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "spend time using mobile phones",
-                          "vi": "dành thời gian sử dụng điện thoại"
+                          "en": "during breaks",
+                          "vi": "trong giờ giải lao"
                         },
                         {
                           "en": "instead of",
@@ -330935,46 +330519,38 @@ const ESSAY_DATA = [
                         {
                           "en": "talk to friends",
                           "vi": "trò chuyện với bạn bè"
-                        },
-                        {
-                          "en": "during breaks",
-                          "vi": "trong giờ giải lao"
                         }
                       ],
                       [
                         {
-                          "en": "have less face-to-face communication",
-                          "vi": "ít giao tiếp trực tiếp hơn"
+                          "en": "have fewer opportunities",
+                          "vi": "có ít cơ hội hơn"
                         },
                         {
-                          "en": "have fewer opportunities to",
-                          "vi": "có ít cơ hội để"
+                          "en": "share thoughts and feelings",
+                          "vi": "chia sẻ suy nghĩ và cảm xúc"
                         },
                         {
-                          "en": "practise expressing",
-                          "vi": "luyện tập diễn đạt"
-                        },
-                        {
-                          "en": "thoughts and feelings",
-                          "vi": "suy nghĩ và cảm xúc"
+                          "en": "people around them",
+                          "vi": "những người xung quanh"
                         }
                       ],
                       [
                         {
-                          "en": "have difficulty doing something",
-                          "vi": "gặp khó khăn khi làm gì"
+                          "en": "as a result",
+                          "vi": "kết quả là"
+                        },
+                        {
+                          "en": "find it difficult to",
+                          "vi": "cảm thấy khó khăn khi"
                         },
                         {
                           "en": "make friends",
                           "vi": "kết bạn"
                         },
                         {
-                          "en": "build good relationships",
-                          "vi": "xây dựng các mối quan hệ tốt"
-                        },
-                        {
-                          "en": "classmates",
-                          "vi": "bạn cùng lớp"
+                          "en": "build relationships",
+                          "vi": "xây dựng các mối quan hệ"
                         }
                       ]
                     ],
@@ -330984,16 +330560,16 @@ const ESSAY_DATA = [
                         "vi": "làm giảm"
                       },
                       {
-                        "en": "face-to-face interaction",
-                        "vi": "sự tương tác trực tiếp"
+                        "en": "opportunities for",
+                        "vi": "cơ hội cho"
                       },
                       {
-                        "en": "among students",
-                        "vi": "giữa học sinh"
+                        "en": "face-to-face communication",
+                        "vi": "giao tiếp trực tiếp"
                       },
                       {
-                        "en": "spend time using mobile phones",
-                        "vi": "dành thời gian sử dụng điện thoại"
+                        "en": "during breaks",
+                        "vi": "trong giờ giải lao"
                       },
                       {
                         "en": "instead of",
@@ -331004,40 +330580,32 @@ const ESSAY_DATA = [
                         "vi": "trò chuyện với bạn bè"
                       },
                       {
-                        "en": "during breaks",
-                        "vi": "trong giờ giải lao"
+                        "en": "have fewer opportunities",
+                        "vi": "có ít cơ hội hơn"
                       },
                       {
-                        "en": "have less face-to-face communication",
-                        "vi": "ít giao tiếp trực tiếp hơn"
+                        "en": "share thoughts and feelings",
+                        "vi": "chia sẻ suy nghĩ và cảm xúc"
                       },
                       {
-                        "en": "have fewer opportunities to",
-                        "vi": "có ít cơ hội để"
+                        "en": "people around them",
+                        "vi": "những người xung quanh"
                       },
                       {
-                        "en": "practise expressing",
-                        "vi": "luyện tập diễn đạt"
+                        "en": "as a result",
+                        "vi": "kết quả là"
                       },
                       {
-                        "en": "thoughts and feelings",
-                        "vi": "suy nghĩ và cảm xúc"
-                      },
-                      {
-                        "en": "have difficulty doing something",
-                        "vi": "gặp khó khăn khi làm gì"
+                        "en": "find it difficult to",
+                        "vi": "cảm thấy khó khăn khi"
                       },
                       {
                         "en": "make friends",
                         "vi": "kết bạn"
                       },
                       {
-                        "en": "build good relationships",
-                        "vi": "xây dựng các mối quan hệ tốt"
-                      },
-                      {
-                        "en": "classmates",
-                        "vi": "bạn cùng lớp"
+                        "en": "build relationships",
+                        "vi": "xây dựng các mối quan hệ"
                       }
                     ]
                   },
@@ -331051,73 +330619,57 @@ const ESSAY_DATA = [
                         "vi": "học sinh tiểu học"
                       },
                       {
-                        "en": "be mature enough to",
+                        "en": "mature enough to",
                         "vi": "đủ trưởng thành để"
                       },
                       {
                         "en": "use mobile phones responsibly",
-                        "vi": "sử dụng điện thoại có trách nhiệm"
+                        "vi": "sử dụng điện thoại một cách có trách nhiệm"
                       }
                     ],
-                    "evidence_vi": "Trẻ nhỏ thường chưa biết cách kiểm soát thời gian sử dụng điện thoại và dễ dành quá nhiều thời gian cho các ứng dụng giải trí. Các em cũng có thể truy cập những nội dung không phù hợp với độ tuổi của mình. Vì vậy, việc hạn chế sử dụng điện thoại ở trường có thể giúp bảo vệ trẻ khỏi những rủi ro không cần thiết.",
-                    "evidence_en": "Young children often do not know how to control screen time and easily spend too much time on entertainment applications. They may also access inappropriate online content instead of content suitable for their age. Therefore, limiting mobile phone use at school can protect children from unnecessary risks and keep them safe.",
+                    "evidence_vi": "Các em có thể chưa biết cách kiểm soát thời gian sử dụng điện thoại. Trẻ có thể vô tình tiếp cận những nội dung không phù hợp với lứa tuổi. Vì vậy, việc cấm sử dụng điện thoại ở trường có thể giúp bảo vệ trẻ khỏi những rủi ro trên Internet.",
+                    "evidence_en": "They may not know how to control the time they spend using mobile phones. Children may accidentally access content that is not suitable for their age. Therefore, banning mobile phones at school can help protect children from online risks.",
                     "evidence_collocations": [
                       [
-                        {
-                          "en": "young children",
-                          "vi": "trẻ nhỏ"
-                        },
                         {
                           "en": "know how to",
                           "vi": "biết cách"
                         },
                         {
-                          "en": "control screen time",
-                          "vi": "kiểm soát thời gian sử dụng màn hình"
+                          "en": "control",
+                          "vi": "kiểm soát"
                         },
                         {
-                          "en": "spend too much time on",
-                          "vi": "dành quá nhiều thời gian cho"
-                        },
-                        {
-                          "en": "entertainment applications",
-                          "vi": "ứng dụng giải trí"
+                          "en": "spend time doing something",
+                          "vi": "dành thời gian làm gì"
                         }
                       ],
                       [
                         {
-                          "en": "access",
-                          "vi": "truy cập"
+                          "en": "accidentally",
+                          "vi": "vô tình"
                         },
                         {
-                          "en": "inappropriate content",
-                          "vi": "nội dung không phù hợp"
+                          "en": "access content",
+                          "vi": "tiếp cận nội dung"
                         },
                         {
-                          "en": "content suitable for their age",
-                          "vi": "nội dung phù hợp với độ tuổi"
-                        },
-                        {
-                          "en": "online content",
-                          "vi": "nội dung trực tuyến"
+                          "en": "suitable for their age",
+                          "vi": "phù hợp với độ tuổi"
                         }
                       ],
                       [
                         {
-                          "en": "limit mobile phone use",
-                          "vi": "hạn chế việc sử dụng điện thoại"
+                          "en": "ban",
+                          "vi": "cấm"
                         },
                         {
-                          "en": "protect somebody from",
-                          "vi": "bảo vệ ai khỏi"
+                          "en": "protect someone from something",
+                          "vi": "bảo vệ ai khỏi điều gì"
                         },
                         {
-                          "en": "unnecessary risks",
-                          "vi": "những rủi ro không cần thiết"
-                        },
-                        {
-                          "en": "keep children safe",
-                          "vi": "giữ an toàn cho trẻ"
+                          "en": "online risks",
+                          "vi": "những rủi ro trên Internet"
                         }
                       ]
                     ],
@@ -331127,211 +330679,171 @@ const ESSAY_DATA = [
                         "vi": "học sinh tiểu học"
                       },
                       {
-                        "en": "be mature enough to",
+                        "en": "mature enough to",
                         "vi": "đủ trưởng thành để"
                       },
                       {
                         "en": "use mobile phones responsibly",
-                        "vi": "sử dụng điện thoại có trách nhiệm"
-                      },
-                      {
-                        "en": "young children",
-                        "vi": "trẻ nhỏ"
+                        "vi": "sử dụng điện thoại một cách có trách nhiệm"
                       },
                       {
                         "en": "know how to",
                         "vi": "biết cách"
                       },
                       {
-                        "en": "control screen time",
-                        "vi": "kiểm soát thời gian sử dụng màn hình"
-                      },
-                      {
-                        "en": "spend too much time on",
-                        "vi": "dành quá nhiều thời gian cho"
-                      },
-                      {
-                        "en": "entertainment applications",
-                        "vi": "ứng dụng giải trí"
-                      },
-                      {
-                        "en": "access",
-                        "vi": "truy cập"
-                      },
-                      {
-                        "en": "inappropriate content",
-                        "vi": "nội dung không phù hợp"
-                      },
-                      {
-                        "en": "content suitable for their age",
-                        "vi": "nội dung phù hợp với độ tuổi"
-                      },
-                      {
-                        "en": "online content",
-                        "vi": "nội dung trực tuyến"
-                      },
-                      {
-                        "en": "limit mobile phone use",
-                        "vi": "hạn chế việc sử dụng điện thoại"
-                      },
-                      {
-                        "en": "protect somebody from",
-                        "vi": "bảo vệ ai khỏi"
-                      },
-                      {
-                        "en": "unnecessary risks",
-                        "vi": "những rủi ro không cần thiết"
-                      },
-                      {
-                        "en": "keep children safe",
-                        "vi": "giữ an toàn cho trẻ"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 05: GIÚP GIÁO VIÊN QUẢN LÝ LỚP HỌC HIỆU QUẢ HƠN",
-                    "point_vi": "Lệnh cấm giúp giáo viên quản lý lớp học hiệu quả hơn.",
-                    "point_en": "A ban on mobile phones helps teachers manage their classrooms more effectively.",
-                    "point_collocations": [
-                      {
-                        "en": "a ban on mobile phones",
-                        "vi": "lệnh cấm điện thoại di động"
-                      },
-                      {
-                        "en": "manage their classrooms",
-                        "vi": "quản lý lớp học"
-                      },
-                      {
-                        "en": "more effectively",
-                        "vi": "hiệu quả hơn"
-                      }
-                    ],
-                    "evidence_vi": "Giáo viên không phải dành quá nhiều thời gian nhắc nhở học sinh ngừng sử dụng điện thoại trong giờ học. Nhờ đó, họ có thể tập trung hơn vào việc giảng dạy và hỗ trợ những học sinh cần giúp đỡ. Các quy định rõ ràng về điện thoại cũng giúp tạo ra một môi trường học tập nghiêm túc và có trật tự hơn.",
-                    "evidence_en": "Teachers do not have to spend too much time reminding students to stop using mobile phones during lessons. As a result, they can focus on teaching and provide support for students in need of help. Clear rules about mobile phones also help create a serious and orderly learning environment with good classroom discipline.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "spend time doing something",
-                          "vi": "dành thời gian làm gì"
-                        },
-                        {
-                          "en": "remind somebody to do something",
-                          "vi": "nhắc nhở ai làm gì"
-                        },
-                        {
-                          "en": "stop using mobile phones",
-                          "vi": "ngừng sử dụng điện thoại"
-                        },
-                        {
-                          "en": "during lessons",
-                          "vi": "trong giờ học"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "as a result",
-                          "vi": "kết quả là"
-                        },
-                        {
-                          "en": "focus on teaching",
-                          "vi": "tập trung vào việc giảng dạy"
-                        },
-                        {
-                          "en": "provide support",
-                          "vi": "cung cấp sự hỗ trợ"
-                        },
-                        {
-                          "en": "students in need of help",
-                          "vi": "học sinh cần giúp đỡ"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "clear rules",
-                          "vi": "các quy định rõ ràng"
-                        },
-                        {
-                          "en": "create an environment",
-                          "vi": "tạo ra một môi trường"
-                        },
-                        {
-                          "en": "serious learning environment",
-                          "vi": "môi trường học tập nghiêm túc"
-                        },
-                        {
-                          "en": "orderly",
-                          "vi": "có trật tự"
-                        },
-                        {
-                          "en": "classroom discipline",
-                          "vi": "kỷ luật lớp học"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "a ban on mobile phones",
-                        "vi": "lệnh cấm điện thoại di động"
-                      },
-                      {
-                        "en": "manage their classrooms",
-                        "vi": "quản lý lớp học"
-                      },
-                      {
-                        "en": "more effectively",
-                        "vi": "hiệu quả hơn"
+                        "en": "control",
+                        "vi": "kiểm soát"
                       },
                       {
                         "en": "spend time doing something",
                         "vi": "dành thời gian làm gì"
                       },
                       {
-                        "en": "remind somebody to do something",
+                        "en": "accidentally",
+                        "vi": "vô tình"
+                      },
+                      {
+                        "en": "access content",
+                        "vi": "tiếp cận nội dung"
+                      },
+                      {
+                        "en": "suitable for their age",
+                        "vi": "phù hợp với độ tuổi"
+                      },
+                      {
+                        "en": "ban",
+                        "vi": "cấm"
+                      },
+                      {
+                        "en": "protect someone from something",
+                        "vi": "bảo vệ ai khỏi điều gì"
+                      },
+                      {
+                        "en": "online risks",
+                        "vi": "những rủi ro trên Internet"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: GIÚP GIÁO VIÊN QUẢN LÝ LỚP HỌC DỄ DÀNG HƠN",
+                    "point_vi": "Việc cấm điện thoại giúp giáo viên quản lý lớp học dễ dàng hơn.",
+                    "point_en": "Banning mobile phones helps teachers manage their classes more easily.",
+                    "point_collocations": [
+                      {
+                        "en": "banning mobile phones",
+                        "vi": "việc cấm điện thoại"
+                      },
+                      {
+                        "en": "manage their classes",
+                        "vi": "quản lý lớp học"
+                      },
+                      {
+                        "en": "more easily",
+                        "vi": "dễ dàng hơn"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên sẽ không phải thường xuyên nhắc nhở học sinh ngừng sử dụng điện thoại. Nhờ đó, giáo viên có thể dành nhiều thời gian hơn cho việc giảng dạy và hỗ trợ học sinh. Những quy định rõ ràng về điện thoại cũng giúp tạo ra môi trường học tập nghiêm túc hơn.",
+                    "evidence_en": "Teachers will not have to remind students to stop using their phones frequently. As a result, teachers can spend more time teaching and supporting their students. Clear rules about mobile phones can also create a more serious learning environment.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "remind someone to do something",
+                          "vi": "nhắc nhở ai làm gì"
+                        },
+                        {
+                          "en": "stop doing something",
+                          "vi": "ngừng làm gì"
+                        },
+                        {
+                          "en": "frequently",
+                          "vi": "thường xuyên"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "as a result",
+                          "vi": "nhờ đó"
+                        },
+                        {
+                          "en": "spend time doing something",
+                          "vi": "dành thời gian làm gì"
+                        },
+                        {
+                          "en": "support students",
+                          "vi": "hỗ trợ học sinh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "clear rules",
+                          "vi": "những quy định rõ ràng"
+                        },
+                        {
+                          "en": "create an environment",
+                          "vi": "tạo ra môi trường"
+                        },
+                        {
+                          "en": "learning environment",
+                          "vi": "môi trường học tập"
+                        },
+                        {
+                          "en": "serious",
+                          "vi": "nghiêm túc"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "banning mobile phones",
+                        "vi": "việc cấm điện thoại"
+                      },
+                      {
+                        "en": "manage their classes",
+                        "vi": "quản lý lớp học"
+                      },
+                      {
+                        "en": "more easily",
+                        "vi": "dễ dàng hơn"
+                      },
+                      {
+                        "en": "remind someone to do something",
                         "vi": "nhắc nhở ai làm gì"
                       },
                       {
-                        "en": "stop using mobile phones",
-                        "vi": "ngừng sử dụng điện thoại"
+                        "en": "stop doing something",
+                        "vi": "ngừng làm gì"
                       },
                       {
-                        "en": "during lessons",
-                        "vi": "trong giờ học"
+                        "en": "frequently",
+                        "vi": "thường xuyên"
                       },
                       {
                         "en": "as a result",
-                        "vi": "kết quả là"
+                        "vi": "nhờ đó"
                       },
                       {
-                        "en": "focus on teaching",
-                        "vi": "tập trung vào việc giảng dạy"
+                        "en": "spend time doing something",
+                        "vi": "dành thời gian làm gì"
                       },
                       {
-                        "en": "provide support",
-                        "vi": "cung cấp sự hỗ trợ"
-                      },
-                      {
-                        "en": "students in need of help",
-                        "vi": "học sinh cần giúp đỡ"
+                        "en": "support students",
+                        "vi": "hỗ trợ học sinh"
                       },
                       {
                         "en": "clear rules",
-                        "vi": "các quy định rõ ràng"
+                        "vi": "những quy định rõ ràng"
                       },
                       {
                         "en": "create an environment",
-                        "vi": "tạo ra một môi trường"
+                        "vi": "tạo ra môi trường"
                       },
                       {
-                        "en": "serious learning environment",
-                        "vi": "môi trường học tập nghiêm túc"
+                        "en": "learning environment",
+                        "vi": "môi trường học tập"
                       },
                       {
-                        "en": "orderly",
-                        "vi": "có trật tự"
-                      },
-                      {
-                        "en": "classroom discipline",
-                        "vi": "kỷ luật lớp học"
+                        "en": "serious",
+                        "vi": "nghiêm túc"
                       }
                     ]
                   }
@@ -331341,321 +330853,249 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: ĐIỆN THOẠI GÂY MẤT TẬP TRUNG TRONG GIỜ HỌC",
-                    "point_vi": "Điện thoại di động khiến học sinh mất tập trung trong giờ học.",
-                    "point_en": "Mobile phones distract primary school students during lessons.",
+                    "title": "LÝ DO ĐỒNG Ý 01: LÀM GIÁN ĐOẠN QUÁ TRÌNH HỌC TẬP VÀ ẢNH HƯỞNG KẾT QUẢ HỌC TẬP",
+                    "point_vi": "Điện thoại di động làm gián đoạn quá trình học tập và ảnh hưởng đến kết quả học tập của học sinh.",
+                    "point_en": "Mobile phones disrupt the learning process and affect students' academic performance.",
                     "point_collocations": [
                       {
-                        "en": "mobile phones",
-                        "vi": "điện thoại di động"
+                        "en": "disrupt the learning process",
+                        "vi": "làm gián đoạn quá trình học tập"
                       },
                       {
-                        "en": "distract somebody",
-                        "vi": "làm ai mất tập trung"
-                      },
-                      {
-                        "en": "primary school students",
-                        "vi": "học sinh tiểu học"
-                      },
-                      {
-                        "en": "during lessons",
-                        "vi": "trong giờ học"
+                        "en": "academic performance",
+                        "vi": "kết quả học tập"
                       }
                     ],
-                    "evidence_vi": "Trò chơi, video và các ứng dụng giải trí trên điện thoại có thể thu hút sự chú ý của trẻ hơn những hoạt động học tập trên lớp. Việc thường xuyên kiểm tra điện thoại khiến học sinh khó duy trì sự tập trung trong các nhiệm vụ đòi hỏi sự chú ý liên tục. Khi bị phân tâm bởi thiết bị cá nhân, các em có thể không theo kịp hướng dẫn của giáo viên và không hiểu đầy đủ nội dung bài học. Về lâu dài, thói quen sử dụng điện thoại trong lớp có thể làm giảm hiệu quả học tập và ảnh hưởng đến kết quả học tập của các em.",
-                    "evidence_en": "Games, videos, and entertainment applications on phones can attract children's attention because they are often more attractive than classroom learning activities. Frequently checking their phones makes it hard for students to maintain concentration on learning tasks that require continuous attention. When students are distracted by personal devices, they may fail to follow the teacher's instructions, keep up with the class, and fully understand the lesson. In the long term, developing a habit of using phones in class can reduce learning effectiveness and negatively affect academic performance.",
+                    "evidence_vi": "Các ứng dụng giải trí như trò chơi và mạng xã hội có thể thu hút sự chú ý của học sinh, khiến các em khó tập trung vào bài học. Việc thường xuyên kiểm tra điện thoại có thể phá vỡ khả năng tập trung liên tục của trẻ trong quá trình tiếp thu kiến thức. Khi bị phân tâm, học sinh có thể không theo kịp hướng dẫn của giáo viên và không hiểu đầy đủ nội dung bài học. Nếu tình trạng này diễn ra thường xuyên, kết quả học tập của các em có thể bị ảnh hưởng tiêu cực.",
+                    "evidence_en": "Entertainment applications such as games and social media can attract students' attention and make it difficult for them to concentrate on their lessons. Frequently checking mobile phones can interrupt children's ability to concentrate continuously while learning. When students are distracted, they may fail to follow their teachers' instructions and understand the lesson fully. If this happens regularly, students' academic performance may be negatively affected.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "games and entertainment applications",
-                          "vi": "trò chơi và ứng dụng giải trí"
+                          "en": "entertainment applications",
+                          "vi": "các ứng dụng giải trí"
+                        },
+                        {
+                          "en": "social media",
+                          "vi": "mạng xã hội"
                         },
                         {
                           "en": "attract someone's attention",
                           "vi": "thu hút sự chú ý của ai"
                         },
                         {
-                          "en": "be more attractive than",
-                          "vi": "hấp dẫn hơn"
-                        },
-                        {
-                          "en": "classroom activities",
-                          "vi": "hoạt động trong lớp"
-                        },
-                        {
-                          "en": "learning activities",
-                          "vi": "hoạt động học tập"
+                          "en": "concentrate on",
+                          "vi": "tập trung vào"
                         }
                       ],
                       [
                         {
-                          "en": "frequently check their phones",
-                          "vi": "thường xuyên kiểm tra điện thoại"
+                          "en": "frequently check",
+                          "vi": "thường xuyên kiểm tra"
                         },
                         {
-                          "en": "maintain concentration",
-                          "vi": "duy trì sự tập trung"
+                          "en": "interrupt",
+                          "vi": "làm gián đoạn"
                         },
                         {
-                          "en": "learning tasks",
-                          "vi": "nhiệm vụ học tập"
+                          "en": "ability to concentrate",
+                          "vi": "khả năng tập trung"
                         },
                         {
-                          "en": "require continuous attention",
-                          "vi": "đòi hỏi sự chú ý liên tục"
+                          "en": "while learning",
+                          "vi": "trong quá trình học"
                         }
                       ],
                       [
                         {
-                          "en": "be distracted by",
-                          "vi": "bị phân tâm bởi"
+                          "en": "be distracted",
+                          "vi": "bị phân tâm"
                         },
                         {
-                          "en": "personal devices",
-                          "vi": "thiết bị cá nhân"
+                          "en": "fail to do something",
+                          "vi": "không thể làm được điều gì"
                         },
                         {
-                          "en": "follow the teacher's instructions",
-                          "vi": "làm theo hướng dẫn của giáo viên"
+                          "en": "follow instructions",
+                          "vi": "làm theo hướng dẫn"
                         },
                         {
-                          "en": "keep up with",
-                          "vi": "theo kịp"
-                        },
-                        {
-                          "en": "fully understand the lesson",
-                          "vi": "hiểu đầy đủ bài học"
+                          "en": "fully understand",
+                          "vi": "hiểu đầy đủ"
                         }
                       ],
                       [
                         {
-                          "en": "in the long term",
-                          "vi": "về lâu dài"
-                        },
-                        {
-                          "en": "develop a habit of doing something",
-                          "vi": "hình thành thói quen làm gì"
-                        },
-                        {
-                          "en": "reduce learning effectiveness",
-                          "vi": "làm giảm hiệu quả học tập"
-                        },
-                        {
-                          "en": "negatively affect",
-                          "vi": "ảnh hưởng tiêu cực đến"
+                          "en": "regularly",
+                          "vi": "thường xuyên"
                         },
                         {
                           "en": "academic performance",
                           "vi": "kết quả học tập"
+                        },
+                        {
+                          "en": "be negatively affected",
+                          "vi": "bị ảnh hưởng tiêu cực"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "mobile phones",
-                        "vi": "điện thoại di động"
+                        "en": "disrupt the learning process",
+                        "vi": "làm gián đoạn quá trình học tập"
                       },
                       {
-                        "en": "distract somebody",
-                        "vi": "làm ai mất tập trung"
+                        "en": "academic performance",
+                        "vi": "kết quả học tập"
                       },
                       {
-                        "en": "primary school students",
-                        "vi": "học sinh tiểu học"
+                        "en": "entertainment applications",
+                        "vi": "các ứng dụng giải trí"
                       },
                       {
-                        "en": "during lessons",
-                        "vi": "trong giờ học"
-                      },
-                      {
-                        "en": "games and entertainment applications",
-                        "vi": "trò chơi và ứng dụng giải trí"
+                        "en": "social media",
+                        "vi": "mạng xã hội"
                       },
                       {
                         "en": "attract someone's attention",
                         "vi": "thu hút sự chú ý của ai"
                       },
                       {
-                        "en": "be more attractive than",
-                        "vi": "hấp dẫn hơn"
+                        "en": "concentrate on",
+                        "vi": "tập trung vào"
                       },
                       {
-                        "en": "classroom activities",
-                        "vi": "hoạt động trong lớp"
+                        "en": "frequently check",
+                        "vi": "thường xuyên kiểm tra"
                       },
                       {
-                        "en": "learning activities",
-                        "vi": "hoạt động học tập"
+                        "en": "interrupt",
+                        "vi": "làm gián đoạn"
                       },
                       {
-                        "en": "frequently check their phones",
-                        "vi": "thường xuyên kiểm tra điện thoại"
+                        "en": "ability to concentrate",
+                        "vi": "khả năng tập trung"
                       },
                       {
-                        "en": "maintain concentration",
-                        "vi": "duy trì sự tập trung"
+                        "en": "while learning",
+                        "vi": "trong quá trình học"
                       },
                       {
-                        "en": "learning tasks",
-                        "vi": "nhiệm vụ học tập"
+                        "en": "be distracted",
+                        "vi": "bị phân tâm"
                       },
                       {
-                        "en": "require continuous attention",
-                        "vi": "đòi hỏi sự chú ý liên tục"
+                        "en": "fail to do something",
+                        "vi": "không thể làm được điều gì"
                       },
                       {
-                        "en": "be distracted by",
-                        "vi": "bị phân tâm bởi"
+                        "en": "follow instructions",
+                        "vi": "làm theo hướng dẫn"
                       },
                       {
-                        "en": "personal devices",
-                        "vi": "thiết bị cá nhân"
+                        "en": "fully understand",
+                        "vi": "hiểu đầy đủ"
                       },
                       {
-                        "en": "follow the teacher's instructions",
-                        "vi": "làm theo hướng dẫn của giáo viên"
-                      },
-                      {
-                        "en": "keep up with",
-                        "vi": "theo kịp"
-                      },
-                      {
-                        "en": "fully understand the lesson",
-                        "vi": "hiểu đầy đủ bài học"
-                      },
-                      {
-                        "en": "in the long term",
-                        "vi": "về lâu dài"
-                      },
-                      {
-                        "en": "develop a habit of doing something",
-                        "vi": "hình thành thói quen làm gì"
-                      },
-                      {
-                        "en": "reduce learning effectiveness",
-                        "vi": "làm giảm hiệu quả học tập"
-                      },
-                      {
-                        "en": "negatively affect",
-                        "vi": "ảnh hưởng tiêu cực đến"
+                        "en": "regularly",
+                        "vi": "thường xuyên"
                       },
                       {
                         "en": "academic performance",
                         "vi": "kết quả học tập"
+                      },
+                      {
+                        "en": "be negatively affected",
+                        "vi": "bị ảnh hưởng tiêu cực"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 02: ẢNH HƯỞNG ĐẾN SỨC KHỎE CỦA TRẺ",
-                    "point_vi": "Việc sử dụng điện thoại quá nhiều có thể ảnh hưởng đến sức khỏe của trẻ.",
-                    "point_en": "Excessive mobile phone use can negatively affect children's health.",
+                    "title": "LÝ DO ĐỒNG Ý 02: GÂY VẤN ĐỀ VỀ SỨC KHỎE VÀ LỐI SỐNG CỦA TRẺ",
+                    "point_vi": "Việc sử dụng điện thoại quá mức có thể gây ra những vấn đề về sức khỏe và lối sống của trẻ.",
+                    "point_en": "Excessive mobile phone use can cause health problems and unhealthy lifestyles among children.",
                     "point_collocations": [
                       {
                         "en": "excessive mobile phone use",
                         "vi": "việc sử dụng điện thoại quá mức"
                       },
                       {
-                        "en": "negatively affect",
-                        "vi": "ảnh hưởng tiêu cực đến"
+                        "en": "health problems",
+                        "vi": "các vấn đề về sức khỏe"
                       },
                       {
-                        "en": "children's health",
-                        "vi": "sức khỏe của trẻ"
+                        "en": "unhealthy lifestyles",
+                        "vi": "lối sống không lành mạnh"
                       }
                     ],
-                    "evidence_vi": "Việc tiếp xúc với màn hình trong thời gian dài có thể gây mỏi mắt và tạo ra những thói quen sử dụng thiết bị điện tử không lành mạnh. Khi dành quá nhiều thời gian cho điện thoại, trẻ có ít cơ hội tham gia các hoạt động ngoài trời và rèn luyện thể chất. Lối sống ít vận động có thể góp phần làm tăng nguy cơ béo phì và các vấn đề sức khỏe liên quan đến cân nặng. Việc hình thành thói quen sử dụng thiết bị điện tử thiếu kiểm soát từ sớm có thể ảnh hưởng đến cách trẻ quản lý thời gian và chăm sóc sức khỏe sau này.",
-                    "evidence_en": "Spending long periods in front of screens can cause eye strain and lead children to develop unhealthy habits with electronic devices. When children spend too much time on mobile phones, they have fewer opportunities to enjoy outdoor activities, do physical exercise, and stay physically active. An inactive lifestyle can contribute to an increased risk of obesity and other weight-related health problems. Developing a habit of using electronic devices without control at an early age can affect how children manage their time and look after their health later in life.",
+                    "evidence_vi": "Tiếp xúc với màn hình trong thời gian dài có thể gây mỏi mắt và khiến trẻ hình thành thói quen sử dụng thiết bị điện tử không lành mạnh. Khi dành quá nhiều thời gian cho điện thoại, trẻ có ít thời gian hơn để chơi thể thao hoặc tham gia các hoạt động ngoài trời. Lối sống ít vận động có thể làm tăng nguy cơ thừa cân và ảnh hưởng đến sự phát triển thể chất của trẻ. Nếu không được hướng dẫn đúng cách, trẻ có thể hình thành thói quen phụ thuộc vào điện thoại từ khi còn nhỏ.",
+                    "evidence_en": "Long periods of screen exposure can cause eye strain and encourage children to develop unhealthy digital habits. When children spend too much time on their phones, they have less time to play sports or take part in outdoor activities. A sedentary lifestyle can increase the risk of obesity and affect children's physical development. Without proper guidance, children may develop a dependence on mobile phones at an early age.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "spend long periods in front of screens",
-                          "vi": "dành thời gian dài trước màn hình"
-                        },
-                        {
-                          "en": "exposure to screens",
+                          "en": "screen exposure",
                           "vi": "sự tiếp xúc với màn hình"
                         },
                         {
-                          "en": "cause eye strain",
-                          "vi": "gây mỏi mắt"
+                          "en": "eye strain",
+                          "vi": "tình trạng mỏi mắt"
                         },
                         {
-                          "en": "develop unhealthy habits",
-                          "vi": "hình thành thói quen không lành mạnh"
+                          "en": "encourage someone to do something",
+                          "vi": "khuyến khích ai làm gì"
                         },
                         {
-                          "en": "electronic devices",
-                          "vi": "thiết bị điện tử"
+                          "en": "unhealthy digital habits",
+                          "vi": "thói quen sử dụng thiết bị điện tử không lành mạnh"
                         }
                       ],
                       [
                         {
-                          "en": "spend too much time on mobile phones",
-                          "vi": "dành quá nhiều thời gian cho điện thoại"
+                          "en": "spend time on something",
+                          "vi": "dành thời gian cho việc gì"
                         },
                         {
-                          "en": "have fewer opportunities to",
-                          "vi": "có ít cơ hội để"
+                          "en": "play sports",
+                          "vi": "chơi thể thao"
                         },
                         {
                           "en": "outdoor activities",
                           "vi": "hoạt động ngoài trời"
                         },
                         {
-                          "en": "do physical exercise",
-                          "vi": "tập thể dục"
-                        },
-                        {
-                          "en": "stay physically active",
-                          "vi": "duy trì hoạt động thể chất"
+                          "en": "have less time to",
+                          "vi": "có ít thời gian hơn để"
                         }
                       ],
                       [
                         {
-                          "en": "an inactive lifestyle",
+                          "en": "sedentary lifestyle",
                           "vi": "lối sống ít vận động"
                         },
                         {
-                          "en": "contribute to",
-                          "vi": "góp phần dẫn đến"
+                          "en": "increase the risk of",
+                          "vi": "làm tăng nguy cơ"
                         },
                         {
-                          "en": "increase the risk of obesity",
-                          "vi": "làm tăng nguy cơ béo phì"
+                          "en": "obesity",
+                          "vi": "bệnh béo phì"
                         },
                         {
-                          "en": "health problems",
-                          "vi": "các vấn đề sức khỏe"
-                        },
-                        {
-                          "en": "weight-related problems",
-                          "vi": "các vấn đề liên quan đến cân nặng"
+                          "en": "physical development",
+                          "vi": "sự phát triển thể chất"
                         }
                       ],
                       [
                         {
-                          "en": "develop a habit of using something",
-                          "vi": "hình thành thói quen sử dụng thứ gì"
+                          "en": "proper guidance",
+                          "vi": "sự hướng dẫn phù hợp"
                         },
                         {
-                          "en": "electronic devices",
-                          "vi": "thiết bị điện tử"
-                        },
-                        {
-                          "en": "lack control over",
-                          "vi": "thiếu sự kiểm soát đối với"
-                        },
-                        {
-                          "en": "manage their time",
-                          "vi": "quản lý thời gian"
-                        },
-                        {
-                          "en": "look after their health",
-                          "vi": "chăm sóc sức khỏe"
+                          "en": "develop a dependence on",
+                          "vi": "hình thành sự phụ thuộc vào"
                         },
                         {
                           "en": "at an early age",
-                          "vi": "ở độ tuổi còn nhỏ"
+                          "vi": "từ khi còn nhỏ"
                         }
                       ]
                     ],
@@ -331665,150 +331105,110 @@ const ESSAY_DATA = [
                         "vi": "việc sử dụng điện thoại quá mức"
                       },
                       {
-                        "en": "negatively affect",
-                        "vi": "ảnh hưởng tiêu cực đến"
+                        "en": "health problems",
+                        "vi": "các vấn đề về sức khỏe"
                       },
                       {
-                        "en": "children's health",
-                        "vi": "sức khỏe của trẻ"
+                        "en": "unhealthy lifestyles",
+                        "vi": "lối sống không lành mạnh"
                       },
                       {
-                        "en": "spend long periods in front of screens",
-                        "vi": "dành thời gian dài trước màn hình"
-                      },
-                      {
-                        "en": "exposure to screens",
+                        "en": "screen exposure",
                         "vi": "sự tiếp xúc với màn hình"
                       },
                       {
-                        "en": "cause eye strain",
-                        "vi": "gây mỏi mắt"
+                        "en": "eye strain",
+                        "vi": "tình trạng mỏi mắt"
                       },
                       {
-                        "en": "develop unhealthy habits",
-                        "vi": "hình thành thói quen không lành mạnh"
+                        "en": "encourage someone to do something",
+                        "vi": "khuyến khích ai làm gì"
                       },
                       {
-                        "en": "electronic devices",
-                        "vi": "thiết bị điện tử"
+                        "en": "unhealthy digital habits",
+                        "vi": "thói quen sử dụng thiết bị điện tử không lành mạnh"
                       },
                       {
-                        "en": "spend too much time on mobile phones",
-                        "vi": "dành quá nhiều thời gian cho điện thoại"
+                        "en": "spend time on something",
+                        "vi": "dành thời gian cho việc gì"
                       },
                       {
-                        "en": "have fewer opportunities to",
-                        "vi": "có ít cơ hội để"
+                        "en": "play sports",
+                        "vi": "chơi thể thao"
                       },
                       {
                         "en": "outdoor activities",
                         "vi": "hoạt động ngoài trời"
                       },
                       {
-                        "en": "do physical exercise",
-                        "vi": "tập thể dục"
+                        "en": "have less time to",
+                        "vi": "có ít thời gian hơn để"
                       },
                       {
-                        "en": "stay physically active",
-                        "vi": "duy trì hoạt động thể chất"
-                      },
-                      {
-                        "en": "an inactive lifestyle",
+                        "en": "sedentary lifestyle",
                         "vi": "lối sống ít vận động"
                       },
                       {
-                        "en": "contribute to",
-                        "vi": "góp phần dẫn đến"
+                        "en": "increase the risk of",
+                        "vi": "làm tăng nguy cơ"
                       },
                       {
-                        "en": "increase the risk of obesity",
-                        "vi": "làm tăng nguy cơ béo phì"
+                        "en": "obesity",
+                        "vi": "bệnh béo phì"
                       },
                       {
-                        "en": "health problems",
-                        "vi": "các vấn đề sức khỏe"
+                        "en": "physical development",
+                        "vi": "sự phát triển thể chất"
                       },
                       {
-                        "en": "weight-related problems",
-                        "vi": "các vấn đề liên quan đến cân nặng"
+                        "en": "proper guidance",
+                        "vi": "sự hướng dẫn phù hợp"
                       },
                       {
-                        "en": "develop a habit of using something",
-                        "vi": "hình thành thói quen sử dụng thứ gì"
-                      },
-                      {
-                        "en": "electronic devices",
-                        "vi": "thiết bị điện tử"
-                      },
-                      {
-                        "en": "lack control over",
-                        "vi": "thiếu sự kiểm soát đối với"
-                      },
-                      {
-                        "en": "manage their time",
-                        "vi": "quản lý thời gian"
-                      },
-                      {
-                        "en": "look after their health",
-                        "vi": "chăm sóc sức khỏe"
+                        "en": "develop a dependence on",
+                        "vi": "hình thành sự phụ thuộc vào"
                       },
                       {
                         "en": "at an early age",
-                        "vi": "ở độ tuổi còn nhỏ"
+                        "vi": "từ khi còn nhỏ"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 03: LÀM GIẢM SỰ TƯƠNG TÁC TRỰC TIẾP GIỮA HỌC SINH",
-                    "point_vi": "Điện thoại có thể làm giảm sự tương tác trực tiếp giữa học sinh.",
-                    "point_en": "Mobile phones can reduce face-to-face interaction among students.",
+                    "title": "LÝ DO ĐỒNG Ý 03: HẠN CHẾ SỰ PHÁT TRIỂN KỸ NĂNG GIAO TIẾP VÀ XÃ HỘI",
+                    "point_vi": "Việc sử dụng điện thoại làm hạn chế sự phát triển kỹ năng giao tiếp và kỹ năng xã hội.",
+                    "point_en": "Mobile phone use limits the development of communication and social skills.",
                     "point_collocations": [
                       {
-                        "en": "reduce",
-                        "vi": "làm giảm"
+                        "en": "limit the development of",
+                        "vi": "hạn chế sự phát triển của"
                       },
                       {
-                        "en": "face-to-face interaction",
-                        "vi": "sự tương tác trực tiếp"
-                      },
-                      {
-                        "en": "among students",
-                        "vi": "giữa học sinh"
+                        "en": "communication and social skills",
+                        "vi": "kỹ năng giao tiếp và kỹ năng xã hội"
                       }
                     ],
-                    "evidence_vi": "Việc tập trung vào màn hình điện thoại có thể khiến học sinh ít tham gia vào các cuộc trò chuyện và hoạt động chung với bạn bè. Giao tiếp trực tiếp giúp trẻ học cách lắng nghe, chia sẻ ý kiến và phản ứng phù hợp trong những tình huống xã hội khác nhau. Nếu thiếu những cơ hội giao tiếp như vậy, các em có thể chậm phát triển những kỹ năng xã hội cần thiết. Môi trường học đường nên khuyến khích trẻ tương tác với bạn bè và giáo viên thay vì phụ thuộc quá nhiều vào các thiết bị cá nhân.",
-                    "evidence_en": "Focusing on phone screens may prevent students from taking part in conversations and group activities or spending time with friends. Face-to-face communication helps children learn how to listen, share opinions, and respond appropriately in different social situations. If children lack opportunities to communicate, they may develop essential social skills more slowly. The school environment should encourage children to interact with classmates and teachers instead of depending too much on personal devices.",
+                    "evidence_vi": "Khi quá chú trọng vào màn hình, học sinh có thể ít tham gia các cuộc trò chuyện trực tiếp với bạn bè và giáo viên. Những tương tác trực tiếp giúp trẻ học cách lắng nghe, chia sẻ ý kiến và phản hồi phù hợp trong các tình huống giao tiếp. Nếu thiếu những cơ hội giao tiếp này, trẻ có thể gặp khó khăn khi làm việc nhóm hoặc giải quyết những bất đồng với bạn bè. Do đó, trường học nên khuyến khích các hoạt động tương tác trực tiếp thay vì để học sinh dành quá nhiều thời gian cho thiết bị cá nhân.",
+                    "evidence_en": "When students focus too much on screens, they may take part in fewer face-to-face conversations with their friends and teachers. Face-to-face interactions help children learn how to listen, share opinions, and respond appropriately in different communication situations. Without these opportunities, children may struggle to work in groups or deal with disagreements with their classmates. Therefore, schools should encourage face-to-face activities instead of allowing students to spend too much time on personal devices.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "focus on phone screens",
-                          "vi": "tập trung vào màn hình điện thoại"
+                          "en": "focus on",
+                          "vi": "tập trung vào"
                         },
                         {
                           "en": "take part in",
                           "vi": "tham gia"
                         },
                         {
-                          "en": "conversations",
-                          "vi": "các cuộc trò chuyện"
-                        },
-                        {
-                          "en": "group activities",
-                          "vi": "hoạt động nhóm"
-                        },
-                        {
-                          "en": "spend time with friends",
-                          "vi": "dành thời gian với bạn bè"
+                          "en": "face-to-face conversations",
+                          "vi": "các cuộc trò chuyện trực tiếp"
                         }
                       ],
                       [
                         {
-                          "en": "face-to-face communication",
-                          "vi": "giao tiếp trực tiếp"
-                        },
-                        {
-                          "en": "learn how to listen",
-                          "vi": "học cách lắng nghe"
+                          "en": "face-to-face interactions",
+                          "vi": "sự tương tác trực tiếp"
                         },
                         {
                           "en": "share opinions",
@@ -331816,94 +331216,74 @@ const ESSAY_DATA = [
                         },
                         {
                           "en": "respond appropriately",
-                          "vi": "phản ứng phù hợp"
+                          "vi": "phản hồi phù hợp"
                         },
                         {
-                          "en": "social situations",
-                          "vi": "các tình huống xã hội"
+                          "en": "communication situations",
+                          "vi": "các tình huống giao tiếp"
                         }
                       ],
                       [
                         {
-                          "en": "lack opportunities to communicate",
-                          "vi": "thiếu cơ hội giao tiếp"
+                          "en": "lack opportunities",
+                          "vi": "thiếu cơ hội"
                         },
                         {
-                          "en": "develop social skills",
-                          "vi": "phát triển kỹ năng xã hội"
+                          "en": "struggle to do something",
+                          "vi": "gặp khó khăn khi làm gì"
                         },
                         {
-                          "en": "essential skills",
-                          "vi": "những kỹ năng thiết yếu"
+                          "en": "work in groups",
+                          "vi": "làm việc nhóm"
                         },
                         {
-                          "en": "develop more slowly",
-                          "vi": "phát triển chậm hơn"
+                          "en": "deal with disagreements",
+                          "vi": "giải quyết những bất đồng"
                         }
                       ],
                       [
                         {
-                          "en": "school environment",
-                          "vi": "môi trường học đường"
+                          "en": "encourage",
+                          "vi": "khuyến khích"
                         },
                         {
-                          "en": "encourage somebody to do something",
-                          "vi": "khuyến khích ai làm gì"
-                        },
-                        {
-                          "en": "interact with",
-                          "vi": "tương tác với"
-                        },
-                        {
-                          "en": "depend too much on",
-                          "vi": "phụ thuộc quá nhiều vào"
+                          "en": "face-to-face activities",
+                          "vi": "các hoạt động tương tác trực tiếp"
                         },
                         {
                           "en": "personal devices",
                           "vi": "thiết bị cá nhân"
+                        },
+                        {
+                          "en": "allow someone to do something",
+                          "vi": "cho phép ai làm gì"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "reduce",
-                        "vi": "làm giảm"
+                        "en": "limit the development of",
+                        "vi": "hạn chế sự phát triển của"
                       },
                       {
-                        "en": "face-to-face interaction",
-                        "vi": "sự tương tác trực tiếp"
+                        "en": "communication and social skills",
+                        "vi": "kỹ năng giao tiếp và kỹ năng xã hội"
                       },
                       {
-                        "en": "among students",
-                        "vi": "giữa học sinh"
-                      },
-                      {
-                        "en": "focus on phone screens",
-                        "vi": "tập trung vào màn hình điện thoại"
+                        "en": "focus on",
+                        "vi": "tập trung vào"
                       },
                       {
                         "en": "take part in",
                         "vi": "tham gia"
                       },
                       {
-                        "en": "conversations",
-                        "vi": "các cuộc trò chuyện"
+                        "en": "face-to-face conversations",
+                        "vi": "các cuộc trò chuyện trực tiếp"
                       },
                       {
-                        "en": "group activities",
-                        "vi": "hoạt động nhóm"
-                      },
-                      {
-                        "en": "spend time with friends",
-                        "vi": "dành thời gian với bạn bè"
-                      },
-                      {
-                        "en": "face-to-face communication",
-                        "vi": "giao tiếp trực tiếp"
-                      },
-                      {
-                        "en": "learn how to listen",
-                        "vi": "học cách lắng nghe"
+                        "en": "face-to-face interactions",
+                        "vi": "sự tương tác trực tiếp"
                       },
                       {
                         "en": "share opinions",
@@ -331911,97 +331291,85 @@ const ESSAY_DATA = [
                       },
                       {
                         "en": "respond appropriately",
-                        "vi": "phản ứng phù hợp"
+                        "vi": "phản hồi phù hợp"
                       },
                       {
-                        "en": "social situations",
-                        "vi": "các tình huống xã hội"
+                        "en": "communication situations",
+                        "vi": "các tình huống giao tiếp"
                       },
                       {
-                        "en": "lack opportunities to communicate",
-                        "vi": "thiếu cơ hội giao tiếp"
+                        "en": "lack opportunities",
+                        "vi": "thiếu cơ hội"
                       },
                       {
-                        "en": "develop social skills",
-                        "vi": "phát triển kỹ năng xã hội"
+                        "en": "struggle to do something",
+                        "vi": "gặp khó khăn khi làm gì"
                       },
                       {
-                        "en": "essential skills",
-                        "vi": "những kỹ năng thiết yếu"
+                        "en": "work in groups",
+                        "vi": "làm việc nhóm"
                       },
                       {
-                        "en": "develop more slowly",
-                        "vi": "phát triển chậm hơn"
+                        "en": "deal with disagreements",
+                        "vi": "giải quyết những bất đồng"
                       },
                       {
-                        "en": "school environment",
-                        "vi": "môi trường học đường"
+                        "en": "encourage",
+                        "vi": "khuyến khích"
                       },
                       {
-                        "en": "encourage somebody to do something",
-                        "vi": "khuyến khích ai làm gì"
-                      },
-                      {
-                        "en": "interact with",
-                        "vi": "tương tác với"
-                      },
-                      {
-                        "en": "depend too much on",
-                        "vi": "phụ thuộc quá nhiều vào"
+                        "en": "face-to-face activities",
+                        "vi": "các hoạt động tương tác trực tiếp"
                       },
                       {
                         "en": "personal devices",
                         "vi": "thiết bị cá nhân"
+                      },
+                      {
+                        "en": "allow someone to do something",
+                        "vi": "cho phép ai làm gì"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 04: HỌC SINH TIỂU HỌC CHƯA ĐỦ TRƯỞNG THÀNH ĐỂ DÙNG CÓ TRÁCH NHIỆM",
-                    "point_vi": "Học sinh tiểu học chưa đủ trưởng thành để sử dụng điện thoại một cách có trách nhiệm.",
-                    "point_en": "Primary school students are not mature enough to use mobile phones responsibly.",
+                    "title": "LÝ DO ĐỒNG Ý 04: CHƯA ĐỦ KHẢ NĂNG TỰ KIỂM SOÁT ĐỂ DÙNG ĐIỆN THOẠI AN TOÀN",
+                    "point_vi": "Học sinh tiểu học chưa có đủ khả năng tự kiểm soát để sử dụng điện thoại an toàn.",
+                    "point_en": "Primary school students do not have sufficient self-control to use mobile phones safely.",
                     "point_collocations": [
                       {
-                        "en": "primary school students",
-                        "vi": "học sinh tiểu học"
+                        "en": "sufficient self-control",
+                        "vi": "đủ khả năng tự kiểm soát"
                       },
                       {
-                        "en": "be mature enough to",
-                        "vi": "đủ trưởng thành để"
-                      },
-                      {
-                        "en": "use mobile phones responsibly",
-                        "vi": "sử dụng điện thoại có trách nhiệm"
+                        "en": "use mobile phones safely",
+                        "vi": "sử dụng điện thoại an toàn"
                       }
                     ],
-                    "evidence_vi": "Học sinh tiểu học vẫn đang phát triển khả năng tự kiểm soát và chưa thể đánh giá đầy đủ hậu quả của hành vi sử dụng công nghệ. Các em có thể vô tình tiếp xúc với nội dung bạo lực, thông tin sai lệch hoặc những trang web không phù hợp với lứa tuổi. Trẻ nhỏ cũng có thể chia sẻ thông tin cá nhân hoặc hình ảnh mà không nhận thức được những nguy cơ liên quan đến quyền riêng tư. Do đó, môi trường học đường cần có những quy định rõ ràng để hạn chế việc trẻ tiếp xúc với các rủi ro trực tuyến khi chưa có đủ kỹ năng cần thiết.",
-                    "evidence_en": "Primary school students are still developing self-control and cannot fully understand or evaluate the consequences of technology use to make responsible decisions. They may accidentally come across violent content, misleading information, or inappropriate websites that are unsuitable for their age. Young children may also share personal information or upload photos without being aware of privacy risks and online safety. Therefore, the school environment needs to establish clear rules to limit exposure to online risks before children develop necessary skills.",
+                    "evidence_vi": "Ở độ tuổi này, trẻ vẫn đang phát triển khả năng kiểm soát hành vi và đánh giá hậu quả từ những lựa chọn của mình. Vì vậy, các em có thể dễ dàng tiếp cận những nội dung bạo lực, sai lệch hoặc không phù hợp với lứa tuổi trên Internet. Trẻ cũng có thể chia sẻ thông tin cá nhân hoặc hình ảnh mà không nhận thức được những nguy cơ về quyền riêng tư. Việc hạn chế điện thoại tại trường có thể giúp giảm nguy cơ trẻ gặp phải những vấn đề trực tuyến trong môi trường học đường.",
+                    "evidence_en": "At this age, children are still developing their ability to control their behaviour and judge the consequences of their choices. As a result, they may easily access violent, misleading, or age-inappropriate content online. Children may also share personal information or photos without understanding the risks to their privacy. Restricting mobile phone use at school can reduce the risk of children facing online problems in the school environment.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "develop self-control",
-                          "vi": "phát triển khả năng tự kiểm soát"
+                          "en": "self-control",
+                          "vi": "khả năng tự kiểm soát"
                         },
                         {
-                          "en": "evaluate the consequences",
+                          "en": "control their behaviour",
+                          "vi": "kiểm soát hành vi"
+                        },
+                        {
+                          "en": "judge the consequences",
                           "vi": "đánh giá hậu quả"
                         },
                         {
-                          "en": "technology use",
-                          "vi": "việc sử dụng công nghệ"
-                        },
-                        {
-                          "en": "fully understand",
-                          "vi": "hiểu đầy đủ"
-                        },
-                        {
-                          "en": "make responsible decisions",
-                          "vi": "đưa ra quyết định có trách nhiệm"
+                          "en": "choices",
+                          "vi": "những lựa chọn"
                         }
                       ],
                       [
                         {
-                          "en": "accidentally come across",
-                          "vi": "vô tình bắt gặp"
+                          "en": "access content",
+                          "vi": "tiếp cận nội dung"
                         },
                         {
                           "en": "violent content",
@@ -332012,22 +331380,18 @@ const ESSAY_DATA = [
                           "vi": "thông tin sai lệch"
                         },
                         {
-                          "en": "inappropriate websites",
-                          "vi": "các trang web không phù hợp"
-                        },
-                        {
-                          "en": "unsuitable for their age",
-                          "vi": "không phù hợp với độ tuổi"
+                          "en": "age-inappropriate content",
+                          "vi": "nội dung không phù hợp với lứa tuổi"
                         }
                       ],
                       [
                         {
-                          "en": "share personal information",
-                          "vi": "chia sẻ thông tin cá nhân"
+                          "en": "personal information",
+                          "vi": "thông tin cá nhân"
                         },
                         {
-                          "en": "upload photos",
-                          "vi": "đăng tải hình ảnh"
+                          "en": "share photos",
+                          "vi": "chia sẻ hình ảnh"
                         },
                         {
                           "en": "be aware of",
@@ -332035,72 +331399,56 @@ const ESSAY_DATA = [
                         },
                         {
                           "en": "privacy risks",
-                          "vi": "những rủi ro về quyền riêng tư"
-                        },
-                        {
-                          "en": "online safety",
-                          "vi": "an toàn trên mạng"
+                          "vi": "những nguy cơ về quyền riêng tư"
                         }
                       ],
                       [
                         {
+                          "en": "restrict",
+                          "vi": "hạn chế"
+                        },
+                        {
+                          "en": "reduce the risk of",
+                          "vi": "giảm nguy cơ"
+                        },
+                        {
+                          "en": "face problems",
+                          "vi": "đối mặt với vấn đề"
+                        },
+                        {
                           "en": "school environment",
                           "vi": "môi trường học đường"
-                        },
-                        {
-                          "en": "establish clear rules",
-                          "vi": "thiết lập quy định rõ ràng"
-                        },
-                        {
-                          "en": "limit exposure to",
-                          "vi": "hạn chế sự tiếp xúc với"
-                        },
-                        {
-                          "en": "online risks",
-                          "vi": "rủi ro trực tuyến"
-                        },
-                        {
-                          "en": "develop necessary skills",
-                          "vi": "phát triển những kỹ năng cần thiết"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "primary school students",
-                        "vi": "học sinh tiểu học"
+                        "en": "sufficient self-control",
+                        "vi": "đủ khả năng tự kiểm soát"
                       },
                       {
-                        "en": "be mature enough to",
-                        "vi": "đủ trưởng thành để"
+                        "en": "use mobile phones safely",
+                        "vi": "sử dụng điện thoại an toàn"
                       },
                       {
-                        "en": "use mobile phones responsibly",
-                        "vi": "sử dụng điện thoại có trách nhiệm"
+                        "en": "self-control",
+                        "vi": "khả năng tự kiểm soát"
                       },
                       {
-                        "en": "develop self-control",
-                        "vi": "phát triển khả năng tự kiểm soát"
+                        "en": "control their behaviour",
+                        "vi": "kiểm soát hành vi"
                       },
                       {
-                        "en": "evaluate the consequences",
+                        "en": "judge the consequences",
                         "vi": "đánh giá hậu quả"
                       },
                       {
-                        "en": "technology use",
-                        "vi": "việc sử dụng công nghệ"
+                        "en": "choices",
+                        "vi": "những lựa chọn"
                       },
                       {
-                        "en": "fully understand",
-                        "vi": "hiểu đầy đủ"
-                      },
-                      {
-                        "en": "make responsible decisions",
-                        "vi": "đưa ra quyết định có trách nhiệm"
-                      },
-                      {
-                        "en": "accidentally come across",
-                        "vi": "vô tình bắt gặp"
+                        "en": "access content",
+                        "vi": "tiếp cận nội dung"
                       },
                       {
                         "en": "violent content",
@@ -332111,20 +331459,16 @@ const ESSAY_DATA = [
                         "vi": "thông tin sai lệch"
                       },
                       {
-                        "en": "inappropriate websites",
-                        "vi": "các trang web không phù hợp"
+                        "en": "age-inappropriate content",
+                        "vi": "nội dung không phù hợp với lứa tuổi"
                       },
                       {
-                        "en": "unsuitable for their age",
-                        "vi": "không phù hợp với độ tuổi"
+                        "en": "personal information",
+                        "vi": "thông tin cá nhân"
                       },
                       {
-                        "en": "share personal information",
-                        "vi": "chia sẻ thông tin cá nhân"
-                      },
-                      {
-                        "en": "upload photos",
-                        "vi": "đăng tải hình ảnh"
+                        "en": "share photos",
+                        "vi": "chia sẻ hình ảnh"
                       },
                       {
                         "en": "be aware of",
@@ -332132,220 +331476,188 @@ const ESSAY_DATA = [
                       },
                       {
                         "en": "privacy risks",
-                        "vi": "những rủi ro về quyền riêng tư"
+                        "vi": "những nguy cơ về quyền riêng tư"
                       },
                       {
-                        "en": "online safety",
-                        "vi": "an toàn trên mạng"
+                        "en": "restrict",
+                        "vi": "hạn chế"
+                      },
+                      {
+                        "en": "reduce the risk of",
+                        "vi": "giảm nguy cơ"
+                      },
+                      {
+                        "en": "face problems",
+                        "vi": "đối mặt với vấn đề"
                       },
                       {
                         "en": "school environment",
                         "vi": "môi trường học đường"
-                      },
-                      {
-                        "en": "establish clear rules",
-                        "vi": "thiết lập quy định rõ ràng"
-                      },
-                      {
-                        "en": "limit exposure to",
-                        "vi": "hạn chế sự tiếp xúc với"
-                      },
-                      {
-                        "en": "online risks",
-                        "vi": "rủi ro trực tuyến"
-                      },
-                      {
-                        "en": "develop necessary skills",
-                        "vi": "phát triển những kỹ năng cần thiết"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 05: GIÚP GIÁO VIÊN QUẢN LÝ LỚP HỌC HIỆU QUẢ HƠN",
-                    "point_vi": "Lệnh cấm giúp giáo viên quản lý lớp học hiệu quả hơn.",
-                    "point_en": "A ban on mobile phones helps teachers manage their classrooms more effectively.",
+                    "title": "LÝ DO ĐỒNG Ý 05: DUY TRÌ KỶ LUẬT VÀ NÂNG CAO HIỆU QUẢ GIẢNG DẠY",
+                    "point_vi": "Lệnh cấm điện thoại giúp nhà trường duy trì kỷ luật và nâng cao hiệu quả giảng dạy.",
+                    "point_en": "Banning mobile phones helps schools maintain discipline and improve teaching effectiveness.",
                     "point_collocations": [
                       {
-                        "en": "a ban on mobile phones",
-                        "vi": "lệnh cấm điện thoại di động"
+                        "en": "maintain discipline",
+                        "vi": "duy trì kỷ luật"
                       },
                       {
-                        "en": "manage their classrooms",
-                        "vi": "quản lý lớp học"
-                      },
-                      {
-                        "en": "more effectively",
-                        "vi": "hiệu quả hơn"
+                        "en": "improve teaching effectiveness",
+                        "vi": "nâng cao hiệu quả giảng dạy"
                       }
                     ],
-                    "evidence_vi": "Khi học sinh không sử dụng điện thoại tùy ý, giáo viên có thể kiểm soát các hoạt động trong lớp dễ dàng hơn. Giáo viên có thể giảm thời gian xử lý các vấn đề liên quan đến trò chơi, tin nhắn và những hành vi sử dụng thiết bị không đúng mục đích. Điều này giúp họ dành nhiều thời gian hơn cho việc giải thích kiến thức, tổ chức hoạt động học tập và hỗ trợ từng học sinh. Một môi trường ít bị gián đoạn cũng giúp cả lớp duy trì nề nếp và đạt được các mục tiêu học tập tốt hơn.",
-                    "evidence_en": "When students cannot use mobile phones freely, teachers can manage classroom activities and maintain control over classroom management more easily. Teachers can reduce the time spent dealing with problems related to games, messages, and inappropriate device use for entertainment purposes. This allows them to spend more time explaining lesson content, organizing learning activities, and supporting individual students. A less disruptive environment also helps the whole class maintain classroom discipline, achieve learning goals, and improve learning outcomes.",
+                    "evidence_vi": "Khi học sinh không sử dụng điện thoại tùy ý, giáo viên có thể kiểm soát lớp học và duy trì sự chú ý của các em tốt hơn. Giáo viên sẽ không phải dành quá nhiều thời gian xử lý các trường hợp học sinh chơi trò chơi hoặc nhắn tin trong giờ học. Nhờ giảm bớt những gián đoạn không cần thiết, giáo viên có thể tập trung hơn vào việc truyền đạt kiến thức và hỗ trợ từng học sinh. Một môi trường học tập có kỷ luật sẽ giúp các hoạt động trên lớp diễn ra hiệu quả và có tổ chức hơn.",
+                    "evidence_en": "When students are not allowed to use mobile phones freely, teachers can manage their classes and maintain students' attention more effectively. Teachers will not have to spend too much time dealing with students who play games or send messages during lessons. By reducing unnecessary interruptions, teachers can focus more on delivering lessons and supporting individual students. A disciplined learning environment can make classroom activities more effective and well-organised.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "use mobile phones freely",
-                          "vi": "tự do sử dụng điện thoại"
+                          "en": "be allowed to do something",
+                          "vi": "được phép làm gì"
                         },
                         {
-                          "en": "manage classroom activities",
-                          "vi": "quản lý các hoạt động trong lớp"
+                          "en": "freely",
+                          "vi": "một cách tự do"
                         },
                         {
-                          "en": "maintain control over",
-                          "vi": "duy trì sự kiểm soát đối với"
+                          "en": "manage a class",
+                          "vi": "quản lý lớp học"
                         },
                         {
-                          "en": "classroom management",
-                          "vi": "việc quản lý lớp học"
+                          "en": "maintain someone's attention",
+                          "vi": "duy trì sự chú ý của ai"
                         }
                       ],
                       [
                         {
-                          "en": "reduce the time spent on",
-                          "vi": "giảm thời gian dành cho"
+                          "en": "deal with",
+                          "vi": "xử lý"
                         },
                         {
-                          "en": "deal with problems",
-                          "vi": "giải quyết vấn đề"
+                          "en": "send messages",
+                          "vi": "nhắn tin"
                         },
                         {
-                          "en": "related to",
-                          "vi": "liên quan đến"
+                          "en": "during lessons",
+                          "vi": "trong giờ học"
                         },
                         {
-                          "en": "inappropriate device use",
-                          "vi": "việc sử dụng thiết bị không phù hợp"
-                        },
-                        {
-                          "en": "for entertainment purposes",
-                          "vi": "cho mục đích giải trí"
+                          "en": "spend time doing something",
+                          "vi": "dành thời gian làm gì"
                         }
                       ],
                       [
                         {
-                          "en": "allow somebody to do something",
-                          "vi": "cho phép ai làm gì"
+                          "en": "unnecessary interruptions",
+                          "vi": "những gián đoạn không cần thiết"
                         },
                         {
-                          "en": "spend more time doing something",
-                          "vi": "dành nhiều thời gian hơn làm gì"
+                          "en": "focus on",
+                          "vi": "tập trung vào"
                         },
                         {
-                          "en": "explain lesson content",
-                          "vi": "giải thích nội dung bài học"
+                          "en": "deliver lessons",
+                          "vi": "giảng dạy"
                         },
                         {
-                          "en": "organize learning activities",
-                          "vi": "tổ chức hoạt động học tập"
-                        },
-                        {
-                          "en": "support individual students",
-                          "vi": "hỗ trợ từng học sinh"
+                          "en": "individual students",
+                          "vi": "từng học sinh"
                         }
                       ],
                       [
                         {
-                          "en": "a less disruptive environment",
-                          "vi": "môi trường ít bị gián đoạn hơn"
+                          "en": "disciplined learning environment",
+                          "vi": "môi trường học tập có kỷ luật"
                         },
                         {
-                          "en": "maintain classroom discipline",
-                          "vi": "duy trì kỷ luật lớp học"
+                          "en": "classroom activities",
+                          "vi": "các hoạt động trên lớp"
                         },
                         {
-                          "en": "achieve learning goals",
-                          "vi": "đạt mục tiêu học tập"
+                          "en": "effective",
+                          "vi": "hiệu quả"
                         },
                         {
-                          "en": "improve learning outcomes",
-                          "vi": "cải thiện kết quả học tập"
+                          "en": "well-organised",
+                          "vi": "có tổ chức tốt"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "a ban on mobile phones",
-                        "vi": "lệnh cấm điện thoại di động"
+                        "en": "maintain discipline",
+                        "vi": "duy trì kỷ luật"
                       },
                       {
-                        "en": "manage their classrooms",
+                        "en": "improve teaching effectiveness",
+                        "vi": "nâng cao hiệu quả giảng dạy"
+                      },
+                      {
+                        "en": "be allowed to do something",
+                        "vi": "được phép làm gì"
+                      },
+                      {
+                        "en": "freely",
+                        "vi": "một cách tự do"
+                      },
+                      {
+                        "en": "manage a class",
                         "vi": "quản lý lớp học"
                       },
                       {
-                        "en": "more effectively",
-                        "vi": "hiệu quả hơn"
+                        "en": "maintain someone's attention",
+                        "vi": "duy trì sự chú ý của ai"
                       },
                       {
-                        "en": "use mobile phones freely",
-                        "vi": "tự do sử dụng điện thoại"
+                        "en": "deal with",
+                        "vi": "xử lý"
                       },
                       {
-                        "en": "manage classroom activities",
-                        "vi": "quản lý các hoạt động trong lớp"
+                        "en": "send messages",
+                        "vi": "nhắn tin"
                       },
                       {
-                        "en": "maintain control over",
-                        "vi": "duy trì sự kiểm soát đối với"
+                        "en": "during lessons",
+                        "vi": "trong giờ học"
                       },
                       {
-                        "en": "classroom management",
-                        "vi": "việc quản lý lớp học"
+                        "en": "spend time doing something",
+                        "vi": "dành thời gian làm gì"
                       },
                       {
-                        "en": "reduce the time spent on",
-                        "vi": "giảm thời gian dành cho"
+                        "en": "unnecessary interruptions",
+                        "vi": "những gián đoạn không cần thiết"
                       },
                       {
-                        "en": "deal with problems",
-                        "vi": "giải quyết vấn đề"
+                        "en": "focus on",
+                        "vi": "tập trung vào"
                       },
                       {
-                        "en": "related to",
-                        "vi": "liên quan đến"
+                        "en": "deliver lessons",
+                        "vi": "giảng dạy"
                       },
                       {
-                        "en": "inappropriate device use",
-                        "vi": "việc sử dụng thiết bị không phù hợp"
+                        "en": "individual students",
+                        "vi": "từng học sinh"
                       },
                       {
-                        "en": "for entertainment purposes",
-                        "vi": "cho mục đích giải trí"
+                        "en": "disciplined learning environment",
+                        "vi": "môi trường học tập có kỷ luật"
                       },
                       {
-                        "en": "allow somebody to do something",
-                        "vi": "cho phép ai làm gì"
+                        "en": "classroom activities",
+                        "vi": "các hoạt động trên lớp"
                       },
                       {
-                        "en": "spend more time doing something",
-                        "vi": "dành nhiều thời gian hơn làm gì"
+                        "en": "effective",
+                        "vi": "hiệu quả"
                       },
                       {
-                        "en": "explain lesson content",
-                        "vi": "giải thích nội dung bài học"
-                      },
-                      {
-                        "en": "organize learning activities",
-                        "vi": "tổ chức hoạt động học tập"
-                      },
-                      {
-                        "en": "support individual students",
-                        "vi": "hỗ trợ từng học sinh"
-                      },
-                      {
-                        "en": "a less disruptive environment",
-                        "vi": "môi trường ít bị gián đoạn hơn"
-                      },
-                      {
-                        "en": "maintain classroom discipline",
-                        "vi": "duy trì kỷ luật lớp học"
-                      },
-                      {
-                        "en": "achieve learning goals",
-                        "vi": "đạt mục tiêu học tập"
-                      },
-                      {
-                        "en": "improve learning outcomes",
-                        "vi": "cải thiện kết quả học tập"
+                        "en": "well-organised",
+                        "vi": "có tổ chức tốt"
                       }
                     ]
                   }
@@ -333546,24 +332858,24 @@ const ESSAY_DATA = [
                 "benefits": [
                   {
                     "title": "LÝ DO PHẢN ĐỐI 01: HỖ TRỢ HỌC SINH TRONG QUÁ TRÌNH HỌC TẬP",
-                    "point_vi": "Điện thoại có thể hỗ trợ học sinh trong quá trình học tập.",
-                    "point_en": "Mobile phones can support students in their learning process.",
+                    "point_vi": "Điện thoại di động có thể hỗ trợ học sinh trong quá trình học tập.",
+                    "point_en": "Mobile phones can support students in their learning.",
                     "point_collocations": [
                       {
                         "en": "support students",
                         "vi": "hỗ trợ học sinh"
                       },
                       {
-                        "en": "in their learning process",
-                        "vi": "trong quá trình học tập"
+                        "en": "in their learning",
+                        "vi": "trong việc học của họ"
                       }
                     ],
-                    "evidence_vi": "Học sinh có thể sử dụng một số ứng dụng giáo dục để học từ vựng, luyện phát âm và ôn tập kiến thức. Các em có thể tra cứu thông tin nhanh chóng khi cần tìm hiểu thêm về một chủ đề. Nếu được giáo viên hướng dẫn, điện thoại có thể trở thành một công cụ học tập hữu ích.",
-                    "evidence_en": "Students can use educational applications to learn vocabulary, practise pronunciation, and review lessons. They can look up or search for information quickly and easily when they need to learn more about a topic. If students are guided by teachers under teachers' supervision, mobile phones can become a useful learning tool.",
+                    "evidence_vi": "Học sinh có thể sử dụng các ứng dụng giáo dục để học từ vựng và luyện phát âm tiếng Anh. Các em có thể tìm kiếm thông tin nhanh chóng khi cần tìm hiểu một chủ đề mới. Nếu được giáo viên hướng dẫn, học sinh có thể sử dụng điện thoại để hoàn thành các hoạt động học tập hiệu quả hơn.",
+                    "evidence_en": "Students can use educational apps to learn vocabulary and practise English pronunciation. They can search for information quickly when they need to learn about a new topic. With teachers' guidance, students can use mobile phones to complete learning activities more effectively.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "educational applications",
+                          "en": "educational apps",
                           "vi": "ứng dụng giáo dục"
                         },
                         {
@@ -333573,50 +332885,42 @@ const ESSAY_DATA = [
                         {
                           "en": "practise pronunciation",
                           "vi": "luyện phát âm"
-                        },
-                        {
-                          "en": "review lessons",
-                          "vi": "ôn tập bài học"
-                        },
-                        {
-                          "en": "use something to do something",
-                          "vi": "sử dụng thứ gì để làm gì"
                         }
                       ],
                       [
-                        {
-                          "en": "look up information",
-                          "vi": "tra cứu thông tin"
-                        },
                         {
                           "en": "search for information",
                           "vi": "tìm kiếm thông tin"
                         },
                         {
-                          "en": "quickly and easily",
-                          "vi": "nhanh chóng và dễ dàng"
+                          "en": "quickly",
+                          "vi": "nhanh chóng"
                         },
                         {
-                          "en": "learn more about a topic",
-                          "vi": "tìm hiểu thêm về một chủ đề"
+                          "en": "learn about",
+                          "vi": "tìm hiểu về"
+                        },
+                        {
+                          "en": "a new topic",
+                          "vi": "một chủ đề mới"
                         }
                       ],
                       [
                         {
-                          "en": "be guided by teachers",
-                          "vi": "được giáo viên hướng dẫn"
+                          "en": "with someone's guidance",
+                          "vi": "với sự hướng dẫn của ai"
                         },
                         {
-                          "en": "become a useful tool",
-                          "vi": "trở thành một công cụ hữu ích"
+                          "en": "complete activities",
+                          "vi": "hoàn thành hoạt động"
                         },
                         {
-                          "en": "learning tool",
-                          "vi": "công cụ học tập"
+                          "en": "learning activities",
+                          "vi": "hoạt động học tập"
                         },
                         {
-                          "en": "under teachers' supervision",
-                          "vi": "dưới sự giám sát của giáo viên"
+                          "en": "effectively",
+                          "vi": "hiệu quả"
                         }
                       ]
                     ],
@@ -333626,11 +332930,11 @@ const ESSAY_DATA = [
                         "vi": "hỗ trợ học sinh"
                       },
                       {
-                        "en": "in their learning process",
-                        "vi": "trong quá trình học tập"
+                        "en": "in their learning",
+                        "vi": "trong việc học của họ"
                       },
                       {
-                        "en": "educational applications",
+                        "en": "educational apps",
                         "vi": "ứng dụng giáo dục"
                       },
                       {
@@ -333642,131 +332946,103 @@ const ESSAY_DATA = [
                         "vi": "luyện phát âm"
                       },
                       {
-                        "en": "review lessons",
-                        "vi": "ôn tập bài học"
-                      },
-                      {
-                        "en": "use something to do something",
-                        "vi": "sử dụng thứ gì để làm gì"
-                      },
-                      {
-                        "en": "look up information",
-                        "vi": "tra cứu thông tin"
-                      },
-                      {
                         "en": "search for information",
                         "vi": "tìm kiếm thông tin"
                       },
                       {
-                        "en": "quickly and easily",
-                        "vi": "nhanh chóng và dễ dàng"
+                        "en": "quickly",
+                        "vi": "nhanh chóng"
                       },
                       {
-                        "en": "learn more about a topic",
-                        "vi": "tìm hiểu thêm về một chủ đề"
+                        "en": "learn about",
+                        "vi": "tìm hiểu về"
                       },
                       {
-                        "en": "be guided by teachers",
-                        "vi": "được giáo viên hướng dẫn"
+                        "en": "a new topic",
+                        "vi": "một chủ đề mới"
                       },
                       {
-                        "en": "become a useful tool",
-                        "vi": "trở thành một công cụ hữu ích"
+                        "en": "with someone's guidance",
+                        "vi": "với sự hướng dẫn của ai"
                       },
                       {
-                        "en": "learning tool",
-                        "vi": "công cụ học tập"
+                        "en": "complete activities",
+                        "vi": "hoàn thành hoạt động"
                       },
                       {
-                        "en": "under teachers' supervision",
-                        "vi": "dưới sự giám sát của giáo viên"
+                        "en": "learning activities",
+                        "vi": "hoạt động học tập"
+                      },
+                      {
+                        "en": "effectively",
+                        "vi": "hiệu quả"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 02: GIÚP HỌC SINH LIÊN LẠC VỚI GIA ĐÌNH KHI CẦN THIẾT",
-                    "point_vi": "Điện thoại giúp học sinh liên lạc với gia đình khi cần thiết.",
-                    "point_en": "Mobile phones help students contact their families when necessary.",
+                    "title": "LÝ DO PHẢN ĐỐI 02: GIÚP HỌC SINH GIỮ LIÊN LẠC VỚI GIA ĐÌNH KHI CẦN THIẾT",
+                    "point_vi": "Điện thoại giúp học sinh giữ liên lạc với gia đình khi cần thiết.",
+                    "point_en": "Mobile phones help students stay in touch with their families when necessary.",
                     "point_collocations": [
                       {
-                        "en": "contact their families",
-                        "vi": "liên lạc với gia đình"
+                        "en": "stay in touch with",
+                        "vi": "giữ liên lạc với"
                       },
                       {
                         "en": "when necessary",
                         "vi": "khi cần thiết"
                       }
                     ],
-                    "evidence_vi": "Học sinh có thể gọi điện cho cha mẹ khi có vấn đề khẩn cấp hoặc cảm thấy không khỏe ở trường. Cha mẹ cũng có thể liên lạc với con khi có thay đổi về thời gian đón hoặc những kế hoạch gia đình. Điều này có thể giúp cả phụ huynh và học sinh cảm thấy an tâm hơn.",
-                    "evidence_en": "Students can call their parents in emergency situations when they have a problem or feel unwell at school. Parents can also contact their children to inform them about changes in pick-up times or family plans. This provides a sense of security and helps both parents and students feel safe and secure.",
+                    "evidence_vi": "Học sinh có thể gọi cho cha mẹ nếu các em bị ốm hoặc gặp tình huống khẩn cấp ở trường. Cha mẹ cũng có thể liên lạc với con khi có sự thay đổi về thời gian đón con hoặc kế hoạch gia đình. Điều này giúp cả phụ huynh và học sinh cảm thấy an tâm hơn.",
+                    "evidence_en": "Students can call their parents if they feel sick or face an emergency at school. Parents can also contact their children when there are changes to pick-up times or family plans. This helps both parents and students feel more secure.",
                     "evidence_collocations": [
                       [
                         {
                           "en": "call their parents",
-                          "vi": "gọi điện cho cha mẹ"
+                          "vi": "gọi cho cha mẹ"
                         },
                         {
-                          "en": "emergency situations",
-                          "vi": "tình huống khẩn cấp"
+                          "en": "feel sick",
+                          "vi": "cảm thấy không khỏe"
                         },
                         {
-                          "en": "have a problem",
-                          "vi": "gặp vấn đề"
-                        },
-                        {
-                          "en": "feel unwell at school",
-                          "vi": "cảm thấy không khỏe ở trường"
-                        },
-                        {
-                          "en": "contact somebody",
-                          "vi": "liên lạc với ai"
+                          "en": "face an emergency",
+                          "vi": "gặp tình huống khẩn cấp"
                         }
                       ],
                       [
                         {
-                          "en": "parents",
-                          "vi": "cha mẹ"
+                          "en": "contact someone",
+                          "vi": "liên lạc với ai"
                         },
                         {
-                          "en": "contact their children",
-                          "vi": "liên lạc với con"
+                          "en": "changes to",
+                          "vi": "những thay đổi về"
                         },
                         {
-                          "en": "changes in pick-up times",
-                          "vi": "những thay đổi về thời gian đón"
+                          "en": "pick-up times",
+                          "vi": "thời gian đón"
                         },
                         {
                           "en": "family plans",
                           "vi": "kế hoạch gia đình"
-                        },
-                        {
-                          "en": "inform somebody about something",
-                          "vi": "thông báo cho ai về điều gì"
                         }
                       ],
                       [
                         {
-                          "en": "both parents and students",
-                          "vi": "cả phụ huynh và học sinh"
-                        },
-                        {
-                          "en": "feel safe",
-                          "vi": "cảm thấy an toàn"
+                          "en": "both ... and ...",
+                          "vi": "cả ... và ..."
                         },
                         {
                           "en": "feel secure",
                           "vi": "cảm thấy an tâm"
-                        },
-                        {
-                          "en": "provide a sense of security",
-                          "vi": "mang lại cảm giác an toàn"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "contact their families",
-                        "vi": "liên lạc với gia đình"
+                        "en": "stay in touch with",
+                        "vi": "giữ liên lạc với"
                       },
                       {
                         "en": "when necessary",
@@ -333774,198 +333050,146 @@ const ESSAY_DATA = [
                       },
                       {
                         "en": "call their parents",
-                        "vi": "gọi điện cho cha mẹ"
+                        "vi": "gọi cho cha mẹ"
                       },
                       {
-                        "en": "emergency situations",
-                        "vi": "tình huống khẩn cấp"
+                        "en": "feel sick",
+                        "vi": "cảm thấy không khỏe"
                       },
                       {
-                        "en": "have a problem",
-                        "vi": "gặp vấn đề"
+                        "en": "face an emergency",
+                        "vi": "gặp tình huống khẩn cấp"
                       },
                       {
-                        "en": "feel unwell at school",
-                        "vi": "cảm thấy không khỏe ở trường"
-                      },
-                      {
-                        "en": "contact somebody",
+                        "en": "contact someone",
                         "vi": "liên lạc với ai"
                       },
                       {
-                        "en": "parents",
-                        "vi": "cha mẹ"
+                        "en": "changes to",
+                        "vi": "những thay đổi về"
                       },
                       {
-                        "en": "contact their children",
-                        "vi": "liên lạc với con"
-                      },
-                      {
-                        "en": "changes in pick-up times",
-                        "vi": "những thay đổi về thời gian đón"
+                        "en": "pick-up times",
+                        "vi": "thời gian đón"
                       },
                       {
                         "en": "family plans",
                         "vi": "kế hoạch gia đình"
                       },
                       {
-                        "en": "inform somebody about something",
-                        "vi": "thông báo cho ai về điều gì"
-                      },
-                      {
-                        "en": "both parents and students",
-                        "vi": "cả phụ huynh và học sinh"
-                      },
-                      {
-                        "en": "feel safe",
-                        "vi": "cảm thấy an toàn"
+                        "en": "both ... and ...",
+                        "vi": "cả ... và ..."
                       },
                       {
                         "en": "feel secure",
                         "vi": "cảm thấy an tâm"
-                      },
-                      {
-                        "en": "provide a sense of security",
-                        "vi": "mang lại cảm giác an toàn"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 03: GIÚP HỌC SINH PHÁT TRIỂN KỸ NĂNG CÔNG NGHỆ",
-                    "point_vi": "Điện thoại giúp học sinh phát triển kỹ năng công nghệ.",
-                    "point_en": "Mobile phones help students develop technology skills.",
+                    "title": "LÝ DO PHẢN ĐỐI 03: PHÁT TRIỂN KỸ NĂNG CÔNG NGHỆ",
+                    "point_vi": "Sử dụng điện thoại có kiểm soát giúp trẻ phát triển kỹ năng công nghệ.",
+                    "point_en": "Controlled mobile phone use helps children develop technology skills.",
                     "point_collocations": [
                       {
-                        "en": "help somebody develop",
-                        "vi": "giúp ai phát triển"
+                        "en": "controlled mobile phone use",
+                        "vi": "sử dụng điện thoại có kiểm soát"
                       },
                       {
-                        "en": "technology skills",
-                        "vi": "kỹ năng công nghệ"
+                        "en": "develop technology skills",
+                        "vi": "phát triển kỹ năng công nghệ"
                       }
                     ],
-                    "evidence_vi": "Học sinh có thể học cách sử dụng các thiết bị điện tử và những ứng dụng cơ bản. Những kỹ năng này có thể hỗ trợ các em trong quá trình học tập ở những cấp học cao hơn. Nếu được hướng dẫn đúng cách, trẻ có thể học cách sử dụng công nghệ một cách an toàn và hiệu quả.",
-                    "evidence_en": "Students can learn how to use electronic devices and basic applications on digital devices. These skills can support them in the learning process at higher levels of education and in their future studies. If children are properly guided, they can use technology safely and effectively and develop good habits.",
+                    "evidence_vi": "Học sinh có thể học cách sử dụng các thiết bị và ứng dụng cơ bản. Những kỹ năng này sẽ hữu ích khi các em học ở những cấp học cao hơn. Giáo viên có thể hướng dẫn học sinh sử dụng công nghệ một cách an toàn và phù hợp.",
+                    "evidence_en": "Students can learn how to use basic devices and applications. These skills will be useful when they study at higher levels. Teachers can guide students to use technology safely and appropriately.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "learn how to do something",
-                          "vi": "học cách làm gì"
+                          "en": "learn how to",
+                          "vi": "học cách"
                         },
                         {
-                          "en": "use electronic devices",
-                          "vi": "sử dụng thiết bị điện tử"
+                          "en": "basic devices",
+                          "vi": "các thiết bị cơ bản"
                         },
                         {
-                          "en": "basic applications",
-                          "vi": "các ứng dụng cơ bản"
-                        },
-                        {
-                          "en": "digital devices",
-                          "vi": "thiết bị kỹ thuật số"
+                          "en": "applications",
+                          "vi": "các ứng dụng"
                         }
                       ],
                       [
                         {
-                          "en": "these skills",
-                          "vi": "những kỹ năng này"
+                          "en": "skills",
+                          "vi": "kỹ năng"
                         },
                         {
-                          "en": "support somebody in something",
-                          "vi": "hỗ trợ ai trong việc gì"
+                          "en": "useful",
+                          "vi": "hữu ích"
                         },
                         {
-                          "en": "the learning process",
-                          "vi": "quá trình học tập"
-                        },
-                        {
-                          "en": "higher levels of education",
+                          "en": "higher levels",
                           "vi": "các cấp học cao hơn"
-                        },
-                        {
-                          "en": "future studies",
-                          "vi": "việc học trong tương lai"
                         }
                       ],
                       [
                         {
-                          "en": "be properly guided",
-                          "vi": "được hướng dẫn đúng cách"
+                          "en": "guide someone to do something",
+                          "vi": "hướng dẫn ai làm gì"
                         },
                         {
-                          "en": "use technology safely",
-                          "vi": "sử dụng công nghệ an toàn"
+                          "en": "safely",
+                          "vi": "một cách an toàn"
                         },
                         {
-                          "en": "use something effectively",
-                          "vi": "sử dụng thứ gì hiệu quả"
-                        },
-                        {
-                          "en": "develop good habits",
-                          "vi": "hình thành thói quen tốt"
+                          "en": "appropriately",
+                          "vi": "một cách phù hợp"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "help somebody develop",
-                        "vi": "giúp ai phát triển"
+                        "en": "controlled mobile phone use",
+                        "vi": "sử dụng điện thoại có kiểm soát"
                       },
                       {
-                        "en": "technology skills",
-                        "vi": "kỹ năng công nghệ"
+                        "en": "develop technology skills",
+                        "vi": "phát triển kỹ năng công nghệ"
                       },
                       {
-                        "en": "learn how to do something",
-                        "vi": "học cách làm gì"
+                        "en": "learn how to",
+                        "vi": "học cách"
                       },
                       {
-                        "en": "use electronic devices",
-                        "vi": "sử dụng thiết bị điện tử"
+                        "en": "basic devices",
+                        "vi": "các thiết bị cơ bản"
                       },
                       {
-                        "en": "basic applications",
-                        "vi": "các ứng dụng cơ bản"
+                        "en": "applications",
+                        "vi": "các ứng dụng"
                       },
                       {
-                        "en": "digital devices",
-                        "vi": "thiết bị kỹ thuật số"
+                        "en": "skills",
+                        "vi": "kỹ năng"
                       },
                       {
-                        "en": "these skills",
-                        "vi": "những kỹ năng này"
+                        "en": "useful",
+                        "vi": "hữu ích"
                       },
                       {
-                        "en": "support somebody in something",
-                        "vi": "hỗ trợ ai trong việc gì"
-                      },
-                      {
-                        "en": "the learning process",
-                        "vi": "quá trình học tập"
-                      },
-                      {
-                        "en": "higher levels of education",
+                        "en": "higher levels",
                         "vi": "các cấp học cao hơn"
                       },
                       {
-                        "en": "future studies",
-                        "vi": "việc học trong tương lai"
+                        "en": "guide someone to do something",
+                        "vi": "hướng dẫn ai làm gì"
                       },
                       {
-                        "en": "be properly guided",
-                        "vi": "được hướng dẫn đúng cách"
+                        "en": "safely",
+                        "vi": "một cách an toàn"
                       },
                       {
-                        "en": "use technology safely",
-                        "vi": "sử dụng công nghệ an toàn"
-                      },
-                      {
-                        "en": "use something effectively",
-                        "vi": "sử dụng thứ gì hiệu quả"
-                      },
-                      {
-                        "en": "develop good habits",
-                        "vi": "hình thành thói quen tốt"
+                        "en": "appropriately",
+                        "vi": "một cách phù hợp"
                       }
                     ]
                   },
@@ -333983,39 +333207,27 @@ const ESSAY_DATA = [
                         "vi": "những nhu cầu cá nhân đặc biệt"
                       }
                     ],
-                    "evidence_vi": "Một số học sinh có vấn đề về sức khỏe có thể cần liên lạc với cha mẹ trong những tình huống đặc biệt. Một số ứng dụng trên điện thoại cũng có thể hỗ trợ trẻ gặp khó khăn trong giao tiếp hoặc học tập. Vì vậy, một lệnh cấm hoàn toàn có thể gây bất tiện cho những học sinh này.",
-                    "evidence_en": "Some students have health problems, so they may need to contact their parents in special situations. Mobile applications can also provide support for children with communication difficulties or learning difficulties. Therefore, a complete ban may cause inconvenience for these students and make it harder to meet their personal needs.",
+                    "evidence_vi": "Những học sinh có vấn đề về sức khỏe có thể cần liên lạc với cha mẹ khi cảm thấy không khỏe. Một số ứng dụng hỗ trợ có thể giúp học sinh gặp khó khăn trong giao tiếp hoặc học tập. Vì vậy, việc cấm hoàn toàn điện thoại có thể gây bất tiện cho những học sinh này.",
+                    "evidence_en": "Students with health problems may need to contact their parents when they feel unwell. Some assistive applications can help students with communication or learning difficulties. Therefore, a complete ban on mobile phones may cause inconvenience for these students.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "some students",
-                          "vi": "một số học sinh"
+                          "en": "health problems",
+                          "vi": "vấn đề sức khỏe"
                         },
                         {
-                          "en": "have health problems",
-                          "vi": "có vấn đề về sức khỏe"
+                          "en": "contact their parents",
+                          "vi": "liên lạc với cha mẹ"
                         },
                         {
-                          "en": "need to contact their parents",
-                          "vi": "cần liên lạc với cha mẹ"
-                        },
-                        {
-                          "en": "special situations",
-                          "vi": "những tình huống đặc biệt"
+                          "en": "feel unwell",
+                          "vi": "cảm thấy không khỏe"
                         }
                       ],
                       [
                         {
-                          "en": "mobile applications",
-                          "vi": "các ứng dụng di động"
-                        },
-                        {
-                          "en": "provide support",
-                          "vi": "cung cấp sự hỗ trợ"
-                        },
-                        {
-                          "en": "children with difficulties",
-                          "vi": "trẻ gặp khó khăn"
+                          "en": "assistive applications",
+                          "vi": "ứng dụng hỗ trợ"
                         },
                         {
                           "en": "communication difficulties",
@@ -334034,14 +333246,6 @@ const ESSAY_DATA = [
                         {
                           "en": "cause inconvenience",
                           "vi": "gây bất tiện"
-                        },
-                        {
-                          "en": "these students",
-                          "vi": "những học sinh này"
-                        },
-                        {
-                          "en": "meet personal needs",
-                          "vi": "đáp ứng nhu cầu cá nhân"
                         }
                       ]
                     ],
@@ -334055,32 +333259,20 @@ const ESSAY_DATA = [
                         "vi": "những nhu cầu cá nhân đặc biệt"
                       },
                       {
-                        "en": "some students",
-                        "vi": "một số học sinh"
+                        "en": "health problems",
+                        "vi": "vấn đề sức khỏe"
                       },
                       {
-                        "en": "have health problems",
-                        "vi": "có vấn đề về sức khỏe"
+                        "en": "contact their parents",
+                        "vi": "liên lạc với cha mẹ"
                       },
                       {
-                        "en": "need to contact their parents",
-                        "vi": "cần liên lạc với cha mẹ"
+                        "en": "feel unwell",
+                        "vi": "cảm thấy không khỏe"
                       },
                       {
-                        "en": "special situations",
-                        "vi": "những tình huống đặc biệt"
-                      },
-                      {
-                        "en": "mobile applications",
-                        "vi": "các ứng dụng di động"
-                      },
-                      {
-                        "en": "provide support",
-                        "vi": "cung cấp sự hỗ trợ"
-                      },
-                      {
-                        "en": "children with difficulties",
-                        "vi": "trẻ gặp khó khăn"
+                        "en": "assistive applications",
+                        "vi": "ứng dụng hỗ trợ"
                       },
                       {
                         "en": "communication difficulties",
@@ -334097,24 +333289,16 @@ const ESSAY_DATA = [
                       {
                         "en": "cause inconvenience",
                         "vi": "gây bất tiện"
-                      },
-                      {
-                        "en": "these students",
-                        "vi": "những học sinh này"
-                      },
-                      {
-                        "en": "meet personal needs",
-                        "vi": "đáp ứng nhu cầu cá nhân"
                       }
                     ]
                   },
                   {
                     "title": "LÝ DO PHẢN ĐỐI 05: NHÀ TRƯỜNG CÓ THỂ QUẢN LÝ THAY VÌ CẤM HOÀN TOÀN",
                     "point_vi": "Nhà trường có thể quản lý việc sử dụng điện thoại thay vì cấm hoàn toàn.",
-                    "point_en": "Schools can regulate mobile phone use instead of banning it completely.",
+                    "point_en": "Schools can control mobile phone use instead of banning it completely.",
                     "point_collocations": [
                       {
-                        "en": "regulate mobile phone use",
+                        "en": "control mobile phone use",
                         "vi": "quản lý việc sử dụng điện thoại"
                       },
                       {
@@ -334122,79 +333306,55 @@ const ESSAY_DATA = [
                         "vi": "thay vì cấm hoàn toàn"
                       }
                     ],
-                    "evidence_vi": "Giáo viên có thể yêu cầu học sinh cất điện thoại trong giờ học và chỉ sử dụng khi được cho phép. Nhà trường có thể quy định thời gian và mục đích sử dụng điện thoại rõ ràng. Cách này giúp hạn chế những ảnh hưởng tiêu cực mà vẫn giữ lại một số lợi ích của thiết bị.",
-                    "evidence_en": "Teachers can ask students to put phones away during lessons and only use them with teachers' permission. Schools can set clear rules about the time of use and the purpose of mobile phone use. This approach helps limit negative effects while keeping some benefits of electronic devices instead of banning them.",
+                    "evidence_vi": "Học sinh có thể cất điện thoại trong giờ học và chỉ sử dụng khi được giáo viên cho phép. Nhà trường có thể đặt ra những quy định rõ ràng về thời gian và mục đích sử dụng điện thoại. Những quy định này giúp hạn chế tác động tiêu cực nhưng vẫn giữ lại những lợi ích của điện thoại.",
+                    "evidence_en": "Students can keep their phones away during lessons and use them only with teachers' permission. Schools can set clear rules about the time and purpose of mobile phone use. These rules can limit negative effects while keeping the benefits of mobile phones.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "ask somebody to do something",
-                          "vi": "yêu cầu ai làm gì"
-                        },
-                        {
-                          "en": "put phones away",
-                          "vi": "cất điện thoại đi"
+                          "en": "keep something away",
+                          "vi": "cất một thứ sang một bên"
                         },
                         {
                           "en": "during lessons",
                           "vi": "trong giờ học"
                         },
                         {
-                          "en": "use something with permission",
-                          "vi": "sử dụng thứ gì khi được cho phép"
-                        },
-                        {
-                          "en": "teachers' permission",
-                          "vi": "sự cho phép của giáo viên"
+                          "en": "with someone's permission",
+                          "vi": "với sự cho phép của ai"
                         }
                       ],
                       [
                         {
-                          "en": "schools can set rules",
-                          "vi": "nhà trường có thể đặt ra quy định"
+                          "en": "set rules",
+                          "vi": "đặt ra quy định"
                         },
                         {
-                          "en": "set clear rules",
-                          "vi": "đặt ra quy định rõ ràng"
+                          "en": "clear rules",
+                          "vi": "quy định rõ ràng"
                         },
                         {
-                          "en": "the time of use",
-                          "vi": "thời gian sử dụng"
-                        },
-                        {
-                          "en": "the purpose of use",
-                          "vi": "mục đích sử dụng"
-                        },
-                        {
-                          "en": "mobile phone use",
-                          "vi": "việc sử dụng điện thoại"
+                          "en": "purpose",
+                          "vi": "mục đích"
                         }
                       ],
                       [
-                        {
-                          "en": "this approach",
-                          "vi": "cách tiếp cận này"
-                        },
                         {
                           "en": "limit negative effects",
-                          "vi": "hạn chế những ảnh hưởng tiêu cực"
+                          "vi": "hạn chế tác động tiêu cực"
                         },
                         {
-                          "en": "keep some benefits",
-                          "vi": "giữ lại một số lợi ích"
+                          "en": "keep the benefits",
+                          "vi": "giữ lại những lợi ích"
                         },
                         {
-                          "en": "electronic devices",
-                          "vi": "thiết bị điện tử"
-                        },
-                        {
-                          "en": "instead of banning something",
-                          "vi": "thay vì cấm thứ gì"
+                          "en": "while",
+                          "vi": "trong khi"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "regulate mobile phone use",
+                        "en": "control mobile phone use",
                         "vi": "quản lý việc sử dụng điện thoại"
                       },
                       {
@@ -334202,64 +333362,40 @@ const ESSAY_DATA = [
                         "vi": "thay vì cấm hoàn toàn"
                       },
                       {
-                        "en": "ask somebody to do something",
-                        "vi": "yêu cầu ai làm gì"
-                      },
-                      {
-                        "en": "put phones away",
-                        "vi": "cất điện thoại đi"
+                        "en": "keep something away",
+                        "vi": "cất một thứ sang một bên"
                       },
                       {
                         "en": "during lessons",
                         "vi": "trong giờ học"
                       },
                       {
-                        "en": "use something with permission",
-                        "vi": "sử dụng thứ gì khi được cho phép"
+                        "en": "with someone's permission",
+                        "vi": "với sự cho phép của ai"
                       },
                       {
-                        "en": "teachers' permission",
-                        "vi": "sự cho phép của giáo viên"
+                        "en": "set rules",
+                        "vi": "đặt ra quy định"
                       },
                       {
-                        "en": "schools can set rules",
-                        "vi": "nhà trường có thể đặt ra quy định"
+                        "en": "clear rules",
+                        "vi": "quy định rõ ràng"
                       },
                       {
-                        "en": "set clear rules",
-                        "vi": "đặt ra quy định rõ ràng"
-                      },
-                      {
-                        "en": "the time of use",
-                        "vi": "thời gian sử dụng"
-                      },
-                      {
-                        "en": "the purpose of use",
-                        "vi": "mục đích sử dụng"
-                      },
-                      {
-                        "en": "mobile phone use",
-                        "vi": "việc sử dụng điện thoại"
-                      },
-                      {
-                        "en": "this approach",
-                        "vi": "cách tiếp cận này"
+                        "en": "purpose",
+                        "vi": "mục đích"
                       },
                       {
                         "en": "limit negative effects",
-                        "vi": "hạn chế những ảnh hưởng tiêu cực"
+                        "vi": "hạn chế tác động tiêu cực"
                       },
                       {
-                        "en": "keep some benefits",
-                        "vi": "giữ lại một số lợi ích"
+                        "en": "keep the benefits",
+                        "vi": "giữ lại những lợi ích"
                       },
                       {
-                        "en": "electronic devices",
-                        "vi": "thiết bị điện tử"
-                      },
-                      {
-                        "en": "instead of banning something",
-                        "vi": "thay vì cấm thứ gì"
+                        "en": "while",
+                        "vi": "trong khi"
                       }
                     ]
                   }
@@ -334269,26 +333405,26 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 01: HỖ TRỢ HỌC SINH TRONG QUÁ TRÌNH HỌC TẬP",
-                    "point_vi": "Điện thoại có thể hỗ trợ học sinh trong quá trình học tập.",
-                    "point_en": "Mobile phones can support students in their learning process.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: CÔNG CỤ HỖ TRỢ HỌC TẬP HỮU ÍCH NẾU DÙNG ĐÚNG CÁCH",
+                    "point_vi": "Điện thoại di động có thể trở thành công cụ hỗ trợ học tập hữu ích nếu được sử dụng đúng cách.",
+                    "point_en": "Mobile phones can become useful learning tools when they are used appropriately.",
                     "point_collocations": [
                       {
-                        "en": "support students",
-                        "vi": "hỗ trợ học sinh"
+                        "en": "useful learning tools",
+                        "vi": "công cụ hỗ trợ học tập hữu ích"
                       },
                       {
-                        "en": "in their learning process",
-                        "vi": "trong quá trình học tập"
+                        "en": "be used appropriately",
+                        "vi": "được sử dụng đúng cách"
                       }
                     ],
-                    "evidence_vi": "Một số ứng dụng giáo dục cung cấp trò chơi và bài tập tương tác, giúp học sinh tiếp thu kiến thức theo cách thú vị hơn. Điện thoại cho phép học sinh tiếp cận từ điển trực tuyến, video giáo dục và những tài liệu bổ sung cho bài học. Việc sử dụng công nghệ trong những hoạt động được thiết kế phù hợp cũng giúp trẻ làm quen với các công cụ học tập hiện đại. Vì vậy, thay vì cấm hoàn toàn, nhà trường có thể cho phép sử dụng điện thoại trong những hoạt động học tập có sự giám sát của giáo viên.",
-                    "evidence_en": "Some educational applications provide educational games and interactive exercises that help students acquire knowledge in an interesting way and make learning more enjoyable. Mobile phones allow students to access online dictionaries, educational videos, and additional learning materials to support classroom learning. The use of educational technology in carefully designed activities also helps children become familiar with modern learning tools. Therefore, instead of imposing a complete ban, schools can allow limited use during learning activities that are supervised by teachers.",
+                    "evidence_vi": "Các ứng dụng giáo dục cung cấp những bài tập tương tác và trò chơi học tập, giúp học sinh tiếp thu kiến thức một cách thú vị hơn. Học sinh có thể sử dụng từ điển điện tử, video và các tài liệu trực tuyến để hiểu rõ hơn những nội dung được dạy trên lớp. Những công cụ này tạo thêm cơ hội để học sinh ôn tập kiến thức và luyện tập theo tốc độ học tập của riêng mình. Vì vậy, thay vì cấm hoàn toàn, nhà trường có thể cho phép sử dụng điện thoại trong những hoạt động học tập có sự giám sát của giáo viên.",
+                    "evidence_en": "Educational applications provide interactive exercises and learning games, which make it more enjoyable for students to acquire knowledge. Students can use digital dictionaries, videos, and online materials to gain a better understanding of what they learn in class. These tools provide additional opportunities for students to review lessons and practise at their own learning pace. Therefore, instead of imposing a complete ban, schools can allow mobile phones in learning activities under teachers' supervision.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "provide educational games",
-                          "vi": "cung cấp trò chơi giáo dục"
+                          "en": "educational applications",
+                          "vi": "các ứng dụng giáo dục"
                         },
                         {
                           "en": "interactive exercises",
@@ -334299,93 +333435,77 @@ const ESSAY_DATA = [
                           "vi": "tiếp thu kiến thức"
                         },
                         {
-                          "en": "in an interesting way",
-                          "vi": "theo cách thú vị"
-                        },
-                        {
-                          "en": "make learning more enjoyable",
-                          "vi": "làm cho việc học thú vị hơn"
+                          "en": "enjoyable",
+                          "vi": "thú vị"
                         }
                       ],
                       [
                         {
-                          "en": "allow somebody to do something",
-                          "vi": "cho phép ai làm gì"
+                          "en": "digital dictionaries",
+                          "vi": "từ điển điện tử"
                         },
                         {
-                          "en": "access online dictionaries",
-                          "vi": "tiếp cận từ điển trực tuyến"
+                          "en": "online materials",
+                          "vi": "tài liệu trực tuyến"
                         },
                         {
-                          "en": "educational videos",
-                          "vi": "video giáo dục"
+                          "en": "gain a better understanding of",
+                          "vi": "hiểu rõ hơn về"
                         },
                         {
-                          "en": "additional learning materials",
-                          "vi": "tài liệu học tập bổ sung"
-                        },
-                        {
-                          "en": "support classroom learning",
-                          "vi": "hỗ trợ việc học trên lớp"
+                          "en": "what they learn in class",
+                          "vi": "những gì học trên lớp"
                         }
                       ],
                       [
                         {
-                          "en": "the use of technology",
-                          "vi": "việc sử dụng công nghệ"
+                          "en": "provide additional opportunities",
+                          "vi": "cung cấp thêm cơ hội"
                         },
                         {
-                          "en": "carefully designed activities",
-                          "vi": "các hoạt động được thiết kế cẩn thận"
+                          "en": "review lessons",
+                          "vi": "ôn tập bài học"
                         },
                         {
-                          "en": "become familiar with",
-                          "vi": "làm quen với"
+                          "en": "practise",
+                          "vi": "luyện tập"
                         },
                         {
-                          "en": "modern learning tools",
-                          "vi": "công cụ học tập hiện đại"
-                        },
-                        {
-                          "en": "educational technology",
-                          "vi": "công nghệ giáo dục"
+                          "en": "at one's own learning pace",
+                          "vi": "theo tốc độ học tập của riêng mình"
                         }
                       ],
                       [
-                        {
-                          "en": "instead of banning something",
-                          "vi": "thay vì cấm thứ gì"
-                        },
                         {
                           "en": "impose a complete ban",
                           "vi": "áp dụng lệnh cấm hoàn toàn"
                         },
                         {
-                          "en": "allow limited use",
-                          "vi": "cho phép sử dụng có giới hạn"
+                          "en": "allow",
+                          "vi": "cho phép"
+                        },
+                        {
+                          "en": "under someone's supervision",
+                          "vi": "dưới sự giám sát của ai"
                         },
                         {
                           "en": "learning activities",
                           "vi": "hoạt động học tập"
-                        },
-                        {
-                          "en": "be supervised by teachers",
-                          "vi": "được giáo viên giám sát"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "support students",
-                        "vi": "hỗ trợ học sinh"
+                        "en": "useful learning tools",
+                        "vi": "công cụ hỗ trợ học tập hữu ích"
                       },
                       {
-                        "en": "in their learning process",
-                        "vi": "trong quá trình học tập"
+                        "en": "be used appropriately",
+                        "vi": "được sử dụng đúng cách"
                       },
                       {
-                        "en": "provide educational games",
-                        "vi": "cung cấp trò chơi giáo dục"
+                        "en": "educational applications",
+                        "vi": "các ứng dụng giáo dục"
                       },
                       {
                         "en": "interactive exercises",
@@ -334396,305 +333516,271 @@ const ESSAY_DATA = [
                         "vi": "tiếp thu kiến thức"
                       },
                       {
-                        "en": "in an interesting way",
-                        "vi": "theo cách thú vị"
+                        "en": "enjoyable",
+                        "vi": "thú vị"
                       },
                       {
-                        "en": "make learning more enjoyable",
-                        "vi": "làm cho việc học thú vị hơn"
+                        "en": "digital dictionaries",
+                        "vi": "từ điển điện tử"
                       },
                       {
-                        "en": "allow somebody to do something",
-                        "vi": "cho phép ai làm gì"
+                        "en": "online materials",
+                        "vi": "tài liệu trực tuyến"
                       },
                       {
-                        "en": "access online dictionaries",
-                        "vi": "tiếp cận từ điển trực tuyến"
+                        "en": "gain a better understanding of",
+                        "vi": "hiểu rõ hơn về"
                       },
                       {
-                        "en": "educational videos",
-                        "vi": "video giáo dục"
+                        "en": "what they learn in class",
+                        "vi": "những gì học trên lớp"
                       },
                       {
-                        "en": "additional learning materials",
-                        "vi": "tài liệu học tập bổ sung"
+                        "en": "provide additional opportunities",
+                        "vi": "cung cấp thêm cơ hội"
                       },
                       {
-                        "en": "support classroom learning",
-                        "vi": "hỗ trợ việc học trên lớp"
+                        "en": "review lessons",
+                        "vi": "ôn tập bài học"
                       },
                       {
-                        "en": "the use of technology",
-                        "vi": "việc sử dụng công nghệ"
+                        "en": "practise",
+                        "vi": "luyện tập"
                       },
                       {
-                        "en": "carefully designed activities",
-                        "vi": "các hoạt động được thiết kế cẩn thận"
-                      },
-                      {
-                        "en": "become familiar with",
-                        "vi": "làm quen với"
-                      },
-                      {
-                        "en": "modern learning tools",
-                        "vi": "công cụ học tập hiện đại"
-                      },
-                      {
-                        "en": "educational technology",
-                        "vi": "công nghệ giáo dục"
-                      },
-                      {
-                        "en": "instead of banning something",
-                        "vi": "thay vì cấm thứ gì"
+                        "en": "at one's own learning pace",
+                        "vi": "theo tốc độ học tập của riêng mình"
                       },
                       {
                         "en": "impose a complete ban",
                         "vi": "áp dụng lệnh cấm hoàn toàn"
                       },
                       {
-                        "en": "allow limited use",
-                        "vi": "cho phép sử dụng có giới hạn"
+                        "en": "allow",
+                        "vi": "cho phép"
+                      },
+                      {
+                        "en": "under someone's supervision",
+                        "vi": "dưới sự giám sát của ai"
                       },
                       {
                         "en": "learning activities",
                         "vi": "hoạt động học tập"
-                      },
-                      {
-                        "en": "be supervised by teachers",
-                        "vi": "được giáo viên giám sát"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 02: GIÚP HỌC SINH LIÊN LẠC VỚI GIA ĐÌNH KHI CẦN THIẾT",
-                    "point_vi": "Điện thoại giúp học sinh liên lạc với gia đình khi cần thiết.",
-                    "point_en": "Mobile phones help students contact their families when necessary.",
+                    "title": "LÝ DO PHẢN ĐỐI 02: DUY TRÌ LIÊN LẠC TRONG NHỮNG TÌNH HUỐNG CẦN THIẾT",
+                    "point_vi": "Điện thoại di động giúp phụ huynh và học sinh duy trì liên lạc trong những tình huống cần thiết.",
+                    "point_en": "Mobile phones allow parents and students to stay connected in situations when communication is necessary.",
                     "point_collocations": [
                       {
-                        "en": "contact their families",
-                        "vi": "liên lạc với gia đình"
+                        "en": "stay connected",
+                        "vi": "duy trì liên lạc"
                       },
                       {
-                        "en": "when necessary",
-                        "vi": "khi cần thiết"
+                        "en": "when communication is necessary",
+                        "vi": "khi việc liên lạc cần thiết"
                       }
                     ],
-                    "evidence_vi": "Điện thoại cung cấp một phương tiện liên lạc nhanh chóng giữa học sinh và gia đình trong những tình huống bất ngờ. Khi lịch trình đón học sinh thay đổi hoặc trẻ gặp vấn đề về sức khỏe, việc liên lạc kịp thời có thể giúp gia đình xử lý tình huống hiệu quả hơn. Điều này đặc biệt hữu ích đối với những gia đình có lịch làm việc bận rộn hoặc không thể trực tiếp liên lạc với nhà trường mọi lúc. Vì vậy, việc cho phép học sinh mang điện thoại trong những trường hợp cần thiết có thể đáp ứng nhu cầu liên lạc của gia đình.",
-                    "evidence_en": "Mobile phones provide a means of communication that lets students and their families communicate quickly in unexpected situations. When the pick-up schedule changes unexpectedly or children experience health problems, timely communication helps families deal with the situation effectively. This is particularly useful for working parents who have busy work schedules and cannot contact the school directly at all times. Therefore, allowing students to carry mobile phones in special circumstances when necessary can meet family communication needs.",
+                    "evidence_vi": "Trong những trường hợp bất ngờ như bị ốm hoặc xảy ra sự cố, học sinh có thể nhanh chóng liên lạc với cha mẹ để nhận được sự hỗ trợ. Điện thoại cũng giúp phụ huynh thông báo kịp thời về những thay đổi trong lịch đón con hoặc các kế hoạch gia đình. Điều này đặc biệt hữu ích đối với những gia đình có cha mẹ bận rộn hoặc không thể trực tiếp đến trường thường xuyên. Do đó, việc cho phép học sinh mang điện thoại trong những trường hợp phù hợp có thể đáp ứng nhu cầu liên lạc của gia đình.",
+                    "evidence_en": "In unexpected situations, such as illness or emergencies, students can quickly contact their parents to receive support. Mobile phones also allow parents to inform their children promptly about changes to pick-up schedules or family plans. This is particularly useful for families with busy parents who cannot visit the school regularly. Therefore, allowing students to bring mobile phones in appropriate circumstances can meet families' communication needs.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "provide a means of communication",
-                          "vi": "cung cấp phương tiện liên lạc"
-                        },
-                        {
-                          "en": "communicate quickly",
-                          "vi": "liên lạc nhanh chóng"
-                        },
-                        {
-                          "en": "between students and their families",
-                          "vi": "giữa học sinh và gia đình"
-                        },
-                        {
                           "en": "unexpected situations",
                           "vi": "những tình huống bất ngờ"
+                        },
+                        {
+                          "en": "illness",
+                          "vi": "tình trạng bị ốm"
+                        },
+                        {
+                          "en": "emergencies",
+                          "vi": "các tình huống khẩn cấp"
+                        },
+                        {
+                          "en": "receive support",
+                          "vi": "nhận được sự hỗ trợ"
                         }
                       ],
                       [
                         {
-                          "en": "pick-up schedule",
-                          "vi": "lịch đón học sinh"
+                          "en": "inform someone about something",
+                          "vi": "thông báo cho ai về điều gì"
                         },
                         {
-                          "en": "change unexpectedly",
-                          "vi": "thay đổi bất ngờ"
+                          "en": "promptly",
+                          "vi": "kịp thời"
                         },
                         {
-                          "en": "experience health problems",
-                          "vi": "gặp vấn đề về sức khỏe"
+                          "en": "pick-up schedules",
+                          "vi": "lịch đón con"
                         },
                         {
-                          "en": "timely communication",
-                          "vi": "sự liên lạc kịp thời"
-                        },
-                        {
-                          "en": "deal with a situation",
-                          "vi": "xử lý một tình huống"
-                        },
-                        {
-                          "en": "effectively",
-                          "vi": "một cách hiệu quả"
+                          "en": "changes to",
+                          "vi": "những thay đổi về"
                         }
                       ],
                       [
                         {
-                          "en": "be particularly useful for",
-                          "vi": "đặc biệt hữu ích đối với"
+                          "en": "particularly useful",
+                          "vi": "đặc biệt hữu ích"
                         },
                         {
-                          "en": "busy work schedules",
-                          "vi": "lịch làm việc bận rộn"
+                          "en": "busy parents",
+                          "vi": "phụ huynh bận rộn"
                         },
                         {
-                          "en": "contact the school directly",
-                          "vi": "liên lạc trực tiếp với nhà trường"
+                          "en": "visit the school",
+                          "vi": "đến trường"
                         },
                         {
-                          "en": "at all times",
-                          "vi": "mọi lúc"
-                        },
-                        {
-                          "en": "working parents",
-                          "vi": "phụ huynh đi làm"
+                          "en": "regularly",
+                          "vi": "thường xuyên"
                         }
                       ],
                       [
                         {
-                          "en": "allow students to carry mobile phones",
-                          "vi": "cho phép học sinh mang điện thoại"
+                          "en": "allow someone to do something",
+                          "vi": "cho phép ai làm gì"
                         },
                         {
-                          "en": "when necessary",
-                          "vi": "khi cần thiết"
+                          "en": "appropriate circumstances",
+                          "vi": "những trường hợp phù hợp"
                         },
                         {
-                          "en": "meet communication needs",
-                          "vi": "đáp ứng nhu cầu liên lạc"
+                          "en": "meet someone's needs",
+                          "vi": "đáp ứng nhu cầu của ai"
                         },
                         {
-                          "en": "family communication",
-                          "vi": "việc liên lạc trong gia đình"
-                        },
-                        {
-                          "en": "special circumstances",
-                          "vi": "những trường hợp đặc biệt"
+                          "en": "communication needs",
+                          "vi": "nhu cầu liên lạc"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "contact their families",
-                        "vi": "liên lạc với gia đình"
+                        "en": "stay connected",
+                        "vi": "duy trì liên lạc"
                       },
                       {
-                        "en": "when necessary",
-                        "vi": "khi cần thiết"
-                      },
-                      {
-                        "en": "provide a means of communication",
-                        "vi": "cung cấp phương tiện liên lạc"
-                      },
-                      {
-                        "en": "communicate quickly",
-                        "vi": "liên lạc nhanh chóng"
-                      },
-                      {
-                        "en": "between students and their families",
-                        "vi": "giữa học sinh và gia đình"
+                        "en": "when communication is necessary",
+                        "vi": "khi việc liên lạc cần thiết"
                       },
                       {
                         "en": "unexpected situations",
                         "vi": "những tình huống bất ngờ"
                       },
                       {
-                        "en": "pick-up schedule",
-                        "vi": "lịch đón học sinh"
+                        "en": "illness",
+                        "vi": "tình trạng bị ốm"
                       },
                       {
-                        "en": "change unexpectedly",
-                        "vi": "thay đổi bất ngờ"
+                        "en": "emergencies",
+                        "vi": "các tình huống khẩn cấp"
                       },
                       {
-                        "en": "experience health problems",
-                        "vi": "gặp vấn đề về sức khỏe"
+                        "en": "receive support",
+                        "vi": "nhận được sự hỗ trợ"
                       },
                       {
-                        "en": "timely communication",
-                        "vi": "sự liên lạc kịp thời"
+                        "en": "inform someone about something",
+                        "vi": "thông báo cho ai về điều gì"
                       },
                       {
-                        "en": "deal with a situation",
-                        "vi": "xử lý một tình huống"
+                        "en": "promptly",
+                        "vi": "kịp thời"
                       },
                       {
-                        "en": "effectively",
-                        "vi": "một cách hiệu quả"
+                        "en": "pick-up schedules",
+                        "vi": "lịch đón con"
                       },
                       {
-                        "en": "be particularly useful for",
-                        "vi": "đặc biệt hữu ích đối với"
+                        "en": "changes to",
+                        "vi": "những thay đổi về"
                       },
                       {
-                        "en": "busy work schedules",
-                        "vi": "lịch làm việc bận rộn"
+                        "en": "particularly useful",
+                        "vi": "đặc biệt hữu ích"
                       },
                       {
-                        "en": "contact the school directly",
-                        "vi": "liên lạc trực tiếp với nhà trường"
+                        "en": "busy parents",
+                        "vi": "phụ huynh bận rộn"
                       },
                       {
-                        "en": "at all times",
-                        "vi": "mọi lúc"
+                        "en": "visit the school",
+                        "vi": "đến trường"
                       },
                       {
-                        "en": "working parents",
-                        "vi": "phụ huynh đi làm"
+                        "en": "regularly",
+                        "vi": "thường xuyên"
                       },
                       {
-                        "en": "allow students to carry mobile phones",
-                        "vi": "cho phép học sinh mang điện thoại"
+                        "en": "allow someone to do something",
+                        "vi": "cho phép ai làm gì"
                       },
                       {
-                        "en": "when necessary",
-                        "vi": "khi cần thiết"
+                        "en": "appropriate circumstances",
+                        "vi": "những trường hợp phù hợp"
                       },
                       {
-                        "en": "meet communication needs",
-                        "vi": "đáp ứng nhu cầu liên lạc"
+                        "en": "meet someone's needs",
+                        "vi": "đáp ứng nhu cầu của ai"
                       },
                       {
-                        "en": "family communication",
-                        "vi": "việc liên lạc trong gia đình"
-                      },
-                      {
-                        "en": "special circumstances",
-                        "vi": "những trường hợp đặc biệt"
+                        "en": "communication needs",
+                        "vi": "nhu cầu liên lạc"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 03: GIÚP HỌC SINH PHÁT TRIỂN KỸ NĂNG CÔNG NGHỆ",
-                    "point_vi": "Điện thoại giúp học sinh phát triển kỹ năng công nghệ.",
-                    "point_en": "Mobile phones help students develop technology skills.",
+                    "title": "LÝ DO PHẢN ĐỐI 03: HÌNH THÀNH KỸ NĂNG SỐ CẦN THIẾT",
+                    "point_vi": "Việc tiếp xúc có kiểm soát với điện thoại giúp học sinh hình thành kỹ năng số cần thiết.",
+                    "point_en": "Controlled exposure to mobile phones helps students develop essential digital skills.",
                     "point_collocations": [
                       {
-                        "en": "help somebody develop",
-                        "vi": "giúp ai phát triển"
+                        "en": "controlled exposure to",
+                        "vi": "sự tiếp xúc có kiểm soát với"
                       },
                       {
-                        "en": "technology skills",
-                        "vi": "kỹ năng công nghệ"
+                        "en": "develop essential digital skills",
+                        "vi": "hình thành kỹ năng số cần thiết"
                       }
                     ],
-                    "evidence_vi": "Việc tiếp xúc có kiểm soát với các thiết bị kỹ thuật số giúp học sinh làm quen với những công cụ thường được sử dụng trong giáo dục hiện đại. Các em có thể phát triển những kỹ năng cơ bản như tìm kiếm thông tin, sử dụng ứng dụng và xử lý các nhiệm vụ trực tuyến. Những kỹ năng này ngày càng cần thiết khi công nghệ được sử dụng rộng rãi trong học tập và công việc. Nhà trường có thể kết hợp việc sử dụng điện thoại với các quy tắc an toàn để giúp học sinh hình thành thói quen sử dụng công nghệ có trách nhiệm.",
-                    "evidence_en": "Controlled exposure to digital devices helps students become familiar with tools commonly used in modern education. They can develop basic digital skills, such as searching for information, operating applications, and completing online tasks. These skills are increasingly necessary as technological development ensures that digital tools are widely used in education and the workplace. Schools can combine phone use with safety rules to guide students and help them develop responsible technology use habits.",
+                    "evidence_vi": "Khi sử dụng thiết bị dưới sự hướng dẫn của giáo viên, học sinh có thể học cách tìm kiếm thông tin và sử dụng các ứng dụng cơ bản. Những trải nghiệm này giúp các em làm quen với các công cụ kỹ thuật số được sử dụng phổ biến trong giáo dục hiện đại. Kỹ năng số sẽ hỗ trợ học sinh khi thực hiện các nhiệm vụ học tập và tiếp tục học tập ở những cấp học cao hơn. Nếu trường học chỉ áp dụng lệnh cấm tuyệt đối, học sinh có thể mất đi cơ hội học cách sử dụng công nghệ một cách an toàn và có trách nhiệm.",
+                    "evidence_en": "When using devices under teachers' guidance, students can learn how to search for information and use basic applications. These experiences help children become familiar with digital tools commonly used in modern education. Digital skills will support students in completing academic tasks and continuing their education at higher levels. If schools impose an absolute ban, students may lose opportunities to learn how to use technology safely and responsibly.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "controlled exposure to",
-                          "vi": "sự tiếp xúc có kiểm soát với"
+                          "en": "controlled exposure",
+                          "vi": "sự tiếp xúc có kiểm soát"
                         },
                         {
-                          "en": "digital devices",
-                          "vi": "thiết bị kỹ thuật số"
+                          "en": "under someone's guidance",
+                          "vi": "dưới sự hướng dẫn của ai"
                         },
+                        {
+                          "en": "search for information",
+                          "vi": "tìm kiếm thông tin"
+                        },
+                        {
+                          "en": "basic applications",
+                          "vi": "các ứng dụng cơ bản"
+                        }
+                      ],
+                      [
                         {
                           "en": "become familiar with",
                           "vi": "làm quen với"
                         },
                         {
-                          "en": "tools commonly used in",
-                          "vi": "những công cụ thường được sử dụng trong"
+                          "en": "digital tools",
+                          "vi": "công cụ kỹ thuật số"
+                        },
+                        {
+                          "en": "commonly used",
+                          "vi": "được sử dụng phổ biến"
                         },
                         {
                           "en": "modern education",
@@ -334703,213 +333789,20 @@ const ESSAY_DATA = [
                       ],
                       [
                         {
-                          "en": "develop basic skills",
-                          "vi": "phát triển kỹ năng cơ bản"
-                        },
-                        {
-                          "en": "search for information",
-                          "vi": "tìm kiếm thông tin"
-                        },
-                        {
-                          "en": "operate applications",
-                          "vi": "sử dụng các ứng dụng"
-                        },
-                        {
-                          "en": "complete online tasks",
-                          "vi": "hoàn thành nhiệm vụ trực tuyến"
-                        },
-                        {
                           "en": "digital skills",
                           "vi": "kỹ năng số"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "increasingly necessary",
-                          "vi": "ngày càng cần thiết"
                         },
                         {
-                          "en": "be widely used",
-                          "vi": "được sử dụng rộng rãi"
+                          "en": "academic tasks",
+                          "vi": "nhiệm vụ học tập"
                         },
                         {
-                          "en": "in education and the workplace",
-                          "vi": "trong giáo dục và môi trường làm việc"
+                          "en": "complete tasks",
+                          "vi": "hoàn thành nhiệm vụ"
                         },
                         {
-                          "en": "technological development",
-                          "vi": "sự phát triển công nghệ"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "combine something with something",
-                          "vi": "kết hợp thứ gì với thứ gì"
-                        },
-                        {
-                          "en": "safety rules",
-                          "vi": "các quy tắc an toàn"
-                        },
-                        {
-                          "en": "develop responsible habits",
-                          "vi": "hình thành thói quen có trách nhiệm"
-                        },
-                        {
-                          "en": "responsible technology use",
-                          "vi": "việc sử dụng công nghệ có trách nhiệm"
-                        },
-                        {
-                          "en": "guide students",
-                          "vi": "hướng dẫn học sinh"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "help somebody develop",
-                        "vi": "giúp ai phát triển"
-                      },
-                      {
-                        "en": "technology skills",
-                        "vi": "kỹ năng công nghệ"
-                      },
-                      {
-                        "en": "controlled exposure to",
-                        "vi": "sự tiếp xúc có kiểm soát với"
-                      },
-                      {
-                        "en": "digital devices",
-                        "vi": "thiết bị kỹ thuật số"
-                      },
-                      {
-                        "en": "become familiar with",
-                        "vi": "làm quen với"
-                      },
-                      {
-                        "en": "tools commonly used in",
-                        "vi": "những công cụ thường được sử dụng trong"
-                      },
-                      {
-                        "en": "modern education",
-                        "vi": "giáo dục hiện đại"
-                      },
-                      {
-                        "en": "develop basic skills",
-                        "vi": "phát triển kỹ năng cơ bản"
-                      },
-                      {
-                        "en": "search for information",
-                        "vi": "tìm kiếm thông tin"
-                      },
-                      {
-                        "en": "operate applications",
-                        "vi": "sử dụng các ứng dụng"
-                      },
-                      {
-                        "en": "complete online tasks",
-                        "vi": "hoàn thành nhiệm vụ trực tuyến"
-                      },
-                      {
-                        "en": "digital skills",
-                        "vi": "kỹ năng số"
-                      },
-                      {
-                        "en": "increasingly necessary",
-                        "vi": "ngày càng cần thiết"
-                      },
-                      {
-                        "en": "be widely used",
-                        "vi": "được sử dụng rộng rãi"
-                      },
-                      {
-                        "en": "in education and the workplace",
-                        "vi": "trong giáo dục và môi trường làm việc"
-                      },
-                      {
-                        "en": "technological development",
-                        "vi": "sự phát triển công nghệ"
-                      },
-                      {
-                        "en": "combine something with something",
-                        "vi": "kết hợp thứ gì với thứ gì"
-                      },
-                      {
-                        "en": "safety rules",
-                        "vi": "các quy tắc an toàn"
-                      },
-                      {
-                        "en": "develop responsible habits",
-                        "vi": "hình thành thói quen có trách nhiệm"
-                      },
-                      {
-                        "en": "responsible technology use",
-                        "vi": "việc sử dụng công nghệ có trách nhiệm"
-                      },
-                      {
-                        "en": "guide students",
-                        "vi": "hướng dẫn học sinh"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO PHẢN ĐỐI 04: ĐÁP ỨNG NHỮNG NHU CẦU CÁ NHÂN ĐẶC BIỆT",
-                    "point_vi": "Một số học sinh cần điện thoại để đáp ứng những nhu cầu cá nhân đặc biệt.",
-                    "point_en": "Some students need mobile phones to meet their special personal needs.",
-                    "point_collocations": [
-                      {
-                        "en": "meet their needs",
-                        "vi": "đáp ứng nhu cầu của họ"
-                      },
-                      {
-                        "en": "special personal needs",
-                        "vi": "những nhu cầu cá nhân đặc biệt"
-                      }
-                    ],
-                    "evidence_vi": "Một số trẻ có nhu cầu sức khỏe hoặc học tập đặc biệt và cần những công cụ hỗ trợ phù hợp trong ngày học. Những ứng dụng hỗ trợ có thể giúp các em giao tiếp, tiếp nhận hướng dẫn hoặc thực hiện một số nhiệm vụ học tập dễ dàng hơn. Nếu nhà trường áp dụng lệnh cấm tuyệt đối mà không xem xét từng trường hợp, một số học sinh có thể mất đi phương tiện hỗ trợ cần thiết. Do đó, nhà trường nên có những ngoại lệ hợp lý dành cho học sinh có nhu cầu đặc biệt.",
-                    "evidence_en": "Some children with special health or learning needs require appropriate assistive tools during the school day. Assistive applications can help them communicate with others, receive instructions, or complete learning tasks more easily. If schools impose an absolute ban without considering individual cases, some students may lose access to necessary support and appropriate assistance. Therefore, school regulations should take individual needs into account and provide reasonable exceptions for students with special needs.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "children with special needs",
-                          "vi": "trẻ có nhu cầu đặc biệt"
-                        },
-                        {
-                          "en": "special health needs",
-                          "vi": "nhu cầu sức khỏe đặc biệt"
-                        },
-                        {
-                          "en": "learning needs",
-                          "vi": "nhu cầu học tập"
-                        },
-                        {
-                          "en": "assistive tools",
-                          "vi": "công cụ hỗ trợ"
-                        },
-                        {
-                          "en": "during the school day",
-                          "vi": "trong ngày học"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "assistive applications",
-                          "vi": "ứng dụng hỗ trợ"
-                        },
-                        {
-                          "en": "communicate with others",
-                          "vi": "giao tiếp với người khác"
-                        },
-                        {
-                          "en": "receive instructions",
-                          "vi": "tiếp nhận hướng dẫn"
-                        },
-                        {
-                          "en": "complete learning tasks",
-                          "vi": "hoàn thành nhiệm vụ học tập"
-                        },
-                        {
-                          "en": "more easily",
-                          "vi": "dễ dàng hơn"
+                          "en": "higher levels of education",
+                          "vi": "các cấp học cao hơn"
                         }
                       ],
                       [
@@ -334918,330 +333811,405 @@ const ESSAY_DATA = [
                           "vi": "áp dụng lệnh cấm tuyệt đối"
                         },
                         {
-                          "en": "consider individual cases",
-                          "vi": "xem xét từng trường hợp"
+                          "en": "lose opportunities",
+                          "vi": "mất đi cơ hội"
                         },
                         {
-                          "en": "lose access to",
-                          "vi": "mất quyền tiếp cận với"
-                        },
-                        {
-                          "en": "necessary support",
-                          "vi": "sự hỗ trợ cần thiết"
-                        },
-                        {
-                          "en": "appropriate assistance",
-                          "vi": "sự trợ giúp phù hợp"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "provide reasonable exceptions",
-                          "vi": "đưa ra những ngoại lệ hợp lý"
-                        },
-                        {
-                          "en": "students with special needs",
-                          "vi": "học sinh có nhu cầu đặc biệt"
-                        },
-                        {
-                          "en": "take individual needs into account",
-                          "vi": "cân nhắc nhu cầu cá nhân"
-                        },
-                        {
-                          "en": "school regulations",
-                          "vi": "quy định của nhà trường"
+                          "en": "safely and responsibly",
+                          "vi": "một cách an toàn và có trách nhiệm"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "meet their needs",
-                        "vi": "đáp ứng nhu cầu của họ"
+                        "en": "controlled exposure to",
+                        "vi": "sự tiếp xúc có kiểm soát với"
                       },
                       {
-                        "en": "special personal needs",
-                        "vi": "những nhu cầu cá nhân đặc biệt"
+                        "en": "develop essential digital skills",
+                        "vi": "hình thành kỹ năng số cần thiết"
                       },
                       {
-                        "en": "children with special needs",
-                        "vi": "trẻ có nhu cầu đặc biệt"
+                        "en": "controlled exposure",
+                        "vi": "sự tiếp xúc có kiểm soát"
                       },
                       {
-                        "en": "special health needs",
-                        "vi": "nhu cầu sức khỏe đặc biệt"
+                        "en": "under someone's guidance",
+                        "vi": "dưới sự hướng dẫn của ai"
                       },
                       {
-                        "en": "learning needs",
-                        "vi": "nhu cầu học tập"
+                        "en": "search for information",
+                        "vi": "tìm kiếm thông tin"
                       },
                       {
-                        "en": "assistive tools",
-                        "vi": "công cụ hỗ trợ"
+                        "en": "basic applications",
+                        "vi": "các ứng dụng cơ bản"
                       },
                       {
-                        "en": "during the school day",
-                        "vi": "trong ngày học"
+                        "en": "become familiar with",
+                        "vi": "làm quen với"
                       },
                       {
-                        "en": "assistive applications",
-                        "vi": "ứng dụng hỗ trợ"
+                        "en": "digital tools",
+                        "vi": "công cụ kỹ thuật số"
                       },
                       {
-                        "en": "communicate with others",
-                        "vi": "giao tiếp với người khác"
+                        "en": "commonly used",
+                        "vi": "được sử dụng phổ biến"
                       },
                       {
-                        "en": "receive instructions",
-                        "vi": "tiếp nhận hướng dẫn"
+                        "en": "modern education",
+                        "vi": "giáo dục hiện đại"
                       },
                       {
-                        "en": "complete learning tasks",
-                        "vi": "hoàn thành nhiệm vụ học tập"
+                        "en": "digital skills",
+                        "vi": "kỹ năng số"
                       },
                       {
-                        "en": "more easily",
-                        "vi": "dễ dàng hơn"
+                        "en": "academic tasks",
+                        "vi": "nhiệm vụ học tập"
+                      },
+                      {
+                        "en": "complete tasks",
+                        "vi": "hoàn thành nhiệm vụ"
+                      },
+                      {
+                        "en": "higher levels of education",
+                        "vi": "các cấp học cao hơn"
                       },
                       {
                         "en": "impose an absolute ban",
                         "vi": "áp dụng lệnh cấm tuyệt đối"
                       },
                       {
-                        "en": "consider individual cases",
-                        "vi": "xem xét từng trường hợp"
+                        "en": "lose opportunities",
+                        "vi": "mất đi cơ hội"
                       },
                       {
-                        "en": "lose access to",
-                        "vi": "mất quyền tiếp cận với"
-                      },
-                      {
-                        "en": "necessary support",
-                        "vi": "sự hỗ trợ cần thiết"
-                      },
-                      {
-                        "en": "appropriate assistance",
-                        "vi": "sự trợ giúp phù hợp"
-                      },
-                      {
-                        "en": "provide reasonable exceptions",
-                        "vi": "đưa ra những ngoại lệ hợp lý"
-                      },
-                      {
-                        "en": "students with special needs",
-                        "vi": "học sinh có nhu cầu đặc biệt"
-                      },
-                      {
-                        "en": "take individual needs into account",
-                        "vi": "cân nhắc nhu cầu cá nhân"
-                      },
-                      {
-                        "en": "school regulations",
-                        "vi": "quy định của nhà trường"
+                        "en": "safely and responsibly",
+                        "vi": "một cách an toàn và có trách nhiệm"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 05: NHÀ TRƯỜNG CÓ THỂ QUẢN LÝ THAY VÌ CẤM HOÀN TOÀN",
-                    "point_vi": "Nhà trường có thể quản lý việc sử dụng điện thoại thay vì cấm hoàn toàn.",
-                    "point_en": "Schools can regulate mobile phone use instead of banning it completely.",
+                    "title": "LÝ DO PHẢN ĐỐI 04: NHU CẦU SỨC KHỎE HOẶC HỌC TẬP ĐẶC BIỆT CẦN THIẾT BỊ HỖ TRỢ",
+                    "point_vi": "Một số học sinh có nhu cầu sức khỏe hoặc học tập đặc biệt cần được sử dụng các thiết bị hỗ trợ.",
+                    "point_en": "Some students with special health or learning needs require access to assistive devices.",
                     "point_collocations": [
                       {
-                        "en": "regulate mobile phone use",
-                        "vi": "quản lý việc sử dụng điện thoại"
+                        "en": "special health or learning needs",
+                        "vi": "nhu cầu sức khỏe hoặc học tập đặc biệt"
                       },
                       {
-                        "en": "instead of banning it completely",
-                        "vi": "thay vì cấm hoàn toàn"
+                        "en": "assistive devices",
+                        "vi": "các thiết bị hỗ trợ"
                       }
                     ],
-                    "evidence_vi": "Nhà trường có thể xây dựng chính sách cụ thể, chẳng hạn như không cho phép sử dụng điện thoại trong giờ học nếu không có sự đồng ý của giáo viên. Học sinh vi phạm quy định có thể nhận được lời nhắc nhở hoặc những hình thức xử lý phù hợp với mức độ vi phạm. Chính sách này giúp trẻ hiểu rằng công nghệ cần được sử dụng đúng thời điểm và đúng mục đích. So với lệnh cấm tuyệt đối, việc quản lý có chọn lọc tạo ra sự cân bằng giữa nhu cầu sử dụng công nghệ và yêu cầu duy trì kỷ luật học đường.",
-                    "evidence_en": "Schools can develop specific policies that prohibit phone use during lessons without teachers' approval or permission. Students who break the rules instead of following school rules can receive a warning or appropriate consequences based on the seriousness of the violation. This policy helps children understand that they should use technology appropriately at the right time and for the right purposes to develop responsible habits. Compared with an absolute ban, selective regulation creates a balance between the need to use technology and the requirement to maintain school discipline.",
+                    "evidence_vi": "Những học sinh có vấn đề sức khỏe nhất định có thể cần sử dụng điện thoại để liên lạc với gia đình hoặc nhận sự hỗ trợ khi cần thiết. Một số ứng dụng hỗ trợ có thể giúp trẻ gặp khó khăn trong giao tiếp hiểu hướng dẫn hoặc tham gia các hoạt động học tập. Một lệnh cấm áp dụng cho tất cả học sinh có thể không đáp ứng được những nhu cầu riêng biệt này. Vì vậy, nhà trường nên có những ngoại lệ hợp lý để đảm bảo mọi học sinh đều nhận được sự hỗ trợ cần thiết.",
+                    "evidence_en": "Students with certain health conditions may need mobile phones to contact their families or receive assistance when necessary. Certain assistive applications can help children with communication difficulties understand instructions or participate in learning activities. A ban applied to all students may fail to meet these individual needs. Therefore, schools should make reasonable exceptions to ensure that every student receives the support they need.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "develop specific policies",
-                          "vi": "xây dựng các chính sách cụ thể"
+                          "en": "health conditions",
+                          "vi": "tình trạng sức khỏe"
                         },
                         {
-                          "en": "prohibit phone use",
-                          "vi": "cấm sử dụng điện thoại"
+                          "en": "contact their families",
+                          "vi": "liên lạc với gia đình"
                         },
                         {
-                          "en": "during lessons",
-                          "vi": "trong giờ học"
+                          "en": "receive assistance",
+                          "vi": "nhận được sự hỗ trợ"
                         },
                         {
-                          "en": "without permission",
-                          "vi": "khi không được cho phép"
-                        },
-                        {
-                          "en": "teachers' approval",
-                          "vi": "sự chấp thuận của giáo viên"
+                          "en": "when necessary",
+                          "vi": "khi cần thiết"
                         }
                       ],
                       [
+                        {
+                          "en": "assistive applications",
+                          "vi": "ứng dụng hỗ trợ"
+                        },
+                        {
+                          "en": "communication difficulties",
+                          "vi": "khó khăn trong giao tiếp"
+                        },
+                        {
+                          "en": "understand instructions",
+                          "vi": "hiểu hướng dẫn"
+                        },
+                        {
+                          "en": "participate in",
+                          "vi": "tham gia vào"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "apply to all students",
+                          "vi": "áp dụng cho tất cả học sinh"
+                        },
+                        {
+                          "en": "fail to do something",
+                          "vi": "không đáp ứng hoặc không thực hiện được điều gì"
+                        },
+                        {
+                          "en": "individual needs",
+                          "vi": "nhu cầu cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "reasonable exceptions",
+                          "vi": "những ngoại lệ hợp lý"
+                        },
+                        {
+                          "en": "ensure",
+                          "vi": "đảm bảo"
+                        },
+                        {
+                          "en": "receive support",
+                          "vi": "nhận được sự hỗ trợ"
+                        },
+                        {
+                          "en": "every student",
+                          "vi": "mọi học sinh"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "special health or learning needs",
+                        "vi": "nhu cầu sức khỏe hoặc học tập đặc biệt"
+                      },
+                      {
+                        "en": "assistive devices",
+                        "vi": "các thiết bị hỗ trợ"
+                      },
+                      {
+                        "en": "health conditions",
+                        "vi": "tình trạng sức khỏe"
+                      },
+                      {
+                        "en": "contact their families",
+                        "vi": "liên lạc với gia đình"
+                      },
+                      {
+                        "en": "receive assistance",
+                        "vi": "nhận được sự hỗ trợ"
+                      },
+                      {
+                        "en": "when necessary",
+                        "vi": "khi cần thiết"
+                      },
+                      {
+                        "en": "assistive applications",
+                        "vi": "ứng dụng hỗ trợ"
+                      },
+                      {
+                        "en": "communication difficulties",
+                        "vi": "khó khăn trong giao tiếp"
+                      },
+                      {
+                        "en": "understand instructions",
+                        "vi": "hiểu hướng dẫn"
+                      },
+                      {
+                        "en": "participate in",
+                        "vi": "tham gia vào"
+                      },
+                      {
+                        "en": "apply to all students",
+                        "vi": "áp dụng cho tất cả học sinh"
+                      },
+                      {
+                        "en": "fail to do something",
+                        "vi": "không đáp ứng hoặc không thực hiện được điều gì"
+                      },
+                      {
+                        "en": "individual needs",
+                        "vi": "nhu cầu cá nhân"
+                      },
+                      {
+                        "en": "reasonable exceptions",
+                        "vi": "những ngoại lệ hợp lý"
+                      },
+                      {
+                        "en": "ensure",
+                        "vi": "đảm bảo"
+                      },
+                      {
+                        "en": "receive support",
+                        "vi": "nhận được sự hỗ trợ"
+                      },
+                      {
+                        "en": "every student",
+                        "vi": "mọi học sinh"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 05: KIỂM SOÁT BẰNG QUY ĐỊNH PHÙ HỢP THAY VÌ CẤM HOÀN TOÀN",
+                    "point_vi": "Nhà trường có thể kiểm soát việc sử dụng điện thoại bằng những quy định phù hợp thay vì cấm hoàn toàn.",
+                    "point_en": "Schools can regulate mobile phone use through appropriate rules instead of introducing a complete ban.",
+                    "point_collocations": [
+                      {
+                        "en": "regulate mobile phone use",
+                        "vi": "kiểm soát việc sử dụng điện thoại"
+                      },
+                      {
+                        "en": "appropriate rules",
+                        "vi": "những quy định phù hợp"
+                      },
+                      {
+                        "en": "introducing a complete ban",
+                        "vi": "áp dụng lệnh cấm hoàn toàn"
+                      }
+                    ],
+                    "evidence_vi": "Nhà trường có thể yêu cầu học sinh cất điện thoại trong giờ học và chỉ sử dụng thiết bị khi có sự cho phép của giáo viên. Các quy định cụ thể về thời gian, địa điểm và mục đích sử dụng sẽ giúp hạn chế những hành vi không phù hợp. Nhà trường cũng có thể áp dụng hình thức nhắc nhở hoặc kỷ luật đối với những học sinh vi phạm quy định. Cách tiếp cận này vừa giảm thiểu những ảnh hưởng tiêu cực của điện thoại vừa giúp học sinh học cách sử dụng công nghệ có trách nhiệm.",
+                    "evidence_en": "Schools can require students to keep their phones away during lessons and use them only with teachers' permission. Specific rules about the time, place, and purpose of use can help prevent inappropriate behaviour. Schools can also give warnings or take disciplinary action against students who break the rules. This approach can reduce the negative effects of mobile phones while teaching students to use technology responsibly.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "regulate",
+                          "vi": "quản lý, kiểm soát"
+                        },
+                        {
+                          "en": "require someone to do something",
+                          "vi": "yêu cầu ai làm gì"
+                        },
+                        {
+                          "en": "keep phones away",
+                          "vi": "cất điện thoại"
+                        },
+                        {
+                          "en": "with teachers' permission",
+                          "vi": "với sự cho phép của giáo viên"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "specific rules",
+                          "vi": "những quy định cụ thể"
+                        },
+                        {
+                          "en": "purpose of use",
+                          "vi": "mục đích sử dụng"
+                        },
+                        {
+                          "en": "prevent",
+                          "vi": "ngăn chặn"
+                        },
+                        {
+                          "en": "inappropriate behaviour",
+                          "vi": "hành vi không phù hợp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "give warnings",
+                          "vi": "đưa ra lời cảnh cáo"
+                        },
+                        {
+                          "en": "disciplinary action",
+                          "vi": "biện pháp kỷ luật"
+                        },
                         {
                           "en": "break the rules",
                           "vi": "vi phạm quy định"
-                        },
-                        {
-                          "en": "receive a warning",
-                          "vi": "nhận lời cảnh cáo"
-                        },
-                        {
-                          "en": "appropriate consequences",
-                          "vi": "hình thức xử lý phù hợp"
-                        },
-                        {
-                          "en": "the seriousness of the violation",
-                          "vi": "mức độ nghiêm trọng của vi phạm"
-                        },
-                        {
-                          "en": "follow school rules",
-                          "vi": "tuân thủ nội quy nhà trường"
                         }
                       ],
                       [
                         {
-                          "en": "help somebody understand that",
-                          "vi": "giúp ai hiểu rằng"
+                          "en": "approach",
+                          "vi": "cách tiếp cận"
                         },
                         {
-                          "en": "use technology appropriately",
-                          "vi": "sử dụng công nghệ phù hợp"
+                          "en": "reduce negative effects",
+                          "vi": "giảm thiểu tác động tiêu cực"
                         },
                         {
-                          "en": "at the right time",
-                          "vi": "vào đúng thời điểm"
+                          "en": "teach someone to do something",
+                          "vi": "dạy ai làm gì"
                         },
                         {
-                          "en": "for the right purposes",
-                          "vi": "vì những mục đích phù hợp"
-                        },
-                        {
-                          "en": "develop responsible habits",
-                          "vi": "hình thành thói quen có trách nhiệm"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "compared with",
-                          "vi": "so với"
-                        },
-                        {
-                          "en": "an absolute ban",
-                          "vi": "lệnh cấm tuyệt đối"
-                        },
-                        {
-                          "en": "selective regulation",
-                          "vi": "sự quản lý có chọn lọc"
-                        },
-                        {
-                          "en": "create a balance between A and B",
-                          "vi": "tạo ra sự cân bằng giữa A và B"
-                        },
-                        {
-                          "en": "the need to use technology",
-                          "vi": "nhu cầu sử dụng công nghệ"
-                        },
-                        {
-                          "en": "maintain school discipline",
-                          "vi": "duy trì kỷ luật học đường"
+                          "en": "use technology responsibly",
+                          "vi": "sử dụng công nghệ có trách nhiệm"
                         }
                       ]
                     ],
                     "collocations": [
                       {
                         "en": "regulate mobile phone use",
-                        "vi": "quản lý việc sử dụng điện thoại"
+                        "vi": "kiểm soát việc sử dụng điện thoại"
                       },
                       {
-                        "en": "instead of banning it completely",
-                        "vi": "thay vì cấm hoàn toàn"
+                        "en": "appropriate rules",
+                        "vi": "những quy định phù hợp"
                       },
                       {
-                        "en": "develop specific policies",
-                        "vi": "xây dựng các chính sách cụ thể"
+                        "en": "introducing a complete ban",
+                        "vi": "áp dụng lệnh cấm hoàn toàn"
                       },
                       {
-                        "en": "prohibit phone use",
-                        "vi": "cấm sử dụng điện thoại"
+                        "en": "regulate",
+                        "vi": "quản lý, kiểm soát"
                       },
                       {
-                        "en": "during lessons",
-                        "vi": "trong giờ học"
+                        "en": "require someone to do something",
+                        "vi": "yêu cầu ai làm gì"
                       },
                       {
-                        "en": "without permission",
-                        "vi": "khi không được cho phép"
+                        "en": "keep phones away",
+                        "vi": "cất điện thoại"
                       },
                       {
-                        "en": "teachers' approval",
-                        "vi": "sự chấp thuận của giáo viên"
+                        "en": "with teachers' permission",
+                        "vi": "với sự cho phép của giáo viên"
+                      },
+                      {
+                        "en": "specific rules",
+                        "vi": "những quy định cụ thể"
+                      },
+                      {
+                        "en": "purpose of use",
+                        "vi": "mục đích sử dụng"
+                      },
+                      {
+                        "en": "prevent",
+                        "vi": "ngăn chặn"
+                      },
+                      {
+                        "en": "inappropriate behaviour",
+                        "vi": "hành vi không phù hợp"
+                      },
+                      {
+                        "en": "give warnings",
+                        "vi": "đưa ra lời cảnh cáo"
+                      },
+                      {
+                        "en": "disciplinary action",
+                        "vi": "biện pháp kỷ luật"
                       },
                       {
                         "en": "break the rules",
                         "vi": "vi phạm quy định"
                       },
                       {
-                        "en": "receive a warning",
-                        "vi": "nhận lời cảnh cáo"
+                        "en": "approach",
+                        "vi": "cách tiếp cận"
                       },
                       {
-                        "en": "appropriate consequences",
-                        "vi": "hình thức xử lý phù hợp"
+                        "en": "reduce negative effects",
+                        "vi": "giảm thiểu tác động tiêu cực"
                       },
                       {
-                        "en": "the seriousness of the violation",
-                        "vi": "mức độ nghiêm trọng của vi phạm"
+                        "en": "teach someone to do something",
+                        "vi": "dạy ai làm gì"
                       },
                       {
-                        "en": "follow school rules",
-                        "vi": "tuân thủ nội quy nhà trường"
-                      },
-                      {
-                        "en": "help somebody understand that",
-                        "vi": "giúp ai hiểu rằng"
-                      },
-                      {
-                        "en": "use technology appropriately",
-                        "vi": "sử dụng công nghệ phù hợp"
-                      },
-                      {
-                        "en": "at the right time",
-                        "vi": "vào đúng thời điểm"
-                      },
-                      {
-                        "en": "for the right purposes",
-                        "vi": "vì những mục đích phù hợp"
-                      },
-                      {
-                        "en": "develop responsible habits",
-                        "vi": "hình thành thói quen có trách nhiệm"
-                      },
-                      {
-                        "en": "compared with",
-                        "vi": "so với"
-                      },
-                      {
-                        "en": "an absolute ban",
-                        "vi": "lệnh cấm tuyệt đối"
-                      },
-                      {
-                        "en": "selective regulation",
-                        "vi": "sự quản lý có chọn lọc"
-                      },
-                      {
-                        "en": "create a balance between A and B",
-                        "vi": "tạo ra sự cân bằng giữa A và B"
-                      },
-                      {
-                        "en": "the need to use technology",
-                        "vi": "nhu cầu sử dụng công nghệ"
-                      },
-                      {
-                        "en": "maintain school discipline",
-                        "vi": "duy trì kỷ luật học đường"
+                        "en": "use technology responsibly",
+                        "vi": "sử dụng công nghệ có trách nhiệm"
                       }
                     ]
                   }
