@@ -342640,441 +342640,569 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO ĐỒNG Ý 01: GIẢM TÌNH TRẠNG KẸT XE TRONG THÀNH PHỐ",
-                "point_vi": "Sử dụng xe buýt làm phương tiện chính giúp giảm đáng kể lượng xe cá nhân và hạn chế kẹt xe.",
-                "point_en": "Using buses as the main transport helps reduce private vehicles and traffic jams in cities.",
+                "title": "LÝ DO ĐỒNG Ý 01: GIÚP GIẢM ÙN TẮC GIAO THÔNG Ở CÁC THÀNH PHỐ",
+                "point_vi": "Xe buýt giúp giảm ùn tắc giao thông ở các thành phố.",
+                "point_en": "Buses help reduce traffic congestion in cities.",
                 "point_collocations": [
                   {
-                    "en": "main transport",
-                    "vi": "phương tiện giao thông chính"
+                    "en": "reduce traffic congestion",
+                    "vi": "giảm ùn tắc giao thông"
                   },
                   {
-                    "en": "reduce private vehicles",
-                    "vi": "giảm xe cá nhân"
-                  },
-                  {
-                    "en": "traffic jams",
-                    "vi": "ùn tắc giao thông"
+                    "en": "in cities",
+                    "vi": "ở các thành phố"
                   }
                 ],
-                "evidence_vi": "Một chiếc xe buýt có thể chở từ 40 đến 60 hành khách cùng lúc thay cho hàng chục xe máy và ô tô riêng. Khi nhiều người đi xe buýt vào giờ cao điểm, đường phố sẽ thông thoáng và dễ di chuyển hơn nhiều. Nhờ vậy, mọi người tiết kiệm được thời gian đi làm, đi học và bớt căng thẳng trên đường.",
-                "evidence_en": "One bus can carry forty to sixty passengers at the same time instead of dozens of motorbikes and cars. When more people take the bus during rush hour, city roads become much clearer and easier to travel on. As a result, commuters save travel time and feel less stressed on the road.",
+                "evidence_vi": "Một chiếc xe buýt có thể chở nhiều hành khách cùng lúc, vì vậy cần ít phương tiện cá nhân hơn trên đường. Khi nhiều người chọn xe buýt thay vì xe máy hoặc ô tô, số lượng phương tiện lưu thông sẽ giảm. Nhờ đó, người dân có thể tiết kiệm thời gian di chuyển và giảm căng thẳng khi tham gia giao thông.",
+                "evidence_en": "A bus can carry many passengers at the same time, so fewer private vehicles are needed on the roads. When more people choose buses instead of motorbikes or cars, the number of vehicles on the roads will decrease. As a result, people can save travel time and feel less stressed when travelling.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "sixty passengers",
-                      "vi": "sáu mươi hành khách"
+                      "en": "carry passengers",
+                      "vi": "chở hành khách"
                     },
                     {
                       "en": "at the same time",
                       "vi": "cùng một lúc"
                     },
                     {
-                      "en": "motorbikes and cars",
-                      "vi": "xe máy và ô tô"
+                      "en": "private vehicles",
+                      "vi": "phương tiện cá nhân"
+                    },
+                    {
+                      "en": "on the roads",
+                      "vi": "trên đường"
                     }
                   ],
                   [
                     {
-                      "en": "take the bus",
-                      "vi": "đi xe buýt"
+                      "en": "choose buses",
+                      "vi": "chọn xe buýt"
                     },
                     {
-                      "en": "during rush hour",
-                      "vi": "vào giờ cao điểm"
+                      "en": "instead of",
+                      "vi": "thay vì"
                     },
                     {
-                      "en": "city roads",
-                      "vi": "đường phố"
+                      "en": "the number of vehicles",
+                      "vi": "số lượng phương tiện"
+                    },
+                    {
+                      "en": "decrease",
+                      "vi": "giảm"
                     }
                   ],
                   [
+                    {
+                      "en": "as a result",
+                      "vi": "nhờ đó"
+                    },
                     {
                       "en": "save travel time",
                       "vi": "tiết kiệm thời gian di chuyển"
                     },
                     {
-                      "en": "feel less stressed",
-                      "vi": "cảm thấy bớt căng thẳng hơn"
+                      "en": "feel stressed",
+                      "vi": "cảm thấy căng thẳng"
+                    },
+                    {
+                      "en": "travel",
+                      "vi": "di chuyển"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "main transport",
-                    "vi": "phương tiện giao thông chính"
+                    "en": "reduce traffic congestion",
+                    "vi": "giảm ùn tắc giao thông"
                   },
                   {
-                    "en": "reduce private vehicles",
-                    "vi": "giảm xe cá nhân"
+                    "en": "in cities",
+                    "vi": "ở các thành phố"
                   },
                   {
-                    "en": "traffic jams",
-                    "vi": "ùn tắc giao thông"
-                  },
-                  {
-                    "en": "sixty passengers",
-                    "vi": "sáu mươi hành khách"
+                    "en": "carry passengers",
+                    "vi": "chở hành khách"
                   },
                   {
                     "en": "at the same time",
                     "vi": "cùng một lúc"
                   },
                   {
-                    "en": "motorbikes and cars",
-                    "vi": "xe máy và ô tô"
+                    "en": "private vehicles",
+                    "vi": "phương tiện cá nhân"
                   },
                   {
-                    "en": "take the bus",
-                    "vi": "đi xe buýt"
+                    "en": "on the roads",
+                    "vi": "trên đường"
                   },
                   {
-                    "en": "during rush hour",
-                    "vi": "vào giờ cao điểm"
+                    "en": "choose buses",
+                    "vi": "chọn xe buýt"
                   },
                   {
-                    "en": "city roads",
-                    "vi": "đường phố"
+                    "en": "instead of",
+                    "vi": "thay vì"
+                  },
+                  {
+                    "en": "the number of vehicles",
+                    "vi": "số lượng phương tiện"
+                  },
+                  {
+                    "en": "decrease",
+                    "vi": "giảm"
+                  },
+                  {
+                    "en": "as a result",
+                    "vi": "nhờ đó"
                   },
                   {
                     "en": "save travel time",
                     "vi": "tiết kiệm thời gian di chuyển"
                   },
                   {
-                    "en": "feel less stressed",
-                    "vi": "cảm thấy bớt căng thẳng hơn"
+                    "en": "feel stressed",
+                    "vi": "cảm thấy căng thẳng"
+                  },
+                  {
+                    "en": "travel",
+                    "vi": "di chuyển"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 02: BẢO VỆ MÔI TRƯỜNG VÀ GIẢM Ô NHIỄM KHÔNG KHÍ",
-                "point_vi": "Đi xe buýt giúp giảm lượng khí thải độc hại và làm không khí đô thị trong lành hơn.",
-                "point_en": "Taking the bus helps cut down harmful emissions and makes city air cleaner.",
+                "title": "LÝ DO ĐỒNG Ý 02: GIÚP NGƯỜI DÂN TIẾT KIỆM CHI PHÍ ĐI LẠI",
+                "point_vi": "Xe buýt giúp người dân tiết kiệm chi phí đi lại.",
+                "point_en": "Buses help people save transportation costs.",
                 "point_collocations": [
                   {
-                    "en": "cut down harmful emissions",
-                    "vi": "giảm khí thải độc hại"
-                  },
-                  {
-                    "en": "city air cleaner",
-                    "vi": "không khí đô thị trong lành hơn"
+                    "en": "save transportation costs",
+                    "vi": "tiết kiệm chi phí đi lại"
                   }
                 ],
-                "evidence_vi": "Xe máy và ô tô cá nhân là một trong những nguồn gây ô nhiễm không khí lớn nhất tại các thành phố lớn. Nếu hàng chục người dùng chung một chuyến xe buýt, lượng xăng tiêu thụ và khói bụi thải ra sẽ giảm rất mạnh. Hơn nữa, nhiều thành phố hiện nay đã dùng xe buýt điện, càng góp phần bảo vệ môi trường xanh sạch hơn.",
-                "evidence_en": "Private motorbikes and cars are one of the biggest sources of air pollution in large cities. If dozens of people share one bus ride, fuel use and smoke released into the air drop sharply. Moreover, many cities now use electric buses, and this further helps keep the environment clean and green.",
+                "evidence_vi": "Giá vé xe buýt thường thấp hơn chi phí sử dụng xe máy hoặc ô tô cá nhân. Hành khách không cần phải trả tiền xăng, phí gửi xe hoặc chi phí bảo dưỡng phương tiện cá nhân. Điều này đặc biệt có lợi cho sinh viên và người lao động có thu nhập thấp.",
+                "evidence_en": "Bus fares are usually lower than the costs of using private motorbikes or cars. Passengers do not need to pay for fuel, parking fees, or vehicle maintenance. This is especially beneficial for students and low-income workers.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "sources of air pollution",
-                      "vi": "nguồn gây ô nhiễm không khí"
+                      "en": "bus fares",
+                      "vi": "giá vé xe buýt"
                     },
                     {
-                      "en": "large cities",
-                      "vi": "thành phố lớn"
+                      "en": "lower than",
+                      "vi": "thấp hơn"
+                    },
+                    {
+                      "en": "transportation costs",
+                      "vi": "chi phí đi lại"
+                    },
+                    {
+                      "en": "private motorbikes",
+                      "vi": "xe máy cá nhân"
                     }
                   ],
                   [
                     {
-                      "en": "share one bus ride",
-                      "vi": "đi chung một chuyến xe buýt"
+                      "en": "pay for",
+                      "vi": "trả tiền cho"
                     },
                     {
-                      "en": "drop sharply",
-                      "vi": "giảm mạnh"
+                      "en": "fuel",
+                      "vi": "nhiên liệu"
+                    },
+                    {
+                      "en": "parking fees",
+                      "vi": "phí gửi xe"
+                    },
+                    {
+                      "en": "vehicle maintenance",
+                      "vi": "bảo dưỡng phương tiện"
                     }
                   ],
                   [
                     {
-                      "en": "electric buses",
-                      "vi": "xe buýt điện"
+                      "en": "especially beneficial",
+                      "vi": "đặc biệt có lợi"
                     },
                     {
-                      "en": "keep the environment clean",
-                      "vi": "giữ môi trường sạch"
+                      "en": "students",
+                      "vi": "sinh viên"
+                    },
+                    {
+                      "en": "low-income workers",
+                      "vi": "người lao động có thu nhập thấp"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "cut down harmful emissions",
-                    "vi": "giảm khí thải độc hại"
+                    "en": "save transportation costs",
+                    "vi": "tiết kiệm chi phí đi lại"
                   },
                   {
-                    "en": "city air cleaner",
-                    "vi": "không khí đô thị trong lành hơn"
+                    "en": "bus fares",
+                    "vi": "giá vé xe buýt"
                   },
                   {
-                    "en": "sources of air pollution",
-                    "vi": "nguồn gây ô nhiễm không khí"
+                    "en": "lower than",
+                    "vi": "thấp hơn"
                   },
                   {
-                    "en": "large cities",
-                    "vi": "thành phố lớn"
+                    "en": "transportation costs",
+                    "vi": "chi phí đi lại"
                   },
                   {
-                    "en": "share one bus ride",
-                    "vi": "đi chung một chuyến xe buýt"
+                    "en": "private motorbikes",
+                    "vi": "xe máy cá nhân"
                   },
                   {
-                    "en": "drop sharply",
-                    "vi": "giảm mạnh"
+                    "en": "pay for",
+                    "vi": "trả tiền cho"
                   },
                   {
-                    "en": "electric buses",
-                    "vi": "xe buýt điện"
+                    "en": "fuel",
+                    "vi": "nhiên liệu"
                   },
                   {
-                    "en": "keep the environment clean",
-                    "vi": "giữ môi trường sạch"
+                    "en": "parking fees",
+                    "vi": "phí gửi xe"
+                  },
+                  {
+                    "en": "vehicle maintenance",
+                    "vi": "bảo dưỡng phương tiện"
+                  },
+                  {
+                    "en": "especially beneficial",
+                    "vi": "đặc biệt có lợi"
+                  },
+                  {
+                    "en": "students",
+                    "vi": "sinh viên"
+                  },
+                  {
+                    "en": "low-income workers",
+                    "vi": "người lao động có thu nhập thấp"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 03: TIẾT KIỆM CHI PHÍ ĐI LẠI CHO MỌI NGƯỜI",
-                "point_vi": "Xe buýt là phương tiện rất tiết kiệm, phù hợp với thu nhập của học sinh, sinh viên và người lao động.",
-                "point_en": "Buses are very affordable and suit the budget of students and working people.",
+                "title": "LÝ DO ĐỒNG Ý 03: GÓP PHẦN GIẢM Ô NHIỄM MÔI TRƯỜNG",
+                "point_vi": "Xe buýt góp phần giảm ô nhiễm môi trường.",
+                "point_en": "Buses help reduce environmental pollution.",
                 "point_collocations": [
                   {
-                    "en": "very affordable",
-                    "vi": "rất tiết kiệm / giá rẻ"
-                  },
-                  {
-                    "en": "suit the budget",
-                    "vi": "phù hợp với túi tiền"
+                    "en": "reduce environmental pollution",
+                    "vi": "giảm ô nhiễm môi trường"
                   }
                 ],
-                "evidence_vi": "Giá vé xe buýt và vé tháng thường rẻ hơn rất nhiều so với chi phí mua xăng, gửi xe và sửa chữa xe cá nhân. Sinh viên và người cao tuổi còn thường được nhà nước trợ giá hoặc miễn giảm vé khi đi xe buýt. Nhờ đó, các gia đình có thể tiết kiệm một khoản tiền đáng kể mỗi tháng cho các nhu cầu quan trọng khác.",
-                "evidence_en": "Bus tickets and monthly passes are much cheaper than paying for fuel, parking, and vehicle repairs. Students and elderly people often get discounts or free passes from the government when taking buses. Therefore, families can save a large amount of money every month for other important needs.",
+                "evidence_vi": "Khi nhiều người cùng sử dụng một chiếc xe buýt, lượng khí thải từ các phương tiện cá nhân có thể giảm. Điều này giúp cải thiện chất lượng không khí ở những thành phố đông dân. Người dân có thể sống trong một môi trường sạch hơn và có sức khỏe tốt hơn.",
+                "evidence_en": "When many people share a bus, emissions from private vehicles can be reduced. This helps improve air quality in crowded cities. People can live in a cleaner environment and enjoy better health.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "monthly passes",
-                      "vi": "vé tháng"
+                      "en": "share a bus",
+                      "vi": "cùng sử dụng một chiếc xe buýt"
                     },
                     {
-                      "en": "vehicle repairs",
-                      "vi": "sửa chữa xe"
+                      "en": "emissions",
+                      "vi": "khí thải"
+                    },
+                    {
+                      "en": "private vehicles",
+                      "vi": "phương tiện cá nhân"
+                    },
+                    {
+                      "en": "reduce",
+                      "vi": "giảm"
                     }
                   ],
                   [
                     {
-                      "en": "get discounts",
-                      "vi": "được giảm giá"
+                      "en": "improve",
+                      "vi": "cải thiện"
                     },
+                    {
+                      "en": "air quality",
+                      "vi": "chất lượng không khí"
+                    },
+                    {
+                      "en": "crowded cities",
+                      "vi": "các thành phố đông dân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cleaner environment",
+                      "vi": "môi trường sạch hơn"
+                    },
+                    {
+                      "en": "enjoy better health",
+                      "vi": "có sức khỏe tốt hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce environmental pollution",
+                    "vi": "giảm ô nhiễm môi trường"
+                  },
+                  {
+                    "en": "share a bus",
+                    "vi": "cùng sử dụng một chiếc xe buýt"
+                  },
+                  {
+                    "en": "emissions",
+                    "vi": "khí thải"
+                  },
+                  {
+                    "en": "private vehicles",
+                    "vi": "phương tiện cá nhân"
+                  },
+                  {
+                    "en": "reduce",
+                    "vi": "giảm"
+                  },
+                  {
+                    "en": "improve",
+                    "vi": "cải thiện"
+                  },
+                  {
+                    "en": "air quality",
+                    "vi": "chất lượng không khí"
+                  },
+                  {
+                    "en": "crowded cities",
+                    "vi": "các thành phố đông dân"
+                  },
+                  {
+                    "en": "cleaner environment",
+                    "vi": "môi trường sạch hơn"
+                  },
+                  {
+                    "en": "enjoy better health",
+                    "vi": "có sức khỏe tốt hơn"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 04: TẠO ĐIỀU KIỆN THUẬN LỢI CHO NGƯỜI KHÔNG CÓ PHƯƠNG TIỆN CÁ NHÂN",
+                "point_vi": "Xe buýt tạo điều kiện thuận lợi cho những người không có phương tiện cá nhân.",
+                "point_en": "Buses provide convenient transportation for people without private vehicles.",
+                "point_collocations": [
+                  {
+                    "en": "convenient transportation",
+                    "vi": "phương tiện đi lại thuận tiện"
+                  },
+                  {
+                    "en": "people without private vehicles",
+                    "vi": "những người không có phương tiện cá nhân"
+                  }
+                ],
+                "evidence_vi": "Những người không có xe máy hoặc ô tô vẫn có thể sử dụng xe buýt để đi học và đi làm. Xe buýt giúp người cao tuổi và những người không thể tự lái xe di chuyển dễ dàng hơn. Vì vậy, xe buýt giúp nhiều người tiếp cận các dịch vụ và địa điểm quan trọng trong thành phố.",
+                "evidence_en": "People without motorbikes or cars can still use buses to travel to school and work. Buses help elderly people and those who cannot drive travel more easily. Therefore, buses help more people reach important services and places in the city.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "without private vehicles",
+                      "vi": "không có phương tiện cá nhân"
+                    },
+                    {
+                      "en": "travel to school",
+                      "vi": "đi học"
+                    },
+                    {
+                      "en": "travel to work",
+                      "vi": "đi làm"
+                    }
+                  ],
+                  [
                     {
                       "en": "elderly people",
                       "vi": "người cao tuổi"
+                    },
+                    {
+                      "en": "drive",
+                      "vi": "lái xe"
+                    },
+                    {
+                      "en": "travel more easily",
+                      "vi": "di chuyển dễ dàng hơn"
                     }
                   ],
                   [
                     {
-                      "en": "save a large amount of money",
-                      "vi": "tiết kiệm khoản tiền đáng kể"
+                      "en": "reach",
+                      "vi": "đến, tiếp cận"
                     },
                     {
-                      "en": "important needs",
-                      "vi": "nhu cầu quan trọng"
+                      "en": "important services",
+                      "vi": "các dịch vụ quan trọng"
+                    },
+                    {
+                      "en": "places in the city",
+                      "vi": "những địa điểm trong thành phố"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "very affordable",
-                    "vi": "rất tiết kiệm / giá rẻ"
+                    "en": "convenient transportation",
+                    "vi": "phương tiện đi lại thuận tiện"
                   },
                   {
-                    "en": "suit the budget",
-                    "vi": "phù hợp với túi tiền"
+                    "en": "people without private vehicles",
+                    "vi": "những người không có phương tiện cá nhân"
                   },
                   {
-                    "en": "monthly passes",
-                    "vi": "vé tháng"
+                    "en": "without private vehicles",
+                    "vi": "không có phương tiện cá nhân"
                   },
                   {
-                    "en": "vehicle repairs",
-                    "vi": "sửa chữa xe"
+                    "en": "travel to school",
+                    "vi": "đi học"
                   },
                   {
-                    "en": "get discounts",
-                    "vi": "được giảm giá"
+                    "en": "travel to work",
+                    "vi": "đi làm"
                   },
                   {
                     "en": "elderly people",
                     "vi": "người cao tuổi"
                   },
                   {
-                    "en": "save a large amount of money",
-                    "vi": "tiết kiệm khoản tiền đáng kể"
+                    "en": "drive",
+                    "vi": "lái xe"
                   },
                   {
-                    "en": "important needs",
-                    "vi": "nhu cầu quan trọng"
+                    "en": "travel more easily",
+                    "vi": "di chuyển dễ dàng hơn"
+                  },
+                  {
+                    "en": "reach",
+                    "vi": "đến, tiếp cận"
+                  },
+                  {
+                    "en": "important services",
+                    "vi": "các dịch vụ quan trọng"
+                  },
+                  {
+                    "en": "places in the city",
+                    "vi": "những địa điểm trong thành phố"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 04: AN TOÀN HƠN VÀ GIÚP HÀNH KHÁCH THƯ GIÃN TRÊN ĐƯỜNG",
-                "point_vi": "Đi xe buýt giúp giảm tai nạn giao thông và cho phép hành khách nghỉ ngơi trong lúc di chuyển.",
-                "point_en": "Traveling by bus reduces traffic accidents and lets passengers relax during their trips.",
+                "title": "LÝ DO ĐỒNG Ý 05: XÂY DỰNG HỆ THỐNG GIAO THÔNG CÔNG CỘNG HIỆU QUẢ HƠN",
+                "point_vi": "Xe buýt giúp xây dựng hệ thống giao thông công cộng hiệu quả hơn.",
+                "point_en": "Buses help build a more effective public transportation system.",
                 "point_collocations": [
                   {
-                    "en": "reduces traffic accidents",
-                    "vi": "giảm tai nạn giao thông"
+                    "en": "build a more effective system",
+                    "vi": "xây dựng hệ thống hiệu quả hơn"
                   },
                   {
-                    "en": "relax during their trips",
-                    "vi": "thư giãn trong chuyến đi"
+                    "en": "public transportation system",
+                    "vi": "hệ thống giao thông công cộng"
                   }
                 ],
-                "evidence_vi": "Tài xế xe buýt được đào tạo chuyên nghiệp và quen thuộc tuyến đường, nên hành khách an toàn hơn khi đi trong thời tiết xấu. Khi ngồi trên xe buýt có máy lạnh, mọi người tránh được nắng gắt, mưa gió và khói bụi ngoài đường. Họ cũng có thể tranh thủ đọc sách, nghe nhạc hoặc xem lại bài học thay vì phải tự lái xe mệt mỏi.",
-                "evidence_en": "Bus drivers are trained professionals with good route knowledge, so passengers stay safer in bad weather. Sitting on an air-conditioned bus helps people avoid hot sun, heavy rain, and street dust. They can also read books, listen to music, or review notes instead of getting tired from driving.",
+                "evidence_vi": "Chính quyền có thể tổ chức nhiều tuyến xe buýt để kết nối các khu vực trong thành phố. Người dân có thể sử dụng xe buýt để đến trường học, bệnh viện và trung tâm mua sắm. Một hệ thống xe buýt tốt giúp việc đi lại trong thành phố trở nên thuận tiện và có tổ chức hơn.",
+                "evidence_en": "Local governments can operate different bus routes to connect areas in a city. People can use buses to reach schools, hospitals, and shopping centres. A good bus system makes travelling around the city more convenient and organised.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "trained professionals",
-                      "vi": "người được đào tạo chuyên nghiệp"
+                      "en": "local governments",
+                      "vi": "chính quyền địa phương"
                     },
                     {
-                      "en": "bad weather",
-                      "vi": "thời tiết xấu"
+                      "en": "operate bus routes",
+                      "vi": "vận hành các tuyến xe buýt"
+                    },
+                    {
+                      "en": "connect areas",
+                      "vi": "kết nối các khu vực"
                     }
                   ],
                   [
                     {
-                      "en": "air-conditioned bus",
-                      "vi": "xe buýt có máy lạnh"
+                      "en": "reach",
+                      "vi": "đến"
                     },
                     {
-                      "en": "heavy rain",
-                      "vi": "mưa lớn"
+                      "en": "hospitals",
+                      "vi": "bệnh viện"
+                    },
+                    {
+                      "en": "shopping centres",
+                      "vi": "trung tâm mua sắm"
                     }
                   ],
                   [
                     {
-                      "en": "review notes",
-                      "vi": "xem lại bài học"
+                      "en": "a bus system",
+                      "vi": "hệ thống xe buýt"
                     },
                     {
-                      "en": "getting tired from driving",
-                      "vi": "mệt mỏi vì lái xe"
+                      "en": "travel around the city",
+                      "vi": "đi lại trong thành phố"
+                    },
+                    {
+                      "en": "convenient",
+                      "vi": "thuận tiện"
+                    },
+                    {
+                      "en": "organised",
+                      "vi": "có tổ chức"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "reduces traffic accidents",
-                    "vi": "giảm tai nạn giao thông"
+                    "en": "build a more effective system",
+                    "vi": "xây dựng hệ thống hiệu quả hơn"
                   },
                   {
-                    "en": "relax during their trips",
-                    "vi": "thư giãn trong chuyến đi"
+                    "en": "public transportation system",
+                    "vi": "hệ thống giao thông công cộng"
                   },
                   {
-                    "en": "trained professionals",
-                    "vi": "người được đào tạo chuyên nghiệp"
+                    "en": "local governments",
+                    "vi": "chính quyền địa phương"
                   },
                   {
-                    "en": "bad weather",
-                    "vi": "thời tiết xấu"
+                    "en": "operate bus routes",
+                    "vi": "vận hành các tuyến xe buýt"
                   },
                   {
-                    "en": "air-conditioned bus",
-                    "vi": "xe buýt có máy lạnh"
+                    "en": "connect areas",
+                    "vi": "kết nối các khu vực"
                   },
                   {
-                    "en": "heavy rain",
-                    "vi": "mưa lớn"
+                    "en": "reach",
+                    "vi": "đến"
                   },
                   {
-                    "en": "review notes",
-                    "vi": "xem lại bài học"
+                    "en": "hospitals",
+                    "vi": "bệnh viện"
                   },
                   {
-                    "en": "getting tired from driving",
-                    "vi": "mệt mỏi vì lái xe"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO ĐỒNG Ý 05: DỄ ĐẦU TƯ VÀ PHỦ SÓNG RỘNG HƠN CÁC PHƯƠNG TIỆN CÔNG CỘNG KHÁC",
-                "point_vi": "Hệ thống xe buýt dễ mở rộng và ít tốn kém hơn nhiều so với tàu điện ngầm hay tàu trên cao.",
-                "point_en": "Bus systems are easier to expand and much cheaper to build than subways or skytrains.",
-                "point_collocations": [
-                  {
-                    "en": "easier to expand",
-                    "vi": "dễ mở rộng hơn"
+                    "en": "shopping centres",
+                    "vi": "trung tâm mua sắm"
                   },
                   {
-                    "en": "cheaper to build",
-                    "vi": "ít tốn kém để xây dựng hơn"
-                  }
-                ],
-                "evidence_vi": "Xe buýt sử dụng sẵn hệ thống đường bộ hiện có nên chính phủ không mất hàng chục năm để xây đường ray mới. Các tuyến xe buýt có thể nhanh chóng điều chỉnh để phục vụ thêm khu dân cư mới, trường học và bệnh viện. Vì tính linh hoạt cao, xe buýt là lựa chọn thực tế nhất để trở thành phương tiện chính tại nhiều thành phố.",
-                "evidence_en": "Buses use existing roads, so governments do not need decades to build new railway tracks. Bus routes can be quickly adjusted to serve new neighborhoods, schools, and hospitals. Because of this high flexibility, buses are the most practical choice for main city transport.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "existing roads",
-                      "vi": "đường bộ hiện có"
-                    },
-                    {
-                      "en": "railway tracks",
-                      "vi": "đường ray"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "bus routes",
-                      "vi": "các tuyến xe buýt"
-                    },
-                    {
-                      "en": "new neighborhoods",
-                      "vi": "khu dân cư mới"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "high flexibility",
-                      "vi": "tính linh hoạt cao"
-                    },
-                    {
-                      "en": "practical choice",
-                      "vi": "lựa chọn thực tế"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "easier to expand",
-                    "vi": "dễ mở rộng hơn"
+                    "en": "a bus system",
+                    "vi": "hệ thống xe buýt"
                   },
                   {
-                    "en": "cheaper to build",
-                    "vi": "ít tốn kém để xây dựng hơn"
+                    "en": "travel around the city",
+                    "vi": "đi lại trong thành phố"
                   },
                   {
-                    "en": "existing roads",
-                    "vi": "đường bộ hiện có"
+                    "en": "convenient",
+                    "vi": "thuận tiện"
                   },
                   {
-                    "en": "railway tracks",
-                    "vi": "đường ray"
-                  },
-                  {
-                    "en": "bus routes",
-                    "vi": "các tuyến xe buýt"
-                  },
-                  {
-                    "en": "new neighborhoods",
-                    "vi": "khu dân cư mới"
-                  },
-                  {
-                    "en": "high flexibility",
-                    "vi": "tính linh hoạt cao"
-                  },
-                  {
-                    "en": "practical choice",
-                    "vi": "lựa chọn thực tế"
+                    "en": "organised",
+                    "vi": "có tổ chức"
                   }
                 ]
               }
@@ -343084,276 +343212,840 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "point_vi": "Xe buýt là một phương tiện giao thông thân thiện với môi trường giúp chống lại ô nhiễm không khí.",
-                "point_en": "Buses are an eco-friendly mode of transportation that helps combat air pollution.",
-                "evidence_vi": "Một chiếc xe buýt có thể vận chuyển hàng chục hành khách cùng lúc, làm giảm đáng kể số lượng ô tô cá nhân trên đường. Điều này dẫn đến sự sụt giảm lớn về lượng khí thải nhà kính và khói xả độc hại. Do đó, sử dụng xe buýt cải thiện đáng kể chất lượng không khí đô thị.",
-                "evidence_en": "A single bus can transport dozens of passengers at the same time, significantly reducing the number of private cars on the road. This leads to a substantial decrease in greenhouse gas emissions and harmful exhaust fumes. Therefore, using buses greatly improves urban air quality.",
-                "collocations": [
-                  {
-                    "en": "eco-friendly mode of transportation",
-                    "vi": "phương tiện giao thông thân thiện môi trường"
-                  },
-                  {
-                    "en": "combat air pollution",
-                    "vi": "chống lại ô nhiễm không khí"
-                  },
-                  {
-                    "en": "transport dozens of passengers",
-                    "vi": "vận chuyển hàng chục hành khách"
-                  },
-                  {
-                    "en": "private cars",
-                    "vi": "ô tô cá nhân"
-                  },
-                  {
-                    "en": "substantial decrease",
-                    "vi": "sự sụt giảm đáng kể"
-                  },
-                  {
-                    "en": "greenhouse gas emissions",
-                    "vi": "khí thải nhà kính"
-                  },
-                  {
-                    "en": "harmful exhaust fumes",
-                    "vi": "khói xả độc hại"
-                  },
-                  {
-                    "en": "greatly improves",
-                    "vi": "cải thiện đáng kể"
-                  },
-                  {
-                    "en": "urban air quality",
-                    "vi": "chất lượng không khí đô thị"
-                  }
-                ],
+                "title": "LÝ DO ĐỒNG Ý 01: GIẢM ÁP LỰC GIAO THÔNG VÀ NÂNG CAO HIỆU QUẢ DI CHUYỂN ĐÔ THỊ",
+                "point_vi": "Xe buýt giúp giảm áp lực giao thông và nâng cao hiệu quả di chuyển trong đô thị.",
+                "point_en": "Buses help ease traffic pressure and improve urban mobility.",
                 "point_collocations": [
                   {
-                    "en": "eco-friendly mode of transportation",
-                    "vi": "phương tiện giao thông thân thiện môi trường"
+                    "en": "ease traffic pressure",
+                    "vi": "giảm áp lực giao thông"
                   },
                   {
-                    "en": "combat air pollution",
-                    "vi": "chống lại ô nhiễm không khí"
+                    "en": "improve urban mobility",
+                    "vi": "nâng cao hiệu quả di chuyển trong đô thị"
                   }
                 ],
+                "evidence_vi": "Một chiếc xe buýt có sức chứa lớn, cho phép nhiều hành khách di chuyển trên cùng một phương tiện thay vì sử dụng nhiều xe cá nhân. Khi xe buýt trở thành lựa chọn phổ biến, số lượng xe máy và ô tô cá nhân lưu thông trên đường có thể giảm đáng kể. Điều này giúp hạn chế tình trạng ùn tắc, đặc biệt tại các tuyến đường đông đúc và vào giờ cao điểm. Nhờ giao thông thông thoáng hơn, người dân có thể di chuyển thuận lợi và dành ít thời gian hơn cho việc đi lại.",
+                "evidence_en": "A bus has a large passenger capacity, allowing many people to travel in one vehicle instead of using multiple private cars or motorbikes. When buses become a popular choice, the number of private motorbikes and cars on the roads can decrease significantly. This helps reduce traffic congestion, particularly on busy roads and during rush hours. With smoother traffic, people can travel more conveniently and spend less time commuting.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "transport dozens of passengers",
-                      "vi": "vận chuyển hàng chục hành khách"
+                      "en": "passenger capacity",
+                      "vi": "sức chứa hành khách"
                     },
                     {
-                      "en": "private cars",
-                      "vi": "ô tô cá nhân"
+                      "en": "allow someone to do something",
+                      "vi": "cho phép ai làm gì"
+                    },
+                    {
+                      "en": "multiple private vehicles",
+                      "vi": "nhiều phương tiện cá nhân"
+                    },
+                    {
+                      "en": "instead of",
+                      "vi": "thay vì"
                     }
                   ],
                   [
                     {
-                      "en": "substantial decrease",
-                      "vi": "sự sụt giảm đáng kể"
+                      "en": "a popular choice",
+                      "vi": "lựa chọn phổ biến"
                     },
                     {
-                      "en": "greenhouse gas emissions",
-                      "vi": "khí thải nhà kính"
+                      "en": "the number of",
+                      "vi": "số lượng"
                     },
                     {
-                      "en": "harmful exhaust fumes",
-                      "vi": "khói xả độc hại"
+                      "en": "decrease significantly",
+                      "vi": "giảm đáng kể"
+                    },
+                    {
+                      "en": "private vehicles",
+                      "vi": "phương tiện cá nhân"
                     }
                   ],
                   [
                     {
-                      "en": "greatly improves",
-                      "vi": "cải thiện đáng kể"
+                      "en": "reduce traffic congestion",
+                      "vi": "giảm ùn tắc giao thông"
                     },
                     {
-                      "en": "urban air quality",
-                      "vi": "chất lượng không khí đô thị"
+                      "en": "particularly",
+                      "vi": "đặc biệt"
+                    },
+                    {
+                      "en": "busy roads",
+                      "vi": "những tuyến đường đông đúc"
+                    },
+                    {
+                      "en": "rush hours",
+                      "vi": "giờ cao điểm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "smoother traffic",
+                      "vi": "giao thông thông thoáng hơn"
+                    },
+                    {
+                      "en": "travel conveniently",
+                      "vi": "di chuyển thuận lợi"
+                    },
+                    {
+                      "en": "spend less time commuting",
+                      "vi": "dành ít thời gian hơn cho việc đi lại"
+                    },
+                    {
+                      "en": "commuting",
+                      "vi": "việc đi lại thường xuyên giữa nhà và nơi làm việc/học tập"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "ease traffic pressure",
+                    "vi": "giảm áp lực giao thông"
+                  },
+                  {
+                    "en": "improve urban mobility",
+                    "vi": "nâng cao hiệu quả di chuyển trong đô thị"
+                  },
+                  {
+                    "en": "passenger capacity",
+                    "vi": "sức chứa hành khách"
+                  },
+                  {
+                    "en": "allow someone to do something",
+                    "vi": "cho phép ai làm gì"
+                  },
+                  {
+                    "en": "multiple private vehicles",
+                    "vi": "nhiều phương tiện cá nhân"
+                  },
+                  {
+                    "en": "instead of",
+                    "vi": "thay vì"
+                  },
+                  {
+                    "en": "a popular choice",
+                    "vi": "lựa chọn phổ biến"
+                  },
+                  {
+                    "en": "the number of",
+                    "vi": "số lượng"
+                  },
+                  {
+                    "en": "decrease significantly",
+                    "vi": "giảm đáng kể"
+                  },
+                  {
+                    "en": "private vehicles",
+                    "vi": "phương tiện cá nhân"
+                  },
+                  {
+                    "en": "reduce traffic congestion",
+                    "vi": "giảm ùn tắc giao thông"
+                  },
+                  {
+                    "en": "particularly",
+                    "vi": "đặc biệt"
+                  },
+                  {
+                    "en": "busy roads",
+                    "vi": "những tuyến đường đông đúc"
+                  },
+                  {
+                    "en": "rush hours",
+                    "vi": "giờ cao điểm"
+                  },
+                  {
+                    "en": "smoother traffic",
+                    "vi": "giao thông thông thoáng hơn"
+                  },
+                  {
+                    "en": "travel conveniently",
+                    "vi": "di chuyển thuận lợi"
+                  },
+                  {
+                    "en": "spend less time commuting",
+                    "vi": "dành ít thời gian hơn cho việc đi lại"
+                  },
+                  {
+                    "en": "commuting",
+                    "vi": "việc đi lại thường xuyên giữa nhà và nơi làm việc/học tập"
+                  }
                 ]
               },
               {
-                "point_vi": "Sử dụng xe buýt là một lựa chọn mang tính tiết kiệm chi phí cao cho việc đi lại hàng ngày.",
-                "point_en": "Using buses is a highly cost-effective option for daily commuting.",
-                "evidence_vi": "Giá vé phương tiện công cộng thường được chính phủ trợ giá rất nhiều, khiến chúng trở nên phải chăng. Bằng cách đi xe buýt, hành khách được giải phóng khỏi gánh nặng tài chính về nhiên liệu và bảo dưỡng xe. Do đó, họ có thể phân bổ nguồn lực của mình cho các nhu cầu thiết yếu khác.",
-                "evidence_en": "Public transportation fares are often heavily subsidized by the government, and this makes them affordable. By taking buses, passengers are relieved from the financial burdens of fuel and vehicle maintenance. As a result, they can allocate their resources to other essential needs.",
-                "collocations": [
-                  {
-                    "en": "cost-effective option",
-                    "vi": "lựa chọn tiết kiệm chi phí"
-                  },
-                  {
-                    "en": "daily commuting",
-                    "vi": "việc đi lại hằng ngày"
-                  },
-                  {
-                    "en": "public transportation fares",
-                    "vi": "giá vé phương tiện công cộng"
-                  },
-                  {
-                    "en": "heavily subsidized",
-                    "vi": "được trợ giá mạnh"
-                  },
-                  {
-                    "en": "financial burdens",
-                    "vi": "gánh nặng tài chính"
-                  },
-                  {
-                    "en": "vehicle maintenance",
-                    "vi": "bảo dưỡng xe"
-                  },
-                  {
-                    "en": "allocate their resources",
-                    "vi": "phân bổ nguồn lực"
-                  },
-                  {
-                    "en": "other essential needs",
-                    "vi": "các nhu cầu thiết yếu khác"
-                  }
-                ],
+                "title": "LÝ DO ĐỒNG Ý 02: GIẢM GÁNH NẶNG TÀI CHÍNH CHO NGƯỜI DÂN",
+                "point_vi": "Xe buýt giúp giảm gánh nặng tài chính cho người dân.",
+                "point_en": "Buses help reduce the financial burden on individuals and families.",
                 "point_collocations": [
                   {
-                    "en": "cost-effective option",
-                    "vi": "lựa chọn tiết kiệm chi phí"
+                    "en": "reduce the financial burden",
+                    "vi": "giảm gánh nặng tài chính"
                   },
                   {
-                    "en": "daily commuting",
-                    "vi": "việc đi lại hằng ngày"
+                    "en": "individuals and families",
+                    "vi": "cá nhân và gia đình"
                   }
                 ],
+                "evidence_vi": "So với việc sở hữu và vận hành phương tiện cá nhân, sử dụng xe buýt thường đòi hỏi khoản chi phí đi lại thấp hơn. Hành khách không phải thường xuyên chi trả cho nhiên liệu, bảo dưỡng, sửa chữa và phí đỗ xe. Những khoản tiết kiệm này có thể giúp các gia đình phân bổ ngân sách cho những nhu cầu thiết yếu khác như giáo dục và chăm sóc sức khỏe. Điều này đặc biệt có ý nghĩa đối với sinh viên và người lao động có thu nhập thấp, vì chi phí đi lại ảnh hưởng trực tiếp đến ngân sách hằng tháng của họ.",
+                "evidence_en": "Compared with owning and operating private vehicles, using buses usually involves lower transportation expenses. Passengers do not have to pay regularly for fuel, maintenance, repairs, and parking fees. These savings allow families to allocate their budgets to other essential needs, such as education and healthcare. This is particularly important for students and low-income workers because transportation costs directly affect their monthly budgets.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "public transportation fares",
-                      "vi": "giá vé phương tiện công cộng"
+                      "en": "compared with",
+                      "vi": "so với"
                     },
                     {
-                      "en": "heavily subsidized",
-                      "vi": "được trợ giá mạnh"
+                      "en": "own and operate",
+                      "vi": "sở hữu và vận hành"
+                    },
+                    {
+                      "en": "transportation expenses",
+                      "vi": "chi phí đi lại"
+                    },
+                    {
+                      "en": "involve lower costs",
+                      "vi": "có chi phí thấp hơn"
                     }
                   ],
                   [
                     {
-                      "en": "financial burdens",
-                      "vi": "gánh nặng tài chính"
+                      "en": "pay for",
+                      "vi": "chi trả cho"
                     },
                     {
-                      "en": "vehicle maintenance",
-                      "vi": "bảo dưỡng xe"
+                      "en": "fuel",
+                      "vi": "nhiên liệu"
+                    },
+                    {
+                      "en": "maintenance",
+                      "vi": "bảo dưỡng"
+                    },
+                    {
+                      "en": "repairs",
+                      "vi": "sửa chữa"
+                    },
+                    {
+                      "en": "parking fees",
+                      "vi": "phí đỗ xe"
                     }
                   ],
                   [
                     {
-                      "en": "allocate their resources",
-                      "vi": "phân bổ nguồn lực"
+                      "en": "savings",
+                      "vi": "khoản tiền tiết kiệm"
                     },
                     {
-                      "en": "other essential needs",
-                      "vi": "các nhu cầu thiết yếu khác"
+                      "en": "allocate a budget",
+                      "vi": "phân bổ ngân sách"
+                    },
+                    {
+                      "en": "essential needs",
+                      "vi": "nhu cầu thiết yếu"
+                    },
+                    {
+                      "en": "healthcare",
+                      "vi": "chăm sóc sức khỏe"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "low-income workers",
+                      "vi": "người lao động có thu nhập thấp"
+                    },
+                    {
+                      "en": "transportation costs",
+                      "vi": "chi phí đi lại"
+                    },
+                    {
+                      "en": "directly affect",
+                      "vi": "ảnh hưởng trực tiếp"
+                    },
+                    {
+                      "en": "monthly budgets",
+                      "vi": "ngân sách hằng tháng"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce the financial burden",
+                    "vi": "giảm gánh nặng tài chính"
+                  },
+                  {
+                    "en": "individuals and families",
+                    "vi": "cá nhân và gia đình"
+                  },
+                  {
+                    "en": "compared with",
+                    "vi": "so với"
+                  },
+                  {
+                    "en": "own and operate",
+                    "vi": "sở hữu và vận hành"
+                  },
+                  {
+                    "en": "transportation expenses",
+                    "vi": "chi phí đi lại"
+                  },
+                  {
+                    "en": "involve lower costs",
+                    "vi": "có chi phí thấp hơn"
+                  },
+                  {
+                    "en": "pay for",
+                    "vi": "chi trả cho"
+                  },
+                  {
+                    "en": "fuel",
+                    "vi": "nhiên liệu"
+                  },
+                  {
+                    "en": "maintenance",
+                    "vi": "bảo dưỡng"
+                  },
+                  {
+                    "en": "repairs",
+                    "vi": "sửa chữa"
+                  },
+                  {
+                    "en": "parking fees",
+                    "vi": "phí đỗ xe"
+                  },
+                  {
+                    "en": "savings",
+                    "vi": "khoản tiền tiết kiệm"
+                  },
+                  {
+                    "en": "allocate a budget",
+                    "vi": "phân bổ ngân sách"
+                  },
+                  {
+                    "en": "essential needs",
+                    "vi": "nhu cầu thiết yếu"
+                  },
+                  {
+                    "en": "healthcare",
+                    "vi": "chăm sóc sức khỏe"
+                  },
+                  {
+                    "en": "low-income workers",
+                    "vi": "người lao động có thu nhập thấp"
+                  },
+                  {
+                    "en": "transportation costs",
+                    "vi": "chi phí đi lại"
+                  },
+                  {
+                    "en": "directly affect",
+                    "vi": "ảnh hưởng trực tiếp"
+                  },
+                  {
+                    "en": "monthly budgets",
+                    "vi": "ngân sách hằng tháng"
+                  }
                 ]
               },
               {
-                "point_vi": "Việc thúc đẩy sử dụng xe buýt đóng một vai trò quan trọng trong việc làm giảm ùn tắc giao thông.",
-                "point_en": "Promoting bus usage plays a crucial role in reducing traffic congestion.",
-                "evidence_vi": "Sự sử dụng rộng rãi phương tiện công cộng giảm thiểu khối lượng giao thông cá nhân, ngăn chặn tình trạng kẹt xe cứng nhắc ở các trung tâm thành phố. Điều này dẫn đến luồng giao thông trôi chảy hơn và thời gian di chuyển ngắn hơn. Xét cho cùng, mạng lưới xe buýt nâng cao hiệu quả tổng thể của giao thông đô thị.",
-                "evidence_en": "The widespread use of public transportation minimizes the volume of private traffic, and this prevents gridlock in city centers. This results in smoother traffic flow and shorter travel times. Ultimately, bus networks enhance the overall efficiency of urban transportation.",
-                "collocations": [
-                  {
-                    "en": "plays a crucial role",
-                    "vi": "đóng vai trò quan trọng"
-                  },
-                  {
-                    "en": "reducing traffic congestion",
-                    "vi": "làm giảm ùn tắc giao thông"
-                  },
-                  {
-                    "en": "widespread use",
-                    "vi": "việc sử dụng rộng rãi"
-                  },
-                  {
-                    "en": "private traffic",
-                    "vi": "giao thông cá nhân"
-                  },
-                  {
-                    "en": "prevents gridlock",
-                    "vi": "ngăn chặn tình trạng kẹt cứng"
-                  },
-                  {
-                    "en": "smoother traffic flow",
-                    "vi": "luồng giao thông thông suốt hơn"
-                  },
-                  {
-                    "en": "shorter travel times",
-                    "vi": "thời gian di chuyển ngắn hơn"
-                  },
-                  {
-                    "en": "bus networks",
-                    "vi": "mạng lưới xe buýt"
-                  },
-                  {
-                    "en": "overall efficiency",
-                    "vi": "hiệu quả tổng thể"
-                  },
-                  {
-                    "en": "urban transportation",
-                    "vi": "giao thông đô thị"
-                  }
-                ],
+                "title": "LÝ DO ĐỒNG Ý 03: CẢI THIỆN CHẤT LƯỢNG MÔI TRƯỜNG VÀ SỨC KHỎE CỘNG ĐỒNG",
+                "point_vi": "Phát triển hệ thống xe buýt góp phần cải thiện chất lượng môi trường và sức khỏe cộng đồng.",
+                "point_en": "Developing bus services contributes to environmental protection and better public health.",
                 "point_collocations": [
                   {
-                    "en": "plays a crucial role",
-                    "vi": "đóng vai trò quan trọng"
+                    "en": "contribute to",
+                    "vi": "góp phần vào"
                   },
                   {
-                    "en": "reducing traffic congestion",
-                    "vi": "làm giảm ùn tắc giao thông"
+                    "en": "environmental protection",
+                    "vi": "bảo vệ môi trường"
+                  },
+                  {
+                    "en": "public health",
+                    "vi": "sức khỏe cộng đồng"
                   }
                 ],
+                "evidence_vi": "Khi nhiều hành khách sử dụng chung một phương tiện, lượng nhiên liệu tiêu thụ và khí thải tính trên mỗi hành khách có thể giảm so với việc mỗi người sử dụng một phương tiện riêng. Việc giảm khí thải từ giao thông góp phần hạn chế ô nhiễm không khí tại các khu vực đô thị đông dân. Không khí sạch hơn có thể làm giảm mức độ tiếp xúc với các chất ô nhiễm và hạn chế những nguy cơ đối với hệ hô hấp. Vì vậy, ưu tiên giao thông công cộng như xe buýt có thể mang lại lợi ích lâu dài cho cả môi trường và sức khỏe cộng đồng.",
+                "evidence_en": "When many passengers share one vehicle, fuel consumption and emissions per passenger can be lower than when everyone uses a separate vehicle. Reducing transport emissions helps limit air pollution in densely populated urban areas. Cleaner air can reduce people's exposure to pollutants and lower the risks to their respiratory systems. Therefore, prioritising public transportation such as buses can bring long-term benefits to both the environment and public health.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "widespread use",
-                      "vi": "việc sử dụng rộng rãi"
+                      "en": "share one vehicle",
+                      "vi": "cùng sử dụng một phương tiện"
                     },
                     {
-                      "en": "private traffic",
-                      "vi": "giao thông cá nhân"
+                      "en": "fuel consumption",
+                      "vi": "lượng nhiên liệu tiêu thụ"
                     },
                     {
-                      "en": "prevents gridlock",
-                      "vi": "ngăn chặn tình trạng kẹt cứng"
+                      "en": "emissions per passenger",
+                      "vi": "lượng khí thải tính trên mỗi hành khách"
+                    },
+                    {
+                      "en": "separate vehicle",
+                      "vi": "phương tiện riêng"
                     }
                   ],
                   [
                     {
-                      "en": "smoother traffic flow",
-                      "vi": "luồng giao thông thông suốt hơn"
+                      "en": "transport emissions",
+                      "vi": "khí thải từ giao thông"
                     },
                     {
-                      "en": "shorter travel times",
-                      "vi": "thời gian di chuyển ngắn hơn"
+                      "en": "limit air pollution",
+                      "vi": "hạn chế ô nhiễm không khí"
+                    },
+                    {
+                      "en": "densely populated",
+                      "vi": "có mật độ dân số cao"
+                    },
+                    {
+                      "en": "urban areas",
+                      "vi": "khu vực đô thị"
                     }
                   ],
                   [
                     {
-                      "en": "bus networks",
-                      "vi": "mạng lưới xe buýt"
+                      "en": "exposure to",
+                      "vi": "sự tiếp xúc với"
                     },
                     {
-                      "en": "overall efficiency",
-                      "vi": "hiệu quả tổng thể"
+                      "en": "pollutants",
+                      "vi": "các chất gây ô nhiễm"
                     },
                     {
-                      "en": "urban transportation",
-                      "vi": "giao thông đô thị"
+                      "en": "lower the risks",
+                      "vi": "giảm nguy cơ"
+                    },
+                    {
+                      "en": "respiratory system",
+                      "vi": "hệ hô hấp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "prioritise",
+                      "vi": "ưu tiên"
+                    },
+                    {
+                      "en": "public transportation",
+                      "vi": "giao thông công cộng"
+                    },
+                    {
+                      "en": "long-term benefits",
+                      "vi": "lợi ích lâu dài"
+                    },
+                    {
+                      "en": "public health",
+                      "vi": "sức khỏe cộng đồng"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "contribute to",
+                    "vi": "góp phần vào"
+                  },
+                  {
+                    "en": "environmental protection",
+                    "vi": "bảo vệ môi trường"
+                  },
+                  {
+                    "en": "public health",
+                    "vi": "sức khỏe cộng đồng"
+                  },
+                  {
+                    "en": "share one vehicle",
+                    "vi": "cùng sử dụng một phương tiện"
+                  },
+                  {
+                    "en": "fuel consumption",
+                    "vi": "lượng nhiên liệu tiêu thụ"
+                  },
+                  {
+                    "en": "emissions per passenger",
+                    "vi": "lượng khí thải tính trên mỗi hành khách"
+                  },
+                  {
+                    "en": "separate vehicle",
+                    "vi": "phương tiện riêng"
+                  },
+                  {
+                    "en": "transport emissions",
+                    "vi": "khí thải từ giao thông"
+                  },
+                  {
+                    "en": "limit air pollution",
+                    "vi": "hạn chế ô nhiễm không khí"
+                  },
+                  {
+                    "en": "densely populated",
+                    "vi": "có mật độ dân số cao"
+                  },
+                  {
+                    "en": "urban areas",
+                    "vi": "khu vực đô thị"
+                  },
+                  {
+                    "en": "exposure to",
+                    "vi": "sự tiếp xúc với"
+                  },
+                  {
+                    "en": "pollutants",
+                    "vi": "các chất gây ô nhiễm"
+                  },
+                  {
+                    "en": "lower the risks",
+                    "vi": "giảm nguy cơ"
+                  },
+                  {
+                    "en": "respiratory system",
+                    "vi": "hệ hô hấp"
+                  },
+                  {
+                    "en": "prioritise",
+                    "vi": "ưu tiên"
+                  },
+                  {
+                    "en": "public transportation",
+                    "vi": "giao thông công cộng"
+                  },
+                  {
+                    "en": "long-term benefits",
+                    "vi": "lợi ích lâu dài"
+                  },
+                  {
+                    "en": "public health",
+                    "vi": "sức khỏe cộng đồng"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 04: TĂNG KHẢ NĂNG TIẾP CẬN GIAO THÔNG CHO NHIỀU NHÓM NGƯỜI",
+                "point_vi": "Xe buýt giúp tăng khả năng tiếp cận giao thông cho nhiều nhóm người trong xã hội.",
+                "point_en": "Buses improve transportation access for different groups in society.",
+                "point_collocations": [
+                  {
+                    "en": "improve transportation access",
+                    "vi": "tăng khả năng tiếp cận giao thông"
+                  },
+                  {
+                    "en": "different groups in society",
+                    "vi": "nhiều nhóm người trong xã hội"
+                  }
+                ],
+                "evidence_vi": "Không phải ai cũng đủ khả năng tài chính để sở hữu ô tô hoặc xe máy, đặc biệt là sinh viên và những người có thu nhập thấp. Một mạng lưới xe buýt rộng khắp có thể kết nối khu dân cư với trường học, bệnh viện, khu công nghiệp và các trung tâm thương mại. Điều này giúp những người không có phương tiện cá nhân tiếp cận các dịch vụ thiết yếu và có thêm cơ hội học tập, làm việc. Một hệ thống xe buýt dễ tiếp cận cũng góp phần xây dựng môi trường giao thông công bằng và hòa nhập hơn.",
+                "evidence_en": "Not everyone can afford to own a car or motorbike, particularly students and people on low incomes. A well-developed bus network can connect residential areas with schools, hospitals, industrial zones, and shopping centres. This enables people without private vehicles to access essential services and gain better educational and employment opportunities. An accessible bus system also helps create a more equitable and inclusive transportation environment.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "afford to do something",
+                      "vi": "có đủ khả năng tài chính để làm gì"
+                    },
+                    {
+                      "en": "own a vehicle",
+                      "vi": "sở hữu phương tiện"
+                    },
+                    {
+                      "en": "particularly",
+                      "vi": "đặc biệt"
+                    },
+                    {
+                      "en": "people on low incomes",
+                      "vi": "người có thu nhập thấp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "a well-developed bus network",
+                      "vi": "mạng lưới xe buýt phát triển tốt"
+                    },
+                    {
+                      "en": "connect A with B",
+                      "vi": "kết nối A với B"
+                    },
+                    {
+                      "en": "residential areas",
+                      "vi": "khu dân cư"
+                    },
+                    {
+                      "en": "industrial zones",
+                      "vi": "khu công nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "enable someone to do something",
+                      "vi": "tạo điều kiện cho ai làm gì"
+                    },
+                    {
+                      "en": "access essential services",
+                      "vi": "tiếp cận các dịch vụ thiết yếu"
+                    },
+                    {
+                      "en": "educational opportunities",
+                      "vi": "cơ hội học tập"
+                    },
+                    {
+                      "en": "employment opportunities",
+                      "vi": "cơ hội việc làm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "accessible",
+                      "vi": "dễ tiếp cận"
+                    },
+                    {
+                      "en": "equitable",
+                      "vi": "công bằng"
+                    },
+                    {
+                      "en": "inclusive",
+                      "vi": "mang tính hòa nhập"
+                    },
+                    {
+                      "en": "transportation environment",
+                      "vi": "môi trường giao thông"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "improve transportation access",
+                    "vi": "tăng khả năng tiếp cận giao thông"
+                  },
+                  {
+                    "en": "different groups in society",
+                    "vi": "nhiều nhóm người trong xã hội"
+                  },
+                  {
+                    "en": "afford to do something",
+                    "vi": "có đủ khả năng tài chính để làm gì"
+                  },
+                  {
+                    "en": "own a vehicle",
+                    "vi": "sở hữu phương tiện"
+                  },
+                  {
+                    "en": "particularly",
+                    "vi": "đặc biệt"
+                  },
+                  {
+                    "en": "people on low incomes",
+                    "vi": "người có thu nhập thấp"
+                  },
+                  {
+                    "en": "a well-developed bus network",
+                    "vi": "mạng lưới xe buýt phát triển tốt"
+                  },
+                  {
+                    "en": "connect A with B",
+                    "vi": "kết nối A với B"
+                  },
+                  {
+                    "en": "residential areas",
+                    "vi": "khu dân cư"
+                  },
+                  {
+                    "en": "industrial zones",
+                    "vi": "khu công nghiệp"
+                  },
+                  {
+                    "en": "enable someone to do something",
+                    "vi": "tạo điều kiện cho ai làm gì"
+                  },
+                  {
+                    "en": "access essential services",
+                    "vi": "tiếp cận các dịch vụ thiết yếu"
+                  },
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội học tập"
+                  },
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm"
+                  },
+                  {
+                    "en": "accessible",
+                    "vi": "dễ tiếp cận"
+                  },
+                  {
+                    "en": "equitable",
+                    "vi": "công bằng"
+                  },
+                  {
+                    "en": "inclusive",
+                    "vi": "mang tính hòa nhập"
+                  },
+                  {
+                    "en": "transportation environment",
+                    "vi": "môi trường giao thông"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 05: NỀN TẢNG CHO HỆ THỐNG GIAO THÔNG ĐÔ THỊ BỀN VỮNG",
+                "point_vi": "Xe buýt có thể trở thành nền tảng cho một hệ thống giao thông đô thị bền vững.",
+                "point_en": "Buses can serve as the foundation of a sustainable urban transportation system.",
+                "point_collocations": [
+                  {
+                    "en": "serve as the foundation",
+                    "vi": "trở thành nền tảng"
+                  },
+                  {
+                    "en": "sustainable urban transportation system",
+                    "vi": "hệ thống giao thông đô thị bền vững"
+                  }
+                ],
+                "evidence_vi": "Chính quyền có thể mở rộng mạng lưới xe buýt và kết nối các tuyến với những phương tiện công cộng khác như tàu điện và xe buýt nhanh. Sự kết nối này giúp hành khách dễ dàng chuyển tuyến và tiếp cận nhiều khu vực khác nhau trong thành phố. Khi dịch vụ xe buýt đáng tin cậy và thuận tiện, nhiều người có thể giảm sự phụ thuộc vào phương tiện cá nhân. Về lâu dài, điều này giúp các thành phố sử dụng không gian đường bộ hiệu quả hơn và phát triển theo hướng bền vững.",
+                "evidence_en": "Governments can expand bus networks and connect their routes with other forms of public transportation, such as metro systems and rapid buses. This integration allows passengers to transfer between services easily and reach different parts of the city. When bus services are reliable and convenient, more people may become less dependent on private vehicles. In the long term, this helps cities use road space more efficiently and develop in a more sustainable way.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "expand bus networks",
+                      "vi": "mở rộng mạng lưới xe buýt"
+                    },
+                    {
+                      "en": "connect routes",
+                      "vi": "kết nối các tuyến đường"
+                    },
+                    {
+                      "en": "forms of public transportation",
+                      "vi": "các loại hình giao thông công cộng"
+                    },
+                    {
+                      "en": "metro systems",
+                      "vi": "hệ thống tàu điện đô thị"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "integration",
+                      "vi": "sự kết nối, tích hợp"
+                    },
+                    {
+                      "en": "transfer between services",
+                      "vi": "chuyển đổi giữa các phương tiện/dịch vụ"
+                    },
+                    {
+                      "en": "reach different parts of the city",
+                      "vi": "đến các khu vực khác nhau trong thành phố"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reliable",
+                      "vi": "đáng tin cậy"
+                    },
+                    {
+                      "en": "convenient",
+                      "vi": "thuận tiện"
+                    },
+                    {
+                      "en": "reduce dependence on",
+                      "vi": "giảm sự phụ thuộc vào"
+                    },
+                    {
+                      "en": "private vehicles",
+                      "vi": "phương tiện cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "in the long term",
+                      "vi": "về lâu dài"
+                    },
+                    {
+                      "en": "road space",
+                      "vi": "không gian đường bộ"
+                    },
+                    {
+                      "en": "efficiently",
+                      "vi": "một cách hiệu quả"
+                    },
+                    {
+                      "en": "sustainable development",
+                      "vi": "sự phát triển bền vững"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "serve as the foundation",
+                    "vi": "trở thành nền tảng"
+                  },
+                  {
+                    "en": "sustainable urban transportation system",
+                    "vi": "hệ thống giao thông đô thị bền vững"
+                  },
+                  {
+                    "en": "expand bus networks",
+                    "vi": "mở rộng mạng lưới xe buýt"
+                  },
+                  {
+                    "en": "connect routes",
+                    "vi": "kết nối các tuyến đường"
+                  },
+                  {
+                    "en": "forms of public transportation",
+                    "vi": "các loại hình giao thông công cộng"
+                  },
+                  {
+                    "en": "metro systems",
+                    "vi": "hệ thống tàu điện đô thị"
+                  },
+                  {
+                    "en": "integration",
+                    "vi": "sự kết nối, tích hợp"
+                  },
+                  {
+                    "en": "transfer between services",
+                    "vi": "chuyển đổi giữa các phương tiện/dịch vụ"
+                  },
+                  {
+                    "en": "reach different parts of the city",
+                    "vi": "đến các khu vực khác nhau trong thành phố"
+                  },
+                  {
+                    "en": "reliable",
+                    "vi": "đáng tin cậy"
+                  },
+                  {
+                    "en": "convenient",
+                    "vi": "thuận tiện"
+                  },
+                  {
+                    "en": "reduce dependence on",
+                    "vi": "giảm sự phụ thuộc vào"
+                  },
+                  {
+                    "en": "private vehicles",
+                    "vi": "phương tiện cá nhân"
+                  },
+                  {
+                    "en": "in the long term",
+                    "vi": "về lâu dài"
+                  },
+                  {
+                    "en": "road space",
+                    "vi": "không gian đường bộ"
+                  },
+                  {
+                    "en": "efficiently",
+                    "vi": "một cách hiệu quả"
+                  },
+                  {
+                    "en": "sustainable development",
+                    "vi": "sự phát triển bền vững"
+                  }
                 ]
               }
-            ]
+            ],
+            "drawbacks": []
           },
           "vocab": [
             {
@@ -343865,441 +344557,569 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: GIẢM TÌNH TRẠNG KẸT XE TRONG THÀNH PHỐ",
-                    "point_vi": "Sử dụng xe buýt làm phương tiện chính giúp giảm đáng kể lượng xe cá nhân và hạn chế kẹt xe.",
-                    "point_en": "Using buses as the main transport helps reduce private vehicles and traffic jams in cities.",
+                    "title": "LÝ DO ĐỒNG Ý 01: GIÚP GIẢM ÙN TẮC GIAO THÔNG Ở CÁC THÀNH PHỐ",
+                    "point_vi": "Xe buýt giúp giảm ùn tắc giao thông ở các thành phố.",
+                    "point_en": "Buses help reduce traffic congestion in cities.",
                     "point_collocations": [
                       {
-                        "en": "main transport",
-                        "vi": "phương tiện giao thông chính"
+                        "en": "reduce traffic congestion",
+                        "vi": "giảm ùn tắc giao thông"
                       },
                       {
-                        "en": "reduce private vehicles",
-                        "vi": "giảm xe cá nhân"
-                      },
-                      {
-                        "en": "traffic jams",
-                        "vi": "ùn tắc giao thông"
+                        "en": "in cities",
+                        "vi": "ở các thành phố"
                       }
                     ],
-                    "evidence_vi": "Một chiếc xe buýt có thể chở từ 40 đến 60 hành khách cùng lúc thay cho hàng chục xe máy và ô tô riêng. Khi nhiều người đi xe buýt vào giờ cao điểm, đường phố sẽ thông thoáng và dễ di chuyển hơn nhiều. Nhờ vậy, mọi người tiết kiệm được thời gian đi làm, đi học và bớt căng thẳng trên đường.",
-                    "evidence_en": "One bus can carry forty to sixty passengers at the same time instead of dozens of motorbikes and cars. When more people take the bus during rush hour, city roads become much clearer and easier to travel on. As a result, commuters save travel time and feel less stressed on the road.",
+                    "evidence_vi": "Một chiếc xe buýt có thể chở nhiều hành khách cùng lúc, vì vậy cần ít phương tiện cá nhân hơn trên đường. Khi nhiều người chọn xe buýt thay vì xe máy hoặc ô tô, số lượng phương tiện lưu thông sẽ giảm. Nhờ đó, người dân có thể tiết kiệm thời gian di chuyển và giảm căng thẳng khi tham gia giao thông.",
+                    "evidence_en": "A bus can carry many passengers at the same time, so fewer private vehicles are needed on the roads. When more people choose buses instead of motorbikes or cars, the number of vehicles on the roads will decrease. As a result, people can save travel time and feel less stressed when travelling.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "sixty passengers",
-                          "vi": "sáu mươi hành khách"
+                          "en": "carry passengers",
+                          "vi": "chở hành khách"
                         },
                         {
                           "en": "at the same time",
                           "vi": "cùng một lúc"
                         },
                         {
-                          "en": "motorbikes and cars",
-                          "vi": "xe máy và ô tô"
+                          "en": "private vehicles",
+                          "vi": "phương tiện cá nhân"
+                        },
+                        {
+                          "en": "on the roads",
+                          "vi": "trên đường"
                         }
                       ],
                       [
                         {
-                          "en": "take the bus",
-                          "vi": "đi xe buýt"
+                          "en": "choose buses",
+                          "vi": "chọn xe buýt"
                         },
                         {
-                          "en": "during rush hour",
-                          "vi": "vào giờ cao điểm"
+                          "en": "instead of",
+                          "vi": "thay vì"
                         },
                         {
-                          "en": "city roads",
-                          "vi": "đường phố"
+                          "en": "the number of vehicles",
+                          "vi": "số lượng phương tiện"
+                        },
+                        {
+                          "en": "decrease",
+                          "vi": "giảm"
                         }
                       ],
                       [
+                        {
+                          "en": "as a result",
+                          "vi": "nhờ đó"
+                        },
                         {
                           "en": "save travel time",
                           "vi": "tiết kiệm thời gian di chuyển"
                         },
                         {
-                          "en": "feel less stressed",
-                          "vi": "cảm thấy bớt căng thẳng hơn"
+                          "en": "feel stressed",
+                          "vi": "cảm thấy căng thẳng"
+                        },
+                        {
+                          "en": "travel",
+                          "vi": "di chuyển"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "main transport",
-                        "vi": "phương tiện giao thông chính"
+                        "en": "reduce traffic congestion",
+                        "vi": "giảm ùn tắc giao thông"
                       },
                       {
-                        "en": "reduce private vehicles",
-                        "vi": "giảm xe cá nhân"
+                        "en": "in cities",
+                        "vi": "ở các thành phố"
                       },
                       {
-                        "en": "traffic jams",
-                        "vi": "ùn tắc giao thông"
-                      },
-                      {
-                        "en": "sixty passengers",
-                        "vi": "sáu mươi hành khách"
+                        "en": "carry passengers",
+                        "vi": "chở hành khách"
                       },
                       {
                         "en": "at the same time",
                         "vi": "cùng một lúc"
                       },
                       {
-                        "en": "motorbikes and cars",
-                        "vi": "xe máy và ô tô"
+                        "en": "private vehicles",
+                        "vi": "phương tiện cá nhân"
                       },
                       {
-                        "en": "take the bus",
-                        "vi": "đi xe buýt"
+                        "en": "on the roads",
+                        "vi": "trên đường"
                       },
                       {
-                        "en": "during rush hour",
-                        "vi": "vào giờ cao điểm"
+                        "en": "choose buses",
+                        "vi": "chọn xe buýt"
                       },
                       {
-                        "en": "city roads",
-                        "vi": "đường phố"
+                        "en": "instead of",
+                        "vi": "thay vì"
+                      },
+                      {
+                        "en": "the number of vehicles",
+                        "vi": "số lượng phương tiện"
+                      },
+                      {
+                        "en": "decrease",
+                        "vi": "giảm"
+                      },
+                      {
+                        "en": "as a result",
+                        "vi": "nhờ đó"
                       },
                       {
                         "en": "save travel time",
                         "vi": "tiết kiệm thời gian di chuyển"
                       },
                       {
-                        "en": "feel less stressed",
-                        "vi": "cảm thấy bớt căng thẳng hơn"
+                        "en": "feel stressed",
+                        "vi": "cảm thấy căng thẳng"
+                      },
+                      {
+                        "en": "travel",
+                        "vi": "di chuyển"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 02: BẢO VỆ MÔI TRƯỜNG VÀ GIẢM Ô NHIỄM KHÔNG KHÍ",
-                    "point_vi": "Đi xe buýt giúp giảm lượng khí thải độc hại và làm không khí đô thị trong lành hơn.",
-                    "point_en": "Taking the bus helps cut down harmful emissions and makes city air cleaner.",
+                    "title": "LÝ DO ĐỒNG Ý 02: GIÚP NGƯỜI DÂN TIẾT KIỆM CHI PHÍ ĐI LẠI",
+                    "point_vi": "Xe buýt giúp người dân tiết kiệm chi phí đi lại.",
+                    "point_en": "Buses help people save transportation costs.",
                     "point_collocations": [
                       {
-                        "en": "cut down harmful emissions",
-                        "vi": "giảm khí thải độc hại"
-                      },
-                      {
-                        "en": "city air cleaner",
-                        "vi": "không khí đô thị trong lành hơn"
+                        "en": "save transportation costs",
+                        "vi": "tiết kiệm chi phí đi lại"
                       }
                     ],
-                    "evidence_vi": "Xe máy và ô tô cá nhân là một trong những nguồn gây ô nhiễm không khí lớn nhất tại các thành phố lớn. Nếu hàng chục người dùng chung một chuyến xe buýt, lượng xăng tiêu thụ và khói bụi thải ra sẽ giảm rất mạnh. Hơn nữa, nhiều thành phố hiện nay đã dùng xe buýt điện, càng góp phần bảo vệ môi trường xanh sạch hơn.",
-                    "evidence_en": "Private motorbikes and cars are one of the biggest sources of air pollution in large cities. If dozens of people share one bus ride, fuel use and smoke released into the air drop sharply. Moreover, many cities now use electric buses, and this further helps keep the environment clean and green.",
+                    "evidence_vi": "Giá vé xe buýt thường thấp hơn chi phí sử dụng xe máy hoặc ô tô cá nhân. Hành khách không cần phải trả tiền xăng, phí gửi xe hoặc chi phí bảo dưỡng phương tiện cá nhân. Điều này đặc biệt có lợi cho sinh viên và người lao động có thu nhập thấp.",
+                    "evidence_en": "Bus fares are usually lower than the costs of using private motorbikes or cars. Passengers do not need to pay for fuel, parking fees, or vehicle maintenance. This is especially beneficial for students and low-income workers.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "sources of air pollution",
-                          "vi": "nguồn gây ô nhiễm không khí"
+                          "en": "bus fares",
+                          "vi": "giá vé xe buýt"
                         },
                         {
-                          "en": "large cities",
-                          "vi": "thành phố lớn"
+                          "en": "lower than",
+                          "vi": "thấp hơn"
+                        },
+                        {
+                          "en": "transportation costs",
+                          "vi": "chi phí đi lại"
+                        },
+                        {
+                          "en": "private motorbikes",
+                          "vi": "xe máy cá nhân"
                         }
                       ],
                       [
                         {
-                          "en": "share one bus ride",
-                          "vi": "đi chung một chuyến xe buýt"
+                          "en": "pay for",
+                          "vi": "trả tiền cho"
                         },
                         {
-                          "en": "drop sharply",
-                          "vi": "giảm mạnh"
+                          "en": "fuel",
+                          "vi": "nhiên liệu"
+                        },
+                        {
+                          "en": "parking fees",
+                          "vi": "phí gửi xe"
+                        },
+                        {
+                          "en": "vehicle maintenance",
+                          "vi": "bảo dưỡng phương tiện"
                         }
                       ],
                       [
                         {
-                          "en": "electric buses",
-                          "vi": "xe buýt điện"
+                          "en": "especially beneficial",
+                          "vi": "đặc biệt có lợi"
                         },
                         {
-                          "en": "keep the environment clean",
-                          "vi": "giữ môi trường sạch"
+                          "en": "students",
+                          "vi": "sinh viên"
+                        },
+                        {
+                          "en": "low-income workers",
+                          "vi": "người lao động có thu nhập thấp"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "cut down harmful emissions",
-                        "vi": "giảm khí thải độc hại"
+                        "en": "save transportation costs",
+                        "vi": "tiết kiệm chi phí đi lại"
                       },
                       {
-                        "en": "city air cleaner",
-                        "vi": "không khí đô thị trong lành hơn"
+                        "en": "bus fares",
+                        "vi": "giá vé xe buýt"
                       },
                       {
-                        "en": "sources of air pollution",
-                        "vi": "nguồn gây ô nhiễm không khí"
+                        "en": "lower than",
+                        "vi": "thấp hơn"
                       },
                       {
-                        "en": "large cities",
-                        "vi": "thành phố lớn"
+                        "en": "transportation costs",
+                        "vi": "chi phí đi lại"
                       },
                       {
-                        "en": "share one bus ride",
-                        "vi": "đi chung một chuyến xe buýt"
+                        "en": "private motorbikes",
+                        "vi": "xe máy cá nhân"
                       },
                       {
-                        "en": "drop sharply",
-                        "vi": "giảm mạnh"
+                        "en": "pay for",
+                        "vi": "trả tiền cho"
                       },
                       {
-                        "en": "electric buses",
-                        "vi": "xe buýt điện"
+                        "en": "fuel",
+                        "vi": "nhiên liệu"
                       },
                       {
-                        "en": "keep the environment clean",
-                        "vi": "giữ môi trường sạch"
+                        "en": "parking fees",
+                        "vi": "phí gửi xe"
+                      },
+                      {
+                        "en": "vehicle maintenance",
+                        "vi": "bảo dưỡng phương tiện"
+                      },
+                      {
+                        "en": "especially beneficial",
+                        "vi": "đặc biệt có lợi"
+                      },
+                      {
+                        "en": "students",
+                        "vi": "sinh viên"
+                      },
+                      {
+                        "en": "low-income workers",
+                        "vi": "người lao động có thu nhập thấp"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 03: TIẾT KIỆM CHI PHÍ ĐI LẠI CHO MỌI NGƯỜI",
-                    "point_vi": "Xe buýt là phương tiện rất tiết kiệm, phù hợp với thu nhập của học sinh, sinh viên và người lao động.",
-                    "point_en": "Buses are very affordable and suit the budget of students and working people.",
+                    "title": "LÝ DO ĐỒNG Ý 03: GÓP PHẦN GIẢM Ô NHIỄM MÔI TRƯỜNG",
+                    "point_vi": "Xe buýt góp phần giảm ô nhiễm môi trường.",
+                    "point_en": "Buses help reduce environmental pollution.",
                     "point_collocations": [
                       {
-                        "en": "very affordable",
-                        "vi": "rất tiết kiệm / giá rẻ"
-                      },
-                      {
-                        "en": "suit the budget",
-                        "vi": "phù hợp với túi tiền"
+                        "en": "reduce environmental pollution",
+                        "vi": "giảm ô nhiễm môi trường"
                       }
                     ],
-                    "evidence_vi": "Giá vé xe buýt và vé tháng thường rẻ hơn rất nhiều so với chi phí mua xăng, gửi xe và sửa chữa xe cá nhân. Sinh viên và người cao tuổi còn thường được nhà nước trợ giá hoặc miễn giảm vé khi đi xe buýt. Nhờ đó, các gia đình có thể tiết kiệm một khoản tiền đáng kể mỗi tháng cho các nhu cầu quan trọng khác.",
-                    "evidence_en": "Bus tickets and monthly passes are much cheaper than paying for fuel, parking, and vehicle repairs. Students and elderly people often get discounts or free passes from the government when taking buses. Therefore, families can save a large amount of money every month for other important needs.",
+                    "evidence_vi": "Khi nhiều người cùng sử dụng một chiếc xe buýt, lượng khí thải từ các phương tiện cá nhân có thể giảm. Điều này giúp cải thiện chất lượng không khí ở những thành phố đông dân. Người dân có thể sống trong một môi trường sạch hơn và có sức khỏe tốt hơn.",
+                    "evidence_en": "When many people share a bus, emissions from private vehicles can be reduced. This helps improve air quality in crowded cities. People can live in a cleaner environment and enjoy better health.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "monthly passes",
-                          "vi": "vé tháng"
+                          "en": "share a bus",
+                          "vi": "cùng sử dụng một chiếc xe buýt"
                         },
                         {
-                          "en": "vehicle repairs",
-                          "vi": "sửa chữa xe"
+                          "en": "emissions",
+                          "vi": "khí thải"
+                        },
+                        {
+                          "en": "private vehicles",
+                          "vi": "phương tiện cá nhân"
+                        },
+                        {
+                          "en": "reduce",
+                          "vi": "giảm"
                         }
                       ],
                       [
                         {
-                          "en": "get discounts",
-                          "vi": "được giảm giá"
+                          "en": "improve",
+                          "vi": "cải thiện"
                         },
+                        {
+                          "en": "air quality",
+                          "vi": "chất lượng không khí"
+                        },
+                        {
+                          "en": "crowded cities",
+                          "vi": "các thành phố đông dân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "cleaner environment",
+                          "vi": "môi trường sạch hơn"
+                        },
+                        {
+                          "en": "enjoy better health",
+                          "vi": "có sức khỏe tốt hơn"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "reduce environmental pollution",
+                        "vi": "giảm ô nhiễm môi trường"
+                      },
+                      {
+                        "en": "share a bus",
+                        "vi": "cùng sử dụng một chiếc xe buýt"
+                      },
+                      {
+                        "en": "emissions",
+                        "vi": "khí thải"
+                      },
+                      {
+                        "en": "private vehicles",
+                        "vi": "phương tiện cá nhân"
+                      },
+                      {
+                        "en": "reduce",
+                        "vi": "giảm"
+                      },
+                      {
+                        "en": "improve",
+                        "vi": "cải thiện"
+                      },
+                      {
+                        "en": "air quality",
+                        "vi": "chất lượng không khí"
+                      },
+                      {
+                        "en": "crowded cities",
+                        "vi": "các thành phố đông dân"
+                      },
+                      {
+                        "en": "cleaner environment",
+                        "vi": "môi trường sạch hơn"
+                      },
+                      {
+                        "en": "enjoy better health",
+                        "vi": "có sức khỏe tốt hơn"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: TẠO ĐIỀU KIỆN THUẬN LỢI CHO NGƯỜI KHÔNG CÓ PHƯƠNG TIỆN CÁ NHÂN",
+                    "point_vi": "Xe buýt tạo điều kiện thuận lợi cho những người không có phương tiện cá nhân.",
+                    "point_en": "Buses provide convenient transportation for people without private vehicles.",
+                    "point_collocations": [
+                      {
+                        "en": "convenient transportation",
+                        "vi": "phương tiện đi lại thuận tiện"
+                      },
+                      {
+                        "en": "people without private vehicles",
+                        "vi": "những người không có phương tiện cá nhân"
+                      }
+                    ],
+                    "evidence_vi": "Những người không có xe máy hoặc ô tô vẫn có thể sử dụng xe buýt để đi học và đi làm. Xe buýt giúp người cao tuổi và những người không thể tự lái xe di chuyển dễ dàng hơn. Vì vậy, xe buýt giúp nhiều người tiếp cận các dịch vụ và địa điểm quan trọng trong thành phố.",
+                    "evidence_en": "People without motorbikes or cars can still use buses to travel to school and work. Buses help elderly people and those who cannot drive travel more easily. Therefore, buses help more people reach important services and places in the city.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "without private vehicles",
+                          "vi": "không có phương tiện cá nhân"
+                        },
+                        {
+                          "en": "travel to school",
+                          "vi": "đi học"
+                        },
+                        {
+                          "en": "travel to work",
+                          "vi": "đi làm"
+                        }
+                      ],
+                      [
                         {
                           "en": "elderly people",
                           "vi": "người cao tuổi"
+                        },
+                        {
+                          "en": "drive",
+                          "vi": "lái xe"
+                        },
+                        {
+                          "en": "travel more easily",
+                          "vi": "di chuyển dễ dàng hơn"
                         }
                       ],
                       [
                         {
-                          "en": "save a large amount of money",
-                          "vi": "tiết kiệm khoản tiền đáng kể"
+                          "en": "reach",
+                          "vi": "đến, tiếp cận"
                         },
                         {
-                          "en": "important needs",
-                          "vi": "nhu cầu quan trọng"
+                          "en": "important services",
+                          "vi": "các dịch vụ quan trọng"
+                        },
+                        {
+                          "en": "places in the city",
+                          "vi": "những địa điểm trong thành phố"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "very affordable",
-                        "vi": "rất tiết kiệm / giá rẻ"
+                        "en": "convenient transportation",
+                        "vi": "phương tiện đi lại thuận tiện"
                       },
                       {
-                        "en": "suit the budget",
-                        "vi": "phù hợp với túi tiền"
+                        "en": "people without private vehicles",
+                        "vi": "những người không có phương tiện cá nhân"
                       },
                       {
-                        "en": "monthly passes",
-                        "vi": "vé tháng"
+                        "en": "without private vehicles",
+                        "vi": "không có phương tiện cá nhân"
                       },
                       {
-                        "en": "vehicle repairs",
-                        "vi": "sửa chữa xe"
+                        "en": "travel to school",
+                        "vi": "đi học"
                       },
                       {
-                        "en": "get discounts",
-                        "vi": "được giảm giá"
+                        "en": "travel to work",
+                        "vi": "đi làm"
                       },
                       {
                         "en": "elderly people",
                         "vi": "người cao tuổi"
                       },
                       {
-                        "en": "save a large amount of money",
-                        "vi": "tiết kiệm khoản tiền đáng kể"
+                        "en": "drive",
+                        "vi": "lái xe"
                       },
                       {
-                        "en": "important needs",
-                        "vi": "nhu cầu quan trọng"
+                        "en": "travel more easily",
+                        "vi": "di chuyển dễ dàng hơn"
+                      },
+                      {
+                        "en": "reach",
+                        "vi": "đến, tiếp cận"
+                      },
+                      {
+                        "en": "important services",
+                        "vi": "các dịch vụ quan trọng"
+                      },
+                      {
+                        "en": "places in the city",
+                        "vi": "những địa điểm trong thành phố"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 04: AN TOÀN HƠN VÀ GIÚP HÀNH KHÁCH THƯ GIÃN TRÊN ĐƯỜNG",
-                    "point_vi": "Đi xe buýt giúp giảm tai nạn giao thông và cho phép hành khách nghỉ ngơi trong lúc di chuyển.",
-                    "point_en": "Traveling by bus reduces traffic accidents and lets passengers relax during their trips.",
+                    "title": "LÝ DO ĐỒNG Ý 05: XÂY DỰNG HỆ THỐNG GIAO THÔNG CÔNG CỘNG HIỆU QUẢ HƠN",
+                    "point_vi": "Xe buýt giúp xây dựng hệ thống giao thông công cộng hiệu quả hơn.",
+                    "point_en": "Buses help build a more effective public transportation system.",
                     "point_collocations": [
                       {
-                        "en": "reduces traffic accidents",
-                        "vi": "giảm tai nạn giao thông"
+                        "en": "build a more effective system",
+                        "vi": "xây dựng hệ thống hiệu quả hơn"
                       },
                       {
-                        "en": "relax during their trips",
-                        "vi": "thư giãn trong chuyến đi"
+                        "en": "public transportation system",
+                        "vi": "hệ thống giao thông công cộng"
                       }
                     ],
-                    "evidence_vi": "Tài xế xe buýt được đào tạo chuyên nghiệp và quen thuộc tuyến đường, nên hành khách an toàn hơn khi đi trong thời tiết xấu. Khi ngồi trên xe buýt có máy lạnh, mọi người tránh được nắng gắt, mưa gió và khói bụi ngoài đường. Họ cũng có thể tranh thủ đọc sách, nghe nhạc hoặc xem lại bài học thay vì phải tự lái xe mệt mỏi.",
-                    "evidence_en": "Bus drivers are trained professionals with good route knowledge, so passengers stay safer in bad weather. Sitting on an air-conditioned bus helps people avoid hot sun, heavy rain, and street dust. They can also read books, listen to music, or review notes instead of getting tired from driving.",
+                    "evidence_vi": "Chính quyền có thể tổ chức nhiều tuyến xe buýt để kết nối các khu vực trong thành phố. Người dân có thể sử dụng xe buýt để đến trường học, bệnh viện và trung tâm mua sắm. Một hệ thống xe buýt tốt giúp việc đi lại trong thành phố trở nên thuận tiện và có tổ chức hơn.",
+                    "evidence_en": "Local governments can operate different bus routes to connect areas in a city. People can use buses to reach schools, hospitals, and shopping centres. A good bus system makes travelling around the city more convenient and organised.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "trained professionals",
-                          "vi": "người được đào tạo chuyên nghiệp"
+                          "en": "local governments",
+                          "vi": "chính quyền địa phương"
                         },
                         {
-                          "en": "bad weather",
-                          "vi": "thời tiết xấu"
+                          "en": "operate bus routes",
+                          "vi": "vận hành các tuyến xe buýt"
+                        },
+                        {
+                          "en": "connect areas",
+                          "vi": "kết nối các khu vực"
                         }
                       ],
                       [
                         {
-                          "en": "air-conditioned bus",
-                          "vi": "xe buýt có máy lạnh"
+                          "en": "reach",
+                          "vi": "đến"
                         },
                         {
-                          "en": "heavy rain",
-                          "vi": "mưa lớn"
+                          "en": "hospitals",
+                          "vi": "bệnh viện"
+                        },
+                        {
+                          "en": "shopping centres",
+                          "vi": "trung tâm mua sắm"
                         }
                       ],
                       [
                         {
-                          "en": "review notes",
-                          "vi": "xem lại bài học"
+                          "en": "a bus system",
+                          "vi": "hệ thống xe buýt"
                         },
                         {
-                          "en": "getting tired from driving",
-                          "vi": "mệt mỏi vì lái xe"
+                          "en": "travel around the city",
+                          "vi": "đi lại trong thành phố"
+                        },
+                        {
+                          "en": "convenient",
+                          "vi": "thuận tiện"
+                        },
+                        {
+                          "en": "organised",
+                          "vi": "có tổ chức"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "reduces traffic accidents",
-                        "vi": "giảm tai nạn giao thông"
+                        "en": "build a more effective system",
+                        "vi": "xây dựng hệ thống hiệu quả hơn"
                       },
                       {
-                        "en": "relax during their trips",
-                        "vi": "thư giãn trong chuyến đi"
+                        "en": "public transportation system",
+                        "vi": "hệ thống giao thông công cộng"
                       },
                       {
-                        "en": "trained professionals",
-                        "vi": "người được đào tạo chuyên nghiệp"
+                        "en": "local governments",
+                        "vi": "chính quyền địa phương"
                       },
                       {
-                        "en": "bad weather",
-                        "vi": "thời tiết xấu"
+                        "en": "operate bus routes",
+                        "vi": "vận hành các tuyến xe buýt"
                       },
                       {
-                        "en": "air-conditioned bus",
-                        "vi": "xe buýt có máy lạnh"
+                        "en": "connect areas",
+                        "vi": "kết nối các khu vực"
                       },
                       {
-                        "en": "heavy rain",
-                        "vi": "mưa lớn"
+                        "en": "reach",
+                        "vi": "đến"
                       },
                       {
-                        "en": "review notes",
-                        "vi": "xem lại bài học"
+                        "en": "hospitals",
+                        "vi": "bệnh viện"
                       },
                       {
-                        "en": "getting tired from driving",
-                        "vi": "mệt mỏi vì lái xe"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 05: DỄ ĐẦU TƯ VÀ PHỦ SÓNG RỘNG HƠN CÁC PHƯƠNG TIỆN CÔNG CỘNG KHÁC",
-                    "point_vi": "Hệ thống xe buýt dễ mở rộng và ít tốn kém hơn nhiều so với tàu điện ngầm hay tàu trên cao.",
-                    "point_en": "Bus systems are easier to expand and much cheaper to build than subways or skytrains.",
-                    "point_collocations": [
-                      {
-                        "en": "easier to expand",
-                        "vi": "dễ mở rộng hơn"
+                        "en": "shopping centres",
+                        "vi": "trung tâm mua sắm"
                       },
                       {
-                        "en": "cheaper to build",
-                        "vi": "ít tốn kém để xây dựng hơn"
-                      }
-                    ],
-                    "evidence_vi": "Xe buýt sử dụng sẵn hệ thống đường bộ hiện có nên chính phủ không mất hàng chục năm để xây đường ray mới. Các tuyến xe buýt có thể nhanh chóng điều chỉnh để phục vụ thêm khu dân cư mới, trường học và bệnh viện. Vì tính linh hoạt cao, xe buýt là lựa chọn thực tế nhất để trở thành phương tiện chính tại nhiều thành phố.",
-                    "evidence_en": "Buses use existing roads, so governments do not need decades to build new railway tracks. Bus routes can be quickly adjusted to serve new neighborhoods, schools, and hospitals. Because of this high flexibility, buses are the most practical choice for main city transport.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "existing roads",
-                          "vi": "đường bộ hiện có"
-                        },
-                        {
-                          "en": "railway tracks",
-                          "vi": "đường ray"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "bus routes",
-                          "vi": "các tuyến xe buýt"
-                        },
-                        {
-                          "en": "new neighborhoods",
-                          "vi": "khu dân cư mới"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "high flexibility",
-                          "vi": "tính linh hoạt cao"
-                        },
-                        {
-                          "en": "practical choice",
-                          "vi": "lựa chọn thực tế"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "easier to expand",
-                        "vi": "dễ mở rộng hơn"
+                        "en": "a bus system",
+                        "vi": "hệ thống xe buýt"
                       },
                       {
-                        "en": "cheaper to build",
-                        "vi": "ít tốn kém để xây dựng hơn"
+                        "en": "travel around the city",
+                        "vi": "đi lại trong thành phố"
                       },
                       {
-                        "en": "existing roads",
-                        "vi": "đường bộ hiện có"
+                        "en": "convenient",
+                        "vi": "thuận tiện"
                       },
                       {
-                        "en": "railway tracks",
-                        "vi": "đường ray"
-                      },
-                      {
-                        "en": "bus routes",
-                        "vi": "các tuyến xe buýt"
-                      },
-                      {
-                        "en": "new neighborhoods",
-                        "vi": "khu dân cư mới"
-                      },
-                      {
-                        "en": "high flexibility",
-                        "vi": "tính linh hoạt cao"
-                      },
-                      {
-                        "en": "practical choice",
-                        "vi": "lựa chọn thực tế"
+                        "en": "organised",
+                        "vi": "có tổ chức"
                       }
                     ]
                   }
@@ -344309,276 +345129,840 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "point_vi": "Xe buýt là một phương tiện giao thông thân thiện với môi trường giúp chống lại ô nhiễm không khí.",
-                    "point_en": "Buses are an eco-friendly mode of transportation that helps combat air pollution.",
-                    "evidence_vi": "Một chiếc xe buýt có thể vận chuyển hàng chục hành khách cùng lúc, làm giảm đáng kể số lượng ô tô cá nhân trên đường. Điều này dẫn đến sự sụt giảm lớn về lượng khí thải nhà kính và khói xả độc hại. Do đó, sử dụng xe buýt cải thiện đáng kể chất lượng không khí đô thị.",
-                    "evidence_en": "A single bus can transport dozens of passengers at the same time, significantly reducing the number of private cars on the road. This leads to a substantial decrease in greenhouse gas emissions and harmful exhaust fumes. Therefore, using buses greatly improves urban air quality.",
-                    "collocations": [
-                      {
-                        "en": "eco-friendly mode of transportation",
-                        "vi": "phương tiện giao thông thân thiện môi trường"
-                      },
-                      {
-                        "en": "combat air pollution",
-                        "vi": "chống lại ô nhiễm không khí"
-                      },
-                      {
-                        "en": "transport dozens of passengers",
-                        "vi": "vận chuyển hàng chục hành khách"
-                      },
-                      {
-                        "en": "private cars",
-                        "vi": "ô tô cá nhân"
-                      },
-                      {
-                        "en": "substantial decrease",
-                        "vi": "sự sụt giảm đáng kể"
-                      },
-                      {
-                        "en": "greenhouse gas emissions",
-                        "vi": "khí thải nhà kính"
-                      },
-                      {
-                        "en": "harmful exhaust fumes",
-                        "vi": "khói xả độc hại"
-                      },
-                      {
-                        "en": "greatly improves",
-                        "vi": "cải thiện đáng kể"
-                      },
-                      {
-                        "en": "urban air quality",
-                        "vi": "chất lượng không khí đô thị"
-                      }
-                    ],
+                    "title": "LÝ DO ĐỒNG Ý 01: GIẢM ÁP LỰC GIAO THÔNG VÀ NÂNG CAO HIỆU QUẢ DI CHUYỂN ĐÔ THỊ",
+                    "point_vi": "Xe buýt giúp giảm áp lực giao thông và nâng cao hiệu quả di chuyển trong đô thị.",
+                    "point_en": "Buses help ease traffic pressure and improve urban mobility.",
                     "point_collocations": [
                       {
-                        "en": "eco-friendly mode of transportation",
-                        "vi": "phương tiện giao thông thân thiện môi trường"
+                        "en": "ease traffic pressure",
+                        "vi": "giảm áp lực giao thông"
                       },
                       {
-                        "en": "combat air pollution",
-                        "vi": "chống lại ô nhiễm không khí"
+                        "en": "improve urban mobility",
+                        "vi": "nâng cao hiệu quả di chuyển trong đô thị"
                       }
                     ],
+                    "evidence_vi": "Một chiếc xe buýt có sức chứa lớn, cho phép nhiều hành khách di chuyển trên cùng một phương tiện thay vì sử dụng nhiều xe cá nhân. Khi xe buýt trở thành lựa chọn phổ biến, số lượng xe máy và ô tô cá nhân lưu thông trên đường có thể giảm đáng kể. Điều này giúp hạn chế tình trạng ùn tắc, đặc biệt tại các tuyến đường đông đúc và vào giờ cao điểm. Nhờ giao thông thông thoáng hơn, người dân có thể di chuyển thuận lợi và dành ít thời gian hơn cho việc đi lại.",
+                    "evidence_en": "A bus has a large passenger capacity, allowing many people to travel in one vehicle instead of using multiple private cars or motorbikes. When buses become a popular choice, the number of private motorbikes and cars on the roads can decrease significantly. This helps reduce traffic congestion, particularly on busy roads and during rush hours. With smoother traffic, people can travel more conveniently and spend less time commuting.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "transport dozens of passengers",
-                          "vi": "vận chuyển hàng chục hành khách"
+                          "en": "passenger capacity",
+                          "vi": "sức chứa hành khách"
                         },
                         {
-                          "en": "private cars",
-                          "vi": "ô tô cá nhân"
+                          "en": "allow someone to do something",
+                          "vi": "cho phép ai làm gì"
+                        },
+                        {
+                          "en": "multiple private vehicles",
+                          "vi": "nhiều phương tiện cá nhân"
+                        },
+                        {
+                          "en": "instead of",
+                          "vi": "thay vì"
                         }
                       ],
                       [
                         {
-                          "en": "substantial decrease",
-                          "vi": "sự sụt giảm đáng kể"
+                          "en": "a popular choice",
+                          "vi": "lựa chọn phổ biến"
                         },
                         {
-                          "en": "greenhouse gas emissions",
-                          "vi": "khí thải nhà kính"
+                          "en": "the number of",
+                          "vi": "số lượng"
                         },
                         {
-                          "en": "harmful exhaust fumes",
-                          "vi": "khói xả độc hại"
+                          "en": "decrease significantly",
+                          "vi": "giảm đáng kể"
+                        },
+                        {
+                          "en": "private vehicles",
+                          "vi": "phương tiện cá nhân"
                         }
                       ],
                       [
                         {
-                          "en": "greatly improves",
-                          "vi": "cải thiện đáng kể"
+                          "en": "reduce traffic congestion",
+                          "vi": "giảm ùn tắc giao thông"
                         },
                         {
-                          "en": "urban air quality",
-                          "vi": "chất lượng không khí đô thị"
+                          "en": "particularly",
+                          "vi": "đặc biệt"
+                        },
+                        {
+                          "en": "busy roads",
+                          "vi": "những tuyến đường đông đúc"
+                        },
+                        {
+                          "en": "rush hours",
+                          "vi": "giờ cao điểm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "smoother traffic",
+                          "vi": "giao thông thông thoáng hơn"
+                        },
+                        {
+                          "en": "travel conveniently",
+                          "vi": "di chuyển thuận lợi"
+                        },
+                        {
+                          "en": "spend less time commuting",
+                          "vi": "dành ít thời gian hơn cho việc đi lại"
+                        },
+                        {
+                          "en": "commuting",
+                          "vi": "việc đi lại thường xuyên giữa nhà và nơi làm việc/học tập"
                         }
                       ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "ease traffic pressure",
+                        "vi": "giảm áp lực giao thông"
+                      },
+                      {
+                        "en": "improve urban mobility",
+                        "vi": "nâng cao hiệu quả di chuyển trong đô thị"
+                      },
+                      {
+                        "en": "passenger capacity",
+                        "vi": "sức chứa hành khách"
+                      },
+                      {
+                        "en": "allow someone to do something",
+                        "vi": "cho phép ai làm gì"
+                      },
+                      {
+                        "en": "multiple private vehicles",
+                        "vi": "nhiều phương tiện cá nhân"
+                      },
+                      {
+                        "en": "instead of",
+                        "vi": "thay vì"
+                      },
+                      {
+                        "en": "a popular choice",
+                        "vi": "lựa chọn phổ biến"
+                      },
+                      {
+                        "en": "the number of",
+                        "vi": "số lượng"
+                      },
+                      {
+                        "en": "decrease significantly",
+                        "vi": "giảm đáng kể"
+                      },
+                      {
+                        "en": "private vehicles",
+                        "vi": "phương tiện cá nhân"
+                      },
+                      {
+                        "en": "reduce traffic congestion",
+                        "vi": "giảm ùn tắc giao thông"
+                      },
+                      {
+                        "en": "particularly",
+                        "vi": "đặc biệt"
+                      },
+                      {
+                        "en": "busy roads",
+                        "vi": "những tuyến đường đông đúc"
+                      },
+                      {
+                        "en": "rush hours",
+                        "vi": "giờ cao điểm"
+                      },
+                      {
+                        "en": "smoother traffic",
+                        "vi": "giao thông thông thoáng hơn"
+                      },
+                      {
+                        "en": "travel conveniently",
+                        "vi": "di chuyển thuận lợi"
+                      },
+                      {
+                        "en": "spend less time commuting",
+                        "vi": "dành ít thời gian hơn cho việc đi lại"
+                      },
+                      {
+                        "en": "commuting",
+                        "vi": "việc đi lại thường xuyên giữa nhà và nơi làm việc/học tập"
+                      }
                     ]
                   },
                   {
-                    "point_vi": "Sử dụng xe buýt là một lựa chọn mang tính tiết kiệm chi phí cao cho việc đi lại hàng ngày.",
-                    "point_en": "Using buses is a highly cost-effective option for daily commuting.",
-                    "evidence_vi": "Giá vé phương tiện công cộng thường được chính phủ trợ giá rất nhiều, khiến chúng trở nên phải chăng. Bằng cách đi xe buýt, hành khách được giải phóng khỏi gánh nặng tài chính về nhiên liệu và bảo dưỡng xe. Do đó, họ có thể phân bổ nguồn lực của mình cho các nhu cầu thiết yếu khác.",
-                    "evidence_en": "Public transportation fares are often heavily subsidized by the government, and this makes them affordable. By taking buses, passengers are relieved from the financial burdens of fuel and vehicle maintenance. As a result, they can allocate their resources to other essential needs.",
-                    "collocations": [
-                      {
-                        "en": "cost-effective option",
-                        "vi": "lựa chọn tiết kiệm chi phí"
-                      },
-                      {
-                        "en": "daily commuting",
-                        "vi": "việc đi lại hằng ngày"
-                      },
-                      {
-                        "en": "public transportation fares",
-                        "vi": "giá vé phương tiện công cộng"
-                      },
-                      {
-                        "en": "heavily subsidized",
-                        "vi": "được trợ giá mạnh"
-                      },
-                      {
-                        "en": "financial burdens",
-                        "vi": "gánh nặng tài chính"
-                      },
-                      {
-                        "en": "vehicle maintenance",
-                        "vi": "bảo dưỡng xe"
-                      },
-                      {
-                        "en": "allocate their resources",
-                        "vi": "phân bổ nguồn lực"
-                      },
-                      {
-                        "en": "other essential needs",
-                        "vi": "các nhu cầu thiết yếu khác"
-                      }
-                    ],
+                    "title": "LÝ DO ĐỒNG Ý 02: GIẢM GÁNH NẶNG TÀI CHÍNH CHO NGƯỜI DÂN",
+                    "point_vi": "Xe buýt giúp giảm gánh nặng tài chính cho người dân.",
+                    "point_en": "Buses help reduce the financial burden on individuals and families.",
                     "point_collocations": [
                       {
-                        "en": "cost-effective option",
-                        "vi": "lựa chọn tiết kiệm chi phí"
+                        "en": "reduce the financial burden",
+                        "vi": "giảm gánh nặng tài chính"
                       },
                       {
-                        "en": "daily commuting",
-                        "vi": "việc đi lại hằng ngày"
+                        "en": "individuals and families",
+                        "vi": "cá nhân và gia đình"
                       }
                     ],
+                    "evidence_vi": "So với việc sở hữu và vận hành phương tiện cá nhân, sử dụng xe buýt thường đòi hỏi khoản chi phí đi lại thấp hơn. Hành khách không phải thường xuyên chi trả cho nhiên liệu, bảo dưỡng, sửa chữa và phí đỗ xe. Những khoản tiết kiệm này có thể giúp các gia đình phân bổ ngân sách cho những nhu cầu thiết yếu khác như giáo dục và chăm sóc sức khỏe. Điều này đặc biệt có ý nghĩa đối với sinh viên và người lao động có thu nhập thấp, vì chi phí đi lại ảnh hưởng trực tiếp đến ngân sách hằng tháng của họ.",
+                    "evidence_en": "Compared with owning and operating private vehicles, using buses usually involves lower transportation expenses. Passengers do not have to pay regularly for fuel, maintenance, repairs, and parking fees. These savings allow families to allocate their budgets to other essential needs, such as education and healthcare. This is particularly important for students and low-income workers because transportation costs directly affect their monthly budgets.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "public transportation fares",
-                          "vi": "giá vé phương tiện công cộng"
+                          "en": "compared with",
+                          "vi": "so với"
                         },
                         {
-                          "en": "heavily subsidized",
-                          "vi": "được trợ giá mạnh"
+                          "en": "own and operate",
+                          "vi": "sở hữu và vận hành"
+                        },
+                        {
+                          "en": "transportation expenses",
+                          "vi": "chi phí đi lại"
+                        },
+                        {
+                          "en": "involve lower costs",
+                          "vi": "có chi phí thấp hơn"
                         }
                       ],
                       [
                         {
-                          "en": "financial burdens",
-                          "vi": "gánh nặng tài chính"
+                          "en": "pay for",
+                          "vi": "chi trả cho"
                         },
                         {
-                          "en": "vehicle maintenance",
-                          "vi": "bảo dưỡng xe"
+                          "en": "fuel",
+                          "vi": "nhiên liệu"
+                        },
+                        {
+                          "en": "maintenance",
+                          "vi": "bảo dưỡng"
+                        },
+                        {
+                          "en": "repairs",
+                          "vi": "sửa chữa"
+                        },
+                        {
+                          "en": "parking fees",
+                          "vi": "phí đỗ xe"
                         }
                       ],
                       [
                         {
-                          "en": "allocate their resources",
-                          "vi": "phân bổ nguồn lực"
+                          "en": "savings",
+                          "vi": "khoản tiền tiết kiệm"
                         },
                         {
-                          "en": "other essential needs",
-                          "vi": "các nhu cầu thiết yếu khác"
+                          "en": "allocate a budget",
+                          "vi": "phân bổ ngân sách"
+                        },
+                        {
+                          "en": "essential needs",
+                          "vi": "nhu cầu thiết yếu"
+                        },
+                        {
+                          "en": "healthcare",
+                          "vi": "chăm sóc sức khỏe"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "low-income workers",
+                          "vi": "người lao động có thu nhập thấp"
+                        },
+                        {
+                          "en": "transportation costs",
+                          "vi": "chi phí đi lại"
+                        },
+                        {
+                          "en": "directly affect",
+                          "vi": "ảnh hưởng trực tiếp"
+                        },
+                        {
+                          "en": "monthly budgets",
+                          "vi": "ngân sách hằng tháng"
                         }
                       ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "reduce the financial burden",
+                        "vi": "giảm gánh nặng tài chính"
+                      },
+                      {
+                        "en": "individuals and families",
+                        "vi": "cá nhân và gia đình"
+                      },
+                      {
+                        "en": "compared with",
+                        "vi": "so với"
+                      },
+                      {
+                        "en": "own and operate",
+                        "vi": "sở hữu và vận hành"
+                      },
+                      {
+                        "en": "transportation expenses",
+                        "vi": "chi phí đi lại"
+                      },
+                      {
+                        "en": "involve lower costs",
+                        "vi": "có chi phí thấp hơn"
+                      },
+                      {
+                        "en": "pay for",
+                        "vi": "chi trả cho"
+                      },
+                      {
+                        "en": "fuel",
+                        "vi": "nhiên liệu"
+                      },
+                      {
+                        "en": "maintenance",
+                        "vi": "bảo dưỡng"
+                      },
+                      {
+                        "en": "repairs",
+                        "vi": "sửa chữa"
+                      },
+                      {
+                        "en": "parking fees",
+                        "vi": "phí đỗ xe"
+                      },
+                      {
+                        "en": "savings",
+                        "vi": "khoản tiền tiết kiệm"
+                      },
+                      {
+                        "en": "allocate a budget",
+                        "vi": "phân bổ ngân sách"
+                      },
+                      {
+                        "en": "essential needs",
+                        "vi": "nhu cầu thiết yếu"
+                      },
+                      {
+                        "en": "healthcare",
+                        "vi": "chăm sóc sức khỏe"
+                      },
+                      {
+                        "en": "low-income workers",
+                        "vi": "người lao động có thu nhập thấp"
+                      },
+                      {
+                        "en": "transportation costs",
+                        "vi": "chi phí đi lại"
+                      },
+                      {
+                        "en": "directly affect",
+                        "vi": "ảnh hưởng trực tiếp"
+                      },
+                      {
+                        "en": "monthly budgets",
+                        "vi": "ngân sách hằng tháng"
+                      }
                     ]
                   },
                   {
-                    "point_vi": "Việc thúc đẩy sử dụng xe buýt đóng một vai trò quan trọng trong việc làm giảm ùn tắc giao thông.",
-                    "point_en": "Promoting bus usage plays a crucial role in reducing traffic congestion.",
-                    "evidence_vi": "Sự sử dụng rộng rãi phương tiện công cộng giảm thiểu khối lượng giao thông cá nhân, ngăn chặn tình trạng kẹt xe cứng nhắc ở các trung tâm thành phố. Điều này dẫn đến luồng giao thông trôi chảy hơn và thời gian di chuyển ngắn hơn. Xét cho cùng, mạng lưới xe buýt nâng cao hiệu quả tổng thể của giao thông đô thị.",
-                    "evidence_en": "The widespread use of public transportation minimizes the volume of private traffic, and this prevents gridlock in city centers. This results in smoother traffic flow and shorter travel times. Ultimately, bus networks enhance the overall efficiency of urban transportation.",
-                    "collocations": [
-                      {
-                        "en": "plays a crucial role",
-                        "vi": "đóng vai trò quan trọng"
-                      },
-                      {
-                        "en": "reducing traffic congestion",
-                        "vi": "làm giảm ùn tắc giao thông"
-                      },
-                      {
-                        "en": "widespread use",
-                        "vi": "việc sử dụng rộng rãi"
-                      },
-                      {
-                        "en": "private traffic",
-                        "vi": "giao thông cá nhân"
-                      },
-                      {
-                        "en": "prevents gridlock",
-                        "vi": "ngăn chặn tình trạng kẹt cứng"
-                      },
-                      {
-                        "en": "smoother traffic flow",
-                        "vi": "luồng giao thông thông suốt hơn"
-                      },
-                      {
-                        "en": "shorter travel times",
-                        "vi": "thời gian di chuyển ngắn hơn"
-                      },
-                      {
-                        "en": "bus networks",
-                        "vi": "mạng lưới xe buýt"
-                      },
-                      {
-                        "en": "overall efficiency",
-                        "vi": "hiệu quả tổng thể"
-                      },
-                      {
-                        "en": "urban transportation",
-                        "vi": "giao thông đô thị"
-                      }
-                    ],
+                    "title": "LÝ DO ĐỒNG Ý 03: CẢI THIỆN CHẤT LƯỢNG MÔI TRƯỜNG VÀ SỨC KHỎE CỘNG ĐỒNG",
+                    "point_vi": "Phát triển hệ thống xe buýt góp phần cải thiện chất lượng môi trường và sức khỏe cộng đồng.",
+                    "point_en": "Developing bus services contributes to environmental protection and better public health.",
                     "point_collocations": [
                       {
-                        "en": "plays a crucial role",
-                        "vi": "đóng vai trò quan trọng"
+                        "en": "contribute to",
+                        "vi": "góp phần vào"
                       },
                       {
-                        "en": "reducing traffic congestion",
-                        "vi": "làm giảm ùn tắc giao thông"
+                        "en": "environmental protection",
+                        "vi": "bảo vệ môi trường"
+                      },
+                      {
+                        "en": "public health",
+                        "vi": "sức khỏe cộng đồng"
                       }
                     ],
+                    "evidence_vi": "Khi nhiều hành khách sử dụng chung một phương tiện, lượng nhiên liệu tiêu thụ và khí thải tính trên mỗi hành khách có thể giảm so với việc mỗi người sử dụng một phương tiện riêng. Việc giảm khí thải từ giao thông góp phần hạn chế ô nhiễm không khí tại các khu vực đô thị đông dân. Không khí sạch hơn có thể làm giảm mức độ tiếp xúc với các chất ô nhiễm và hạn chế những nguy cơ đối với hệ hô hấp. Vì vậy, ưu tiên giao thông công cộng như xe buýt có thể mang lại lợi ích lâu dài cho cả môi trường và sức khỏe cộng đồng.",
+                    "evidence_en": "When many passengers share one vehicle, fuel consumption and emissions per passenger can be lower than when everyone uses a separate vehicle. Reducing transport emissions helps limit air pollution in densely populated urban areas. Cleaner air can reduce people's exposure to pollutants and lower the risks to their respiratory systems. Therefore, prioritising public transportation such as buses can bring long-term benefits to both the environment and public health.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "widespread use",
-                          "vi": "việc sử dụng rộng rãi"
+                          "en": "share one vehicle",
+                          "vi": "cùng sử dụng một phương tiện"
                         },
                         {
-                          "en": "private traffic",
-                          "vi": "giao thông cá nhân"
+                          "en": "fuel consumption",
+                          "vi": "lượng nhiên liệu tiêu thụ"
                         },
                         {
-                          "en": "prevents gridlock",
-                          "vi": "ngăn chặn tình trạng kẹt cứng"
+                          "en": "emissions per passenger",
+                          "vi": "lượng khí thải tính trên mỗi hành khách"
+                        },
+                        {
+                          "en": "separate vehicle",
+                          "vi": "phương tiện riêng"
                         }
                       ],
                       [
                         {
-                          "en": "smoother traffic flow",
-                          "vi": "luồng giao thông thông suốt hơn"
+                          "en": "transport emissions",
+                          "vi": "khí thải từ giao thông"
                         },
                         {
-                          "en": "shorter travel times",
-                          "vi": "thời gian di chuyển ngắn hơn"
+                          "en": "limit air pollution",
+                          "vi": "hạn chế ô nhiễm không khí"
+                        },
+                        {
+                          "en": "densely populated",
+                          "vi": "có mật độ dân số cao"
+                        },
+                        {
+                          "en": "urban areas",
+                          "vi": "khu vực đô thị"
                         }
                       ],
                       [
                         {
-                          "en": "bus networks",
-                          "vi": "mạng lưới xe buýt"
+                          "en": "exposure to",
+                          "vi": "sự tiếp xúc với"
                         },
                         {
-                          "en": "overall efficiency",
-                          "vi": "hiệu quả tổng thể"
+                          "en": "pollutants",
+                          "vi": "các chất gây ô nhiễm"
                         },
                         {
-                          "en": "urban transportation",
-                          "vi": "giao thông đô thị"
+                          "en": "lower the risks",
+                          "vi": "giảm nguy cơ"
+                        },
+                        {
+                          "en": "respiratory system",
+                          "vi": "hệ hô hấp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "prioritise",
+                          "vi": "ưu tiên"
+                        },
+                        {
+                          "en": "public transportation",
+                          "vi": "giao thông công cộng"
+                        },
+                        {
+                          "en": "long-term benefits",
+                          "vi": "lợi ích lâu dài"
+                        },
+                        {
+                          "en": "public health",
+                          "vi": "sức khỏe cộng đồng"
                         }
                       ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "contribute to",
+                        "vi": "góp phần vào"
+                      },
+                      {
+                        "en": "environmental protection",
+                        "vi": "bảo vệ môi trường"
+                      },
+                      {
+                        "en": "public health",
+                        "vi": "sức khỏe cộng đồng"
+                      },
+                      {
+                        "en": "share one vehicle",
+                        "vi": "cùng sử dụng một phương tiện"
+                      },
+                      {
+                        "en": "fuel consumption",
+                        "vi": "lượng nhiên liệu tiêu thụ"
+                      },
+                      {
+                        "en": "emissions per passenger",
+                        "vi": "lượng khí thải tính trên mỗi hành khách"
+                      },
+                      {
+                        "en": "separate vehicle",
+                        "vi": "phương tiện riêng"
+                      },
+                      {
+                        "en": "transport emissions",
+                        "vi": "khí thải từ giao thông"
+                      },
+                      {
+                        "en": "limit air pollution",
+                        "vi": "hạn chế ô nhiễm không khí"
+                      },
+                      {
+                        "en": "densely populated",
+                        "vi": "có mật độ dân số cao"
+                      },
+                      {
+                        "en": "urban areas",
+                        "vi": "khu vực đô thị"
+                      },
+                      {
+                        "en": "exposure to",
+                        "vi": "sự tiếp xúc với"
+                      },
+                      {
+                        "en": "pollutants",
+                        "vi": "các chất gây ô nhiễm"
+                      },
+                      {
+                        "en": "lower the risks",
+                        "vi": "giảm nguy cơ"
+                      },
+                      {
+                        "en": "respiratory system",
+                        "vi": "hệ hô hấp"
+                      },
+                      {
+                        "en": "prioritise",
+                        "vi": "ưu tiên"
+                      },
+                      {
+                        "en": "public transportation",
+                        "vi": "giao thông công cộng"
+                      },
+                      {
+                        "en": "long-term benefits",
+                        "vi": "lợi ích lâu dài"
+                      },
+                      {
+                        "en": "public health",
+                        "vi": "sức khỏe cộng đồng"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: TĂNG KHẢ NĂNG TIẾP CẬN GIAO THÔNG CHO NHIỀU NHÓM NGƯỜI",
+                    "point_vi": "Xe buýt giúp tăng khả năng tiếp cận giao thông cho nhiều nhóm người trong xã hội.",
+                    "point_en": "Buses improve transportation access for different groups in society.",
+                    "point_collocations": [
+                      {
+                        "en": "improve transportation access",
+                        "vi": "tăng khả năng tiếp cận giao thông"
+                      },
+                      {
+                        "en": "different groups in society",
+                        "vi": "nhiều nhóm người trong xã hội"
+                      }
+                    ],
+                    "evidence_vi": "Không phải ai cũng đủ khả năng tài chính để sở hữu ô tô hoặc xe máy, đặc biệt là sinh viên và những người có thu nhập thấp. Một mạng lưới xe buýt rộng khắp có thể kết nối khu dân cư với trường học, bệnh viện, khu công nghiệp và các trung tâm thương mại. Điều này giúp những người không có phương tiện cá nhân tiếp cận các dịch vụ thiết yếu và có thêm cơ hội học tập, làm việc. Một hệ thống xe buýt dễ tiếp cận cũng góp phần xây dựng môi trường giao thông công bằng và hòa nhập hơn.",
+                    "evidence_en": "Not everyone can afford to own a car or motorbike, particularly students and people on low incomes. A well-developed bus network can connect residential areas with schools, hospitals, industrial zones, and shopping centres. This enables people without private vehicles to access essential services and gain better educational and employment opportunities. An accessible bus system also helps create a more equitable and inclusive transportation environment.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "afford to do something",
+                          "vi": "có đủ khả năng tài chính để làm gì"
+                        },
+                        {
+                          "en": "own a vehicle",
+                          "vi": "sở hữu phương tiện"
+                        },
+                        {
+                          "en": "particularly",
+                          "vi": "đặc biệt"
+                        },
+                        {
+                          "en": "people on low incomes",
+                          "vi": "người có thu nhập thấp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "a well-developed bus network",
+                          "vi": "mạng lưới xe buýt phát triển tốt"
+                        },
+                        {
+                          "en": "connect A with B",
+                          "vi": "kết nối A với B"
+                        },
+                        {
+                          "en": "residential areas",
+                          "vi": "khu dân cư"
+                        },
+                        {
+                          "en": "industrial zones",
+                          "vi": "khu công nghiệp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "enable someone to do something",
+                          "vi": "tạo điều kiện cho ai làm gì"
+                        },
+                        {
+                          "en": "access essential services",
+                          "vi": "tiếp cận các dịch vụ thiết yếu"
+                        },
+                        {
+                          "en": "educational opportunities",
+                          "vi": "cơ hội học tập"
+                        },
+                        {
+                          "en": "employment opportunities",
+                          "vi": "cơ hội việc làm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "accessible",
+                          "vi": "dễ tiếp cận"
+                        },
+                        {
+                          "en": "equitable",
+                          "vi": "công bằng"
+                        },
+                        {
+                          "en": "inclusive",
+                          "vi": "mang tính hòa nhập"
+                        },
+                        {
+                          "en": "transportation environment",
+                          "vi": "môi trường giao thông"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "improve transportation access",
+                        "vi": "tăng khả năng tiếp cận giao thông"
+                      },
+                      {
+                        "en": "different groups in society",
+                        "vi": "nhiều nhóm người trong xã hội"
+                      },
+                      {
+                        "en": "afford to do something",
+                        "vi": "có đủ khả năng tài chính để làm gì"
+                      },
+                      {
+                        "en": "own a vehicle",
+                        "vi": "sở hữu phương tiện"
+                      },
+                      {
+                        "en": "particularly",
+                        "vi": "đặc biệt"
+                      },
+                      {
+                        "en": "people on low incomes",
+                        "vi": "người có thu nhập thấp"
+                      },
+                      {
+                        "en": "a well-developed bus network",
+                        "vi": "mạng lưới xe buýt phát triển tốt"
+                      },
+                      {
+                        "en": "connect A with B",
+                        "vi": "kết nối A với B"
+                      },
+                      {
+                        "en": "residential areas",
+                        "vi": "khu dân cư"
+                      },
+                      {
+                        "en": "industrial zones",
+                        "vi": "khu công nghiệp"
+                      },
+                      {
+                        "en": "enable someone to do something",
+                        "vi": "tạo điều kiện cho ai làm gì"
+                      },
+                      {
+                        "en": "access essential services",
+                        "vi": "tiếp cận các dịch vụ thiết yếu"
+                      },
+                      {
+                        "en": "educational opportunities",
+                        "vi": "cơ hội học tập"
+                      },
+                      {
+                        "en": "employment opportunities",
+                        "vi": "cơ hội việc làm"
+                      },
+                      {
+                        "en": "accessible",
+                        "vi": "dễ tiếp cận"
+                      },
+                      {
+                        "en": "equitable",
+                        "vi": "công bằng"
+                      },
+                      {
+                        "en": "inclusive",
+                        "vi": "mang tính hòa nhập"
+                      },
+                      {
+                        "en": "transportation environment",
+                        "vi": "môi trường giao thông"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: NỀN TẢNG CHO HỆ THỐNG GIAO THÔNG ĐÔ THỊ BỀN VỮNG",
+                    "point_vi": "Xe buýt có thể trở thành nền tảng cho một hệ thống giao thông đô thị bền vững.",
+                    "point_en": "Buses can serve as the foundation of a sustainable urban transportation system.",
+                    "point_collocations": [
+                      {
+                        "en": "serve as the foundation",
+                        "vi": "trở thành nền tảng"
+                      },
+                      {
+                        "en": "sustainable urban transportation system",
+                        "vi": "hệ thống giao thông đô thị bền vững"
+                      }
+                    ],
+                    "evidence_vi": "Chính quyền có thể mở rộng mạng lưới xe buýt và kết nối các tuyến với những phương tiện công cộng khác như tàu điện và xe buýt nhanh. Sự kết nối này giúp hành khách dễ dàng chuyển tuyến và tiếp cận nhiều khu vực khác nhau trong thành phố. Khi dịch vụ xe buýt đáng tin cậy và thuận tiện, nhiều người có thể giảm sự phụ thuộc vào phương tiện cá nhân. Về lâu dài, điều này giúp các thành phố sử dụng không gian đường bộ hiệu quả hơn và phát triển theo hướng bền vững.",
+                    "evidence_en": "Governments can expand bus networks and connect their routes with other forms of public transportation, such as metro systems and rapid buses. This integration allows passengers to transfer between services easily and reach different parts of the city. When bus services are reliable and convenient, more people may become less dependent on private vehicles. In the long term, this helps cities use road space more efficiently and develop in a more sustainable way.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "expand bus networks",
+                          "vi": "mở rộng mạng lưới xe buýt"
+                        },
+                        {
+                          "en": "connect routes",
+                          "vi": "kết nối các tuyến đường"
+                        },
+                        {
+                          "en": "forms of public transportation",
+                          "vi": "các loại hình giao thông công cộng"
+                        },
+                        {
+                          "en": "metro systems",
+                          "vi": "hệ thống tàu điện đô thị"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "integration",
+                          "vi": "sự kết nối, tích hợp"
+                        },
+                        {
+                          "en": "transfer between services",
+                          "vi": "chuyển đổi giữa các phương tiện/dịch vụ"
+                        },
+                        {
+                          "en": "reach different parts of the city",
+                          "vi": "đến các khu vực khác nhau trong thành phố"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "reliable",
+                          "vi": "đáng tin cậy"
+                        },
+                        {
+                          "en": "convenient",
+                          "vi": "thuận tiện"
+                        },
+                        {
+                          "en": "reduce dependence on",
+                          "vi": "giảm sự phụ thuộc vào"
+                        },
+                        {
+                          "en": "private vehicles",
+                          "vi": "phương tiện cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "in the long term",
+                          "vi": "về lâu dài"
+                        },
+                        {
+                          "en": "road space",
+                          "vi": "không gian đường bộ"
+                        },
+                        {
+                          "en": "efficiently",
+                          "vi": "một cách hiệu quả"
+                        },
+                        {
+                          "en": "sustainable development",
+                          "vi": "sự phát triển bền vững"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "serve as the foundation",
+                        "vi": "trở thành nền tảng"
+                      },
+                      {
+                        "en": "sustainable urban transportation system",
+                        "vi": "hệ thống giao thông đô thị bền vững"
+                      },
+                      {
+                        "en": "expand bus networks",
+                        "vi": "mở rộng mạng lưới xe buýt"
+                      },
+                      {
+                        "en": "connect routes",
+                        "vi": "kết nối các tuyến đường"
+                      },
+                      {
+                        "en": "forms of public transportation",
+                        "vi": "các loại hình giao thông công cộng"
+                      },
+                      {
+                        "en": "metro systems",
+                        "vi": "hệ thống tàu điện đô thị"
+                      },
+                      {
+                        "en": "integration",
+                        "vi": "sự kết nối, tích hợp"
+                      },
+                      {
+                        "en": "transfer between services",
+                        "vi": "chuyển đổi giữa các phương tiện/dịch vụ"
+                      },
+                      {
+                        "en": "reach different parts of the city",
+                        "vi": "đến các khu vực khác nhau trong thành phố"
+                      },
+                      {
+                        "en": "reliable",
+                        "vi": "đáng tin cậy"
+                      },
+                      {
+                        "en": "convenient",
+                        "vi": "thuận tiện"
+                      },
+                      {
+                        "en": "reduce dependence on",
+                        "vi": "giảm sự phụ thuộc vào"
+                      },
+                      {
+                        "en": "private vehicles",
+                        "vi": "phương tiện cá nhân"
+                      },
+                      {
+                        "en": "in the long term",
+                        "vi": "về lâu dài"
+                      },
+                      {
+                        "en": "road space",
+                        "vi": "không gian đường bộ"
+                      },
+                      {
+                        "en": "efficiently",
+                        "vi": "một cách hiệu quả"
+                      },
+                      {
+                        "en": "sustainable development",
+                        "vi": "sự phát triển bền vững"
+                      }
                     ]
                   }
-                ]
+                ],
+                "drawbacks": []
               },
               "vocab": [
                 {
@@ -345090,441 +346474,489 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 01: TỐN THỜI GIAN CHỜ ĐỢI VÀ KHÔNG CHỦ ĐỘNG LỊCH TRÌNH",
-                    "point_vi": "Đi xe buýt thường mất nhiều thời gian chờ đợi và không linh hoạt cho người có lịch trình bận rộn.",
-                    "point_en": "Taking the bus often involves long waiting times and is not flexible for busy schedules.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: KHÔNG THUẬN TIỆN CHO NGƯỜI SỐNG XA TRUNG TÂM",
+                    "point_vi": "Xe buýt không thuận tiện đối với những người sống ở khu vực xa trung tâm.",
+                    "point_en": "Buses are not convenient for people living far from city centres.",
                     "point_collocations": [
                       {
-                        "en": "long waiting times",
-                        "vi": "thời gian chờ đợi lâu"
+                        "en": "not convenient for",
+                        "vi": "không thuận tiện đối với"
                       },
                       {
-                        "en": "busy schedules",
-                        "vi": "lịch trình bận rộn"
+                        "en": "far from city centres",
+                        "vi": "xa trung tâm thành phố"
                       }
                     ],
-                    "evidence_vi": "Hành khách phải đi bộ ra trạm, chờ xe đến và dừng lại ở rất nhiều điểm đón trả dọc đường. Nếu bị kẹt xe, xe buýt thường đến trễ khiến học sinh và nhân viên dễ bị muộn giờ học hoặc giờ làm. So với xe máy hay ô tô riêng, việc di chuyển bằng xe buýt khó đáp ứng các chuyến đi gấp hoặc nhiều điểm dừng.",
-                    "evidence_en": "Passengers have to walk to bus stops, wait for the bus, and stop at many stations along the way. When traffic is heavy, buses often arrive late, so students and workers arrive late for class or work. Compared to motorbikes or cars, buses cannot easily handle urgent trips or multiple stops.",
+                    "evidence_vi": "Một số khu vực ngoại ô hoặc nông thôn có rất ít tuyến xe buýt. Người dân có thể phải đi bộ một quãng đường dài để đến trạm xe buýt gần nhất. Vì vậy, xe máy hoặc ô tô cá nhân có thể là lựa chọn thuận tiện hơn đối với họ.",
+                    "evidence_en": "Some suburban or rural areas have very few bus routes. People may have to walk a long distance to reach the nearest bus stop. Therefore, private motorbikes or cars may be more convenient choices for them.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "bus stops",
-                          "vi": "trạm xe buýt"
+                          "en": "suburban areas",
+                          "vi": "khu vực ngoại ô"
                         },
                         {
-                          "en": "along the way",
-                          "vi": "dọc đường"
+                          "en": "rural areas",
+                          "vi": "khu vực nông thôn"
+                        },
+                        {
+                          "en": "bus routes",
+                          "vi": "tuyến xe buýt"
+                        },
+                        {
+                          "en": "very few",
+                          "vi": "rất ít"
                         }
                       ],
                       [
                         {
-                          "en": "arrive late",
-                          "vi": "đến trễ"
+                          "en": "walk a long distance",
+                          "vi": "đi bộ một quãng đường dài"
                         },
                         {
-                          "en": "late for class or work",
-                          "vi": "muộn giờ học hoặc giờ làm"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "urgent trips",
-                          "vi": "chuyến đi gấp"
+                          "en": "reach",
+                          "vi": "đến"
                         },
                         {
-                          "en": "multiple stops",
-                          "vi": "nhiều điểm dừng"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "long waiting times",
-                        "vi": "thời gian chờ đợi lâu"
-                      },
-                      {
-                        "en": "busy schedules",
-                        "vi": "lịch trình bận rộn"
-                      },
-                      {
-                        "en": "bus stops",
-                        "vi": "trạm xe buýt"
-                      },
-                      {
-                        "en": "along the way",
-                        "vi": "dọc đường"
-                      },
-                      {
-                        "en": "arrive late",
-                        "vi": "đến trễ"
-                      },
-                      {
-                        "en": "late for class or work",
-                        "vi": "muộn giờ học hoặc giờ làm"
-                      },
-                      {
-                        "en": "urgent trips",
-                        "vi": "chuyến đi gấp"
-                      },
-                      {
-                        "en": "multiple stops",
-                        "vi": "nhiều điểm dừng"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO PHẢN ĐỐI 02: XE THƯỜNG ĐÔNG ĐÚC VÀ GÂY KHÓ CHỊU VÀO GIỜ CAO ĐIỂM",
-                    "point_vi": "Xe buýt thường quá tải vào giờ cao điểm, mang lại trải nghiệm khá mệt mỏi cho hành khách.",
-                    "point_en": "Buses are often overcrowded during peak hours, so passengers feel uncomfortable.",
-                    "point_collocations": [
-                      {
-                        "en": "overcrowded",
-                        "vi": "quá tải / đông đúc"
-                      },
-                      {
-                        "en": "peak hours",
-                        "vi": "giờ cao điểm"
-                      }
-                    ],
-                    "evidence_vi": "Vào buổi sáng và chiều tan tầm, nhiều hành khách phải đứng chen chúc suốt quãng đường dài vì hết chỗ ngồi. Không gian chật chội, ồn ào còn làm tăng nguy cơ móc túi và khiến người lớn tuổi hay phụ nữ mang thai mệt mỏi. Chính sự bất tiện này khiến nhiều người vẫn thích sử dụng phương tiện cá nhân hơn.",
-                    "evidence_en": "In the morning and evening rush, many riders have to stand tightly together for a long ride without seats. Crowded spaces also raise the risk of pickpocketing and make elderly people or pregnant women feel exhausted. This discomfort explains why many people still prefer using their own vehicles.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "evening rush",
-                          "vi": "giờ tan tầm buổi chiều"
-                        },
-                        {
-                          "en": "without seats",
-                          "vi": "không có chỗ ngồi"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "risk of pickpocketing",
-                          "vi": "nguy cơ móc túi"
-                        },
-                        {
-                          "en": "feel exhausted",
-                          "vi": "cảm thấy kiệt sức"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "this discomfort",
-                          "vi": "sự bất tiện này"
-                        },
-                        {
-                          "en": "own vehicles",
-                          "vi": "phương tiện cá nhân"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "overcrowded",
-                        "vi": "quá tải / đông đúc"
-                      },
-                      {
-                        "en": "peak hours",
-                        "vi": "giờ cao điểm"
-                      },
-                      {
-                        "en": "evening rush",
-                        "vi": "giờ tan tầm buổi chiều"
-                      },
-                      {
-                        "en": "without seats",
-                        "vi": "không có chỗ ngồi"
-                      },
-                      {
-                        "en": "risk of pickpocketing",
-                        "vi": "nguy cơ móc túi"
-                      },
-                      {
-                        "en": "feel exhausted",
-                        "vi": "cảm thấy kiệt sức"
-                      },
-                      {
-                        "en": "this discomfort",
-                        "vi": "sự bất tiện này"
-                      },
-                      {
-                        "en": "own vehicles",
-                        "vi": "phương tiện cá nhân"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO PHẢN ĐỐI 03: MẠNG LƯỚI TUYẾN XE CHƯA PHỦ KÍN CÁC KHU VỰC NHỎ HOẶC NGOẠI Ô",
-                    "point_vi": "Xe buýt không thể đi vào các con hẻm nhỏ hoặc vùng ngoại ô xa trung tâm.",
-                    "point_en": "Buses cannot reach narrow alleys or suburban areas far from the city center.",
-                    "point_collocations": [
-                      {
-                        "en": "narrow alleys",
-                        "vi": "con hẻm nhỏ"
-                      },
-                      {
-                        "en": "suburban areas",
-                        "vi": "khu vực ngoại ô"
-                      }
-                    ],
-                    "evidence_vi": "Ở nhiều thành phố, người dân sống sâu trong ngõ nhỏ nên phải đi bộ rất xa mới tới trạm xe buýt gần nhất. Các vùng nông thôn hoặc khu công nghiệp mới thường có rất ít tuyến xe và tần suất chạy khá thưa. Vì vậy, chọn xe buýt làm phương tiện chính sẽ gây nhiều bất tiện cho người dân sống ngoài khu trung tâm.",
-                    "evidence_en": "In many cities, residents live deep inside small alleys and have to walk a long way to the nearest bus stop. Rural areas or new industrial zones often have very few bus lines and infrequent schedules. Therefore, making buses the main transport would be inconvenient for people living outside the center.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "small alleys",
-                          "vi": "ngõ nhỏ"
-                        },
-                        {
-                          "en": "nearest bus stop",
+                          "en": "the nearest bus stop",
                           "vi": "trạm xe buýt gần nhất"
                         }
                       ],
                       [
                         {
-                          "en": "bus lines",
-                          "vi": "tuyến xe buýt"
+                          "en": "private motorbikes",
+                          "vi": "xe máy cá nhân"
                         },
                         {
-                          "en": "infrequent schedules",
-                          "vi": "lịch chạy thưa"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "outside the center",
-                          "vi": "ngoài khu trung tâm"
-                        },
-                        {
-                          "en": "inconvenient",
-                          "vi": "bất tiện"
+                          "en": "convenient choices",
+                          "vi": "lựa chọn thuận tiện"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "narrow alleys",
-                        "vi": "con hẻm nhỏ"
+                        "en": "not convenient for",
+                        "vi": "không thuận tiện đối với"
+                      },
+                      {
+                        "en": "far from city centres",
+                        "vi": "xa trung tâm thành phố"
                       },
                       {
                         "en": "suburban areas",
                         "vi": "khu vực ngoại ô"
                       },
                       {
-                        "en": "small alleys",
-                        "vi": "ngõ nhỏ"
+                        "en": "rural areas",
+                        "vi": "khu vực nông thôn"
                       },
                       {
-                        "en": "nearest bus stop",
-                        "vi": "trạm xe buýt gần nhất"
-                      },
-                      {
-                        "en": "bus lines",
+                        "en": "bus routes",
                         "vi": "tuyến xe buýt"
                       },
                       {
-                        "en": "infrequent schedules",
-                        "vi": "lịch chạy thưa"
+                        "en": "very few",
+                        "vi": "rất ít"
                       },
                       {
-                        "en": "outside the center",
-                        "vi": "ngoài khu trung tâm"
+                        "en": "walk a long distance",
+                        "vi": "đi bộ một quãng đường dài"
+                      },
+                      {
+                        "en": "reach",
+                        "vi": "đến"
+                      },
+                      {
+                        "en": "the nearest bus stop",
+                        "vi": "trạm xe buýt gần nhất"
+                      },
+                      {
+                        "en": "private motorbikes",
+                        "vi": "xe máy cá nhân"
+                      },
+                      {
+                        "en": "convenient choices",
+                        "vi": "lựa chọn thuận tiện"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: KHIẾN HÀNH KHÁCH MẤT NHIỀU THỜI GIAN DI CHUYỂN",
+                    "point_vi": "Xe buýt có thể khiến hành khách mất nhiều thời gian di chuyển.",
+                    "point_en": "Buses may take passengers a long time to travel.",
+                    "point_collocations": [
+                      {
+                        "en": "take a long time to travel",
+                        "vi": "mất nhiều thời gian để di chuyển"
+                      }
+                    ],
+                    "evidence_vi": "Xe buýt thường phải dừng tại nhiều trạm để đón và trả khách. Hành khách có thể phải chờ xe khá lâu, đặc biệt vào những thời điểm xe chạy không thường xuyên. Điều này gây bất tiện cho những người có lịch trình bận rộn.",
+                    "evidence_en": "Buses often stop at many stations to pick up and drop off passengers. Passengers may have to wait a long time, especially when buses do not run frequently. This is inconvenient for people with busy schedules.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "stop at stations",
+                          "vi": "dừng tại các trạm"
+                        },
+                        {
+                          "en": "pick up passengers",
+                          "vi": "đón khách"
+                        },
+                        {
+                          "en": "drop off passengers",
+                          "vi": "trả khách"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "wait a long time",
+                          "vi": "chờ đợi lâu"
+                        },
+                        {
+                          "en": "especially",
+                          "vi": "đặc biệt"
+                        },
+                        {
+                          "en": "run frequently",
+                          "vi": "hoạt động thường xuyên"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "inconvenient",
+                          "vi": "bất tiện"
+                        },
+                        {
+                          "en": "busy schedules",
+                          "vi": "lịch trình bận rộn"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "take a long time to travel",
+                        "vi": "mất nhiều thời gian để di chuyển"
+                      },
+                      {
+                        "en": "stop at stations",
+                        "vi": "dừng tại các trạm"
+                      },
+                      {
+                        "en": "pick up passengers",
+                        "vi": "đón khách"
+                      },
+                      {
+                        "en": "drop off passengers",
+                        "vi": "trả khách"
+                      },
+                      {
+                        "en": "wait a long time",
+                        "vi": "chờ đợi lâu"
+                      },
+                      {
+                        "en": "especially",
+                        "vi": "đặc biệt"
+                      },
+                      {
+                        "en": "run frequently",
+                        "vi": "hoạt động thường xuyên"
                       },
                       {
                         "en": "inconvenient",
                         "vi": "bất tiện"
+                      },
+                      {
+                        "en": "busy schedules",
+                        "vi": "lịch trình bận rộn"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 04: BẤT TIỆN KHI CHỞ ĐỒ ĐẠC NẶNG HOẶC ĐI CÙNG GIA ĐÌNH",
-                    "point_vi": "Xe buýt không phù hợp khi mọi người cần mang theo hành lý cồng kềnh hoặc đưa đón con nhỏ.",
-                    "point_en": "Buses are not suitable when people need to carry heavy luggage or travel with young children.",
+                    "title": "LÝ DO PHẢN ĐỐI 03: QUÁ ĐÔNG VÀ KHÔNG THOẢI MÁI VÀO GIỜ CAO ĐIỂM",
+                    "point_vi": "Xe buýt có thể quá đông và không thoải mái vào giờ cao điểm.",
+                    "point_en": "Buses can be crowded and uncomfortable during rush hours.",
                     "point_collocations": [
                       {
-                        "en": "carry heavy luggage",
-                        "vi": "mang theo hành lý nặng"
+                        "en": "crowded and uncomfortable",
+                        "vi": "đông đúc và không thoải mái"
                       },
                       {
-                        "en": "young children",
-                        "vi": "trẻ nhỏ"
+                        "en": "during rush hours",
+                        "vi": "vào giờ cao điểm"
                       }
                     ],
-                    "evidence_vi": "Khi đi chợ mua nhiều thực phẩm hoặc chở hàng hóa công việc, việc xách đồ lên xuống xe buýt rất vất vả. Các gia đình có trẻ nhỏ hoặc người già ốm yếu cũng cần phương tiện riêng để di chuyển nhanh và thoải mái hơn. Do đó, xe buýt chỉ nên là một lựa chọn hỗ trợ chứ không thể thay thế hoàn toàn mọi loại xe khác.",
-                    "evidence_en": "When buying a lot of groceries or carrying work supplies, getting on and off a bus is very difficult. Families with young kids or sick elders also need private transport to move faster and more comfortably. Thus, buses should only be one helpful option rather than replacing all other vehicles.",
+                    "evidence_vi": "Nhiều người phải đứng trong xe vì không có đủ chỗ ngồi. Hành khách có thể cảm thấy mệt mỏi khi phải di chuyển trong một không gian đông người. Điều này có thể khiến một số người không muốn sử dụng xe buýt thường xuyên.",
+                    "evidence_en": "Many people have to stand on buses because there are not enough seats. Passengers may feel tired when travelling in a crowded space. This may make some people unwilling to use buses regularly.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "buying a lot of groceries",
-                          "vi": "mua nhiều thực phẩm"
+                          "en": "stand",
+                          "vi": "đứng"
                         },
                         {
-                          "en": "carrying work supplies",
-                          "vi": "mang theo đồ dùng công việc"
+                          "en": "enough seats",
+                          "vi": "đủ chỗ ngồi"
                         },
                         {
-                          "en": "getting on and off",
-                          "vi": "lên xuống xe"
+                          "en": "crowded",
+                          "vi": "đông đúc"
                         }
                       ],
                       [
                         {
-                          "en": "sick elders",
-                          "vi": "người già ốm yếu"
+                          "en": "feel tired",
+                          "vi": "cảm thấy mệt mỏi"
                         },
                         {
-                          "en": "private transport",
+                          "en": "crowded space",
+                          "vi": "không gian đông người"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "make someone unwilling to",
+                          "vi": "khiến ai không muốn"
+                        },
+                        {
+                          "en": "regularly",
+                          "vi": "thường xuyên"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "crowded and uncomfortable",
+                        "vi": "đông đúc và không thoải mái"
+                      },
+                      {
+                        "en": "during rush hours",
+                        "vi": "vào giờ cao điểm"
+                      },
+                      {
+                        "en": "stand",
+                        "vi": "đứng"
+                      },
+                      {
+                        "en": "enough seats",
+                        "vi": "đủ chỗ ngồi"
+                      },
+                      {
+                        "en": "crowded",
+                        "vi": "đông đúc"
+                      },
+                      {
+                        "en": "feel tired",
+                        "vi": "cảm thấy mệt mỏi"
+                      },
+                      {
+                        "en": "crowded space",
+                        "vi": "không gian đông người"
+                      },
+                      {
+                        "en": "make someone unwilling to",
+                        "vi": "khiến ai không muốn"
+                      },
+                      {
+                        "en": "regularly",
+                        "vi": "thường xuyên"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 04: KHÔNG ĐÁP ỨNG TỐT MỌI NHU CẦU DI CHUYỂN CÁ NHÂN",
+                    "point_vi": "Xe buýt không đáp ứng tốt mọi nhu cầu di chuyển cá nhân.",
+                    "point_en": "Buses cannot meet all personal transportation needs.",
+                    "point_collocations": [
+                      {
+                        "en": "meet transportation needs",
+                        "vi": "đáp ứng nhu cầu di chuyển"
+                      },
+                      {
+                        "en": "personal transportation needs",
+                        "vi": "nhu cầu di chuyển cá nhân"
+                      }
+                    ],
+                    "evidence_vi": "Một số người cần phương tiện riêng để đưa đón con cái hoặc chở nhiều đồ đạc. Những người làm việc vào ban đêm có thể không có xe buýt phù hợp để về nhà. Vì vậy, phương tiện cá nhân vẫn cần thiết đối với một số nhóm người.",
+                    "evidence_en": "Some people need private vehicles to take their children to school or carry many things. People who work at night may not have suitable buses to get home. Therefore, private vehicles are still necessary for some groups of people.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "private vehicles",
                           "vi": "phương tiện cá nhân"
                         },
                         {
-                          "en": "move faster",
-                          "vi": "di chuyển nhanh hơn"
+                          "en": "take children to school",
+                          "vi": "đưa con đi học"
+                        },
+                        {
+                          "en": "carry things",
+                          "vi": "chở đồ đạc"
                         }
                       ],
                       [
                         {
-                          "en": "helpful option",
-                          "vi": "lựa chọn hữu ích"
+                          "en": "work at night",
+                          "vi": "làm việc vào ban đêm"
                         },
                         {
-                          "en": "replacing all other vehicles",
-                          "vi": "thay thế mọi loại xe khác"
+                          "en": "suitable buses",
+                          "vi": "xe buýt phù hợp"
+                        },
+                        {
+                          "en": "get home",
+                          "vi": "về nhà"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "necessary",
+                          "vi": "cần thiết"
+                        },
+                        {
+                          "en": "groups of people",
+                          "vi": "các nhóm người"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "carry heavy luggage",
-                        "vi": "mang theo hành lý nặng"
+                        "en": "meet transportation needs",
+                        "vi": "đáp ứng nhu cầu di chuyển"
                       },
                       {
-                        "en": "young children",
-                        "vi": "trẻ nhỏ"
+                        "en": "personal transportation needs",
+                        "vi": "nhu cầu di chuyển cá nhân"
                       },
                       {
-                        "en": "buying a lot of groceries",
-                        "vi": "mua nhiều thực phẩm"
-                      },
-                      {
-                        "en": "carrying work supplies",
-                        "vi": "mang theo đồ dùng công việc"
-                      },
-                      {
-                        "en": "getting on and off",
-                        "vi": "lên xuống xe"
-                      },
-                      {
-                        "en": "sick elders",
-                        "vi": "người già ốm yếu"
-                      },
-                      {
-                        "en": "private transport",
+                        "en": "private vehicles",
                         "vi": "phương tiện cá nhân"
                       },
                       {
-                        "en": "move faster",
-                        "vi": "di chuyển nhanh hơn"
+                        "en": "take children to school",
+                        "vi": "đưa con đi học"
                       },
                       {
-                        "en": "helpful option",
-                        "vi": "lựa chọn hữu ích"
+                        "en": "carry things",
+                        "vi": "chở đồ đạc"
                       },
                       {
-                        "en": "replacing all other vehicles",
-                        "vi": "thay thế mọi loại xe khác"
+                        "en": "work at night",
+                        "vi": "làm việc vào ban đêm"
+                      },
+                      {
+                        "en": "suitable buses",
+                        "vi": "xe buýt phù hợp"
+                      },
+                      {
+                        "en": "get home",
+                        "vi": "về nhà"
+                      },
+                      {
+                        "en": "necessary",
+                        "vi": "cần thiết"
+                      },
+                      {
+                        "en": "groups of people",
+                        "vi": "các nhóm người"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 05: CÁC PHƯƠNG TIỆN CÔNG CỘNG HIỆN ĐẠI KHÁC HIỆU QUẢ HƠN",
-                    "point_vi": "Thành phố hiện đại nên kết hợp nhiều loại giao thông như tàu điện ngầm và xe đạp thay vì chỉ tập trung vào xe buýt.",
-                    "point_en": "Modern cities should combine transport modes like metros and bicycles instead of relying mainly on buses.",
+                    "title": "LÝ DO PHẢN ĐỐI 05: CHẤT LƯỢNG DỊCH VỤ XE BUÝT CHƯA TỐT Ở MỘT SỐ THÀNH PHỐ",
+                    "point_vi": "Chất lượng dịch vụ xe buýt chưa tốt ở một số thành phố.",
+                    "point_en": "Bus services are not good enough in some cities.",
                     "point_collocations": [
                       {
-                        "en": "combine transport modes",
-                        "vi": "kết hợp các loại hình giao thông"
+                        "en": "bus services",
+                        "vi": "dịch vụ xe buýt"
                       },
                       {
-                        "en": "relying mainly on buses",
-                        "vi": "chủ yếu phụ thuộc vào xe buýt"
+                        "en": "good enough",
+                        "vi": "đủ tốt"
                       }
                     ],
-                    "evidence_vi": "Tàu điện ngầm và tàu trên cao chạy trên làn riêng nên không bao giờ bị kẹt xe và chở được nhiều người hơn xe buýt. Trong khi đó, xe đạp và đi bộ lại rất phù hợp cho quãng đường ngắn và giúp người dân rèn luyện sức khỏe. Vì thế, phát triển hệ thống giao thông đa dạng sẽ hiệu quả hơn là chỉ chọn xe buýt làm phương tiện chính.",
-                    "evidence_en": "Subways and skytrains run on separate tracks, so they never face traffic jams and carry more passengers than buses. Meanwhile, bicycles and walking are ideal for short distances and help citizens stay fit. Therefore, building a diverse transport system is better than choosing only buses as the main mode.",
+                    "evidence_vi": "Một số xe buýt cũ có thể không sạch sẽ và thiếu tiện nghi. Xe buýt đôi khi đến muộn hoặc không chạy đúng lịch trình. Những vấn đề này khiến người dân mất niềm tin vào dịch vụ xe buýt.",
+                    "evidence_en": "Some old buses may be dirty and lack basic facilities. Buses sometimes arrive late or do not follow their schedules. These problems make people lose trust in bus services.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "separate tracks",
-                          "vi": "làn đường ray riêng"
+                          "en": "old buses",
+                          "vi": "xe buýt cũ"
                         },
                         {
-                          "en": "face traffic jams",
-                          "vi": "gặp ùn tắc giao thông"
+                          "en": "dirty",
+                          "vi": "bẩn"
                         },
                         {
-                          "en": "carry more passengers",
-                          "vi": "chở được nhiều hành khách hơn"
+                          "en": "lack",
+                          "vi": "thiếu"
+                        },
+                        {
+                          "en": "basic facilities",
+                          "vi": "tiện nghi cơ bản"
                         }
                       ],
                       [
                         {
-                          "en": "short distances",
-                          "vi": "quãng đường ngắn"
+                          "en": "arrive late",
+                          "vi": "đến muộn"
                         },
                         {
-                          "en": "stay fit",
-                          "vi": "giữ dáng và rèn luyện sức khỏe"
+                          "en": "follow a schedule",
+                          "vi": "chạy theo lịch trình"
                         }
                       ],
                       [
                         {
-                          "en": "diverse transport system",
-                          "vi": "hệ thống giao thông đa dạng"
+                          "en": "lose trust in",
+                          "vi": "mất niềm tin vào"
                         },
                         {
-                          "en": "main mode",
-                          "vi": "phương tiện chính"
+                          "en": "bus services",
+                          "vi": "dịch vụ xe buýt"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "combine transport modes",
-                        "vi": "kết hợp các loại hình giao thông"
+                        "en": "bus services",
+                        "vi": "dịch vụ xe buýt"
                       },
                       {
-                        "en": "relying mainly on buses",
-                        "vi": "chủ yếu phụ thuộc vào xe buýt"
+                        "en": "good enough",
+                        "vi": "đủ tốt"
                       },
                       {
-                        "en": "separate tracks",
-                        "vi": "làn đường ray riêng"
+                        "en": "old buses",
+                        "vi": "xe buýt cũ"
                       },
                       {
-                        "en": "face traffic jams",
-                        "vi": "gặp ùn tắc giao thông"
+                        "en": "dirty",
+                        "vi": "bẩn"
                       },
                       {
-                        "en": "carry more passengers",
-                        "vi": "chở được nhiều hành khách hơn"
+                        "en": "lack",
+                        "vi": "thiếu"
                       },
                       {
-                        "en": "short distances",
-                        "vi": "quãng đường ngắn"
+                        "en": "basic facilities",
+                        "vi": "tiện nghi cơ bản"
                       },
                       {
-                        "en": "stay fit",
-                        "vi": "giữ dáng và rèn luyện sức khỏe"
+                        "en": "arrive late",
+                        "vi": "đến muộn"
                       },
                       {
-                        "en": "diverse transport system",
-                        "vi": "hệ thống giao thông đa dạng"
+                        "en": "follow a schedule",
+                        "vi": "chạy theo lịch trình"
                       },
                       {
-                        "en": "main mode",
-                        "vi": "phương tiện chính"
+                        "en": "lose trust in",
+                        "vi": "mất niềm tin vào"
+                      },
+                      {
+                        "en": "bus services",
+                        "vi": "dịch vụ xe buýt"
                       }
                     ]
                   }
@@ -345534,102 +346966,347 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO 01: TUYẾN ĐƯỜNG VÀ LỊCH TRÌNH CỐ ĐỊNH GÂY BẤT TIỆN",
-                    "point_vi": "Xe buýt hoạt động theo tuyến đường và giờ giấc cố định nên khá bất tiện cho nhiều nhu cầu đi lại hằng ngày.",
-                    "point_en": "Public buses operate on fixed routes and timetables, which makes them inconvenient for many everyday journeys.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: KHÔNG ĐÁP ỨNG ĐỦ NHU CẦU Ở KHU VỰC MẠNG LƯỚI HẠN CHẾ",
+                    "point_vi": "Hệ thống xe buýt không thể đáp ứng đầy đủ nhu cầu đi lại của người dân ở những khu vực có mạng lưới giao thông công cộng hạn chế.",
+                    "point_en": "Bus systems cannot fully meet the transportation needs of people in areas with limited public transport networks.",
                     "point_collocations": [
                       {
-                        "en": "fixed routes and timetables",
-                        "vi": "tuyến đường và giờ giấc cố định"
+                        "en": "fully meet the transportation needs",
+                        "vi": "đáp ứng đầy đủ nhu cầu đi lại"
                       },
                       {
-                        "en": "everyday journeys",
-                        "vi": "nhu cầu đi lại hằng ngày"
+                        "en": "limited public transport networks",
+                        "vi": "mạng lưới giao thông công cộng hạn chế"
                       }
                     ],
-                    "evidence_vi": "Nhiều khu dân cư, con hẻm nhỏ và nơi làm việc ở vùng ngoại ô nằm khá xa trạm xe buýt gần nhất. Hành khách thường phải đi bộ quãng dài dưới nắng gắt hay mưa lớn và đổi nhiều chặng xe, trong khi phương tiện cá nhân mang lại sự linh hoạt và tốc độ cao hơn hẳn.",
-                    "evidence_en": "Many residential areas, narrow alleys, and suburban workplaces are located far from the nearest bus stops. Commuters often have to walk long distances in harsh weather and transfer several times, whereas private vehicles provide far greater speed and flexibility.",
+                    "evidence_vi": "Ở nhiều khu vực ngoại ô và nông thôn, mật độ dân cư thấp khiến việc xây dựng mạng lưới xe buýt rộng khắp trở nên tốn kém và khó duy trì. Một số người phải di chuyển quãng đường dài đến trạm xe buýt hoặc chuyển nhiều tuyến mới đến được địa điểm mong muốn. Trong những trường hợp này, phương tiện cá nhân có thể tiết kiệm thời gian và đáp ứng nhu cầu di chuyển linh hoạt hơn. Vì vậy, việc xem xe buýt là phương tiện chủ yếu ở mọi khu vực có thể không phù hợp với điều kiện giao thông và nhu cầu thực tế của người dân.",
+                    "evidence_en": "In many suburban and rural areas, low population density makes it expensive and difficult to maintain an extensive bus network. Some people have to travel long distances to reach bus stops or take several buses to get to their destinations. In these situations, private vehicles may save time and provide greater flexibility for travellers. Therefore, treating buses as the primary mode of transportation in every area may not suit local transport conditions or people's actual needs.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "residential areas",
-                          "vi": "khu dân cư"
+                          "en": "suburban and rural areas",
+                          "vi": "khu vực ngoại ô và nông thôn"
                         },
                         {
-                          "en": "narrow alleys",
-                          "vi": "con hẻm nhỏ"
+                          "en": "population density",
+                          "vi": "mật độ dân số"
                         },
                         {
-                          "en": "suburban workplaces",
-                          "vi": "nơi làm việc ở ngoại ô"
+                          "en": "extensive bus network",
+                          "vi": "mạng lưới xe buýt rộng khắp"
+                        },
+                        {
+                          "en": "maintain",
+                          "vi": "duy trì"
                         }
                       ],
                       [
                         {
-                          "en": "walk long distances",
-                          "vi": "đi bộ quãng đường dài"
+                          "en": "travel long distances",
+                          "vi": "di chuyển quãng đường dài"
                         },
                         {
-                          "en": "harsh weather",
-                          "vi": "thời tiết khắc nghiệt"
+                          "en": "reach bus stops",
+                          "vi": "đến các trạm xe buýt"
                         },
                         {
-                          "en": "speed and flexibility",
-                          "vi": "tốc độ và sự linh hoạt"
+                          "en": "take several buses",
+                          "vi": "đi nhiều tuyến xe buýt"
+                        },
+                        {
+                          "en": "destination",
+                          "vi": "điểm đến"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "save time",
+                          "vi": "tiết kiệm thời gian"
+                        },
+                        {
+                          "en": "provide flexibility",
+                          "vi": "mang lại sự linh hoạt"
+                        },
+                        {
+                          "en": "private vehicles",
+                          "vi": "phương tiện cá nhân"
+                        },
+                        {
+                          "en": "travellers",
+                          "vi": "người đi lại"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "treat something as",
+                          "vi": "xem điều gì là"
+                        },
+                        {
+                          "en": "primary mode of transportation",
+                          "vi": "phương tiện giao thông chủ yếu"
+                        },
+                        {
+                          "en": "local transport conditions",
+                          "vi": "điều kiện giao thông địa phương"
+                        },
+                        {
+                          "en": "actual needs",
+                          "vi": "nhu cầu thực tế"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "fixed routes and timetables",
-                        "vi": "tuyến đường và giờ giấc cố định"
+                        "en": "fully meet the transportation needs",
+                        "vi": "đáp ứng đầy đủ nhu cầu đi lại"
                       },
                       {
-                        "en": "everyday journeys",
-                        "vi": "nhu cầu đi lại hằng ngày"
+                        "en": "limited public transport networks",
+                        "vi": "mạng lưới giao thông công cộng hạn chế"
                       },
                       {
-                        "en": "residential areas",
-                        "vi": "khu dân cư"
+                        "en": "suburban and rural areas",
+                        "vi": "khu vực ngoại ô và nông thôn"
                       },
                       {
-                        "en": "narrow alleys",
-                        "vi": "con hẻm nhỏ"
+                        "en": "population density",
+                        "vi": "mật độ dân số"
                       },
                       {
-                        "en": "suburban workplaces",
-                        "vi": "nơi làm việc ở ngoại ô"
+                        "en": "extensive bus network",
+                        "vi": "mạng lưới xe buýt rộng khắp"
                       },
                       {
-                        "en": "walk long distances",
-                        "vi": "đi bộ quãng đường dài"
+                        "en": "maintain",
+                        "vi": "duy trì"
                       },
                       {
-                        "en": "harsh weather",
-                        "vi": "thời tiết khắc nghiệt"
+                        "en": "travel long distances",
+                        "vi": "di chuyển quãng đường dài"
                       },
                       {
-                        "en": "speed and flexibility",
-                        "vi": "tốc độ và sự linh hoạt"
+                        "en": "reach bus stops",
+                        "vi": "đến các trạm xe buýt"
+                      },
+                      {
+                        "en": "take several buses",
+                        "vi": "đi nhiều tuyến xe buýt"
+                      },
+                      {
+                        "en": "destination",
+                        "vi": "điểm đến"
+                      },
+                      {
+                        "en": "save time",
+                        "vi": "tiết kiệm thời gian"
+                      },
+                      {
+                        "en": "provide flexibility",
+                        "vi": "mang lại sự linh hoạt"
+                      },
+                      {
+                        "en": "private vehicles",
+                        "vi": "phương tiện cá nhân"
+                      },
+                      {
+                        "en": "travellers",
+                        "vi": "người đi lại"
+                      },
+                      {
+                        "en": "treat something as",
+                        "vi": "xem điều gì là"
+                      },
+                      {
+                        "en": "primary mode of transportation",
+                        "vi": "phương tiện giao thông chủ yếu"
+                      },
+                      {
+                        "en": "local transport conditions",
+                        "vi": "điều kiện giao thông địa phương"
+                      },
+                      {
+                        "en": "actual needs",
+                        "vi": "nhu cầu thực tế"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO 02: TÌNH TRẠNG QUÁ TẢI VÀ KÉM THOẢI MÁI VÀO GIỜ CAO ĐIỂM",
-                    "point_vi": "Xe buýt công cộng tại nhiều thành phố thường xuyên rơi vào cảnh quá tải và chật chội trong khung giờ cao điểm.",
-                    "point_en": "Public buses in many cities are frequently overcrowded and uncomfortable during peak commuting hours.",
+                    "title": "LÝ DO PHẢN ĐỐI 02: KÉO DÀI THỜI GIAN DI CHUYỂN VÀ ẢNH HƯỞNG LỊCH TRÌNH CÁ NHÂN",
+                    "point_vi": "Việc sử dụng xe buýt có thể kéo dài thời gian di chuyển và ảnh hưởng đến lịch trình cá nhân.",
+                    "point_en": "Using buses can increase travel time and interfere with people's personal schedules.",
                     "point_collocations": [
                       {
-                        "en": "overcrowded and uncomfortable",
-                        "vi": "quá tải và không thoải mái"
+                        "en": "increase travel time",
+                        "vi": "kéo dài thời gian di chuyển"
                       },
                       {
-                        "en": "peak commuting hours",
-                        "vi": "giờ cao điểm đi lại"
+                        "en": "interfere with personal schedules",
+                        "vi": "ảnh hưởng đến lịch trình cá nhân"
                       }
                     ],
-                    "evidence_vi": "Vào giờ đi làm buổi sáng và tan tầm buổi chiều, hành khách phải đứng chen chúc trong không gian nóng bức, ồn ào và thiếu khoảng trống cá nhân. Điều kiện này đặc biệt mệt mỏi với người cao tuổi, phụ nữ mang thai và còn làm gia tăng nỗi lo về nạn móc túi.",
-                    "evidence_en": "During morning and evening rush hours, passengers often have to stand tightly packed inside hot, noisy vehicles with very little personal space. These tiring conditions are especially difficult for elderly citizens and pregnant women, and crowded spaces also raise concerns about pickpocketing.",
+                    "evidence_vi": "Do phải dừng tại nhiều trạm và tuân theo các tuyến đường cố định, xe buýt thường mất nhiều thời gian hơn so với phương tiện cá nhân trên một số hành trình. Hành khách cũng phải tính đến thời gian chờ xe và thời gian chuyển tuyến, đặc biệt khi mạng lưới giao thông công cộng chưa được kết nối tốt. Điều này có thể gây khó khăn cho những người phải đến nơi làm việc đúng giờ hoặc có nhiều cuộc hẹn trong ngày. Đối với những người có lịch trình đòi hỏi tính linh hoạt cao, phương tiện cá nhân có thể là lựa chọn phù hợp hơn.",
+                    "evidence_en": "Because buses have to stop at multiple stations and follow fixed routes, they may take longer than private vehicles on certain journeys. Passengers also have to consider waiting times and transfer times, especially when public transport networks are not well connected. This can create difficulties for people who need to arrive at work on time or have several appointments during the day. For people with demanding schedules, private vehicles may be a more suitable option.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "multiple stations",
+                          "vi": "nhiều trạm"
+                        },
+                        {
+                          "en": "fixed routes",
+                          "vi": "các tuyến đường cố định"
+                        },
+                        {
+                          "en": "take longer than",
+                          "vi": "mất nhiều thời gian hơn"
+                        },
+                        {
+                          "en": "certain journeys",
+                          "vi": "một số hành trình nhất định"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "waiting times",
+                          "vi": "thời gian chờ"
+                        },
+                        {
+                          "en": "transfer times",
+                          "vi": "thời gian chuyển tuyến"
+                        },
+                        {
+                          "en": "take something into account",
+                          "vi": "tính đến điều gì"
+                        },
+                        {
+                          "en": "well connected",
+                          "vi": "được kết nối tốt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "create difficulties",
+                          "vi": "gây ra khó khăn"
+                        },
+                        {
+                          "en": "arrive on time",
+                          "vi": "đến đúng giờ"
+                        },
+                        {
+                          "en": "appointments",
+                          "vi": "các cuộc hẹn"
+                        },
+                        {
+                          "en": "during the day",
+                          "vi": "trong ngày"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "demanding schedules",
+                          "vi": "lịch trình bận rộn, đòi hỏi cao"
+                        },
+                        {
+                          "en": "flexibility",
+                          "vi": "sự linh hoạt"
+                        },
+                        {
+                          "en": "suitable option",
+                          "vi": "lựa chọn phù hợp"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "increase travel time",
+                        "vi": "kéo dài thời gian di chuyển"
+                      },
+                      {
+                        "en": "interfere with personal schedules",
+                        "vi": "ảnh hưởng đến lịch trình cá nhân"
+                      },
+                      {
+                        "en": "multiple stations",
+                        "vi": "nhiều trạm"
+                      },
+                      {
+                        "en": "fixed routes",
+                        "vi": "các tuyến đường cố định"
+                      },
+                      {
+                        "en": "take longer than",
+                        "vi": "mất nhiều thời gian hơn"
+                      },
+                      {
+                        "en": "certain journeys",
+                        "vi": "một số hành trình nhất định"
+                      },
+                      {
+                        "en": "waiting times",
+                        "vi": "thời gian chờ"
+                      },
+                      {
+                        "en": "transfer times",
+                        "vi": "thời gian chuyển tuyến"
+                      },
+                      {
+                        "en": "take something into account",
+                        "vi": "tính đến điều gì"
+                      },
+                      {
+                        "en": "well connected",
+                        "vi": "được kết nối tốt"
+                      },
+                      {
+                        "en": "create difficulties",
+                        "vi": "gây ra khó khăn"
+                      },
+                      {
+                        "en": "arrive on time",
+                        "vi": "đến đúng giờ"
+                      },
+                      {
+                        "en": "appointments",
+                        "vi": "các cuộc hẹn"
+                      },
+                      {
+                        "en": "during the day",
+                        "vi": "trong ngày"
+                      },
+                      {
+                        "en": "demanding schedules",
+                        "vi": "lịch trình bận rộn, đòi hỏi cao"
+                      },
+                      {
+                        "en": "flexibility",
+                        "vi": "sự linh hoạt"
+                      },
+                      {
+                        "en": "suitable option",
+                        "vi": "lựa chọn phù hợp"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: QUÁ TẢI LÀM GIẢM SỰ THOẢI MÁI VÀ TRẢI NGHIỆM HÀNH KHÁCH",
+                    "point_vi": "Tình trạng quá tải trên xe buýt có thể làm giảm sự thoải mái và chất lượng trải nghiệm của hành khách.",
+                    "point_en": "Overcrowded buses can reduce passenger comfort and the overall quality of the travel experience.",
+                    "point_collocations": [
+                      {
+                        "en": "overcrowded buses",
+                        "vi": "xe buýt quá tải"
+                      },
+                      {
+                        "en": "passenger comfort",
+                        "vi": "sự thoải mái của hành khách"
+                      },
+                      {
+                        "en": "travel experience",
+                        "vi": "trải nghiệm đi lại"
+                      }
+                    ],
+                    "evidence_vi": "Vào giờ cao điểm, số lượng hành khách có thể vượt quá sức chứa của xe buýt, khiến nhiều người phải đứng trong suốt hành trình. Không gian chật chội và thiếu chỗ ngồi có thể gây mệt mỏi, đặc biệt đối với người cao tuổi, phụ nữ mang thai và người khuyết tật. Việc phải chen chúc trong xe cũng có thể khiến hành khách cảm thấy căng thẳng và không thoải mái khi di chuyển hằng ngày. Nếu chất lượng trải nghiệm không được cải thiện, người dân có thể tiếp tục lựa chọn phương tiện cá nhân thay vì chuyển sang xe buýt.",
+                    "evidence_en": "During rush hours, the number of passengers may exceed bus capacity, forcing many people to stand throughout their journeys. Limited space and insufficient seating can cause discomfort, particularly for elderly people, pregnant women, and people with disabilities. Being in overcrowded buses can also make passengers feel stressed and uncomfortable during their daily journeys. If the travel experience does not improve, people may continue choosing private vehicles instead of switching to buses.",
                     "evidence_collocations": [
                       [
                         {
@@ -345637,146 +347314,476 @@ const ESSAY_DATA = [
                           "vi": "giờ cao điểm"
                         },
                         {
-                          "en": "stand tightly packed",
-                          "vi": "đứng chen chúc"
+                          "en": "exceed capacity",
+                          "vi": "vượt quá sức chứa"
                         },
                         {
-                          "en": "personal space",
-                          "vi": "không gian cá nhân"
+                          "en": "force someone to do something",
+                          "vi": "buộc ai phải làm gì"
+                        },
+                        {
+                          "en": "throughout the journey",
+                          "vi": "trong suốt hành trình"
                         }
                       ],
                       [
                         {
-                          "en": "elderly citizens",
-                          "vi": "người cao tuổi"
+                          "en": "limited space",
+                          "vi": "không gian hạn chế"
+                        },
+                        {
+                          "en": "insufficient seating",
+                          "vi": "không đủ chỗ ngồi"
+                        },
+                        {
+                          "en": "cause discomfort",
+                          "vi": "gây khó chịu"
                         },
                         {
                           "en": "pregnant women",
                           "vi": "phụ nữ mang thai"
                         },
                         {
-                          "en": "raise concerns about pickpocketing",
-                          "vi": "làm dấy lên lo ngại về móc túi"
+                          "en": "people with disabilities",
+                          "vi": "người khuyết tật"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "overcrowded buses",
+                          "vi": "xe buýt quá đông"
+                        },
+                        {
+                          "en": "feel stressed",
+                          "vi": "cảm thấy căng thẳng"
+                        },
+                        {
+                          "en": "uncomfortable",
+                          "vi": "không thoải mái"
+                        },
+                        {
+                          "en": "daily journeys",
+                          "vi": "những chuyến đi hằng ngày"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "travel experience",
+                          "vi": "trải nghiệm đi lại"
+                        },
+                        {
+                          "en": "improve",
+                          "vi": "cải thiện"
+                        },
+                        {
+                          "en": "continue doing something",
+                          "vi": "tiếp tục làm gì"
+                        },
+                        {
+                          "en": "switch to",
+                          "vi": "chuyển sang"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "overcrowded and uncomfortable",
-                        "vi": "quá tải và không thoải mái"
+                        "en": "overcrowded buses",
+                        "vi": "xe buýt quá tải"
                       },
                       {
-                        "en": "peak commuting hours",
-                        "vi": "giờ cao điểm đi lại"
+                        "en": "passenger comfort",
+                        "vi": "sự thoải mái của hành khách"
+                      },
+                      {
+                        "en": "travel experience",
+                        "vi": "trải nghiệm đi lại"
                       },
                       {
                         "en": "rush hours",
                         "vi": "giờ cao điểm"
                       },
                       {
-                        "en": "stand tightly packed",
-                        "vi": "đứng chen chúc"
+                        "en": "exceed capacity",
+                        "vi": "vượt quá sức chứa"
                       },
                       {
-                        "en": "personal space",
-                        "vi": "không gian cá nhân"
+                        "en": "force someone to do something",
+                        "vi": "buộc ai phải làm gì"
                       },
                       {
-                        "en": "elderly citizens",
-                        "vi": "người cao tuổi"
+                        "en": "throughout the journey",
+                        "vi": "trong suốt hành trình"
+                      },
+                      {
+                        "en": "limited space",
+                        "vi": "không gian hạn chế"
+                      },
+                      {
+                        "en": "insufficient seating",
+                        "vi": "không đủ chỗ ngồi"
+                      },
+                      {
+                        "en": "cause discomfort",
+                        "vi": "gây khó chịu"
                       },
                       {
                         "en": "pregnant women",
                         "vi": "phụ nữ mang thai"
                       },
                       {
-                        "en": "raise concerns about pickpocketing",
-                        "vi": "làm dấy lên lo ngại về móc túi"
+                        "en": "people with disabilities",
+                        "vi": "người khuyết tật"
+                      },
+                      {
+                        "en": "overcrowded buses",
+                        "vi": "xe buýt quá đông"
+                      },
+                      {
+                        "en": "feel stressed",
+                        "vi": "cảm thấy căng thẳng"
+                      },
+                      {
+                        "en": "uncomfortable",
+                        "vi": "không thoải mái"
+                      },
+                      {
+                        "en": "daily journeys",
+                        "vi": "những chuyến đi hằng ngày"
+                      },
+                      {
+                        "en": "travel experience",
+                        "vi": "trải nghiệm đi lại"
+                      },
+                      {
+                        "en": "improve",
+                        "vi": "cải thiện"
+                      },
+                      {
+                        "en": "continue doing something",
+                        "vi": "tiếp tục làm gì"
+                      },
+                      {
+                        "en": "switch to",
+                        "vi": "chuyển sang"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO 03: DỄ KẸT XE VÀ THƯỜNG XUYÊN TRỄ GIỜ",
-                    "point_vi": "Xe buýt vẫn phải di chuyển chung làn đường nên rất dễ bị ùn tắc giao thông và đến trễ giờ.",
-                    "point_en": "Buses still share crowded roads with other vehicles and therefore frequently suffer from traffic delays.",
+                    "title": "LÝ DO PHẢN ĐỐI 04: KHÔNG PHÙ HỢP VỚI MỘT SỐ NHU CẦU DI CHUYỂN ĐẶC THÙ",
+                    "point_vi": "Xe buýt không phù hợp với một số nhu cầu di chuyển đặc thù của người dân.",
+                    "point_en": "Buses are not suitable for certain specific transportation needs.",
                     "point_collocations": [
                       {
-                        "en": "share crowded roads",
-                        "vi": "đi chung đường đông đúc"
+                        "en": "not suitable for",
+                        "vi": "không phù hợp với"
                       },
                       {
-                        "en": "suffer from traffic delays",
-                        "vi": "bị chậm trễ do tắc đường"
+                        "en": "specific transportation needs",
+                        "vi": "nhu cầu di chuyển đặc thù"
                       }
                     ],
-                    "evidence_vi": "Khi thiếu làn đường ưu tiên riêng biệt, xe buýt cũng bị kẹt cứng cùng ô tô và xe máy trong những khung giờ tắc nghẽn. Tình trạng trễ chuyến khó lường khiến nhân viên văn phòng và học sinh khó đến đúng giờ cho các cuộc họp hay kỳ thi quan trọng.",
-                    "evidence_en": "Without dedicated bus lanes, public buses move at the same slow pace as private cars and motorbikes during traffic jams. Unpredictable arrival times make it difficult for office workers and students to reach important meetings or examinations on schedule.",
+                    "evidence_vi": "Những gia đình có trẻ nhỏ hoặc người thân cần chăm sóc đặc biệt có thể cần phương tiện riêng để chủ động hơn trong việc đưa đón và di chuyển. Những người làm việc theo ca hoặc thường xuyên kết thúc công việc muộn có thể không tìm được chuyến xe phù hợp với thời gian của họ. Một số công việc cũng đòi hỏi người lao động phải vận chuyển thiết bị hoặc hàng hóa, điều này khó thực hiện bằng xe buýt thông thường. Do đó, một hệ thống giao thông hiệu quả cần kết hợp xe buýt với các phương tiện khác để đáp ứng những nhu cầu khác nhau.",
+                    "evidence_en": "Families with young children or relatives who require special care may need private vehicles to have greater control over their travel arrangements. People who work shifts or regularly finish work late may not find bus services that match their schedules. Some jobs also require workers to transport equipment or goods, which is difficult to do on ordinary buses. Therefore, an effective transportation system needs to combine buses with other forms of transport to meet different needs.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "dedicated bus lanes",
-                          "vi": "làn đường riêng cho xe buýt"
+                          "en": "young children",
+                          "vi": "trẻ nhỏ"
                         },
                         {
-                          "en": "slow pace",
-                          "vi": "tốc độ chậm"
+                          "en": "require special care",
+                          "vi": "cần được chăm sóc đặc biệt"
                         },
                         {
-                          "en": "traffic jams",
-                          "vi": "ùn tắc giao thông"
+                          "en": "private vehicles",
+                          "vi": "phương tiện cá nhân"
+                        },
+                        {
+                          "en": "travel arrangements",
+                          "vi": "kế hoạch di chuyển"
                         }
                       ],
                       [
                         {
-                          "en": "unpredictable arrival times",
-                          "vi": "giờ đến khó lường"
+                          "en": "work shifts",
+                          "vi": "làm việc theo ca"
                         },
                         {
-                          "en": "office workers",
-                          "vi": "nhân viên văn phòng"
+                          "en": "finish work late",
+                          "vi": "kết thúc công việc muộn"
                         },
                         {
-                          "en": "on schedule",
-                          "vi": "đúng lịch trình"
+                          "en": "bus services",
+                          "vi": "dịch vụ xe buýt"
+                        },
+                        {
+                          "en": "match someone's schedule",
+                          "vi": "phù hợp với lịch trình của ai"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "require someone to do something",
+                          "vi": "yêu cầu ai làm gì"
+                        },
+                        {
+                          "en": "transport equipment",
+                          "vi": "vận chuyển thiết bị"
+                        },
+                        {
+                          "en": "goods",
+                          "vi": "hàng hóa"
+                        },
+                        {
+                          "en": "ordinary buses",
+                          "vi": "xe buýt thông thường"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "combine A with B",
+                          "vi": "kết hợp A với B"
+                        },
+                        {
+                          "en": "forms of transport",
+                          "vi": "các loại hình giao thông"
+                        },
+                        {
+                          "en": "meet different needs",
+                          "vi": "đáp ứng những nhu cầu khác nhau"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "share crowded roads",
-                        "vi": "đi chung đường đông đúc"
+                        "en": "not suitable for",
+                        "vi": "không phù hợp với"
                       },
                       {
-                        "en": "suffer from traffic delays",
-                        "vi": "bị chậm trễ do tắc đường"
+                        "en": "specific transportation needs",
+                        "vi": "nhu cầu di chuyển đặc thù"
                       },
                       {
-                        "en": "dedicated bus lanes",
-                        "vi": "làn đường riêng cho xe buýt"
+                        "en": "young children",
+                        "vi": "trẻ nhỏ"
                       },
                       {
-                        "en": "slow pace",
-                        "vi": "tốc độ chậm"
+                        "en": "require special care",
+                        "vi": "cần được chăm sóc đặc biệt"
                       },
                       {
-                        "en": "traffic jams",
-                        "vi": "ùn tắc giao thông"
+                        "en": "private vehicles",
+                        "vi": "phương tiện cá nhân"
                       },
                       {
-                        "en": "unpredictable arrival times",
-                        "vi": "giờ đến khó lường"
+                        "en": "travel arrangements",
+                        "vi": "kế hoạch di chuyển"
                       },
                       {
-                        "en": "office workers",
-                        "vi": "nhân viên văn phòng"
+                        "en": "work shifts",
+                        "vi": "làm việc theo ca"
                       },
                       {
-                        "en": "on schedule",
-                        "vi": "đúng lịch trình"
+                        "en": "finish work late",
+                        "vi": "kết thúc công việc muộn"
+                      },
+                      {
+                        "en": "bus services",
+                        "vi": "dịch vụ xe buýt"
+                      },
+                      {
+                        "en": "match someone's schedule",
+                        "vi": "phù hợp với lịch trình của ai"
+                      },
+                      {
+                        "en": "require someone to do something",
+                        "vi": "yêu cầu ai làm gì"
+                      },
+                      {
+                        "en": "transport equipment",
+                        "vi": "vận chuyển thiết bị"
+                      },
+                      {
+                        "en": "goods",
+                        "vi": "hàng hóa"
+                      },
+                      {
+                        "en": "ordinary buses",
+                        "vi": "xe buýt thông thường"
+                      },
+                      {
+                        "en": "combine A with B",
+                        "vi": "kết hợp A với B"
+                      },
+                      {
+                        "en": "forms of transport",
+                        "vi": "các loại hình giao thông"
+                      },
+                      {
+                        "en": "meet different needs",
+                        "vi": "đáp ứng những nhu cầu khác nhau"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 05: CHẤT LƯỢNG DỊCH VỤ KHÔNG ĐỒNG ĐỀU GÂY THIẾU TIN TƯỞNG",
+                    "point_vi": "Chất lượng dịch vụ xe buýt không đồng đều có thể khiến người dân thiếu tin tưởng vào phương tiện này.",
+                    "point_en": "Inconsistent bus service quality can make people lose confidence in this form of transportation.",
+                    "point_collocations": [
+                      {
+                        "en": "inconsistent service quality",
+                        "vi": "chất lượng dịch vụ không đồng đều"
+                      },
+                      {
+                        "en": "lose confidence in",
+                        "vi": "mất niềm tin vào"
+                      }
+                    ],
+                    "evidence_vi": "Ở một số thành phố, xe buýt có thể cũ kỹ, thiếu tiện nghi và chưa được bảo dưỡng thường xuyên. Tình trạng xe đến muộn, hủy chuyến hoặc thay đổi lịch trình có thể gây bất tiện cho hành khách. Nếu những vấn đề này xảy ra thường xuyên, hành khách sẽ khó dự đoán thời gian di chuyển và lên kế hoạch cho các hoạt động cá nhân. Vì vậy, chính quyền cần cải thiện chất lượng dịch vụ trước khi khuyến khích người dân phụ thuộc nhiều hơn vào xe buýt.",
+                    "evidence_en": "In some cities, buses may be outdated, lack basic facilities, and receive insufficient maintenance. Late arrivals, cancelled services, or schedule changes can cause inconvenience for passengers. If these problems occur frequently, passengers may find it difficult to predict travel times and plan their personal activities. Therefore, governments need to improve service quality before encouraging people to rely more heavily on buses.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "outdated",
+                          "vi": "cũ kỹ, lỗi thời"
+                        },
+                        {
+                          "en": "basic facilities",
+                          "vi": "tiện nghi cơ bản"
+                        },
+                        {
+                          "en": "insufficient maintenance",
+                          "vi": "việc bảo dưỡng không đầy đủ"
+                        },
+                        {
+                          "en": "regularly",
+                          "vi": "thường xuyên"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "late arrivals",
+                          "vi": "việc đến muộn"
+                        },
+                        {
+                          "en": "cancelled services",
+                          "vi": "các chuyến xe bị hủy"
+                        },
+                        {
+                          "en": "schedule changes",
+                          "vi": "thay đổi lịch trình"
+                        },
+                        {
+                          "en": "cause inconvenience",
+                          "vi": "gây bất tiện"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "occur frequently",
+                          "vi": "xảy ra thường xuyên"
+                        },
+                        {
+                          "en": "predict travel times",
+                          "vi": "dự đoán thời gian di chuyển"
+                        },
+                        {
+                          "en": "plan personal activities",
+                          "vi": "lên kế hoạch cho các hoạt động cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "improve service quality",
+                          "vi": "cải thiện chất lượng dịch vụ"
+                        },
+                        {
+                          "en": "encourage someone to do something",
+                          "vi": "khuyến khích ai làm gì"
+                        },
+                        {
+                          "en": "rely on",
+                          "vi": "phụ thuộc vào"
+                        },
+                        {
+                          "en": "rely more heavily on",
+                          "vi": "phụ thuộc nhiều hơn vào"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "inconsistent service quality",
+                        "vi": "chất lượng dịch vụ không đồng đều"
+                      },
+                      {
+                        "en": "lose confidence in",
+                        "vi": "mất niềm tin vào"
+                      },
+                      {
+                        "en": "outdated",
+                        "vi": "cũ kỹ, lỗi thời"
+                      },
+                      {
+                        "en": "basic facilities",
+                        "vi": "tiện nghi cơ bản"
+                      },
+                      {
+                        "en": "insufficient maintenance",
+                        "vi": "việc bảo dưỡng không đầy đủ"
+                      },
+                      {
+                        "en": "regularly",
+                        "vi": "thường xuyên"
+                      },
+                      {
+                        "en": "late arrivals",
+                        "vi": "việc đến muộn"
+                      },
+                      {
+                        "en": "cancelled services",
+                        "vi": "các chuyến xe bị hủy"
+                      },
+                      {
+                        "en": "schedule changes",
+                        "vi": "thay đổi lịch trình"
+                      },
+                      {
+                        "en": "cause inconvenience",
+                        "vi": "gây bất tiện"
+                      },
+                      {
+                        "en": "occur frequently",
+                        "vi": "xảy ra thường xuyên"
+                      },
+                      {
+                        "en": "predict travel times",
+                        "vi": "dự đoán thời gian di chuyển"
+                      },
+                      {
+                        "en": "plan personal activities",
+                        "vi": "lên kế hoạch cho các hoạt động cá nhân"
+                      },
+                      {
+                        "en": "improve service quality",
+                        "vi": "cải thiện chất lượng dịch vụ"
+                      },
+                      {
+                        "en": "encourage someone to do something",
+                        "vi": "khuyến khích ai làm gì"
+                      },
+                      {
+                        "en": "rely on",
+                        "vi": "phụ thuộc vào"
+                      },
+                      {
+                        "en": "rely more heavily on",
+                        "vi": "phụ thuộc nhiều hơn vào"
                       }
                     ]
                   }
-                ]
+                ],
+                "drawbacks": []
               },
               "vocab": [
                 {
