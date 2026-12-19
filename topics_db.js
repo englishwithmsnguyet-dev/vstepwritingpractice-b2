@@ -394050,449 +394050,577 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO ĐỒNG Ý 01: BẢO VỆ SỨC KHỎE CỦA NGƯỜI KHÔNG HÚT THUỐC",
-                "point_vi": "Cấm hút thuốc nơi công cộng giúp bảo vệ người xung quanh khỏi tác hại nguy hiểm của khói thuốc thụ động.",
-                "point_en": "Banning smoking in public places protects non-smokers from the serious dangers of secondhand smoke.",
+                "title": "LÝ DO ĐỒNG Ý 01: HÚT THUỐC NƠI CÔNG CỘNG GÂY HẠI CHO SỨC KHỎE NGƯỜI KHÁC",
+                "point_vi": "Hút thuốc tại nơi công cộng có thể gây hại cho sức khỏe của người khác.",
+                "point_en": "Smoking in public places can harm other people's health.",
                 "point_collocations": [
                   {
-                    "en": "public places",
-                    "vi": "nơi công cộng"
+                    "en": "smoking in public places",
+                    "vi": "hút thuốc tại nơi công cộng"
                   },
                   {
-                    "en": "secondhand smoke",
-                    "vi": "khói thuốc thụ động"
+                    "en": "harm",
+                    "vi": "gây hại cho"
+                  },
+                  {
+                    "en": "other people's health",
+                    "vi": "sức khỏe của người khác"
                   }
                 ],
-                "evidence_vi": "Khói thuốc lá chứa nhiều hóa chất độc hại có thể gây bệnh phổi, bệnh tim và ung thư cho người hít phải. Trẻ em, phụ nữ mang thai và người lớn tuổi đặc biệt dễ bị tổn thương khi hít phải khói thuốc ở công viên hay nhà hàng. Vì vậy, cấm hút thuốc nơi công cộng bảo vệ quyền được hít thở không khí trong lành của mọi công dân.",
-                "evidence_en": "Cigarette smoke contains many harmful chemicals, and they can cause lung disease, heart problems, and cancer. Children, pregnant women, and older people are easily harmed when breathing smoke in parks or restaurants. Therefore, banning public smoking protects everyone's right to breathe clean and fresh air.",
+                "evidence_vi": "Khói thuốc lá chứa nhiều chất độc hại và có thể ảnh hưởng đến những người ở gần người hút thuốc. Những người không hút thuốc vẫn có thể mắc các vấn đề về hô hấp khi thường xuyên tiếp xúc với khói thuốc. Cấm hút thuốc ở nơi công cộng sẽ giúp giảm nguy cơ ảnh hưởng đến sức khỏe của cộng đồng.",
+                "evidence_en": "Cigarette smoke contains many harmful substances and can affect people near smokers. Non-smokers can still develop breathing problems when they are frequently exposed to cigarette smoke. Banning smoking in public places will help reduce health risks to the community.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "harmful chemicals",
-                      "vi": "hóa chất độc hại"
+                      "en": "contain harmful substances",
+                      "vi": "chứa các chất độc hại"
                     },
                     {
-                      "en": "lung disease",
-                      "vi": "bệnh phổi"
+                      "en": "affect people's health",
+                      "vi": "ảnh hưởng đến sức khỏe"
+                    },
+                    {
+                      "en": "people nearby",
+                      "vi": "những người ở gần"
                     }
                   ],
                   [
                     {
-                      "en": "pregnant women",
-                      "vi": "phụ nữ mang thai"
+                      "en": "non-smokers",
+                      "vi": "người không hút thuốc"
                     },
                     {
-                      "en": "breathing smoke",
-                      "vi": "hít phải khói thuốc"
+                      "en": "breathing problems",
+                      "vi": "các vấn đề về hô hấp"
+                    },
+                    {
+                      "en": "be exposed to",
+                      "vi": "tiếp xúc với"
                     }
                   ],
                   [
                     {
-                      "en": "right to breathe",
-                      "vi": "quyền được hít thở"
+                      "en": "banning smoking",
+                      "vi": "cấm hút thuốc"
                     },
                     {
-                      "en": "clean and fresh air",
-                      "vi": "không khí trong lành"
+                      "en": "reduce health risks",
+                      "vi": "giảm nguy cơ về sức khỏe"
+                    },
+                    {
+                      "en": "the community",
+                      "vi": "cộng đồng"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "public places",
-                    "vi": "nơi công cộng"
+                    "en": "smoking in public places",
+                    "vi": "hút thuốc tại nơi công cộng"
                   },
                   {
-                    "en": "secondhand smoke",
-                    "vi": "khói thuốc thụ động"
+                    "en": "harm",
+                    "vi": "gây hại cho"
                   },
                   {
-                    "en": "harmful chemicals",
-                    "vi": "hóa chất độc hại"
+                    "en": "other people's health",
+                    "vi": "sức khỏe của người khác"
                   },
                   {
-                    "en": "lung disease",
-                    "vi": "bệnh phổi"
+                    "en": "contain harmful substances",
+                    "vi": "chứa các chất độc hại"
                   },
                   {
-                    "en": "pregnant women",
-                    "vi": "phụ nữ mang thai"
+                    "en": "affect people's health",
+                    "vi": "ảnh hưởng đến sức khỏe"
                   },
                   {
-                    "en": "breathing smoke",
-                    "vi": "hít phải khói thuốc"
+                    "en": "people nearby",
+                    "vi": "những người ở gần"
                   },
                   {
-                    "en": "right to breathe",
-                    "vi": "quyền được hít thở"
+                    "en": "non-smokers",
+                    "vi": "người không hút thuốc"
                   },
                   {
-                    "en": "clean and fresh air",
-                    "vi": "không khí trong lành"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO ĐỒNG Ý 02: KHUYẾN KHÍCH NGƯỜI HÚT THUỐC GIẢM BỚT HOẶC BỎ THUỐC LÁ",
-                "point_vi": "Lệnh cấm ở nơi công cộng tạo động lực giúp nhiều người hút thuốc giảm tần suất hút và dần bỏ thuốc.",
-                "point_en": "A public ban motivates many smokers to cut down on smoking and gradually quit the habit.",
-                "point_collocations": [
-                  {
-                    "en": "cut down on smoking",
-                    "vi": "giảm hút thuốc"
+                    "en": "breathing problems",
+                    "vi": "các vấn đề về hô hấp"
                   },
                   {
-                    "en": "quit the habit",
-                    "vi": "bỏ thói quen"
-                  }
-                ],
-                "evidence_vi": "Khi không thể hút thuốc trong quán cà phê, văn phòng hay bến xe, người hút sẽ thấy bất tiện hơn nhiều. Việc phải hạn chế hút thuốc nhiều giờ trong ngày giúp họ giảm dần sự phụ thuộc vào nicotine. Về lâu dài, điều này vừa cải thiện sức khỏe của chính họ vừa tiết kiệm chi phí mua thuốc lá và chữa bệnh.",
-                "evidence_en": "When people cannot smoke in cafes, offices, or bus stations, smoking becomes much less convenient. Having to avoid smoking for many hours a day helps them slowly reduce their dependence on nicotine. In the long run, this improves their own health and saves money on cigarettes and medical bills.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "less convenient",
-                      "vi": "bất tiện hơn"
-                    },
-                    {
-                      "en": "bus stations",
-                      "vi": "bến xe"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "avoid smoking",
-                      "vi": "tránh hút thuốc"
-                    },
-                    {
-                      "en": "dependence on nicotine",
-                      "vi": "phụ thuộc vào nicotine"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "medical bills",
-                      "vi": "chi phí chữa bệnh"
-                    },
-                    {
-                      "en": "own health",
-                      "vi": "sức khỏe bản thân"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "cut down on smoking",
-                    "vi": "giảm hút thuốc"
+                    "en": "be exposed to",
+                    "vi": "tiếp xúc với"
                   },
-                  {
-                    "en": "quit the habit",
-                    "vi": "bỏ thói quen"
-                  },
-                  {
-                    "en": "less convenient",
-                    "vi": "bất tiện hơn"
-                  },
-                  {
-                    "en": "bus stations",
-                    "vi": "bến xe"
-                  },
-                  {
-                    "en": "avoid smoking",
-                    "vi": "tránh hút thuốc"
-                  },
-                  {
-                    "en": "dependence on nicotine",
-                    "vi": "phụ thuộc vào nicotine"
-                  },
-                  {
-                    "en": "medical bills",
-                    "vi": "chi phí chữa bệnh"
-                  },
-                  {
-                    "en": "own health",
-                    "vi": "sức khỏe bản thân"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO ĐỒNG Ý 03: GIỮ GÌN KHÔNG GIAN CÔNG CỘNG SẠCH ĐẸP VÀ AN TOÀN CHÁY NỔ",
-                "point_vi": "Cấm hút thuốc giúp đường phố, công viên sạch sẽ hơn và giảm nguy cơ cháy nổ do tàn thuốc.",
-                "point_en": "Banning smoking keeps streets and parks cleaner and lowers the risk of fire from cigarette butts.",
-                "point_collocations": [
                   {
                     "en": "banning smoking",
                     "vi": "cấm hút thuốc"
                   },
                   {
-                    "en": "lowers the risk of fire",
-                    "vi": "giảm nguy cơ cháy nổ"
+                    "en": "reduce health risks",
+                    "vi": "giảm nguy cơ về sức khỏe"
                   },
                   {
-                    "en": "cigarette butts",
-                    "vi": "đầu lọc thuốc lá"
-                  }
-                ],
-                "evidence_vi": "Nhiều người hút thuốc thường vứt đầu lọc thuốc bừa bãi xuống vỉa hè, bãi biển và cống thoát nước. Đầu lọc thuốc mất rất nhiều năm mới phân hủy và tàn thuốc chưa tắt hẳn còn có thể gây ra hỏa hoạn nguy hiểm. Do đó, môi trường công cộng không khói thuốc sẽ luôn sạch đẹp, văn minh và an toàn hơn cho cộng đồng.",
-                "evidence_en": "Many smokers throw cigarette butts carelessly onto sidewalks, beaches, and street drains. Cigarette filters take many years to break down, and burning ends can even start dangerous fires. Thus, smoke-free public spaces stay cleaner, nicer, and much safer for the whole community.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "throw cigarette butts carelessly",
-                      "vi": "vứt đầu lọc thuốc bừa bãi"
-                    },
-                    {
-                      "en": "street drains",
-                      "vi": "cống thoát nước"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "cigarette filters",
-                      "vi": "đầu lọc thuốc lá"
-                    },
-                    {
-                      "en": "break down",
-                      "vi": "phân hủy"
-                    },
-                    {
-                      "en": "start dangerous fires",
-                      "vi": "gây ra hỏa hoạn nguy hiểm"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "smoke-free public spaces",
-                      "vi": "không gian công cộng không khói thuốc"
-                    },
-                    {
-                      "en": "whole community",
-                      "vi": "toàn thể cộng đồng"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "banning smoking",
-                    "vi": "cấm hút thuốc"
-                  },
-                  {
-                    "en": "lowers the risk of fire",
-                    "vi": "giảm nguy cơ cháy nổ"
-                  },
-                  {
-                    "en": "cigarette butts",
-                    "vi": "đầu lọc thuốc lá"
-                  },
-                  {
-                    "en": "throw cigarette butts carelessly",
-                    "vi": "vứt đầu lọc thuốc bừa bãi"
-                  },
-                  {
-                    "en": "street drains",
-                    "vi": "cống thoát nước"
-                  },
-                  {
-                    "en": "cigarette filters",
-                    "vi": "đầu lọc thuốc lá"
-                  },
-                  {
-                    "en": "break down",
-                    "vi": "phân hủy"
-                  },
-                  {
-                    "en": "start dangerous fires",
-                    "vi": "gây ra hỏa hoạn nguy hiểm"
-                  },
-                  {
-                    "en": "smoke-free public spaces",
-                    "vi": "không gian công cộng không khói thuốc"
-                  },
-                  {
-                    "en": "whole community",
-                    "vi": "toàn thể cộng đồng"
+                    "en": "the community",
+                    "vi": "cộng đồng"
                   }
                 ]
               },
               {
-                "title": "LÝ DO ĐỒNG Ý 04: LÀM GƯƠNG TỐT VÀ NGĂN GIỚI TRẺ TẬP HÚT THUỐC",
-                "point_vi": "Không để hình ảnh hút thuốc xuất hiện ở nơi công cộng giúp hạn chế trẻ em và thanh thiếu niên bắt chước.",
-                "point_en": "Keeping smoking out of public areas helps stop children and teenagers from copying this bad habit.",
+                "title": "LÝ DO ĐỒNG Ý 02: BẢO VỆ TRẺ EM VÀ NHỮNG NGƯỜI DỄ BỊ TỔN THƯƠNG",
+                "point_vi": "Lệnh cấm hút thuốc có thể bảo vệ trẻ em và những người dễ bị tổn thương.",
+                "point_en": "A smoking ban can protect children and vulnerable people.",
                 "point_collocations": [
                   {
-                    "en": "copying this bad habit",
-                    "vi": "bắt chước thói quen xấu này"
-                  },
-                  {
-                    "en": "children and teenagers",
-                    "vi": "trẻ em và thanh thiếu niên"
-                  }
-                ],
-                "evidence_vi": "Thanh thiếu niên rất dễ bị ảnh hưởng khi thường xuyên thấy người lớn hút thuốc ở quán xá và ngoài đường. Nếu việc hút thuốc bị cấm công khai, giới trẻ sẽ hiểu rõ hơn rằng đây là hành vi có hại và không được khuyến khích. Điều này giúp giảm tỷ lệ người trẻ bắt đầu hút thuốc và xây dựng thế hệ tương lai khỏe mạnh hơn.",
-                "evidence_en": "Teenagers are easily influenced when they often see adults smoking in cafes and on the streets. If public smoking is banned, young people will clearly see that it is harmful and not encouraged. This lowers the number of young smokers and helps build a healthier future generation.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "easily influenced",
-                      "vi": "dễ bị ảnh hưởng"
-                    },
-                    {
-                      "en": "adults smoking",
-                      "vi": "người lớn hút thuốc"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "not encouraged",
-                      "vi": "không được khuyến khích"
-                    },
-                    {
-                      "en": "clearly see",
-                      "vi": "hiểu rõ hơn"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "young smokers",
-                      "vi": "người hút thuốc trẻ tuổi"
-                    },
-                    {
-                      "en": "future generation",
-                      "vi": "thế hệ tương lai"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "copying this bad habit",
-                    "vi": "bắt chước thói quen xấu này"
-                  },
-                  {
-                    "en": "children and teenagers",
-                    "vi": "trẻ em và thanh thiếu niên"
-                  },
-                  {
-                    "en": "easily influenced",
-                    "vi": "dễ bị ảnh hưởng"
-                  },
-                  {
-                    "en": "adults smoking",
-                    "vi": "người lớn hút thuốc"
-                  },
-                  {
-                    "en": "not encouraged",
-                    "vi": "không được khuyến khích"
-                  },
-                  {
-                    "en": "clearly see",
-                    "vi": "hiểu rõ hơn"
-                  },
-                  {
-                    "en": "young smokers",
-                    "vi": "người hút thuốc trẻ tuổi"
-                  },
-                  {
-                    "en": "future generation",
-                    "vi": "thế hệ tương lai"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO ĐỒNG Ý 05: TẠO KHÔNG GIAN THOẢI MÁI CHO KHÁCH HÀNG VÀ DU LỊCH",
-                "point_vi": "Các nhà hàng, quán cà phê và điểm du lịch không khói thuốc mang lại trải nghiệm dễ chịu hơn cho mọi người.",
-                "point_en": "Smoke-free restaurants, cafes, and tourist sites offer a much more pleasant experience for everyone.",
-                "point_collocations": [
-                  {
-                    "en": "tourist sites",
-                    "vi": "điểm du lịch"
-                  },
-                  {
-                    "en": "pleasant experience",
-                    "vi": "trải nghiệm dễ chịu"
-                  }
-                ],
-                "evidence_vi": "Mùi khói thuốc nồng nặc bám vào quần áo và thức ăn thường khiến nhiều gia đình cảm thấy rất khó chịu. Khi không gian ăn uống và vui chơi hoàn toàn sạch mùi khói, nhiều khách hàng sẽ muốn quay lại thường xuyên hơn. Nhờ vậy, lệnh cấm hút thuốc không chỉ tốt cho sức khỏe mà còn nâng cao hình ảnh văn minh của thành phố.",
-                "evidence_en": "Strong tobacco smell sticking to clothes and food often makes many families feel very uncomfortable. When dining and leisure areas are free of smoke, more customers will want to visit regularly. Therefore, a smoking ban benefits public health and also improves the modern image of the city.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "strong tobacco smell",
-                      "vi": "mùi khói thuốc nồng nặc"
-                    },
-                    {
-                      "en": "feel very uncomfortable",
-                      "vi": "cảm thấy rất khó chịu"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "dining and leisure areas",
-                      "vi": "khu vực ăn uống và vui chơi"
-                    },
-                    {
-                      "en": "free of smoke",
-                      "vi": "không có khói thuốc"
-                    },
-                    {
-                      "en": "visit regularly",
-                      "vi": "ghé thăm thường xuyên"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "smoking ban",
-                      "vi": "lệnh cấm hút thuốc"
-                    },
-                    {
-                      "en": "benefits public health",
-                      "vi": "có lợi cho sức khỏe cộng đồng"
-                    },
-                    {
-                      "en": "modern image",
-                      "vi": "hình ảnh hiện đại, văn minh"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "tourist sites",
-                    "vi": "điểm du lịch"
-                  },
-                  {
-                    "en": "pleasant experience",
-                    "vi": "trải nghiệm dễ chịu"
-                  },
-                  {
-                    "en": "strong tobacco smell",
-                    "vi": "mùi khói thuốc nồng nặc"
-                  },
-                  {
-                    "en": "feel very uncomfortable",
-                    "vi": "cảm thấy rất khó chịu"
-                  },
-                  {
-                    "en": "dining and leisure areas",
-                    "vi": "khu vực ăn uống và vui chơi"
-                  },
-                  {
-                    "en": "free of smoke",
-                    "vi": "không có khói thuốc"
-                  },
-                  {
-                    "en": "visit regularly",
-                    "vi": "ghé thăm thường xuyên"
-                  },
-                  {
-                    "en": "smoking ban",
+                    "en": "a smoking ban",
                     "vi": "lệnh cấm hút thuốc"
                   },
                   {
-                    "en": "benefits public health",
-                    "vi": "có lợi cho sức khỏe cộng đồng"
+                    "en": "protect",
+                    "vi": "bảo vệ"
                   },
                   {
-                    "en": "modern image",
-                    "vi": "hình ảnh hiện đại, văn minh"
+                    "en": "vulnerable people",
+                    "vi": "những người dễ bị tổn thương"
+                  }
+                ],
+                "evidence_vi": "Trẻ em thường chưa đủ khả năng tự bảo vệ mình khỏi khói thuốc tại những nơi đông người. Người cao tuổi và những người có vấn đề về hô hấp có thể bị ảnh hưởng nghiêm trọng hơn khi tiếp xúc với khói thuốc. Việc cấm hút thuốc tại nơi công cộng sẽ tạo ra môi trường an toàn hơn cho những nhóm người này.",
+                "evidence_en": "Children are often unable to protect themselves from cigarette smoke in crowded places. Elderly people and those with breathing problems may be more seriously affected by cigarette smoke. Banning smoking in public places will create a safer environment for these groups.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "be unable to",
+                      "vi": "không có khả năng"
+                    },
+                    {
+                      "en": "protect themselves",
+                      "vi": "tự bảo vệ bản thân"
+                    },
+                    {
+                      "en": "crowded places",
+                      "vi": "những nơi đông người"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "elderly people",
+                      "vi": "người cao tuổi"
+                    },
+                    {
+                      "en": "breathing problems",
+                      "vi": "vấn đề về hô hấp"
+                    },
+                    {
+                      "en": "be seriously affected",
+                      "vi": "bị ảnh hưởng nghiêm trọng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "banning smoking",
+                      "vi": "cấm hút thuốc"
+                    },
+                    {
+                      "en": "create a safer environment",
+                      "vi": "tạo ra môi trường an toàn hơn"
+                    },
+                    {
+                      "en": "these groups",
+                      "vi": "những nhóm người này"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "a smoking ban",
+                    "vi": "lệnh cấm hút thuốc"
+                  },
+                  {
+                    "en": "protect",
+                    "vi": "bảo vệ"
+                  },
+                  {
+                    "en": "vulnerable people",
+                    "vi": "những người dễ bị tổn thương"
+                  },
+                  {
+                    "en": "be unable to",
+                    "vi": "không có khả năng"
+                  },
+                  {
+                    "en": "protect themselves",
+                    "vi": "tự bảo vệ bản thân"
+                  },
+                  {
+                    "en": "crowded places",
+                    "vi": "những nơi đông người"
+                  },
+                  {
+                    "en": "elderly people",
+                    "vi": "người cao tuổi"
+                  },
+                  {
+                    "en": "breathing problems",
+                    "vi": "vấn đề về hô hấp"
+                  },
+                  {
+                    "en": "be seriously affected",
+                    "vi": "bị ảnh hưởng nghiêm trọng"
+                  },
+                  {
+                    "en": "banning smoking",
+                    "vi": "cấm hút thuốc"
+                  },
+                  {
+                    "en": "create a safer environment",
+                    "vi": "tạo ra môi trường an toàn hơn"
+                  },
+                  {
+                    "en": "these groups",
+                    "vi": "những nhóm người này"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 03: HÚT THUỐC KHIẾN NƠI CÔNG CỘNG KHÓ CHỊU VÀ KHÔNG THOẢI MÁI",
+                "point_vi": "Hút thuốc có thể khiến những nơi công cộng trở nên khó chịu và không thoải mái.",
+                "point_en": "Smoking can make public places uncomfortable and unpleasant.",
+                "point_collocations": [
+                  {
+                    "en": "public places",
+                    "vi": "những nơi công cộng"
+                  },
+                  {
+                    "en": "uncomfortable",
+                    "vi": "không thoải mái"
+                  },
+                  {
+                    "en": "unpleasant",
+                    "vi": "khó chịu"
+                  }
+                ],
+                "evidence_vi": "Mùi thuốc lá có thể gây khó chịu cho những người không hút thuốc. Khói thuốc có thể làm giảm chất lượng không khí tại nhà hàng, công viên và các khu vực chờ xe buýt. Mọi người sẽ cảm thấy thoải mái hơn khi họ có thể tận hưởng không gian công cộng mà không bị khói thuốc làm phiền.",
+                "evidence_en": "The smell of cigarettes can make non-smokers feel uncomfortable. Cigarette smoke can reduce air quality in restaurants, parks, and bus stops. People will feel more comfortable when they can enjoy public spaces without being disturbed by cigarette smoke.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "the smell of cigarettes",
+                      "vi": "mùi thuốc lá"
+                    },
+                    {
+                      "en": "non-smokers",
+                      "vi": "người không hút thuốc"
+                    },
+                    {
+                      "en": "feel uncomfortable",
+                      "vi": "cảm thấy khó chịu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cigarette smoke",
+                      "vi": "khói thuốc lá"
+                    },
+                    {
+                      "en": "reduce air quality",
+                      "vi": "làm giảm chất lượng không khí"
+                    },
+                    {
+                      "en": "bus stops",
+                      "vi": "trạm xe buýt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "feel more comfortable",
+                      "vi": "cảm thấy thoải mái hơn"
+                    },
+                    {
+                      "en": "enjoy public spaces",
+                      "vi": "tận hưởng không gian công cộng"
+                    },
+                    {
+                      "en": "be disturbed by",
+                      "vi": "bị làm phiền bởi"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "public places",
+                    "vi": "những nơi công cộng"
+                  },
+                  {
+                    "en": "uncomfortable",
+                    "vi": "không thoải mái"
+                  },
+                  {
+                    "en": "unpleasant",
+                    "vi": "khó chịu"
+                  },
+                  {
+                    "en": "the smell of cigarettes",
+                    "vi": "mùi thuốc lá"
+                  },
+                  {
+                    "en": "non-smokers",
+                    "vi": "người không hút thuốc"
+                  },
+                  {
+                    "en": "feel uncomfortable",
+                    "vi": "cảm thấy khó chịu"
+                  },
+                  {
+                    "en": "cigarette smoke",
+                    "vi": "khói thuốc lá"
+                  },
+                  {
+                    "en": "reduce air quality",
+                    "vi": "làm giảm chất lượng không khí"
+                  },
+                  {
+                    "en": "bus stops",
+                    "vi": "trạm xe buýt"
+                  },
+                  {
+                    "en": "feel more comfortable",
+                    "vi": "cảm thấy thoải mái hơn"
+                  },
+                  {
+                    "en": "enjoy public spaces",
+                    "vi": "tận hưởng không gian công cộng"
+                  },
+                  {
+                    "en": "be disturbed by",
+                    "vi": "bị làm phiền bởi"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 04: KHUYẾN KHÍCH NGƯỜI HÚT THUỐC GIẢM HOẶC BỎ THUỐC LÁ",
+                "point_vi": "Lệnh cấm hút thuốc có thể khuyến khích người hút thuốc giảm hoặc bỏ thuốc lá.",
+                "point_en": "Smoking bans can encourage smokers to reduce or quit smoking.",
+                "point_collocations": [
+                  {
+                    "en": "smoking bans",
+                    "vi": "lệnh cấm hút thuốc"
+                  },
+                  {
+                    "en": "encourage somebody to V",
+                    "vi": "khuyến khích ai làm gì"
+                  },
+                  {
+                    "en": "reduce or quit smoking",
+                    "vi": "giảm hoặc bỏ thuốc lá"
+                  }
+                ],
+                "evidence_vi": "Khi không thể hút thuốc ở nơi công cộng, một số người có thể giảm số lần hút thuốc trong ngày. Những quy định này có thể giúp người hút thuốc nhận ra rằng hút thuốc không phù hợp ở những nơi có nhiều người. Một số người có thể quyết định bỏ thuốc lá để cải thiện sức khỏe của bản thân.",
+                "evidence_en": "When people cannot smoke in public places, some of them may reduce the number of cigarettes they smoke each day. These regulations can help smokers understand that smoking is inappropriate in places with many people. Some people may decide to quit smoking to improve their health.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "in public places",
+                      "vi": "ở nơi công cộng"
+                    },
+                    {
+                      "en": "reduce the number of",
+                      "vi": "giảm số lượng"
+                    },
+                    {
+                      "en": "cigarettes",
+                      "vi": "điếu thuốc lá"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "regulations",
+                      "vi": "các quy định"
+                    },
+                    {
+                      "en": "smokers",
+                      "vi": "người hút thuốc"
+                    },
+                    {
+                      "en": "inappropriate",
+                      "vi": "không phù hợp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "decide to",
+                      "vi": "quyết định làm gì"
+                    },
+                    {
+                      "en": "quit smoking",
+                      "vi": "bỏ thuốc lá"
+                    },
+                    {
+                      "en": "improve one's health",
+                      "vi": "cải thiện sức khỏe"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "smoking bans",
+                    "vi": "lệnh cấm hút thuốc"
+                  },
+                  {
+                    "en": "encourage somebody to V",
+                    "vi": "khuyến khích ai làm gì"
+                  },
+                  {
+                    "en": "reduce or quit smoking",
+                    "vi": "giảm hoặc bỏ thuốc lá"
+                  },
+                  {
+                    "en": "in public places",
+                    "vi": "ở nơi công cộng"
+                  },
+                  {
+                    "en": "reduce the number of",
+                    "vi": "giảm số lượng"
+                  },
+                  {
+                    "en": "cigarettes",
+                    "vi": "điếu thuốc lá"
+                  },
+                  {
+                    "en": "regulations",
+                    "vi": "các quy định"
+                  },
+                  {
+                    "en": "smokers",
+                    "vi": "người hút thuốc"
+                  },
+                  {
+                    "en": "inappropriate",
+                    "vi": "không phù hợp"
+                  },
+                  {
+                    "en": "decide to",
+                    "vi": "quyết định làm gì"
+                  },
+                  {
+                    "en": "quit smoking",
+                    "vi": "bỏ thuốc lá"
+                  },
+                  {
+                    "en": "improve one's health",
+                    "vi": "cải thiện sức khỏe"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 05: TẠO RA MÔI TRƯỜNG CÔNG CỘNG SẠCH SẼ HƠN",
+                "point_vi": "Lệnh cấm hút thuốc có thể tạo ra môi trường công cộng sạch sẽ hơn.",
+                "point_en": "Smoking bans can create a cleaner public environment.",
+                "point_collocations": [
+                  {
+                    "en": "smoking bans",
+                    "vi": "lệnh cấm hút thuốc"
+                  },
+                  {
+                    "en": "create",
+                    "vi": "tạo ra"
+                  },
+                  {
+                    "en": "cleaner public environment",
+                    "vi": "môi trường công cộng sạch sẽ hơn"
+                  }
+                ],
+                "evidence_vi": "Người hút thuốc thường vứt tàn thuốc xuống đường hoặc tại các khu vực công cộng. Tàn thuốc lá có thể làm bẩn công viên, vỉa hè và những địa điểm du lịch. Cấm hút thuốc có thể giúp giảm lượng rác thải từ thuốc lá và giữ gìn vệ sinh môi trường.",
+                "evidence_en": "Smokers often throw cigarette butts onto streets or in public areas. Cigarette butts can make parks, pavements, and tourist attractions dirty. Banning smoking can help reduce cigarette waste and keep the environment clean.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "smokers",
+                      "vi": "người hút thuốc"
+                    },
+                    {
+                      "en": "throw cigarette butts",
+                      "vi": "vứt tàn thuốc"
+                    },
+                    {
+                      "en": "public areas",
+                      "vi": "khu vực công cộng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cigarette butts",
+                      "vi": "tàn thuốc lá"
+                    },
+                    {
+                      "en": "pavements",
+                      "vi": "vỉa hè"
+                    },
+                    {
+                      "en": "tourist attractions",
+                      "vi": "địa điểm du lịch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "banning smoking",
+                      "vi": "cấm hút thuốc"
+                    },
+                    {
+                      "en": "cigarette waste",
+                      "vi": "rác thải từ thuốc lá"
+                    },
+                    {
+                      "en": "keep the environment clean",
+                      "vi": "giữ gìn môi trường sạch sẽ"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "smoking bans",
+                    "vi": "lệnh cấm hút thuốc"
+                  },
+                  {
+                    "en": "create",
+                    "vi": "tạo ra"
+                  },
+                  {
+                    "en": "cleaner public environment",
+                    "vi": "môi trường công cộng sạch sẽ hơn"
+                  },
+                  {
+                    "en": "smokers",
+                    "vi": "người hút thuốc"
+                  },
+                  {
+                    "en": "throw cigarette butts",
+                    "vi": "vứt tàn thuốc"
+                  },
+                  {
+                    "en": "public areas",
+                    "vi": "khu vực công cộng"
+                  },
+                  {
+                    "en": "cigarette butts",
+                    "vi": "tàn thuốc lá"
+                  },
+                  {
+                    "en": "pavements",
+                    "vi": "vỉa hè"
+                  },
+                  {
+                    "en": "tourist attractions",
+                    "vi": "địa điểm du lịch"
+                  },
+                  {
+                    "en": "banning smoking",
+                    "vi": "cấm hút thuốc"
+                  },
+                  {
+                    "en": "cigarette waste",
+                    "vi": "rác thải từ thuốc lá"
+                  },
+                  {
+                    "en": "keep the environment clean",
+                    "vi": "giữ gìn môi trường sạch sẽ"
                   }
                 ]
               }
@@ -394502,257 +394630,712 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO 01: BẢO VỆ NGƯỜI KHÔNG HÚT THUỐC KHỎI KHÓI THUỐC THỤ ĐỘNG",
-                "point_vi": "Cấm hút thuốc nơi công cộng bảo vệ người không hút thuốc và trẻ em khỏi tác hại nguy hiểm của khói thuốc thụ động.",
-                "point_en": "Banning public smoking protects non-smokers and children from dangerous second-hand smoke.",
+                "title": "LÝ DO ĐỒNG Ý 01: HÚT THUỐC NƠI CÔNG CỘNG GÂY HẠI CHO SỨC KHỎE NGƯỜI KHÁC",
+                "point_vi": "Hút thuốc tại nơi công cộng có thể gây hại cho sức khỏe của người khác.",
+                "point_en": "Smoking in public places can harm other people's health.",
                 "point_collocations": [
                   {
-                    "en": "banning public smoking",
-                    "vi": "cấm hút thuốc nơi công cộng"
+                    "en": "smoking in public places",
+                    "vi": "hút thuốc tại nơi công cộng"
                   },
                   {
-                    "en": "dangerous second-hand smoke",
-                    "vi": "khói thuốc thụ động nguy hiểm"
+                    "en": "harm",
+                    "vi": "gây hại cho"
+                  },
+                  {
+                    "en": "other people's health",
+                    "vi": "sức khỏe của người khác"
                   }
                 ],
-                "evidence_vi": "Khói thuốc lá chứa hàng trăm hóa chất độc hại và nhanh chóng lan tỏa khắp nhà hàng, công viên và trạm xe buýt. Việc hít phải không khí ô nhiễm lâu dài làm tăng nguy cơ mắc bệnh tim mạch và ung thư phổi ở cả gia đình, người cao tuổi lẫn người lao động.",
-                "evidence_en": "Cigarette smoke contains hundreds of harmful chemicals and quickly spreads across restaurants, parks, and bus stops. Long-term exposure to polluted air raises the risk of heart disease and lung cancer for families, elderly citizens, and workers alike.",
+                "evidence_vi": "Khói thuốc lá chứa các hóa chất độc hại, và những chất này có thể đi vào cơ thể người ở gần thông qua khói thuốc thụ động. Việc thường xuyên tiếp xúc với khói thuốc thụ động có thể làm tăng nguy cơ mắc các bệnh về đường hô hấp và những vấn đề sức khỏe nghiêm trọng khác. Những người không hút thuốc không đáng phải chịu đựng các vấn đề sức khỏe do thói quen của người khác gây ra. Lệnh cấm hút thuốc nơi công cộng có thể giảm sự tiếp xúc ngoài ý muốn với khói thuốc lá và bảo vệ sức khỏe cộng đồng tốt hơn.",
+                "evidence_en": "Cigarette smoke contains toxic chemicals, and these substances can enter the bodies of people nearby through second-hand smoke. Regular exposure to second-hand smoke can increase the risk of respiratory diseases and other serious health conditions. People who do not smoke should not have to suffer from health problems caused by other people's habits. A public smoking ban can reduce unwanted exposure to cigarette smoke and provide better protection for public health.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "cigarette smoke",
-                      "vi": "khói thuốc lá"
-                    },
-                    {
-                      "en": "harmful chemicals",
+                      "en": "toxic chemicals",
                       "vi": "hóa chất độc hại"
                     },
                     {
-                      "en": "bus stops",
-                      "vi": "trạm xe buýt"
+                      "en": "people nearby",
+                      "vi": "những người ở gần"
+                    },
+                    {
+                      "en": "second-hand smoke",
+                      "vi": "khói thuốc thụ động"
                     }
                   ],
                   [
                     {
-                      "en": "long-term exposure",
-                      "vi": "phơi nhiễm lâu dài"
+                      "en": "regular exposure to",
+                      "vi": "sự tiếp xúc thường xuyên với"
                     },
                     {
-                      "en": "polluted air",
-                      "vi": "không khí ô nhiễm"
+                      "en": "respiratory diseases",
+                      "vi": "các bệnh về đường hô hấp"
                     },
                     {
-                      "en": "lung cancer",
-                      "vi": "ung thư phổi"
+                      "en": "serious health conditions",
+                      "vi": "các tình trạng sức khỏe nghiêm trọng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "suffer from",
+                      "vi": "chịu đựng, mắc phải"
+                    },
+                    {
+                      "en": "health problems",
+                      "vi": "các vấn đề sức khỏe"
+                    },
+                    {
+                      "en": "other people's habits",
+                      "vi": "thói quen của người khác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public smoking ban",
+                      "vi": "lệnh cấm hút thuốc nơi công cộng"
+                    },
+                    {
+                      "en": "unwanted exposure",
+                      "vi": "sự tiếp xúc ngoài ý muốn"
+                    },
+                    {
+                      "en": "protect public health",
+                      "vi": "bảo vệ sức khỏe cộng đồng"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "banning public smoking",
-                    "vi": "cấm hút thuốc nơi công cộng"
+                    "en": "smoking in public places",
+                    "vi": "hút thuốc tại nơi công cộng"
                   },
                   {
-                    "en": "dangerous second-hand smoke",
-                    "vi": "khói thuốc thụ động nguy hiểm"
+                    "en": "harm",
+                    "vi": "gây hại cho"
                   },
                   {
-                    "en": "cigarette smoke",
-                    "vi": "khói thuốc lá"
+                    "en": "other people's health",
+                    "vi": "sức khỏe của người khác"
                   },
                   {
-                    "en": "harmful chemicals",
+                    "en": "toxic chemicals",
                     "vi": "hóa chất độc hại"
                   },
                   {
-                    "en": "bus stops",
-                    "vi": "trạm xe buýt"
+                    "en": "people nearby",
+                    "vi": "những người ở gần"
                   },
                   {
-                    "en": "long-term exposure",
-                    "vi": "phơi nhiễm lâu dài"
+                    "en": "second-hand smoke",
+                    "vi": "khói thuốc thụ động"
                   },
                   {
-                    "en": "polluted air",
-                    "vi": "không khí ô nhiễm"
+                    "en": "regular exposure to",
+                    "vi": "sự tiếp xúc thường xuyên với"
                   },
                   {
-                    "en": "lung cancer",
-                    "vi": "ung thư phổi"
+                    "en": "respiratory diseases",
+                    "vi": "các bệnh về đường hô hấp"
+                  },
+                  {
+                    "en": "serious health conditions",
+                    "vi": "các tình trạng sức khỏe nghiêm trọng"
+                  },
+                  {
+                    "en": "suffer from",
+                    "vi": "chịu đựng, mắc phải"
+                  },
+                  {
+                    "en": "health problems",
+                    "vi": "các vấn đề sức khỏe"
+                  },
+                  {
+                    "en": "other people's habits",
+                    "vi": "thói quen của người khác"
+                  },
+                  {
+                    "en": "public smoking ban",
+                    "vi": "lệnh cấm hút thuốc nơi công cộng"
+                  },
+                  {
+                    "en": "unwanted exposure",
+                    "vi": "sự tiếp xúc ngoài ý muốn"
+                  },
+                  {
+                    "en": "protect public health",
+                    "vi": "bảo vệ sức khỏe cộng đồng"
                   }
                 ]
               },
               {
-                "title": "LÝ DO 02: KHUYẾN KHÍCH NGƯỜI HÚT THUỐC GIẢM HOẶC BỎ THUỐC",
-                "point_vi": "Không gian công cộng không khói thuốc khuyến khích người hút thuốc cắt giảm số lượng hoặc từ bỏ hẳn thói quen có hại này.",
-                "point_en": "Smoke-free public spaces encourage smokers to reduce their daily intake or quit the unhealthy habit altogether.",
+                "title": "LÝ DO ĐỒNG Ý 02: BẢO VỆ TRẺ EM VÀ NHỮNG NGƯỜI DỄ BỊ TỔN THƯƠNG",
+                "point_vi": "Lệnh cấm hút thuốc có thể bảo vệ trẻ em và những người dễ bị tổn thương.",
+                "point_en": "A smoking ban can protect children and vulnerable people.",
                 "point_collocations": [
                   {
-                    "en": "smoke-free public spaces",
-                    "vi": "không gian công cộng không khói thuốc"
+                    "en": "a smoking ban",
+                    "vi": "lệnh cấm hút thuốc"
                   },
                   {
-                    "en": "reduce their daily intake",
-                    "vi": "cắt giảm lượng hút hằng ngày"
+                    "en": "protect",
+                    "vi": "bảo vệ"
                   },
                   {
-                    "en": "unhealthy habit",
-                    "vi": "thói quen có hại"
+                    "en": "vulnerable people",
+                    "vi": "những người dễ bị tổn thương"
                   }
                 ],
-                "evidence_vi": "Khi bị cấm hút thuốc trong quán cà phê, văn phòng và khu vui chơi, việc phải rời xa khu vực chung trở nên bất tiện khiến họ tự nhiên hút ít đi mỗi ngày. Về lâu dài, quy định chặt chẽ giúp giảm tỷ lệ hút thuốc toàn quốc và cắt giảm đáng kể chi phí y tế cho xã hội.",
-                "evidence_en": "When smoking is forbidden inside cafes, offices, and entertainment venues, the inconvenience of leaving shared areas causes many smokers to light fewer cigarettes each day. Over time, strict public rules reduce national smoking rates and lower healthcare costs across society.",
+                "evidence_vi": "Trẻ em có thể bị tiếp xúc với khói thuốc thụ động tại những địa điểm như công viên, trung tâm mua sắm và phương tiện giao thông công cộng. Cơ thể đang phát triển của trẻ đặc biệt nhạy cảm với các chất độc hại trong khói thuốc lá. Người cao tuổi và những cá nhân đã có bệnh nền về hô hấp cũng có thể gặp biến chứng sức khỏe nghiêm trọng sau khi hít phải khói thuốc. Hạn chế hút thuốc tại khu vực công cộng có thể bảo vệ những nhóm dễ bị tổn thương này và giúp họ sử dụng không gian chung an toàn hơn.",
+                "evidence_en": "Children may be exposed to second-hand smoke in places such as parks, shopping centres, and public transportation. Their developing bodies are particularly sensitive to harmful substances in cigarette smoke. Elderly people and individuals with existing respiratory conditions may also experience serious health complications after exposure. Restricting smoking in public areas can protect these vulnerable groups and allow them to use shared spaces more safely.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "entertainment venues",
-                      "vi": "khu vui chơi giải trí"
+                      "en": "be exposed to",
+                      "vi": "bị tiếp xúc với"
                     },
                     {
-                      "en": "shared areas",
-                      "vi": "khu vực chung"
+                      "en": "second-hand smoke",
+                      "vi": "khói thuốc thụ động"
                     },
                     {
-                      "en": "light fewer cigarettes",
-                      "vi": "hút ít điếu thuốc hơn"
+                      "en": "public transportation",
+                      "vi": "giao thông công cộng"
                     }
                   ],
                   [
                     {
-                      "en": "strict public rules",
-                      "vi": "quy định công cộng chặt chẽ"
+                      "en": "developing bodies",
+                      "vi": "cơ thể đang phát triển"
                     },
                     {
-                      "en": "national smoking rates",
-                      "vi": "tỷ lệ hút thuốc toàn quốc"
+                      "en": "be sensitive to",
+                      "vi": "nhạy cảm với"
                     },
                     {
-                      "en": "lower healthcare costs",
-                      "vi": "giảm chi phí y tế"
+                      "en": "harmful substances",
+                      "vi": "các chất độc hại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "respiratory conditions",
+                      "vi": "bệnh lý về hô hấp"
+                    },
+                    {
+                      "en": "health complications",
+                      "vi": "biến chứng sức khỏe"
+                    },
+                    {
+                      "en": "after exposure",
+                      "vi": "sau khi tiếp xúc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "restrict smoking",
+                      "vi": "hạn chế hút thuốc"
+                    },
+                    {
+                      "en": "vulnerable groups",
+                      "vi": "các nhóm dễ bị tổn thương"
+                    },
+                    {
+                      "en": "shared spaces",
+                      "vi": "không gian chung"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "smoke-free public spaces",
-                    "vi": "không gian công cộng không khói thuốc"
+                    "en": "a smoking ban",
+                    "vi": "lệnh cấm hút thuốc"
                   },
                   {
-                    "en": "reduce their daily intake",
-                    "vi": "cắt giảm lượng hút hằng ngày"
+                    "en": "protect",
+                    "vi": "bảo vệ"
                   },
                   {
-                    "en": "unhealthy habit",
-                    "vi": "thói quen có hại"
+                    "en": "vulnerable people",
+                    "vi": "những người dễ bị tổn thương"
                   },
                   {
-                    "en": "entertainment venues",
-                    "vi": "khu vui chơi giải trí"
+                    "en": "be exposed to",
+                    "vi": "bị tiếp xúc với"
                   },
                   {
-                    "en": "shared areas",
-                    "vi": "khu vực chung"
+                    "en": "second-hand smoke",
+                    "vi": "khói thuốc thụ động"
                   },
                   {
-                    "en": "light fewer cigarettes",
-                    "vi": "hút ít điếu thuốc hơn"
+                    "en": "public transportation",
+                    "vi": "giao thông công cộng"
                   },
                   {
-                    "en": "strict public rules",
-                    "vi": "quy định công cộng chặt chẽ"
+                    "en": "developing bodies",
+                    "vi": "cơ thể đang phát triển"
                   },
                   {
-                    "en": "national smoking rates",
-                    "vi": "tỷ lệ hút thuốc toàn quốc"
+                    "en": "be sensitive to",
+                    "vi": "nhạy cảm với"
                   },
                   {
-                    "en": "lower healthcare costs",
-                    "vi": "giảm chi phí y tế"
+                    "en": "harmful substances",
+                    "vi": "các chất độc hại"
+                  },
+                  {
+                    "en": "respiratory conditions",
+                    "vi": "bệnh lý về hô hấp"
+                  },
+                  {
+                    "en": "health complications",
+                    "vi": "biến chứng sức khỏe"
+                  },
+                  {
+                    "en": "after exposure",
+                    "vi": "sau khi tiếp xúc"
+                  },
+                  {
+                    "en": "restrict smoking",
+                    "vi": "hạn chế hút thuốc"
+                  },
+                  {
+                    "en": "vulnerable groups",
+                    "vi": "các nhóm dễ bị tổn thương"
+                  },
+                  {
+                    "en": "shared spaces",
+                    "vi": "không gian chung"
                   }
                 ]
               },
               {
-                "title": "LÝ DO 03: GIỮ ĐƯỜNG PHỐ SẠCH ĐẸP VÀ GIẢM NGUY CƠ CHÁY NỔ",
-                "point_vi": "Cấm hút thuốc ở nơi công cộng giúp giữ gìn đường phố sạch đẹp hơn và giảm nguy cơ xảy ra hỏa hoạn ngoài ý muốn.",
-                "point_en": "Prohibiting public smoking helps keep shared streets cleaner and reduces the risk of accidental fires.",
+                "title": "LÝ DO ĐỒNG Ý 03: HÚT THUỐC KHIẾN NƠI CÔNG CỘNG KHÓ CHỊU VÀ KHÔNG THOẢI MÁI",
+                "point_vi": "Hút thuốc có thể khiến những nơi công cộng trở nên khó chịu và không thoải mái.",
+                "point_en": "Smoking can make public places uncomfortable and unpleasant.",
                 "point_collocations": [
                   {
-                    "en": "prohibiting public smoking",
-                    "vi": "cấm hút thuốc nơi công cộng"
+                    "en": "public places",
+                    "vi": "những nơi công cộng"
                   },
                   {
-                    "en": "accidental fires",
-                    "vi": "hỏa hoạn ngoài ý muốn"
+                    "en": "uncomfortable",
+                    "vi": "không thoải mái"
+                  },
+                  {
+                    "en": "unpleasant",
+                    "vi": "khó chịu"
                   }
                 ],
-                "evidence_vi": "Đầu lọc thuốc lá là một trong những loại rác thải phổ biến nhất trên vỉa hè, bãi biển và công viên nhưng mất nhiều năm mới phân hủy trong môi trường. Hơn nữa, tàn thuốc chưa tắt hẳn bị vứt bừa bãi có thể dễ dàng gây ra những đám cháy nguy hiểm tại công viên khô ráo hoặc tòa nhà đông người.",
-                "evidence_en": "Used cigarette butts are one of the most common forms of litter on pavements, beaches, and parks, and their filters take years to break down in the environment. Furthermore, carelessly discarded burning cigarettes can easily start dangerous fires in dry parks or crowded buildings.",
+                "evidence_vi": "Khói thuốc có thể lan khắp những khu vực đông người và tạo ra bầu không khí khó chịu cho những vị khách khác. Mùi khói nồng nặc có thể bám lại trên quần áo và đồ dùng cá nhân ngay cả sau khi mọi người rời khỏi những nơi này. Các gia đình và du khách có thể tránh một số khu vực công cộng nếu họ thường xuyên gặp khói thuốc lá. Môi trường không khói thuốc có thể giúp công viên, nhà hàng và các không gian chung khác trở nên dễ chịu hơn cho mọi người.",
+                "evidence_en": "Cigarette smoke can spread through crowded areas and create an unpleasant atmosphere for other visitors. The strong smell may remain on clothes and personal belongings even after people leave these places. Families and tourists may avoid certain public areas if they frequently encounter cigarette smoke. Smoke-free environments can make parks, restaurants, and other shared spaces more pleasant for everyone.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "used cigarette butts",
-                      "vi": "đầu lọc thuốc lá đã dùng"
+                      "en": "spread through",
+                      "vi": "lan khắp"
                     },
                     {
-                      "en": "forms of litter",
-                      "vi": "các loại rác thải"
+                      "en": "crowded areas",
+                      "vi": "những khu vực đông người"
                     },
                     {
-                      "en": "break down",
-                      "vi": "phân hủy"
+                      "en": "unpleasant atmosphere",
+                      "vi": "bầu không khí khó chịu"
                     }
                   ],
                   [
                     {
-                      "en": "carelessly discarded",
-                      "vi": "bị vứt bỏ bừa bãi"
+                      "en": "strong smell",
+                      "vi": "mùi nồng nặc"
                     },
                     {
-                      "en": "start dangerous fires",
-                      "vi": "gây ra những đám cháy nguy hiểm"
+                      "en": "remain on clothes",
+                      "vi": "bám lại trên quần áo"
                     },
                     {
-                      "en": "crowded buildings",
-                      "vi": "tòa nhà đông người"
+                      "en": "personal belongings",
+                      "vi": "đồ dùng cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "families and tourists",
+                      "vi": "các gia đình và du khách"
+                    },
+                    {
+                      "en": "avoid public areas",
+                      "vi": "tránh các khu vực công cộng"
+                    },
+                    {
+                      "en": "frequently encounter",
+                      "vi": "thường xuyên gặp phải"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "smoke-free environments",
+                      "vi": "môi trường không khói thuốc"
+                    },
+                    {
+                      "en": "shared spaces",
+                      "vi": "không gian chung"
+                    },
+                    {
+                      "en": "more pleasant",
+                      "vi": "dễ chịu hơn"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "prohibiting public smoking",
-                    "vi": "cấm hút thuốc nơi công cộng"
+                    "en": "public places",
+                    "vi": "những nơi công cộng"
                   },
                   {
-                    "en": "accidental fires",
-                    "vi": "hỏa hoạn ngoài ý muốn"
+                    "en": "uncomfortable",
+                    "vi": "không thoải mái"
                   },
                   {
-                    "en": "used cigarette butts",
-                    "vi": "đầu lọc thuốc lá đã dùng"
+                    "en": "unpleasant",
+                    "vi": "khó chịu"
                   },
                   {
-                    "en": "forms of litter",
-                    "vi": "các loại rác thải"
+                    "en": "spread through",
+                    "vi": "lan khắp"
                   },
                   {
-                    "en": "break down",
-                    "vi": "phân hủy"
+                    "en": "crowded areas",
+                    "vi": "những khu vực đông người"
                   },
                   {
-                    "en": "carelessly discarded",
-                    "vi": "bị vứt bỏ bừa bãi"
+                    "en": "unpleasant atmosphere",
+                    "vi": "bầu không khí khó chịu"
                   },
                   {
-                    "en": "start dangerous fires",
-                    "vi": "gây ra những đám cháy nguy hiểm"
+                    "en": "strong smell",
+                    "vi": "mùi nồng nặc"
                   },
                   {
-                    "en": "crowded buildings",
-                    "vi": "tòa nhà đông người"
+                    "en": "remain on clothes",
+                    "vi": "bám lại trên quần áo"
+                  },
+                  {
+                    "en": "personal belongings",
+                    "vi": "đồ dùng cá nhân"
+                  },
+                  {
+                    "en": "families and tourists",
+                    "vi": "các gia đình và du khách"
+                  },
+                  {
+                    "en": "avoid public areas",
+                    "vi": "tránh các khu vực công cộng"
+                  },
+                  {
+                    "en": "frequently encounter",
+                    "vi": "thường xuyên gặp phải"
+                  },
+                  {
+                    "en": "smoke-free environments",
+                    "vi": "môi trường không khói thuốc"
+                  },
+                  {
+                    "en": "shared spaces",
+                    "vi": "không gian chung"
+                  },
+                  {
+                    "en": "more pleasant",
+                    "vi": "dễ chịu hơn"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 04: KHUYẾN KHÍCH NGƯỜI HÚT THUỐC GIẢM HOẶC BỎ THUỐC LÁ",
+                "point_vi": "Lệnh cấm hút thuốc có thể khuyến khích người hút thuốc giảm hoặc bỏ thuốc lá.",
+                "point_en": "Smoking bans can encourage smokers to reduce or quit smoking.",
+                "point_collocations": [
+                  {
+                    "en": "smoking bans",
+                    "vi": "lệnh cấm hút thuốc"
+                  },
+                  {
+                    "en": "encourage somebody to V",
+                    "vi": "khuyến khích ai làm gì"
+                  },
+                  {
+                    "en": "reduce or quit smoking",
+                    "vi": "giảm hoặc bỏ thuốc lá"
+                  }
+                ],
+                "evidence_vi": "Các quy định hạn chế hút thuốc ở nơi công cộng có thể làm giảm cơ hội để người hút thuốc tiêu thụ thuốc lá trong suốt cả ngày. Những quy định này có thể khuyến khích cá nhân xem xét lại thói quen hút thuốc và nhận thức rõ hơn về các rủi ro sức khỏe. Một số người hút thuốc có thể dần giảm lượng thuốc lá tiêu thụ, đặc biệt khi họ nhận được sự hỗ trợ từ gia đình và nhân viên y tế. Khi lệnh cấm hút thuốc nơi công cộng được kết hợp với các chương trình hỗ trợ cai thuốc, chúng có thể góp phần xây dựng lối sống lành mạnh hơn.",
+                "evidence_en": "Restrictions on smoking in public areas can reduce opportunities for smokers to consume cigarettes throughout the day. These regulations may encourage individuals to reconsider their smoking habits and become more aware of the health risks. Some smokers may gradually reduce their cigarette consumption, especially when they receive support from family members and healthcare professionals. When public smoking bans are combined with programmes that help people quit smoking, they can contribute to healthier lifestyles.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "restrictions on smoking",
+                      "vi": "các hạn chế hút thuốc"
+                    },
+                    {
+                      "en": "reduce opportunities",
+                      "vi": "làm giảm cơ hội"
+                    },
+                    {
+                      "en": "throughout the day",
+                      "vi": "trong suốt cả ngày"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reconsider their habits",
+                      "vi": "xem xét lại thói quen"
+                    },
+                    {
+                      "en": "become more aware of",
+                      "vi": "nhận thức rõ hơn về"
+                    },
+                    {
+                      "en": "health risks",
+                      "vi": "rủi ro sức khỏe"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "gradually reduce",
+                      "vi": "dần dần giảm"
+                    },
+                    {
+                      "en": "cigarette consumption",
+                      "vi": "lượng thuốc lá tiêu thụ"
+                    },
+                    {
+                      "en": "healthcare professionals",
+                      "vi": "nhân viên y tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "be combined with",
+                      "vi": "được kết hợp với"
+                    },
+                    {
+                      "en": "help people quit smoking",
+                      "vi": "giúp mọi người bỏ thuốc lá"
+                    },
+                    {
+                      "en": "contribute to healthier lifestyles",
+                      "vi": "góp phần xây dựng lối sống lành mạnh hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "smoking bans",
+                    "vi": "lệnh cấm hút thuốc"
+                  },
+                  {
+                    "en": "encourage somebody to V",
+                    "vi": "khuyến khích ai làm gì"
+                  },
+                  {
+                    "en": "reduce or quit smoking",
+                    "vi": "giảm hoặc bỏ thuốc lá"
+                  },
+                  {
+                    "en": "restrictions on smoking",
+                    "vi": "các hạn chế hút thuốc"
+                  },
+                  {
+                    "en": "reduce opportunities",
+                    "vi": "làm giảm cơ hội"
+                  },
+                  {
+                    "en": "throughout the day",
+                    "vi": "trong suốt cả ngày"
+                  },
+                  {
+                    "en": "reconsider their habits",
+                    "vi": "xem xét lại thói quen"
+                  },
+                  {
+                    "en": "become more aware of",
+                    "vi": "nhận thức rõ hơn về"
+                  },
+                  {
+                    "en": "health risks",
+                    "vi": "rủi ro sức khỏe"
+                  },
+                  {
+                    "en": "gradually reduce",
+                    "vi": "dần dần giảm"
+                  },
+                  {
+                    "en": "cigarette consumption",
+                    "vi": "lượng thuốc lá tiêu thụ"
+                  },
+                  {
+                    "en": "healthcare professionals",
+                    "vi": "nhân viên y tế"
+                  },
+                  {
+                    "en": "be combined with",
+                    "vi": "được kết hợp với"
+                  },
+                  {
+                    "en": "help people quit smoking",
+                    "vi": "giúp mọi người bỏ thuốc lá"
+                  },
+                  {
+                    "en": "contribute to healthier lifestyles",
+                    "vi": "góp phần xây dựng lối sống lành mạnh hơn"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 05: TẠO RA MÔI TRƯỜNG CÔNG CỘNG SẠCH SẼ HƠN",
+                "point_vi": "Lệnh cấm hút thuốc có thể tạo ra môi trường công cộng sạch sẽ hơn.",
+                "point_en": "Smoking bans can create a cleaner public environment.",
+                "point_collocations": [
+                  {
+                    "en": "smoking bans",
+                    "vi": "lệnh cấm hút thuốc"
+                  },
+                  {
+                    "en": "create",
+                    "vi": "tạo ra"
+                  },
+                  {
+                    "en": "cleaner public environment",
+                    "vi": "môi trường công cộng sạch sẽ hơn"
+                  }
+                ],
+                "evidence_vi": "Tàn thuốc lá là một dạng rác thải phổ biến trên đường phố, công viên và các không gian công cộng khác. Những mẩu rác nhỏ này có thể làm khu vực công cộng kém hấp dẫn hơn và phát sinh thêm chi phí dọn dẹp cho chính quyền địa phương. Một số đầu lọc thuốc lá chứa những vật liệu khó phân hủy trong môi trường tự nhiên. Hạn chế hút thuốc nơi công cộng có thể giúp giảm rác thải thuốc lá và duy trì không gian chung sạch sẽ hơn.",
+                "evidence_en": "Cigarette butts are a common form of litter in streets, parks, and other public spaces. These small pieces of waste can make public areas less attractive and create additional cleaning costs for local authorities. Some cigarette filters contain materials that do not break down easily in the natural environment. Restricting public smoking can help reduce cigarette litter and maintain cleaner shared spaces.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cigarette butts",
+                      "vi": "tàn thuốc lá"
+                    },
+                    {
+                      "en": "a common form of litter",
+                      "vi": "dạng rác thải phổ biến"
+                    },
+                    {
+                      "en": "public spaces",
+                      "vi": "không gian công cộng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "pieces of waste",
+                      "vi": "mẩu rác thải"
+                    },
+                    {
+                      "en": "additional cleaning costs",
+                      "vi": "chi phí dọn dẹp phát sinh"
+                    },
+                    {
+                      "en": "local authorities",
+                      "vi": "chính quyền địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cigarette filters",
+                      "vi": "đầu lọc thuốc lá"
+                    },
+                    {
+                      "en": "break down easily",
+                      "vi": "phân hủy dễ dàng"
+                    },
+                    {
+                      "en": "natural environment",
+                      "vi": "môi trường tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "restrict public smoking",
+                      "vi": "hạn chế hút thuốc nơi công cộng"
+                    },
+                    {
+                      "en": "cigarette litter",
+                      "vi": "rác thải thuốc lá"
+                    },
+                    {
+                      "en": "maintain cleaner shared spaces",
+                      "vi": "duy trì không gian chung sạch sẽ hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "smoking bans",
+                    "vi": "lệnh cấm hút thuốc"
+                  },
+                  {
+                    "en": "create",
+                    "vi": "tạo ra"
+                  },
+                  {
+                    "en": "cleaner public environment",
+                    "vi": "môi trường công cộng sạch sẽ hơn"
+                  },
+                  {
+                    "en": "cigarette butts",
+                    "vi": "tàn thuốc lá"
+                  },
+                  {
+                    "en": "a common form of litter",
+                    "vi": "dạng rác thải phổ biến"
+                  },
+                  {
+                    "en": "public spaces",
+                    "vi": "không gian công cộng"
+                  },
+                  {
+                    "en": "pieces of waste",
+                    "vi": "mẩu rác thải"
+                  },
+                  {
+                    "en": "additional cleaning costs",
+                    "vi": "chi phí dọn dẹp phát sinh"
+                  },
+                  {
+                    "en": "local authorities",
+                    "vi": "chính quyền địa phương"
+                  },
+                  {
+                    "en": "cigarette filters",
+                    "vi": "đầu lọc thuốc lá"
+                  },
+                  {
+                    "en": "break down easily",
+                    "vi": "phân hủy dễ dàng"
+                  },
+                  {
+                    "en": "natural environment",
+                    "vi": "môi trường tự nhiên"
+                  },
+                  {
+                    "en": "restrict public smoking",
+                    "vi": "hạn chế hút thuốc nơi công cộng"
+                  },
+                  {
+                    "en": "cigarette litter",
+                    "vi": "rác thải thuốc lá"
+                  },
+                  {
+                    "en": "maintain cleaner shared spaces",
+                    "vi": "duy trì không gian chung sạch sẽ hơn"
                   }
                 ]
               }
-            ]
+            ],
+            "drawbacks": []
           },
           "sample_b1": "Nowadays, the idea that <strong>smoking should be banned in public places</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>banning smoking in public places protects non-smokers from the serious dangers of secondhand smoke</em>.</strong> Cigarette smoke contains many harmful chemicals, and they can cause lung disease, heart problems, and cancer. Children, pregnant women, and older people are easily harmed when breathing smoke in parks or restaurants. Therefore, banning public smoking protects everyone's right to breathe clean and fresh air.\n\n<strong>Another important reason is that <em>a public ban motivates many smokers to cut down on smoking and gradually quit the habit</em>.</strong> When people cannot smoke in cafes, offices, or bus stations, smoking becomes much less convenient. Having to avoid smoking for many hours a day helps them slowly reduce their dependence on nicotine. In the long run, this improves their own health and saves money on cigarettes and medical bills.\n\n<strong>A further reason supporting my viewpoint is that <em>banning smoking keeps streets and parks cleaner and lowers the risk of fire from cigarette butts</em>.</strong> Many smokers throw cigarette butts carelessly onto sidewalks, beaches, and street drains. Cigarette filters take many years to break down, and burning ends can even start dangerous fires. Thus, smoke-free public spaces stay cleaner, nicer, and much safer for the whole community.\n\nIn conclusion, I strongly agree with the idea that <strong>smoking should be banned in public places</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that governments and communities take this matter into consideration.",
           "sample_b2": "In recent years, the idea that <strong>smoking should be banned in public places</strong> has attracted considerable public attention and discussion. <strong>From my perspective, I completely agree with this opinion for several important reasons.</strong> This essay will present the main arguments supporting my viewpoint.\n\n<strong>The first reason why I agree with this opinion is that <em>banning public smoking protects non-smokers and children from dangerous second-hand smoke</em>.</strong> Cigarette smoke contains hundreds of harmful chemicals and quickly spreads across restaurants, parks, and bus stops. People nearby have to breathe in polluted air even when they choose not to smoke, and long-term exposure increases the risk of heart disease and lung cancer. Creating smoke-free public areas is therefore essential to protect the health of families, elderly citizens, and workers.\n\n<strong>Another important reason is that <em>smoke-free public spaces encourage smokers to cut down or quit their unhealthy habit</em>.</strong> When smoking is forbidden inside cafés, offices, and entertainment venues, smokers naturally light fewer cigarettes each day. Having to walk away from public areas makes smoking inconvenient and encourages many people to reconsider their habit. Over time, strict public rules reduce national smoking rates and lower healthcare costs for society.\n\n<strong>A further reason supporting my viewpoint is that <em>prohibiting smoking in public helps keep streets cleaner and lowers the risk of accidental fires</em>.</strong> Used cigarette butts are one of the most common forms of litter on pavements, beaches, and parks, and their filters take years to break down in the environment. Furthermore, carelessly thrown burning cigarettes can easily start dangerous fires in dry parks or crowded buildings. Banning public smoking keeps shared spaces cleaner, fresher, and safer for everyone.\n\nIn conclusion, I strongly agree with the idea that <strong>smoking should be banned in public places</strong>. The arguments presented above clearly explain why I support this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
@@ -395114,449 +395697,577 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: BẢO VỆ SỨC KHỎE CỦA NGƯỜI KHÔNG HÚT THUỐC",
-                    "point_vi": "Cấm hút thuốc nơi công cộng giúp bảo vệ người xung quanh khỏi tác hại nguy hiểm của khói thuốc thụ động.",
-                    "point_en": "Banning smoking in public places protects non-smokers from the serious dangers of secondhand smoke.",
+                    "title": "LÝ DO ĐỒNG Ý 01: HÚT THUỐC NƠI CÔNG CỘNG GÂY HẠI CHO SỨC KHỎE NGƯỜI KHÁC",
+                    "point_vi": "Hút thuốc tại nơi công cộng có thể gây hại cho sức khỏe của người khác.",
+                    "point_en": "Smoking in public places can harm other people's health.",
                     "point_collocations": [
                       {
-                        "en": "public places",
-                        "vi": "nơi công cộng"
+                        "en": "smoking in public places",
+                        "vi": "hút thuốc tại nơi công cộng"
                       },
                       {
-                        "en": "secondhand smoke",
-                        "vi": "khói thuốc thụ động"
+                        "en": "harm",
+                        "vi": "gây hại cho"
+                      },
+                      {
+                        "en": "other people's health",
+                        "vi": "sức khỏe của người khác"
                       }
                     ],
-                    "evidence_vi": "Khói thuốc lá chứa nhiều hóa chất độc hại có thể gây bệnh phổi, bệnh tim và ung thư cho người hít phải. Trẻ em, phụ nữ mang thai và người lớn tuổi đặc biệt dễ bị tổn thương khi hít phải khói thuốc ở công viên hay nhà hàng. Vì vậy, cấm hút thuốc nơi công cộng bảo vệ quyền được hít thở không khí trong lành của mọi công dân.",
-                    "evidence_en": "Cigarette smoke contains many harmful chemicals, and they can cause lung disease, heart problems, and cancer. Children, pregnant women, and older people are easily harmed when breathing smoke in parks or restaurants. Therefore, banning public smoking protects everyone's right to breathe clean and fresh air.",
+                    "evidence_vi": "Khói thuốc lá chứa nhiều chất độc hại và có thể ảnh hưởng đến những người ở gần người hút thuốc. Những người không hút thuốc vẫn có thể mắc các vấn đề về hô hấp khi thường xuyên tiếp xúc với khói thuốc. Cấm hút thuốc ở nơi công cộng sẽ giúp giảm nguy cơ ảnh hưởng đến sức khỏe của cộng đồng.",
+                    "evidence_en": "Cigarette smoke contains many harmful substances and can affect people near smokers. Non-smokers can still develop breathing problems when they are frequently exposed to cigarette smoke. Banning smoking in public places will help reduce health risks to the community.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "harmful chemicals",
-                          "vi": "hóa chất độc hại"
+                          "en": "contain harmful substances",
+                          "vi": "chứa các chất độc hại"
                         },
                         {
-                          "en": "lung disease",
-                          "vi": "bệnh phổi"
+                          "en": "affect people's health",
+                          "vi": "ảnh hưởng đến sức khỏe"
+                        },
+                        {
+                          "en": "people nearby",
+                          "vi": "những người ở gần"
                         }
                       ],
                       [
                         {
-                          "en": "pregnant women",
-                          "vi": "phụ nữ mang thai"
+                          "en": "non-smokers",
+                          "vi": "người không hút thuốc"
                         },
                         {
-                          "en": "breathing smoke",
-                          "vi": "hít phải khói thuốc"
+                          "en": "breathing problems",
+                          "vi": "các vấn đề về hô hấp"
+                        },
+                        {
+                          "en": "be exposed to",
+                          "vi": "tiếp xúc với"
                         }
                       ],
                       [
                         {
-                          "en": "right to breathe",
-                          "vi": "quyền được hít thở"
+                          "en": "banning smoking",
+                          "vi": "cấm hút thuốc"
                         },
                         {
-                          "en": "clean and fresh air",
-                          "vi": "không khí trong lành"
+                          "en": "reduce health risks",
+                          "vi": "giảm nguy cơ về sức khỏe"
+                        },
+                        {
+                          "en": "the community",
+                          "vi": "cộng đồng"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "public places",
-                        "vi": "nơi công cộng"
+                        "en": "smoking in public places",
+                        "vi": "hút thuốc tại nơi công cộng"
                       },
                       {
-                        "en": "secondhand smoke",
-                        "vi": "khói thuốc thụ động"
+                        "en": "harm",
+                        "vi": "gây hại cho"
                       },
                       {
-                        "en": "harmful chemicals",
-                        "vi": "hóa chất độc hại"
+                        "en": "other people's health",
+                        "vi": "sức khỏe của người khác"
                       },
                       {
-                        "en": "lung disease",
-                        "vi": "bệnh phổi"
+                        "en": "contain harmful substances",
+                        "vi": "chứa các chất độc hại"
                       },
                       {
-                        "en": "pregnant women",
-                        "vi": "phụ nữ mang thai"
+                        "en": "affect people's health",
+                        "vi": "ảnh hưởng đến sức khỏe"
                       },
                       {
-                        "en": "breathing smoke",
-                        "vi": "hít phải khói thuốc"
+                        "en": "people nearby",
+                        "vi": "những người ở gần"
                       },
                       {
-                        "en": "right to breathe",
-                        "vi": "quyền được hít thở"
+                        "en": "non-smokers",
+                        "vi": "người không hút thuốc"
                       },
                       {
-                        "en": "clean and fresh air",
-                        "vi": "không khí trong lành"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 02: KHUYẾN KHÍCH NGƯỜI HÚT THUỐC GIẢM BỚT HOẶC BỎ THUỐC LÁ",
-                    "point_vi": "Lệnh cấm ở nơi công cộng tạo động lực giúp nhiều người hút thuốc giảm tần suất hút và dần bỏ thuốc.",
-                    "point_en": "A public ban motivates many smokers to cut down on smoking and gradually quit the habit.",
-                    "point_collocations": [
-                      {
-                        "en": "cut down on smoking",
-                        "vi": "giảm hút thuốc"
+                        "en": "breathing problems",
+                        "vi": "các vấn đề về hô hấp"
                       },
                       {
-                        "en": "quit the habit",
-                        "vi": "bỏ thói quen"
-                      }
-                    ],
-                    "evidence_vi": "Khi không thể hút thuốc trong quán cà phê, văn phòng hay bến xe, người hút sẽ thấy bất tiện hơn nhiều. Việc phải hạn chế hút thuốc nhiều giờ trong ngày giúp họ giảm dần sự phụ thuộc vào nicotine. Về lâu dài, điều này vừa cải thiện sức khỏe của chính họ vừa tiết kiệm chi phí mua thuốc lá và chữa bệnh.",
-                    "evidence_en": "When people cannot smoke in cafes, offices, or bus stations, smoking becomes much less convenient. Having to avoid smoking for many hours a day helps them slowly reduce their dependence on nicotine. In the long run, this improves their own health and saves money on cigarettes and medical bills.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "less convenient",
-                          "vi": "bất tiện hơn"
-                        },
-                        {
-                          "en": "bus stations",
-                          "vi": "bến xe"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "avoid smoking",
-                          "vi": "tránh hút thuốc"
-                        },
-                        {
-                          "en": "dependence on nicotine",
-                          "vi": "phụ thuộc vào nicotine"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "medical bills",
-                          "vi": "chi phí chữa bệnh"
-                        },
-                        {
-                          "en": "own health",
-                          "vi": "sức khỏe bản thân"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "cut down on smoking",
-                        "vi": "giảm hút thuốc"
+                        "en": "be exposed to",
+                        "vi": "tiếp xúc với"
                       },
-                      {
-                        "en": "quit the habit",
-                        "vi": "bỏ thói quen"
-                      },
-                      {
-                        "en": "less convenient",
-                        "vi": "bất tiện hơn"
-                      },
-                      {
-                        "en": "bus stations",
-                        "vi": "bến xe"
-                      },
-                      {
-                        "en": "avoid smoking",
-                        "vi": "tránh hút thuốc"
-                      },
-                      {
-                        "en": "dependence on nicotine",
-                        "vi": "phụ thuộc vào nicotine"
-                      },
-                      {
-                        "en": "medical bills",
-                        "vi": "chi phí chữa bệnh"
-                      },
-                      {
-                        "en": "own health",
-                        "vi": "sức khỏe bản thân"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 03: GIỮ GÌN KHÔNG GIAN CÔNG CỘNG SẠCH ĐẸP VÀ AN TOÀN CHÁY NỔ",
-                    "point_vi": "Cấm hút thuốc giúp đường phố, công viên sạch sẽ hơn và giảm nguy cơ cháy nổ do tàn thuốc.",
-                    "point_en": "Banning smoking keeps streets and parks cleaner and lowers the risk of fire from cigarette butts.",
-                    "point_collocations": [
                       {
                         "en": "banning smoking",
                         "vi": "cấm hút thuốc"
                       },
                       {
-                        "en": "lowers the risk of fire",
-                        "vi": "giảm nguy cơ cháy nổ"
+                        "en": "reduce health risks",
+                        "vi": "giảm nguy cơ về sức khỏe"
                       },
                       {
-                        "en": "cigarette butts",
-                        "vi": "đầu lọc thuốc lá"
-                      }
-                    ],
-                    "evidence_vi": "Nhiều người hút thuốc thường vứt đầu lọc thuốc bừa bãi xuống vỉa hè, bãi biển và cống thoát nước. Đầu lọc thuốc mất rất nhiều năm mới phân hủy và tàn thuốc chưa tắt hẳn còn có thể gây ra hỏa hoạn nguy hiểm. Do đó, môi trường công cộng không khói thuốc sẽ luôn sạch đẹp, văn minh và an toàn hơn cho cộng đồng.",
-                    "evidence_en": "Many smokers throw cigarette butts carelessly onto sidewalks, beaches, and street drains. Cigarette filters take many years to break down, and burning ends can even start dangerous fires. Thus, smoke-free public spaces stay cleaner, nicer, and much safer for the whole community.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "throw cigarette butts carelessly",
-                          "vi": "vứt đầu lọc thuốc bừa bãi"
-                        },
-                        {
-                          "en": "street drains",
-                          "vi": "cống thoát nước"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "cigarette filters",
-                          "vi": "đầu lọc thuốc lá"
-                        },
-                        {
-                          "en": "break down",
-                          "vi": "phân hủy"
-                        },
-                        {
-                          "en": "start dangerous fires",
-                          "vi": "gây ra hỏa hoạn nguy hiểm"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "smoke-free public spaces",
-                          "vi": "không gian công cộng không khói thuốc"
-                        },
-                        {
-                          "en": "whole community",
-                          "vi": "toàn thể cộng đồng"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "banning smoking",
-                        "vi": "cấm hút thuốc"
-                      },
-                      {
-                        "en": "lowers the risk of fire",
-                        "vi": "giảm nguy cơ cháy nổ"
-                      },
-                      {
-                        "en": "cigarette butts",
-                        "vi": "đầu lọc thuốc lá"
-                      },
-                      {
-                        "en": "throw cigarette butts carelessly",
-                        "vi": "vứt đầu lọc thuốc bừa bãi"
-                      },
-                      {
-                        "en": "street drains",
-                        "vi": "cống thoát nước"
-                      },
-                      {
-                        "en": "cigarette filters",
-                        "vi": "đầu lọc thuốc lá"
-                      },
-                      {
-                        "en": "break down",
-                        "vi": "phân hủy"
-                      },
-                      {
-                        "en": "start dangerous fires",
-                        "vi": "gây ra hỏa hoạn nguy hiểm"
-                      },
-                      {
-                        "en": "smoke-free public spaces",
-                        "vi": "không gian công cộng không khói thuốc"
-                      },
-                      {
-                        "en": "whole community",
-                        "vi": "toàn thể cộng đồng"
+                        "en": "the community",
+                        "vi": "cộng đồng"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 04: LÀM GƯƠNG TỐT VÀ NGĂN GIỚI TRẺ TẬP HÚT THUỐC",
-                    "point_vi": "Không để hình ảnh hút thuốc xuất hiện ở nơi công cộng giúp hạn chế trẻ em và thanh thiếu niên bắt chước.",
-                    "point_en": "Keeping smoking out of public areas helps stop children and teenagers from copying this bad habit.",
+                    "title": "LÝ DO ĐỒNG Ý 02: BẢO VỆ TRẺ EM VÀ NHỮNG NGƯỜI DỄ BỊ TỔN THƯƠNG",
+                    "point_vi": "Lệnh cấm hút thuốc có thể bảo vệ trẻ em và những người dễ bị tổn thương.",
+                    "point_en": "A smoking ban can protect children and vulnerable people.",
                     "point_collocations": [
                       {
-                        "en": "copying this bad habit",
-                        "vi": "bắt chước thói quen xấu này"
-                      },
-                      {
-                        "en": "children and teenagers",
-                        "vi": "trẻ em và thanh thiếu niên"
-                      }
-                    ],
-                    "evidence_vi": "Thanh thiếu niên rất dễ bị ảnh hưởng khi thường xuyên thấy người lớn hút thuốc ở quán xá và ngoài đường. Nếu việc hút thuốc bị cấm công khai, giới trẻ sẽ hiểu rõ hơn rằng đây là hành vi có hại và không được khuyến khích. Điều này giúp giảm tỷ lệ người trẻ bắt đầu hút thuốc và xây dựng thế hệ tương lai khỏe mạnh hơn.",
-                    "evidence_en": "Teenagers are easily influenced when they often see adults smoking in cafes and on the streets. If public smoking is banned, young people will clearly see that it is harmful and not encouraged. This lowers the number of young smokers and helps build a healthier future generation.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "easily influenced",
-                          "vi": "dễ bị ảnh hưởng"
-                        },
-                        {
-                          "en": "adults smoking",
-                          "vi": "người lớn hút thuốc"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "not encouraged",
-                          "vi": "không được khuyến khích"
-                        },
-                        {
-                          "en": "clearly see",
-                          "vi": "hiểu rõ hơn"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "young smokers",
-                          "vi": "người hút thuốc trẻ tuổi"
-                        },
-                        {
-                          "en": "future generation",
-                          "vi": "thế hệ tương lai"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "copying this bad habit",
-                        "vi": "bắt chước thói quen xấu này"
-                      },
-                      {
-                        "en": "children and teenagers",
-                        "vi": "trẻ em và thanh thiếu niên"
-                      },
-                      {
-                        "en": "easily influenced",
-                        "vi": "dễ bị ảnh hưởng"
-                      },
-                      {
-                        "en": "adults smoking",
-                        "vi": "người lớn hút thuốc"
-                      },
-                      {
-                        "en": "not encouraged",
-                        "vi": "không được khuyến khích"
-                      },
-                      {
-                        "en": "clearly see",
-                        "vi": "hiểu rõ hơn"
-                      },
-                      {
-                        "en": "young smokers",
-                        "vi": "người hút thuốc trẻ tuổi"
-                      },
-                      {
-                        "en": "future generation",
-                        "vi": "thế hệ tương lai"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 05: TẠO KHÔNG GIAN THOẢI MÁI CHO KHÁCH HÀNG VÀ DU LỊCH",
-                    "point_vi": "Các nhà hàng, quán cà phê và điểm du lịch không khói thuốc mang lại trải nghiệm dễ chịu hơn cho mọi người.",
-                    "point_en": "Smoke-free restaurants, cafes, and tourist sites offer a much more pleasant experience for everyone.",
-                    "point_collocations": [
-                      {
-                        "en": "tourist sites",
-                        "vi": "điểm du lịch"
-                      },
-                      {
-                        "en": "pleasant experience",
-                        "vi": "trải nghiệm dễ chịu"
-                      }
-                    ],
-                    "evidence_vi": "Mùi khói thuốc nồng nặc bám vào quần áo và thức ăn thường khiến nhiều gia đình cảm thấy rất khó chịu. Khi không gian ăn uống và vui chơi hoàn toàn sạch mùi khói, nhiều khách hàng sẽ muốn quay lại thường xuyên hơn. Nhờ vậy, lệnh cấm hút thuốc không chỉ tốt cho sức khỏe mà còn nâng cao hình ảnh văn minh của thành phố.",
-                    "evidence_en": "Strong tobacco smell sticking to clothes and food often makes many families feel very uncomfortable. When dining and leisure areas are free of smoke, more customers will want to visit regularly. Therefore, a smoking ban benefits public health and also improves the modern image of the city.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "strong tobacco smell",
-                          "vi": "mùi khói thuốc nồng nặc"
-                        },
-                        {
-                          "en": "feel very uncomfortable",
-                          "vi": "cảm thấy rất khó chịu"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "dining and leisure areas",
-                          "vi": "khu vực ăn uống và vui chơi"
-                        },
-                        {
-                          "en": "free of smoke",
-                          "vi": "không có khói thuốc"
-                        },
-                        {
-                          "en": "visit regularly",
-                          "vi": "ghé thăm thường xuyên"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "smoking ban",
-                          "vi": "lệnh cấm hút thuốc"
-                        },
-                        {
-                          "en": "benefits public health",
-                          "vi": "có lợi cho sức khỏe cộng đồng"
-                        },
-                        {
-                          "en": "modern image",
-                          "vi": "hình ảnh hiện đại, văn minh"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "tourist sites",
-                        "vi": "điểm du lịch"
-                      },
-                      {
-                        "en": "pleasant experience",
-                        "vi": "trải nghiệm dễ chịu"
-                      },
-                      {
-                        "en": "strong tobacco smell",
-                        "vi": "mùi khói thuốc nồng nặc"
-                      },
-                      {
-                        "en": "feel very uncomfortable",
-                        "vi": "cảm thấy rất khó chịu"
-                      },
-                      {
-                        "en": "dining and leisure areas",
-                        "vi": "khu vực ăn uống và vui chơi"
-                      },
-                      {
-                        "en": "free of smoke",
-                        "vi": "không có khói thuốc"
-                      },
-                      {
-                        "en": "visit regularly",
-                        "vi": "ghé thăm thường xuyên"
-                      },
-                      {
-                        "en": "smoking ban",
+                        "en": "a smoking ban",
                         "vi": "lệnh cấm hút thuốc"
                       },
                       {
-                        "en": "benefits public health",
-                        "vi": "có lợi cho sức khỏe cộng đồng"
+                        "en": "protect",
+                        "vi": "bảo vệ"
                       },
                       {
-                        "en": "modern image",
-                        "vi": "hình ảnh hiện đại, văn minh"
+                        "en": "vulnerable people",
+                        "vi": "những người dễ bị tổn thương"
+                      }
+                    ],
+                    "evidence_vi": "Trẻ em thường chưa đủ khả năng tự bảo vệ mình khỏi khói thuốc tại những nơi đông người. Người cao tuổi và những người có vấn đề về hô hấp có thể bị ảnh hưởng nghiêm trọng hơn khi tiếp xúc với khói thuốc. Việc cấm hút thuốc tại nơi công cộng sẽ tạo ra môi trường an toàn hơn cho những nhóm người này.",
+                    "evidence_en": "Children are often unable to protect themselves from cigarette smoke in crowded places. Elderly people and those with breathing problems may be more seriously affected by cigarette smoke. Banning smoking in public places will create a safer environment for these groups.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "be unable to",
+                          "vi": "không có khả năng"
+                        },
+                        {
+                          "en": "protect themselves",
+                          "vi": "tự bảo vệ bản thân"
+                        },
+                        {
+                          "en": "crowded places",
+                          "vi": "những nơi đông người"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "elderly people",
+                          "vi": "người cao tuổi"
+                        },
+                        {
+                          "en": "breathing problems",
+                          "vi": "vấn đề về hô hấp"
+                        },
+                        {
+                          "en": "be seriously affected",
+                          "vi": "bị ảnh hưởng nghiêm trọng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "banning smoking",
+                          "vi": "cấm hút thuốc"
+                        },
+                        {
+                          "en": "create a safer environment",
+                          "vi": "tạo ra môi trường an toàn hơn"
+                        },
+                        {
+                          "en": "these groups",
+                          "vi": "những nhóm người này"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "a smoking ban",
+                        "vi": "lệnh cấm hút thuốc"
+                      },
+                      {
+                        "en": "protect",
+                        "vi": "bảo vệ"
+                      },
+                      {
+                        "en": "vulnerable people",
+                        "vi": "những người dễ bị tổn thương"
+                      },
+                      {
+                        "en": "be unable to",
+                        "vi": "không có khả năng"
+                      },
+                      {
+                        "en": "protect themselves",
+                        "vi": "tự bảo vệ bản thân"
+                      },
+                      {
+                        "en": "crowded places",
+                        "vi": "những nơi đông người"
+                      },
+                      {
+                        "en": "elderly people",
+                        "vi": "người cao tuổi"
+                      },
+                      {
+                        "en": "breathing problems",
+                        "vi": "vấn đề về hô hấp"
+                      },
+                      {
+                        "en": "be seriously affected",
+                        "vi": "bị ảnh hưởng nghiêm trọng"
+                      },
+                      {
+                        "en": "banning smoking",
+                        "vi": "cấm hút thuốc"
+                      },
+                      {
+                        "en": "create a safer environment",
+                        "vi": "tạo ra môi trường an toàn hơn"
+                      },
+                      {
+                        "en": "these groups",
+                        "vi": "những nhóm người này"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: HÚT THUỐC KHIẾN NƠI CÔNG CỘNG KHÓ CHỊU VÀ KHÔNG THOẢI MÁI",
+                    "point_vi": "Hút thuốc có thể khiến những nơi công cộng trở nên khó chịu và không thoải mái.",
+                    "point_en": "Smoking can make public places uncomfortable and unpleasant.",
+                    "point_collocations": [
+                      {
+                        "en": "public places",
+                        "vi": "những nơi công cộng"
+                      },
+                      {
+                        "en": "uncomfortable",
+                        "vi": "không thoải mái"
+                      },
+                      {
+                        "en": "unpleasant",
+                        "vi": "khó chịu"
+                      }
+                    ],
+                    "evidence_vi": "Mùi thuốc lá có thể gây khó chịu cho những người không hút thuốc. Khói thuốc có thể làm giảm chất lượng không khí tại nhà hàng, công viên và các khu vực chờ xe buýt. Mọi người sẽ cảm thấy thoải mái hơn khi họ có thể tận hưởng không gian công cộng mà không bị khói thuốc làm phiền.",
+                    "evidence_en": "The smell of cigarettes can make non-smokers feel uncomfortable. Cigarette smoke can reduce air quality in restaurants, parks, and bus stops. People will feel more comfortable when they can enjoy public spaces without being disturbed by cigarette smoke.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "the smell of cigarettes",
+                          "vi": "mùi thuốc lá"
+                        },
+                        {
+                          "en": "non-smokers",
+                          "vi": "người không hút thuốc"
+                        },
+                        {
+                          "en": "feel uncomfortable",
+                          "vi": "cảm thấy khó chịu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "cigarette smoke",
+                          "vi": "khói thuốc lá"
+                        },
+                        {
+                          "en": "reduce air quality",
+                          "vi": "làm giảm chất lượng không khí"
+                        },
+                        {
+                          "en": "bus stops",
+                          "vi": "trạm xe buýt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "feel more comfortable",
+                          "vi": "cảm thấy thoải mái hơn"
+                        },
+                        {
+                          "en": "enjoy public spaces",
+                          "vi": "tận hưởng không gian công cộng"
+                        },
+                        {
+                          "en": "be disturbed by",
+                          "vi": "bị làm phiền bởi"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "public places",
+                        "vi": "những nơi công cộng"
+                      },
+                      {
+                        "en": "uncomfortable",
+                        "vi": "không thoải mái"
+                      },
+                      {
+                        "en": "unpleasant",
+                        "vi": "khó chịu"
+                      },
+                      {
+                        "en": "the smell of cigarettes",
+                        "vi": "mùi thuốc lá"
+                      },
+                      {
+                        "en": "non-smokers",
+                        "vi": "người không hút thuốc"
+                      },
+                      {
+                        "en": "feel uncomfortable",
+                        "vi": "cảm thấy khó chịu"
+                      },
+                      {
+                        "en": "cigarette smoke",
+                        "vi": "khói thuốc lá"
+                      },
+                      {
+                        "en": "reduce air quality",
+                        "vi": "làm giảm chất lượng không khí"
+                      },
+                      {
+                        "en": "bus stops",
+                        "vi": "trạm xe buýt"
+                      },
+                      {
+                        "en": "feel more comfortable",
+                        "vi": "cảm thấy thoải mái hơn"
+                      },
+                      {
+                        "en": "enjoy public spaces",
+                        "vi": "tận hưởng không gian công cộng"
+                      },
+                      {
+                        "en": "be disturbed by",
+                        "vi": "bị làm phiền bởi"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: KHUYẾN KHÍCH NGƯỜI HÚT THUỐC GIẢM HOẶC BỎ THUỐC LÁ",
+                    "point_vi": "Lệnh cấm hút thuốc có thể khuyến khích người hút thuốc giảm hoặc bỏ thuốc lá.",
+                    "point_en": "Smoking bans can encourage smokers to reduce or quit smoking.",
+                    "point_collocations": [
+                      {
+                        "en": "smoking bans",
+                        "vi": "lệnh cấm hút thuốc"
+                      },
+                      {
+                        "en": "encourage somebody to V",
+                        "vi": "khuyến khích ai làm gì"
+                      },
+                      {
+                        "en": "reduce or quit smoking",
+                        "vi": "giảm hoặc bỏ thuốc lá"
+                      }
+                    ],
+                    "evidence_vi": "Khi không thể hút thuốc ở nơi công cộng, một số người có thể giảm số lần hút thuốc trong ngày. Những quy định này có thể giúp người hút thuốc nhận ra rằng hút thuốc không phù hợp ở những nơi có nhiều người. Một số người có thể quyết định bỏ thuốc lá để cải thiện sức khỏe của bản thân.",
+                    "evidence_en": "When people cannot smoke in public places, some of them may reduce the number of cigarettes they smoke each day. These regulations can help smokers understand that smoking is inappropriate in places with many people. Some people may decide to quit smoking to improve their health.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "in public places",
+                          "vi": "ở nơi công cộng"
+                        },
+                        {
+                          "en": "reduce the number of",
+                          "vi": "giảm số lượng"
+                        },
+                        {
+                          "en": "cigarettes",
+                          "vi": "điếu thuốc lá"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "regulations",
+                          "vi": "các quy định"
+                        },
+                        {
+                          "en": "smokers",
+                          "vi": "người hút thuốc"
+                        },
+                        {
+                          "en": "inappropriate",
+                          "vi": "không phù hợp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "decide to",
+                          "vi": "quyết định làm gì"
+                        },
+                        {
+                          "en": "quit smoking",
+                          "vi": "bỏ thuốc lá"
+                        },
+                        {
+                          "en": "improve one's health",
+                          "vi": "cải thiện sức khỏe"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "smoking bans",
+                        "vi": "lệnh cấm hút thuốc"
+                      },
+                      {
+                        "en": "encourage somebody to V",
+                        "vi": "khuyến khích ai làm gì"
+                      },
+                      {
+                        "en": "reduce or quit smoking",
+                        "vi": "giảm hoặc bỏ thuốc lá"
+                      },
+                      {
+                        "en": "in public places",
+                        "vi": "ở nơi công cộng"
+                      },
+                      {
+                        "en": "reduce the number of",
+                        "vi": "giảm số lượng"
+                      },
+                      {
+                        "en": "cigarettes",
+                        "vi": "điếu thuốc lá"
+                      },
+                      {
+                        "en": "regulations",
+                        "vi": "các quy định"
+                      },
+                      {
+                        "en": "smokers",
+                        "vi": "người hút thuốc"
+                      },
+                      {
+                        "en": "inappropriate",
+                        "vi": "không phù hợp"
+                      },
+                      {
+                        "en": "decide to",
+                        "vi": "quyết định làm gì"
+                      },
+                      {
+                        "en": "quit smoking",
+                        "vi": "bỏ thuốc lá"
+                      },
+                      {
+                        "en": "improve one's health",
+                        "vi": "cải thiện sức khỏe"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: TẠO RA MÔI TRƯỜNG CÔNG CỘNG SẠCH SẼ HƠN",
+                    "point_vi": "Lệnh cấm hút thuốc có thể tạo ra môi trường công cộng sạch sẽ hơn.",
+                    "point_en": "Smoking bans can create a cleaner public environment.",
+                    "point_collocations": [
+                      {
+                        "en": "smoking bans",
+                        "vi": "lệnh cấm hút thuốc"
+                      },
+                      {
+                        "en": "create",
+                        "vi": "tạo ra"
+                      },
+                      {
+                        "en": "cleaner public environment",
+                        "vi": "môi trường công cộng sạch sẽ hơn"
+                      }
+                    ],
+                    "evidence_vi": "Người hút thuốc thường vứt tàn thuốc xuống đường hoặc tại các khu vực công cộng. Tàn thuốc lá có thể làm bẩn công viên, vỉa hè và những địa điểm du lịch. Cấm hút thuốc có thể giúp giảm lượng rác thải từ thuốc lá và giữ gìn vệ sinh môi trường.",
+                    "evidence_en": "Smokers often throw cigarette butts onto streets or in public areas. Cigarette butts can make parks, pavements, and tourist attractions dirty. Banning smoking can help reduce cigarette waste and keep the environment clean.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "smokers",
+                          "vi": "người hút thuốc"
+                        },
+                        {
+                          "en": "throw cigarette butts",
+                          "vi": "vứt tàn thuốc"
+                        },
+                        {
+                          "en": "public areas",
+                          "vi": "khu vực công cộng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "cigarette butts",
+                          "vi": "tàn thuốc lá"
+                        },
+                        {
+                          "en": "pavements",
+                          "vi": "vỉa hè"
+                        },
+                        {
+                          "en": "tourist attractions",
+                          "vi": "địa điểm du lịch"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "banning smoking",
+                          "vi": "cấm hút thuốc"
+                        },
+                        {
+                          "en": "cigarette waste",
+                          "vi": "rác thải từ thuốc lá"
+                        },
+                        {
+                          "en": "keep the environment clean",
+                          "vi": "giữ gìn môi trường sạch sẽ"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "smoking bans",
+                        "vi": "lệnh cấm hút thuốc"
+                      },
+                      {
+                        "en": "create",
+                        "vi": "tạo ra"
+                      },
+                      {
+                        "en": "cleaner public environment",
+                        "vi": "môi trường công cộng sạch sẽ hơn"
+                      },
+                      {
+                        "en": "smokers",
+                        "vi": "người hút thuốc"
+                      },
+                      {
+                        "en": "throw cigarette butts",
+                        "vi": "vứt tàn thuốc"
+                      },
+                      {
+                        "en": "public areas",
+                        "vi": "khu vực công cộng"
+                      },
+                      {
+                        "en": "cigarette butts",
+                        "vi": "tàn thuốc lá"
+                      },
+                      {
+                        "en": "pavements",
+                        "vi": "vỉa hè"
+                      },
+                      {
+                        "en": "tourist attractions",
+                        "vi": "địa điểm du lịch"
+                      },
+                      {
+                        "en": "banning smoking",
+                        "vi": "cấm hút thuốc"
+                      },
+                      {
+                        "en": "cigarette waste",
+                        "vi": "rác thải từ thuốc lá"
+                      },
+                      {
+                        "en": "keep the environment clean",
+                        "vi": "giữ gìn môi trường sạch sẽ"
                       }
                     ]
                   }
@@ -395566,257 +396277,712 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO 01: BẢO VỆ NGƯỜI KHÔNG HÚT THUỐC KHỎI KHÓI THUỐC THỤ ĐỘNG",
-                    "point_vi": "Cấm hút thuốc nơi công cộng bảo vệ người không hút thuốc và trẻ em khỏi tác hại nguy hiểm của khói thuốc thụ động.",
-                    "point_en": "Banning public smoking protects non-smokers and children from dangerous second-hand smoke.",
+                    "title": "LÝ DO ĐỒNG Ý 01: HÚT THUỐC NƠI CÔNG CỘNG GÂY HẠI CHO SỨC KHỎE NGƯỜI KHÁC",
+                    "point_vi": "Hút thuốc tại nơi công cộng có thể gây hại cho sức khỏe của người khác.",
+                    "point_en": "Smoking in public places can harm other people's health.",
                     "point_collocations": [
                       {
-                        "en": "banning public smoking",
-                        "vi": "cấm hút thuốc nơi công cộng"
+                        "en": "smoking in public places",
+                        "vi": "hút thuốc tại nơi công cộng"
                       },
                       {
-                        "en": "dangerous second-hand smoke",
-                        "vi": "khói thuốc thụ động nguy hiểm"
+                        "en": "harm",
+                        "vi": "gây hại cho"
+                      },
+                      {
+                        "en": "other people's health",
+                        "vi": "sức khỏe của người khác"
                       }
                     ],
-                    "evidence_vi": "Khói thuốc lá chứa hàng trăm hóa chất độc hại và nhanh chóng lan tỏa khắp nhà hàng, công viên và trạm xe buýt. Việc hít phải không khí ô nhiễm lâu dài làm tăng nguy cơ mắc bệnh tim mạch và ung thư phổi ở cả gia đình, người cao tuổi lẫn người lao động.",
-                    "evidence_en": "Cigarette smoke contains hundreds of harmful chemicals and quickly spreads across restaurants, parks, and bus stops. Long-term exposure to polluted air raises the risk of heart disease and lung cancer for families, elderly citizens, and workers alike.",
+                    "evidence_vi": "Khói thuốc lá chứa các hóa chất độc hại, và những chất này có thể đi vào cơ thể người ở gần thông qua khói thuốc thụ động. Việc thường xuyên tiếp xúc với khói thuốc thụ động có thể làm tăng nguy cơ mắc các bệnh về đường hô hấp và những vấn đề sức khỏe nghiêm trọng khác. Những người không hút thuốc không đáng phải chịu đựng các vấn đề sức khỏe do thói quen của người khác gây ra. Lệnh cấm hút thuốc nơi công cộng có thể giảm sự tiếp xúc ngoài ý muốn với khói thuốc lá và bảo vệ sức khỏe cộng đồng tốt hơn.",
+                    "evidence_en": "Cigarette smoke contains toxic chemicals, and these substances can enter the bodies of people nearby through second-hand smoke. Regular exposure to second-hand smoke can increase the risk of respiratory diseases and other serious health conditions. People who do not smoke should not have to suffer from health problems caused by other people's habits. A public smoking ban can reduce unwanted exposure to cigarette smoke and provide better protection for public health.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "cigarette smoke",
-                          "vi": "khói thuốc lá"
-                        },
-                        {
-                          "en": "harmful chemicals",
+                          "en": "toxic chemicals",
                           "vi": "hóa chất độc hại"
                         },
                         {
-                          "en": "bus stops",
-                          "vi": "trạm xe buýt"
+                          "en": "people nearby",
+                          "vi": "những người ở gần"
+                        },
+                        {
+                          "en": "second-hand smoke",
+                          "vi": "khói thuốc thụ động"
                         }
                       ],
                       [
                         {
-                          "en": "long-term exposure",
-                          "vi": "phơi nhiễm lâu dài"
+                          "en": "regular exposure to",
+                          "vi": "sự tiếp xúc thường xuyên với"
                         },
                         {
-                          "en": "polluted air",
-                          "vi": "không khí ô nhiễm"
+                          "en": "respiratory diseases",
+                          "vi": "các bệnh về đường hô hấp"
                         },
                         {
-                          "en": "lung cancer",
-                          "vi": "ung thư phổi"
+                          "en": "serious health conditions",
+                          "vi": "các tình trạng sức khỏe nghiêm trọng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "suffer from",
+                          "vi": "chịu đựng, mắc phải"
+                        },
+                        {
+                          "en": "health problems",
+                          "vi": "các vấn đề sức khỏe"
+                        },
+                        {
+                          "en": "other people's habits",
+                          "vi": "thói quen của người khác"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "public smoking ban",
+                          "vi": "lệnh cấm hút thuốc nơi công cộng"
+                        },
+                        {
+                          "en": "unwanted exposure",
+                          "vi": "sự tiếp xúc ngoài ý muốn"
+                        },
+                        {
+                          "en": "protect public health",
+                          "vi": "bảo vệ sức khỏe cộng đồng"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "banning public smoking",
-                        "vi": "cấm hút thuốc nơi công cộng"
+                        "en": "smoking in public places",
+                        "vi": "hút thuốc tại nơi công cộng"
                       },
                       {
-                        "en": "dangerous second-hand smoke",
-                        "vi": "khói thuốc thụ động nguy hiểm"
+                        "en": "harm",
+                        "vi": "gây hại cho"
                       },
                       {
-                        "en": "cigarette smoke",
-                        "vi": "khói thuốc lá"
+                        "en": "other people's health",
+                        "vi": "sức khỏe của người khác"
                       },
                       {
-                        "en": "harmful chemicals",
+                        "en": "toxic chemicals",
                         "vi": "hóa chất độc hại"
                       },
                       {
-                        "en": "bus stops",
-                        "vi": "trạm xe buýt"
+                        "en": "people nearby",
+                        "vi": "những người ở gần"
                       },
                       {
-                        "en": "long-term exposure",
-                        "vi": "phơi nhiễm lâu dài"
+                        "en": "second-hand smoke",
+                        "vi": "khói thuốc thụ động"
                       },
                       {
-                        "en": "polluted air",
-                        "vi": "không khí ô nhiễm"
+                        "en": "regular exposure to",
+                        "vi": "sự tiếp xúc thường xuyên với"
                       },
                       {
-                        "en": "lung cancer",
-                        "vi": "ung thư phổi"
+                        "en": "respiratory diseases",
+                        "vi": "các bệnh về đường hô hấp"
+                      },
+                      {
+                        "en": "serious health conditions",
+                        "vi": "các tình trạng sức khỏe nghiêm trọng"
+                      },
+                      {
+                        "en": "suffer from",
+                        "vi": "chịu đựng, mắc phải"
+                      },
+                      {
+                        "en": "health problems",
+                        "vi": "các vấn đề sức khỏe"
+                      },
+                      {
+                        "en": "other people's habits",
+                        "vi": "thói quen của người khác"
+                      },
+                      {
+                        "en": "public smoking ban",
+                        "vi": "lệnh cấm hút thuốc nơi công cộng"
+                      },
+                      {
+                        "en": "unwanted exposure",
+                        "vi": "sự tiếp xúc ngoài ý muốn"
+                      },
+                      {
+                        "en": "protect public health",
+                        "vi": "bảo vệ sức khỏe cộng đồng"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO 02: KHUYẾN KHÍCH NGƯỜI HÚT THUỐC GIẢM HOẶC BỎ THUỐC",
-                    "point_vi": "Không gian công cộng không khói thuốc khuyến khích người hút thuốc cắt giảm số lượng hoặc từ bỏ hẳn thói quen có hại này.",
-                    "point_en": "Smoke-free public spaces encourage smokers to reduce their daily intake or quit the unhealthy habit altogether.",
+                    "title": "LÝ DO ĐỒNG Ý 02: BẢO VỆ TRẺ EM VÀ NHỮNG NGƯỜI DỄ BỊ TỔN THƯƠNG",
+                    "point_vi": "Lệnh cấm hút thuốc có thể bảo vệ trẻ em và những người dễ bị tổn thương.",
+                    "point_en": "A smoking ban can protect children and vulnerable people.",
                     "point_collocations": [
                       {
-                        "en": "smoke-free public spaces",
-                        "vi": "không gian công cộng không khói thuốc"
+                        "en": "a smoking ban",
+                        "vi": "lệnh cấm hút thuốc"
                       },
                       {
-                        "en": "reduce their daily intake",
-                        "vi": "cắt giảm lượng hút hằng ngày"
+                        "en": "protect",
+                        "vi": "bảo vệ"
                       },
                       {
-                        "en": "unhealthy habit",
-                        "vi": "thói quen có hại"
+                        "en": "vulnerable people",
+                        "vi": "những người dễ bị tổn thương"
                       }
                     ],
-                    "evidence_vi": "Khi bị cấm hút thuốc trong quán cà phê, văn phòng và khu vui chơi, việc phải rời xa khu vực chung trở nên bất tiện khiến họ tự nhiên hút ít đi mỗi ngày. Về lâu dài, quy định chặt chẽ giúp giảm tỷ lệ hút thuốc toàn quốc và cắt giảm đáng kể chi phí y tế cho xã hội.",
-                    "evidence_en": "When smoking is forbidden inside cafes, offices, and entertainment venues, the inconvenience of leaving shared areas causes many smokers to light fewer cigarettes each day. Over time, strict public rules reduce national smoking rates and lower healthcare costs across society.",
+                    "evidence_vi": "Trẻ em có thể bị tiếp xúc với khói thuốc thụ động tại những địa điểm như công viên, trung tâm mua sắm và phương tiện giao thông công cộng. Cơ thể đang phát triển của trẻ đặc biệt nhạy cảm với các chất độc hại trong khói thuốc lá. Người cao tuổi và những cá nhân đã có bệnh nền về hô hấp cũng có thể gặp biến chứng sức khỏe nghiêm trọng sau khi hít phải khói thuốc. Hạn chế hút thuốc tại khu vực công cộng có thể bảo vệ những nhóm dễ bị tổn thương này và giúp họ sử dụng không gian chung an toàn hơn.",
+                    "evidence_en": "Children may be exposed to second-hand smoke in places such as parks, shopping centres, and public transportation. Their developing bodies are particularly sensitive to harmful substances in cigarette smoke. Elderly people and individuals with existing respiratory conditions may also experience serious health complications after exposure. Restricting smoking in public areas can protect these vulnerable groups and allow them to use shared spaces more safely.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "entertainment venues",
-                          "vi": "khu vui chơi giải trí"
+                          "en": "be exposed to",
+                          "vi": "bị tiếp xúc với"
                         },
                         {
-                          "en": "shared areas",
-                          "vi": "khu vực chung"
+                          "en": "second-hand smoke",
+                          "vi": "khói thuốc thụ động"
                         },
                         {
-                          "en": "light fewer cigarettes",
-                          "vi": "hút ít điếu thuốc hơn"
+                          "en": "public transportation",
+                          "vi": "giao thông công cộng"
                         }
                       ],
                       [
                         {
-                          "en": "strict public rules",
-                          "vi": "quy định công cộng chặt chẽ"
+                          "en": "developing bodies",
+                          "vi": "cơ thể đang phát triển"
                         },
                         {
-                          "en": "national smoking rates",
-                          "vi": "tỷ lệ hút thuốc toàn quốc"
+                          "en": "be sensitive to",
+                          "vi": "nhạy cảm với"
                         },
                         {
-                          "en": "lower healthcare costs",
-                          "vi": "giảm chi phí y tế"
+                          "en": "harmful substances",
+                          "vi": "các chất độc hại"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "respiratory conditions",
+                          "vi": "bệnh lý về hô hấp"
+                        },
+                        {
+                          "en": "health complications",
+                          "vi": "biến chứng sức khỏe"
+                        },
+                        {
+                          "en": "after exposure",
+                          "vi": "sau khi tiếp xúc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "restrict smoking",
+                          "vi": "hạn chế hút thuốc"
+                        },
+                        {
+                          "en": "vulnerable groups",
+                          "vi": "các nhóm dễ bị tổn thương"
+                        },
+                        {
+                          "en": "shared spaces",
+                          "vi": "không gian chung"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "smoke-free public spaces",
-                        "vi": "không gian công cộng không khói thuốc"
+                        "en": "a smoking ban",
+                        "vi": "lệnh cấm hút thuốc"
                       },
                       {
-                        "en": "reduce their daily intake",
-                        "vi": "cắt giảm lượng hút hằng ngày"
+                        "en": "protect",
+                        "vi": "bảo vệ"
                       },
                       {
-                        "en": "unhealthy habit",
-                        "vi": "thói quen có hại"
+                        "en": "vulnerable people",
+                        "vi": "những người dễ bị tổn thương"
                       },
                       {
-                        "en": "entertainment venues",
-                        "vi": "khu vui chơi giải trí"
+                        "en": "be exposed to",
+                        "vi": "bị tiếp xúc với"
                       },
                       {
-                        "en": "shared areas",
-                        "vi": "khu vực chung"
+                        "en": "second-hand smoke",
+                        "vi": "khói thuốc thụ động"
                       },
                       {
-                        "en": "light fewer cigarettes",
-                        "vi": "hút ít điếu thuốc hơn"
+                        "en": "public transportation",
+                        "vi": "giao thông công cộng"
                       },
                       {
-                        "en": "strict public rules",
-                        "vi": "quy định công cộng chặt chẽ"
+                        "en": "developing bodies",
+                        "vi": "cơ thể đang phát triển"
                       },
                       {
-                        "en": "national smoking rates",
-                        "vi": "tỷ lệ hút thuốc toàn quốc"
+                        "en": "be sensitive to",
+                        "vi": "nhạy cảm với"
                       },
                       {
-                        "en": "lower healthcare costs",
-                        "vi": "giảm chi phí y tế"
+                        "en": "harmful substances",
+                        "vi": "các chất độc hại"
+                      },
+                      {
+                        "en": "respiratory conditions",
+                        "vi": "bệnh lý về hô hấp"
+                      },
+                      {
+                        "en": "health complications",
+                        "vi": "biến chứng sức khỏe"
+                      },
+                      {
+                        "en": "after exposure",
+                        "vi": "sau khi tiếp xúc"
+                      },
+                      {
+                        "en": "restrict smoking",
+                        "vi": "hạn chế hút thuốc"
+                      },
+                      {
+                        "en": "vulnerable groups",
+                        "vi": "các nhóm dễ bị tổn thương"
+                      },
+                      {
+                        "en": "shared spaces",
+                        "vi": "không gian chung"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO 03: GIỮ ĐƯỜNG PHỐ SẠCH ĐẸP VÀ GIẢM NGUY CƠ CHÁY NỔ",
-                    "point_vi": "Cấm hút thuốc ở nơi công cộng giúp giữ gìn đường phố sạch đẹp hơn và giảm nguy cơ xảy ra hỏa hoạn ngoài ý muốn.",
-                    "point_en": "Prohibiting public smoking helps keep shared streets cleaner and reduces the risk of accidental fires.",
+                    "title": "LÝ DO ĐỒNG Ý 03: HÚT THUỐC KHIẾN NƠI CÔNG CỘNG KHÓ CHỊU VÀ KHÔNG THOẢI MÁI",
+                    "point_vi": "Hút thuốc có thể khiến những nơi công cộng trở nên khó chịu và không thoải mái.",
+                    "point_en": "Smoking can make public places uncomfortable and unpleasant.",
                     "point_collocations": [
                       {
-                        "en": "prohibiting public smoking",
-                        "vi": "cấm hút thuốc nơi công cộng"
+                        "en": "public places",
+                        "vi": "những nơi công cộng"
                       },
                       {
-                        "en": "accidental fires",
-                        "vi": "hỏa hoạn ngoài ý muốn"
+                        "en": "uncomfortable",
+                        "vi": "không thoải mái"
+                      },
+                      {
+                        "en": "unpleasant",
+                        "vi": "khó chịu"
                       }
                     ],
-                    "evidence_vi": "Đầu lọc thuốc lá là một trong những loại rác thải phổ biến nhất trên vỉa hè, bãi biển và công viên nhưng mất nhiều năm mới phân hủy trong môi trường. Hơn nữa, tàn thuốc chưa tắt hẳn bị vứt bừa bãi có thể dễ dàng gây ra những đám cháy nguy hiểm tại công viên khô ráo hoặc tòa nhà đông người.",
-                    "evidence_en": "Used cigarette butts are one of the most common forms of litter on pavements, beaches, and parks, and their filters take years to break down in the environment. Furthermore, carelessly discarded burning cigarettes can easily start dangerous fires in dry parks or crowded buildings.",
+                    "evidence_vi": "Khói thuốc có thể lan khắp những khu vực đông người và tạo ra bầu không khí khó chịu cho những vị khách khác. Mùi khói nồng nặc có thể bám lại trên quần áo và đồ dùng cá nhân ngay cả sau khi mọi người rời khỏi những nơi này. Các gia đình và du khách có thể tránh một số khu vực công cộng nếu họ thường xuyên gặp khói thuốc lá. Môi trường không khói thuốc có thể giúp công viên, nhà hàng và các không gian chung khác trở nên dễ chịu hơn cho mọi người.",
+                    "evidence_en": "Cigarette smoke can spread through crowded areas and create an unpleasant atmosphere for other visitors. The strong smell may remain on clothes and personal belongings even after people leave these places. Families and tourists may avoid certain public areas if they frequently encounter cigarette smoke. Smoke-free environments can make parks, restaurants, and other shared spaces more pleasant for everyone.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "used cigarette butts",
-                          "vi": "đầu lọc thuốc lá đã dùng"
+                          "en": "spread through",
+                          "vi": "lan khắp"
                         },
                         {
-                          "en": "forms of litter",
-                          "vi": "các loại rác thải"
+                          "en": "crowded areas",
+                          "vi": "những khu vực đông người"
                         },
                         {
-                          "en": "break down",
-                          "vi": "phân hủy"
+                          "en": "unpleasant atmosphere",
+                          "vi": "bầu không khí khó chịu"
                         }
                       ],
                       [
                         {
-                          "en": "carelessly discarded",
-                          "vi": "bị vứt bỏ bừa bãi"
+                          "en": "strong smell",
+                          "vi": "mùi nồng nặc"
                         },
                         {
-                          "en": "start dangerous fires",
-                          "vi": "gây ra những đám cháy nguy hiểm"
+                          "en": "remain on clothes",
+                          "vi": "bám lại trên quần áo"
                         },
                         {
-                          "en": "crowded buildings",
-                          "vi": "tòa nhà đông người"
+                          "en": "personal belongings",
+                          "vi": "đồ dùng cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "families and tourists",
+                          "vi": "các gia đình và du khách"
+                        },
+                        {
+                          "en": "avoid public areas",
+                          "vi": "tránh các khu vực công cộng"
+                        },
+                        {
+                          "en": "frequently encounter",
+                          "vi": "thường xuyên gặp phải"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "smoke-free environments",
+                          "vi": "môi trường không khói thuốc"
+                        },
+                        {
+                          "en": "shared spaces",
+                          "vi": "không gian chung"
+                        },
+                        {
+                          "en": "more pleasant",
+                          "vi": "dễ chịu hơn"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "prohibiting public smoking",
-                        "vi": "cấm hút thuốc nơi công cộng"
+                        "en": "public places",
+                        "vi": "những nơi công cộng"
                       },
                       {
-                        "en": "accidental fires",
-                        "vi": "hỏa hoạn ngoài ý muốn"
+                        "en": "uncomfortable",
+                        "vi": "không thoải mái"
                       },
                       {
-                        "en": "used cigarette butts",
-                        "vi": "đầu lọc thuốc lá đã dùng"
+                        "en": "unpleasant",
+                        "vi": "khó chịu"
                       },
                       {
-                        "en": "forms of litter",
-                        "vi": "các loại rác thải"
+                        "en": "spread through",
+                        "vi": "lan khắp"
                       },
                       {
-                        "en": "break down",
-                        "vi": "phân hủy"
+                        "en": "crowded areas",
+                        "vi": "những khu vực đông người"
                       },
                       {
-                        "en": "carelessly discarded",
-                        "vi": "bị vứt bỏ bừa bãi"
+                        "en": "unpleasant atmosphere",
+                        "vi": "bầu không khí khó chịu"
                       },
                       {
-                        "en": "start dangerous fires",
-                        "vi": "gây ra những đám cháy nguy hiểm"
+                        "en": "strong smell",
+                        "vi": "mùi nồng nặc"
                       },
                       {
-                        "en": "crowded buildings",
-                        "vi": "tòa nhà đông người"
+                        "en": "remain on clothes",
+                        "vi": "bám lại trên quần áo"
+                      },
+                      {
+                        "en": "personal belongings",
+                        "vi": "đồ dùng cá nhân"
+                      },
+                      {
+                        "en": "families and tourists",
+                        "vi": "các gia đình và du khách"
+                      },
+                      {
+                        "en": "avoid public areas",
+                        "vi": "tránh các khu vực công cộng"
+                      },
+                      {
+                        "en": "frequently encounter",
+                        "vi": "thường xuyên gặp phải"
+                      },
+                      {
+                        "en": "smoke-free environments",
+                        "vi": "môi trường không khói thuốc"
+                      },
+                      {
+                        "en": "shared spaces",
+                        "vi": "không gian chung"
+                      },
+                      {
+                        "en": "more pleasant",
+                        "vi": "dễ chịu hơn"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: KHUYẾN KHÍCH NGƯỜI HÚT THUỐC GIẢM HOẶC BỎ THUỐC LÁ",
+                    "point_vi": "Lệnh cấm hút thuốc có thể khuyến khích người hút thuốc giảm hoặc bỏ thuốc lá.",
+                    "point_en": "Smoking bans can encourage smokers to reduce or quit smoking.",
+                    "point_collocations": [
+                      {
+                        "en": "smoking bans",
+                        "vi": "lệnh cấm hút thuốc"
+                      },
+                      {
+                        "en": "encourage somebody to V",
+                        "vi": "khuyến khích ai làm gì"
+                      },
+                      {
+                        "en": "reduce or quit smoking",
+                        "vi": "giảm hoặc bỏ thuốc lá"
+                      }
+                    ],
+                    "evidence_vi": "Các quy định hạn chế hút thuốc ở nơi công cộng có thể làm giảm cơ hội để người hút thuốc tiêu thụ thuốc lá trong suốt cả ngày. Những quy định này có thể khuyến khích cá nhân xem xét lại thói quen hút thuốc và nhận thức rõ hơn về các rủi ro sức khỏe. Một số người hút thuốc có thể dần giảm lượng thuốc lá tiêu thụ, đặc biệt khi họ nhận được sự hỗ trợ từ gia đình và nhân viên y tế. Khi lệnh cấm hút thuốc nơi công cộng được kết hợp với các chương trình hỗ trợ cai thuốc, chúng có thể góp phần xây dựng lối sống lành mạnh hơn.",
+                    "evidence_en": "Restrictions on smoking in public areas can reduce opportunities for smokers to consume cigarettes throughout the day. These regulations may encourage individuals to reconsider their smoking habits and become more aware of the health risks. Some smokers may gradually reduce their cigarette consumption, especially when they receive support from family members and healthcare professionals. When public smoking bans are combined with programmes that help people quit smoking, they can contribute to healthier lifestyles.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "restrictions on smoking",
+                          "vi": "các hạn chế hút thuốc"
+                        },
+                        {
+                          "en": "reduce opportunities",
+                          "vi": "làm giảm cơ hội"
+                        },
+                        {
+                          "en": "throughout the day",
+                          "vi": "trong suốt cả ngày"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "reconsider their habits",
+                          "vi": "xem xét lại thói quen"
+                        },
+                        {
+                          "en": "become more aware of",
+                          "vi": "nhận thức rõ hơn về"
+                        },
+                        {
+                          "en": "health risks",
+                          "vi": "rủi ro sức khỏe"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "gradually reduce",
+                          "vi": "dần dần giảm"
+                        },
+                        {
+                          "en": "cigarette consumption",
+                          "vi": "lượng thuốc lá tiêu thụ"
+                        },
+                        {
+                          "en": "healthcare professionals",
+                          "vi": "nhân viên y tế"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "be combined with",
+                          "vi": "được kết hợp với"
+                        },
+                        {
+                          "en": "help people quit smoking",
+                          "vi": "giúp mọi người bỏ thuốc lá"
+                        },
+                        {
+                          "en": "contribute to healthier lifestyles",
+                          "vi": "góp phần xây dựng lối sống lành mạnh hơn"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "smoking bans",
+                        "vi": "lệnh cấm hút thuốc"
+                      },
+                      {
+                        "en": "encourage somebody to V",
+                        "vi": "khuyến khích ai làm gì"
+                      },
+                      {
+                        "en": "reduce or quit smoking",
+                        "vi": "giảm hoặc bỏ thuốc lá"
+                      },
+                      {
+                        "en": "restrictions on smoking",
+                        "vi": "các hạn chế hút thuốc"
+                      },
+                      {
+                        "en": "reduce opportunities",
+                        "vi": "làm giảm cơ hội"
+                      },
+                      {
+                        "en": "throughout the day",
+                        "vi": "trong suốt cả ngày"
+                      },
+                      {
+                        "en": "reconsider their habits",
+                        "vi": "xem xét lại thói quen"
+                      },
+                      {
+                        "en": "become more aware of",
+                        "vi": "nhận thức rõ hơn về"
+                      },
+                      {
+                        "en": "health risks",
+                        "vi": "rủi ro sức khỏe"
+                      },
+                      {
+                        "en": "gradually reduce",
+                        "vi": "dần dần giảm"
+                      },
+                      {
+                        "en": "cigarette consumption",
+                        "vi": "lượng thuốc lá tiêu thụ"
+                      },
+                      {
+                        "en": "healthcare professionals",
+                        "vi": "nhân viên y tế"
+                      },
+                      {
+                        "en": "be combined with",
+                        "vi": "được kết hợp với"
+                      },
+                      {
+                        "en": "help people quit smoking",
+                        "vi": "giúp mọi người bỏ thuốc lá"
+                      },
+                      {
+                        "en": "contribute to healthier lifestyles",
+                        "vi": "góp phần xây dựng lối sống lành mạnh hơn"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: TẠO RA MÔI TRƯỜNG CÔNG CỘNG SẠCH SẼ HƠN",
+                    "point_vi": "Lệnh cấm hút thuốc có thể tạo ra môi trường công cộng sạch sẽ hơn.",
+                    "point_en": "Smoking bans can create a cleaner public environment.",
+                    "point_collocations": [
+                      {
+                        "en": "smoking bans",
+                        "vi": "lệnh cấm hút thuốc"
+                      },
+                      {
+                        "en": "create",
+                        "vi": "tạo ra"
+                      },
+                      {
+                        "en": "cleaner public environment",
+                        "vi": "môi trường công cộng sạch sẽ hơn"
+                      }
+                    ],
+                    "evidence_vi": "Tàn thuốc lá là một dạng rác thải phổ biến trên đường phố, công viên và các không gian công cộng khác. Những mẩu rác nhỏ này có thể làm khu vực công cộng kém hấp dẫn hơn và phát sinh thêm chi phí dọn dẹp cho chính quyền địa phương. Một số đầu lọc thuốc lá chứa những vật liệu khó phân hủy trong môi trường tự nhiên. Hạn chế hút thuốc nơi công cộng có thể giúp giảm rác thải thuốc lá và duy trì không gian chung sạch sẽ hơn.",
+                    "evidence_en": "Cigarette butts are a common form of litter in streets, parks, and other public spaces. These small pieces of waste can make public areas less attractive and create additional cleaning costs for local authorities. Some cigarette filters contain materials that do not break down easily in the natural environment. Restricting public smoking can help reduce cigarette litter and maintain cleaner shared spaces.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "cigarette butts",
+                          "vi": "tàn thuốc lá"
+                        },
+                        {
+                          "en": "a common form of litter",
+                          "vi": "dạng rác thải phổ biến"
+                        },
+                        {
+                          "en": "public spaces",
+                          "vi": "không gian công cộng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "pieces of waste",
+                          "vi": "mẩu rác thải"
+                        },
+                        {
+                          "en": "additional cleaning costs",
+                          "vi": "chi phí dọn dẹp phát sinh"
+                        },
+                        {
+                          "en": "local authorities",
+                          "vi": "chính quyền địa phương"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "cigarette filters",
+                          "vi": "đầu lọc thuốc lá"
+                        },
+                        {
+                          "en": "break down easily",
+                          "vi": "phân hủy dễ dàng"
+                        },
+                        {
+                          "en": "natural environment",
+                          "vi": "môi trường tự nhiên"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "restrict public smoking",
+                          "vi": "hạn chế hút thuốc nơi công cộng"
+                        },
+                        {
+                          "en": "cigarette litter",
+                          "vi": "rác thải thuốc lá"
+                        },
+                        {
+                          "en": "maintain cleaner shared spaces",
+                          "vi": "duy trì không gian chung sạch sẽ hơn"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "smoking bans",
+                        "vi": "lệnh cấm hút thuốc"
+                      },
+                      {
+                        "en": "create",
+                        "vi": "tạo ra"
+                      },
+                      {
+                        "en": "cleaner public environment",
+                        "vi": "môi trường công cộng sạch sẽ hơn"
+                      },
+                      {
+                        "en": "cigarette butts",
+                        "vi": "tàn thuốc lá"
+                      },
+                      {
+                        "en": "a common form of litter",
+                        "vi": "dạng rác thải phổ biến"
+                      },
+                      {
+                        "en": "public spaces",
+                        "vi": "không gian công cộng"
+                      },
+                      {
+                        "en": "pieces of waste",
+                        "vi": "mẩu rác thải"
+                      },
+                      {
+                        "en": "additional cleaning costs",
+                        "vi": "chi phí dọn dẹp phát sinh"
+                      },
+                      {
+                        "en": "local authorities",
+                        "vi": "chính quyền địa phương"
+                      },
+                      {
+                        "en": "cigarette filters",
+                        "vi": "đầu lọc thuốc lá"
+                      },
+                      {
+                        "en": "break down easily",
+                        "vi": "phân hủy dễ dàng"
+                      },
+                      {
+                        "en": "natural environment",
+                        "vi": "môi trường tự nhiên"
+                      },
+                      {
+                        "en": "restrict public smoking",
+                        "vi": "hạn chế hút thuốc nơi công cộng"
+                      },
+                      {
+                        "en": "cigarette litter",
+                        "vi": "rác thải thuốc lá"
+                      },
+                      {
+                        "en": "maintain cleaner shared spaces",
+                        "vi": "duy trì không gian chung sạch sẽ hơn"
                       }
                     ]
                   }
-                ]
+                ],
+                "drawbacks": []
               },
               "sample_b1": "Nowadays, the idea that <strong>smoking should be banned in public places</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>banning smoking in public places protects non-smokers from the serious dangers of secondhand smoke</em>.</strong> Cigarette smoke contains many harmful chemicals, and they can cause lung disease, heart problems, and cancer. Children, pregnant women, and older people are easily harmed when breathing smoke in parks or restaurants. Therefore, banning public smoking protects everyone's right to breathe clean and fresh air.\n\n<strong>Another important reason is that <em>a public ban motivates many smokers to cut down on smoking and gradually quit the habit</em>.</strong> When people cannot smoke in cafes, offices, or bus stations, smoking becomes much less convenient. Having to avoid smoking for many hours a day helps them slowly reduce their dependence on nicotine. In the long run, this improves their own health and saves money on cigarettes and medical bills.\n\n<strong>A further reason supporting my viewpoint is that <em>banning smoking keeps streets and parks cleaner and lowers the risk of fire from cigarette butts</em>.</strong> Many smokers throw cigarette butts carelessly onto sidewalks, beaches, and street drains. Cigarette filters take many years to break down, and burning ends can even start dangerous fires. Thus, smoke-free public spaces stay cleaner, nicer, and much safer for the whole community.\n\nIn conclusion, I strongly agree with the idea that <strong>smoking should be banned in public places</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that governments and communities take this matter into consideration.",
               "sample_b2": "In recent years, the idea that <strong>smoking should be banned in public places</strong> has attracted considerable public attention and discussion. <strong>From my perspective, I completely agree with this opinion for several important reasons.</strong> This essay will present the main arguments supporting my viewpoint.\n\n<strong>The first reason why I agree with this opinion is that <em>banning public smoking protects non-smokers and children from dangerous second-hand smoke</em>.</strong> Cigarette smoke contains hundreds of harmful chemicals and quickly spreads across restaurants, parks, and bus stops. People nearby have to breathe in polluted air even when they choose not to smoke, and long-term exposure increases the risk of heart disease and lung cancer. Creating smoke-free public areas is therefore essential to protect the health of families, elderly citizens, and workers.\n\n<strong>Another important reason is that <em>smoke-free public spaces encourage smokers to cut down or quit their unhealthy habit</em>.</strong> When smoking is forbidden inside cafés, offices, and entertainment venues, smokers naturally light fewer cigarettes each day. Having to walk away from public areas makes smoking inconvenient and encourages many people to reconsider their habit. Over time, strict public rules reduce national smoking rates and lower healthcare costs for society.\n\n<strong>A further reason supporting my viewpoint is that <em>prohibiting smoking in public helps keep streets cleaner and lowers the risk of accidental fires</em>.</strong> Used cigarette butts are one of the most common forms of litter on pavements, beaches, and parks, and their filters take years to break down in the environment. Furthermore, carelessly thrown burning cigarettes can easily start dangerous fires in dry parks or crowded buildings. Banning public smoking keeps shared spaces cleaner, fresher, and safer for everyone.\n\nIn conclusion, I strongly agree with the idea that <strong>smoking should be banned in public places</strong>. The arguments presented above clearly explain why I support this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
@@ -396178,433 +397344,585 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 01: TÔN TRỌNG QUYỀN TỰ DO CÁ NHÂN CỦA NGƯỜI TRƯỞNG THÀNH",
-                    "point_vi": "Cấm hút thuốc hoàn toàn ở mọi nơi công cộng có thể bị xem là hạn chế quyền tự do cá nhân của người trưởng thành.",
-                    "point_en": "A complete ban in all public places can be seen as limiting the personal freedom of adults.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: NGƯỜI TRƯỞNG THÀNH NÊN CÓ QUYỀN TỰ DO LỰA CHỌN",
+                    "point_vi": "Người trưởng thành nên có quyền tự do đưa ra lựa chọn của bản thân.",
+                    "point_en": "Adults should have the freedom to make their own choices.",
                     "point_collocations": [
                       {
-                        "en": "complete ban",
-                        "vi": "lệnh cấm hoàn toàn"
+                        "en": "adults",
+                        "vi": "người trưởng thành"
                       },
                       {
-                        "en": "public places",
-                        "vi": "nơi công cộng"
+                        "en": "have the freedom to",
+                        "vi": "có quyền tự do làm gì"
                       },
                       {
-                        "en": "personal freedom",
-                        "vi": "quyền tự do cá nhân"
+                        "en": "make their own choices",
+                        "vi": "tự đưa ra lựa chọn của bản thân"
                       }
                     ],
-                    "evidence_vi": "Thuốc lá vẫn là sản phẩm hợp pháp mà người trưởng thành phải trả thuế rất cao khi mua. Nhiều người trưởng thành hút thuốc ở không gian ngoài trời rộng rãi để giảm căng thẳng sau giờ làm việc. Do đó, cấm tuyệt đối ở mọi nơi ngoài trời có thể gây cảm giác bất công cho nhóm người hút thuốc có ý thức.",
-                    "evidence_en": "Cigarettes are still legal products, and adult buyers pay very high taxes on them. Many adults smoke in open outdoor spaces to relieve stress after long working hours. Therefore, a total ban everywhere outdoors may feel unfair to responsible smokers.",
+                    "evidence_vi": "Người trưởng thành nên có quyền quyết định có hút thuốc hay không nếu họ hiểu rõ những tác hại của thuốc lá. Một số người cho rằng việc hút thuốc là lựa chọn cá nhân và họ nên được tôn trọng. Chính phủ nên tập trung vào việc quản lý hành vi hút thuốc thay vì cấm hoàn toàn tại mọi địa điểm công cộng.",
+                    "evidence_en": "Adults should have the right to decide whether to smoke if they understand the harmful effects of cigarettes. Some people consider smoking a personal choice and believe that it should be respected. Governments should focus on controlling smoking behaviour instead of banning it in every public place.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "legal products",
-                          "vi": "sản phẩm hợp pháp"
+                          "en": "have the right to",
+                          "vi": "có quyền"
                         },
                         {
-                          "en": "pay very high taxes",
-                          "vi": "trả mức thuế rất cao"
+                          "en": "decide whether to",
+                          "vi": "quyết định có ... hay không"
+                        },
+                        {
+                          "en": "harmful effects",
+                          "vi": "tác hại"
                         }
                       ],
                       [
                         {
-                          "en": "open outdoor spaces",
-                          "vi": "không gian ngoài trời rộng rãi"
+                          "en": "consider",
+                          "vi": "cho rằng, xem như"
                         },
                         {
-                          "en": "relieve stress",
-                          "vi": "giảm căng thẳng"
+                          "en": "personal choice",
+                          "vi": "lựa chọn cá nhân"
                         },
                         {
-                          "en": "long working hours",
-                          "vi": "giờ làm việc kéo dài"
+                          "en": "be respected",
+                          "vi": "được tôn trọng"
                         }
                       ],
                       [
                         {
-                          "en": "total ban",
-                          "vi": "lệnh cấm tuyệt đối"
+                          "en": "focus on",
+                          "vi": "tập trung vào"
                         },
                         {
-                          "en": "responsible smokers",
-                          "vi": "người hút thuốc có ý thức"
+                          "en": "control smoking behaviour",
+                          "vi": "kiểm soát hành vi hút thuốc"
+                        },
+                        {
+                          "en": "instead of banning",
+                          "vi": "thay vì cấm"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "complete ban",
-                        "vi": "lệnh cấm hoàn toàn"
+                        "en": "adults",
+                        "vi": "người trưởng thành"
                       },
                       {
-                        "en": "public places",
-                        "vi": "nơi công cộng"
+                        "en": "have the freedom to",
+                        "vi": "có quyền tự do làm gì"
                       },
                       {
-                        "en": "personal freedom",
-                        "vi": "quyền tự do cá nhân"
+                        "en": "make their own choices",
+                        "vi": "tự đưa ra lựa chọn của bản thân"
                       },
                       {
-                        "en": "legal products",
-                        "vi": "sản phẩm hợp pháp"
+                        "en": "have the right to",
+                        "vi": "có quyền"
                       },
                       {
-                        "en": "pay very high taxes",
-                        "vi": "trả mức thuế rất cao"
+                        "en": "decide whether to",
+                        "vi": "quyết định có ... hay không"
                       },
                       {
-                        "en": "open outdoor spaces",
-                        "vi": "không gian ngoài trời rộng rãi"
+                        "en": "harmful effects",
+                        "vi": "tác hại"
                       },
                       {
-                        "en": "relieve stress",
-                        "vi": "giảm căng thẳng"
+                        "en": "consider",
+                        "vi": "cho rằng, xem như"
                       },
                       {
-                        "en": "long working hours",
-                        "vi": "giờ làm việc kéo dài"
+                        "en": "personal choice",
+                        "vi": "lựa chọn cá nhân"
                       },
                       {
-                        "en": "total ban",
-                        "vi": "lệnh cấm tuyệt đối"
+                        "en": "be respected",
+                        "vi": "được tôn trọng"
                       },
                       {
-                        "en": "responsible smokers",
-                        "vi": "người hút thuốc có ý thức"
+                        "en": "focus on",
+                        "vi": "tập trung vào"
+                      },
+                      {
+                        "en": "control smoking behaviour",
+                        "vi": "kiểm soát hành vi hút thuốc"
+                      },
+                      {
+                        "en": "instead of banning",
+                        "vi": "thay vì cấm"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 02: NÊN BỐ TRÍ KHU VỰC HÚT THUỐC RIÊNG THAY VÌ CẤM TUYỆT ĐỐI",
-                    "point_vi": "Xây dựng khu vực hút thuốc tách biệt là giải pháp hài hòa hơn là cấm đoán hoàn toàn.",
-                    "point_en": "Creating separate smoking areas is a fairer solution than banning smoking completely.",
+                    "title": "LÝ DO PHẢN ĐỐI 02: LỆNH CẤM CÓ THỂ ẢNH HƯỞNG TIÊU CỰC ĐẾN MỘT SỐ DOANH NGHIỆP",
+                    "point_vi": "Lệnh cấm hút thuốc có thể ảnh hưởng tiêu cực đến một số hoạt động kinh doanh.",
+                    "point_en": "Smoking bans may negatively affect some businesses.",
                     "point_collocations": [
                       {
-                        "en": "separate smoking areas",
-                        "vi": "khu vực hút thuốc riêng"
+                        "en": "smoking bans",
+                        "vi": "lệnh cấm hút thuốc"
                       },
                       {
-                        "en": "fairer solution",
-                        "vi": "giải pháp hài hòa hơn"
+                        "en": "negatively affect",
+                        "vi": "ảnh hưởng tiêu cực đến"
+                      },
+                      {
+                        "en": "some businesses",
+                        "vi": "một số doanh nghiệp"
                       }
                     ],
-                    "evidence_vi": "Các sân bay, tòa nhà và công viên lớn hoàn toàn có thể thiết kế phòng hoặc góc hút thuốc có hệ thống hút mùi. Cách làm này vừa bảo vệ người không hút thuốc khỏi khói thuốc vừa cho người hút một nơi phù hợp và có thùng rác riêng. Nhờ giải pháp dung hòa này, cả hai nhóm người đều cảm thấy được tôn trọng và dễ dàng tuân thủ quy định hơn.",
-                    "evidence_en": "Airports, office buildings, and large parks can easily set up smoking rooms or corners with air filters. This protects non-smokers from smoke while giving smokers a proper place with special bins. With this balanced approach, both groups feel respected and are more willing to follow the rules.",
+                    "evidence_vi": "Một số nhà hàng và quán cà phê có khu vực dành riêng cho khách hút thuốc. Nếu tất cả các khu vực này đều bị cấm, một số khách hàng có thể không muốn đến những địa điểm đó nữa. Điều này có thể làm giảm doanh thu của một số doanh nghiệp.",
+                    "evidence_en": "Some restaurants and coffee shops have separate areas for smoking customers. If all these areas are banned, some customers may no longer want to visit these places. This may reduce the sales of some businesses.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "smoking rooms",
-                          "vi": "phòng hút thuốc"
+                          "en": "restaurants and coffee shops",
+                          "vi": "nhà hàng và quán cà phê"
                         },
                         {
-                          "en": "air filters",
-                          "vi": "hệ thống lọc khí"
+                          "en": "separate areas",
+                          "vi": "khu vực riêng"
+                        },
+                        {
+                          "en": "smoking customers",
+                          "vi": "khách hàng hút thuốc"
                         }
                       ],
                       [
                         {
-                          "en": "proper place",
-                          "vi": "nơi phù hợp"
+                          "en": "be banned",
+                          "vi": "bị cấm"
                         },
                         {
-                          "en": "special bins",
-                          "vi": "thùng rác riêng"
+                          "en": "no longer",
+                          "vi": "không còn"
+                        },
+                        {
+                          "en": "visit these places",
+                          "vi": "đến những địa điểm này"
                         }
                       ],
                       [
                         {
-                          "en": "balanced approach",
-                          "vi": "cách tiếp cận cân bằng"
+                          "en": "reduce sales",
+                          "vi": "giảm doanh thu"
                         },
                         {
-                          "en": "follow the rules",
+                          "en": "businesses",
+                          "vi": "doanh nghiệp"
+                        },
+                        {
+                          "en": "small shops",
+                          "vi": "các cửa hàng nhỏ"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "smoking bans",
+                        "vi": "lệnh cấm hút thuốc"
+                      },
+                      {
+                        "en": "negatively affect",
+                        "vi": "ảnh hưởng tiêu cực đến"
+                      },
+                      {
+                        "en": "some businesses",
+                        "vi": "một số doanh nghiệp"
+                      },
+                      {
+                        "en": "restaurants and coffee shops",
+                        "vi": "nhà hàng và quán cà phê"
+                      },
+                      {
+                        "en": "separate areas",
+                        "vi": "khu vực riêng"
+                      },
+                      {
+                        "en": "smoking customers",
+                        "vi": "khách hàng hút thuốc"
+                      },
+                      {
+                        "en": "be banned",
+                        "vi": "bị cấm"
+                      },
+                      {
+                        "en": "no longer",
+                        "vi": "không còn"
+                      },
+                      {
+                        "en": "visit these places",
+                        "vi": "đến những địa điểm này"
+                      },
+                      {
+                        "en": "reduce sales",
+                        "vi": "giảm doanh thu"
+                      },
+                      {
+                        "en": "businesses",
+                        "vi": "doanh nghiệp"
+                      },
+                      {
+                        "en": "small shops",
+                        "vi": "các cửa hàng nhỏ"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: KHU VỰC HÚT THUỐC ĐƯỢC CHỈ ĐỊNH LÀ GIẢI PHÁP HỢP LÝ",
+                    "point_vi": "Các khu vực hút thuốc được chỉ định có thể là một giải pháp hợp lý.",
+                    "point_en": "Designated smoking areas can provide a reasonable solution.",
+                    "point_collocations": [
+                      {
+                        "en": "designated smoking areas",
+                        "vi": "khu vực hút thuốc được chỉ định"
+                      },
+                      {
+                        "en": "reasonable solution",
+                        "vi": "giải pháp hợp lý"
+                      },
+                      {
+                        "en": "provide a solution",
+                        "vi": "đưa ra giải pháp"
+                      }
+                    ],
+                    "evidence_vi": "Chính phủ có thể thiết lập những khu vực hút thuốc riêng biệt tại một số địa điểm phù hợp. Những khu vực này nên cách xa lối đi, khu vui chơi trẻ em và khu vực đông người. Cách làm này có thể bảo vệ người không hút thuốc mà vẫn đáp ứng nhu cầu của một số người hút thuốc.",
+                    "evidence_en": "Governments can establish separate smoking areas in suitable locations. These areas should be far from walkways, children's playgrounds, and crowded places. This approach can protect non-smokers while meeting the needs of some smokers.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "establish",
+                          "vi": "thiết lập"
+                        },
+                        {
+                          "en": "separate smoking areas",
+                          "vi": "khu vực hút thuốc riêng biệt"
+                        },
+                        {
+                          "en": "suitable locations",
+                          "vi": "những địa điểm phù hợp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "be far from",
+                          "vi": "cách xa"
+                        },
+                        {
+                          "en": "children's playgrounds",
+                          "vi": "khu vui chơi trẻ em"
+                        },
+                        {
+                          "en": "walkways",
+                          "vi": "lối đi bộ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "this approach",
+                          "vi": "cách tiếp cận này"
+                        },
+                        {
+                          "en": "protect non-smokers",
+                          "vi": "bảo vệ người không hút thuốc"
+                        },
+                        {
+                          "en": "meet the needs of",
+                          "vi": "đáp ứng nhu cầu của"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "designated smoking areas",
+                        "vi": "khu vực hút thuốc được chỉ định"
+                      },
+                      {
+                        "en": "reasonable solution",
+                        "vi": "giải pháp hợp lý"
+                      },
+                      {
+                        "en": "provide a solution",
+                        "vi": "đưa ra giải pháp"
+                      },
+                      {
+                        "en": "establish",
+                        "vi": "thiết lập"
+                      },
+                      {
+                        "en": "separate smoking areas",
+                        "vi": "khu vực hút thuốc riêng biệt"
+                      },
+                      {
+                        "en": "suitable locations",
+                        "vi": "những địa điểm phù hợp"
+                      },
+                      {
+                        "en": "be far from",
+                        "vi": "cách xa"
+                      },
+                      {
+                        "en": "children's playgrounds",
+                        "vi": "khu vui chơi trẻ em"
+                      },
+                      {
+                        "en": "walkways",
+                        "vi": "lối đi bộ"
+                      },
+                      {
+                        "en": "this approach",
+                        "vi": "cách tiếp cận này"
+                      },
+                      {
+                        "en": "protect non-smokers",
+                        "vi": "bảo vệ người không hút thuốc"
+                      },
+                      {
+                        "en": "meet the needs of",
+                        "vi": "đáp ứng nhu cầu của"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 04: CHÍNH PHỦ NÊN TẬP TRUNG VÀO GIÁO DỤC THAY VÌ XỬ PHẠT",
+                    "point_vi": "Chính phủ nên tập trung vào giáo dục thay vì xử phạt.",
+                    "point_en": "Governments should focus on education rather than punishment.",
+                    "point_collocations": [
+                      {
+                        "en": "focus on",
+                        "vi": "tập trung vào"
+                      },
+                      {
+                        "en": "education",
+                        "vi": "giáo dục"
+                      },
+                      {
+                        "en": "rather than punishment",
+                        "vi": "thay vì xử phạt"
+                      }
+                    ],
+                    "evidence_vi": "Nhiều người hút thuốc có thể không hiểu đầy đủ những ảnh hưởng của thuốc lá đối với sức khỏe của người khác. Các chiến dịch truyền thông có thể giúp mọi người nhận thức rõ hơn về tác hại của khói thuốc thụ động. Khi hiểu rõ vấn đề, người hút thuốc có thể tự giác tuân thủ các quy định tại nơi công cộng.",
+                    "evidence_en": "Many smokers may not fully understand the effects of cigarettes on other people's health. Public campaigns can help people become more aware of the dangers of second-hand smoke. When smokers understand the issue, they may follow public smoking regulations voluntarily.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "smokers",
+                          "vi": "người hút thuốc"
+                        },
+                        {
+                          "en": "fully understand",
+                          "vi": "hiểu đầy đủ"
+                        },
+                        {
+                          "en": "effects on",
+                          "vi": "ảnh hưởng đến"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "public campaigns",
+                          "vi": "các chiến dịch truyền thông"
+                        },
+                        {
+                          "en": "become more aware of",
+                          "vi": "nhận thức rõ hơn về"
+                        },
+                        {
+                          "en": "second-hand smoke",
+                          "vi": "khói thuốc thụ động"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "understand the issue",
+                          "vi": "hiểu rõ vấn đề"
+                        },
+                        {
+                          "en": "follow regulations",
                           "vi": "tuân thủ quy định"
+                        },
+                        {
+                          "en": "voluntarily",
+                          "vi": "một cách tự giác"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "separate smoking areas",
-                        "vi": "khu vực hút thuốc riêng"
+                        "en": "focus on",
+                        "vi": "tập trung vào"
                       },
                       {
-                        "en": "fairer solution",
-                        "vi": "giải pháp hài hòa hơn"
+                        "en": "education",
+                        "vi": "giáo dục"
                       },
                       {
-                        "en": "smoking rooms",
-                        "vi": "phòng hút thuốc"
+                        "en": "rather than punishment",
+                        "vi": "thay vì xử phạt"
                       },
                       {
-                        "en": "air filters",
-                        "vi": "hệ thống lọc khí"
+                        "en": "smokers",
+                        "vi": "người hút thuốc"
                       },
                       {
-                        "en": "proper place",
-                        "vi": "nơi phù hợp"
+                        "en": "fully understand",
+                        "vi": "hiểu đầy đủ"
                       },
                       {
-                        "en": "special bins",
-                        "vi": "thùng rác riêng"
+                        "en": "effects on",
+                        "vi": "ảnh hưởng đến"
                       },
                       {
-                        "en": "balanced approach",
-                        "vi": "cách tiếp cận cân bằng"
+                        "en": "public campaigns",
+                        "vi": "các chiến dịch truyền thông"
                       },
                       {
-                        "en": "follow the rules",
+                        "en": "become more aware of",
+                        "vi": "nhận thức rõ hơn về"
+                      },
+                      {
+                        "en": "second-hand smoke",
+                        "vi": "khói thuốc thụ động"
+                      },
+                      {
+                        "en": "understand the issue",
+                        "vi": "hiểu rõ vấn đề"
+                      },
+                      {
+                        "en": "follow regulations",
                         "vi": "tuân thủ quy định"
+                      },
+                      {
+                        "en": "voluntarily",
+                        "vi": "một cách tự giác"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO PHẢN ĐỐI 03: CÓ THỂ ẢNH HƯỞNG ĐẾN DOANH THU CỦA MỘT SỐ QUÁN XÁ VÀ DOANH NGHIỆP",
-                    "point_vi": "Lệnh cấm nghiêm ngặt có thể làm giảm lượng khách tại một số quán cà phê, quán bar và nhà hàng.",
-                    "point_en": "A strict ban may reduce the number of customers at some cafes, bars, and restaurants.",
+                    "title": "LÝ DO PHẢN ĐỐI 05: KHÔNG PHẢI ĐỊA ĐIỂM CÔNG CỘNG NÀO CŨNG CÓ MỨC ĐỘ RỦI RO GIỐNG NHAU",
+                    "point_vi": "Không phải tất cả các địa điểm công cộng đều có mức độ rủi ro giống nhau.",
+                    "point_en": "Not all public places have the same level of risk.",
                     "point_collocations": [
                       {
-                        "en": "number of customers",
-                        "vi": "lượng khách hàng"
+                        "en": "not all",
+                        "vi": "không phải tất cả"
                       },
                       {
-                        "en": "strict ban",
-                        "vi": "lệnh cấm nghiêm ngặt"
+                        "en": "public places",
+                        "vi": "địa điểm công cộng"
+                      },
+                      {
+                        "en": "level of risk",
+                        "vi": "mức độ rủi ro"
                       }
                     ],
-                    "evidence_vi": "Nhiều khách hàng có thói quen uống cà phê hoặc gặp gỡ bạn bè ngoài trời kèm theo hút thuốc. Nếu bị cấm hoàn toàn, họ có thể ít ra quán hơn và chọn ở nhà, khiến các chủ quán nhỏ mất đi nguồn thu. Vì thế, cho phép chủ quán tự chọn có khu vực ngoài trời cho người hút thuốc hay không sẽ hợp lý hơn.",
-                    "evidence_en": "Many customers enjoy drinking coffee or meeting friends outdoors while having a cigarette. If smoking is totally banned, they may visit less often and stay home, hurting small business owners. Thus, letting shop owners choose whether to offer an outdoor smoking section is more reasonable.",
+                    "evidence_vi": "Một số địa điểm công cộng ngoài trời có không gian rộng và thoáng khí hơn những nơi kín. Nguy cơ tiếp xúc với khói thuốc có thể khác nhau tùy thuộc vào địa điểm và khoảng cách giữa mọi người. Vì vậy, chính phủ có thể áp dụng những quy định khác nhau cho từng loại địa điểm.",
+                    "evidence_en": "Some outdoor public places have more open space and fresher air than enclosed areas. The risk of exposure to cigarette smoke may vary depending on the location and the distance between people. Therefore, governments can introduce different regulations for different types of places.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "meeting friends",
-                          "vi": "gặp gỡ bạn bè"
+                          "en": "outdoor public places",
+                          "vi": "địa điểm công cộng ngoài trời"
                         },
                         {
-                          "en": "outdoors",
-                          "vi": "ngoài trời"
+                          "en": "open space",
+                          "vi": "không gian rộng"
+                        },
+                        {
+                          "en": "fresh air",
+                          "vi": "không khí thoáng mát"
+                        },
+                        {
+                          "en": "enclosed areas",
+                          "vi": "khu vực kín"
                         }
                       ],
                       [
                         {
-                          "en": "small business owners",
-                          "vi": "chủ quán nhỏ"
+                          "en": "risk of exposure",
+                          "vi": "nguy cơ tiếp xúc"
                         },
                         {
-                          "en": "visit less often",
-                          "vi": "ít ra quán hơn"
+                          "en": "depending on",
+                          "vi": "tùy thuộc vào"
+                        },
+                        {
+                          "en": "distance between people",
+                          "vi": "khoảng cách giữa mọi người"
                         }
                       ],
                       [
                         {
-                          "en": "outdoor smoking section",
-                          "vi": "khu vực hút thuốc ngoài trời"
+                          "en": "therefore",
+                          "vi": "vì vậy"
                         },
                         {
-                          "en": "more reasonable",
-                          "vi": "hợp lý hơn"
+                          "en": "introduce regulations",
+                          "vi": "đưa ra quy định"
+                        },
+                        {
+                          "en": "different types of places",
+                          "vi": "các loại địa điểm khác nhau"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "number of customers",
-                        "vi": "lượng khách hàng"
+                        "en": "not all",
+                        "vi": "không phải tất cả"
                       },
                       {
-                        "en": "strict ban",
-                        "vi": "lệnh cấm nghiêm ngặt"
+                        "en": "public places",
+                        "vi": "địa điểm công cộng"
                       },
                       {
-                        "en": "meeting friends",
-                        "vi": "gặp gỡ bạn bè"
+                        "en": "level of risk",
+                        "vi": "mức độ rủi ro"
                       },
                       {
-                        "en": "outdoors",
-                        "vi": "ngoài trời"
+                        "en": "outdoor public places",
+                        "vi": "địa điểm công cộng ngoài trời"
                       },
                       {
-                        "en": "small business owners",
-                        "vi": "chủ quán nhỏ"
+                        "en": "open space",
+                        "vi": "không gian rộng"
                       },
                       {
-                        "en": "visit less often",
-                        "vi": "ít ra quán hơn"
+                        "en": "fresh air",
+                        "vi": "không khí thoáng mát"
                       },
                       {
-                        "en": "outdoor smoking section",
-                        "vi": "khu vực hút thuốc ngoài trời"
+                        "en": "enclosed areas",
+                        "vi": "khu vực kín"
                       },
                       {
-                        "en": "more reasonable",
-                        "vi": "hợp lý hơn"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO PHẢN ĐỐI 04: KHÓ KIỂM SOÁT VÀ TỐN CHI PHÍ THỰC THI TRÊN DIỆN RỘNG",
-                    "point_vi": "Việc giám sát và xử phạt lệnh cấm hút thuốc ở mọi không gian công cộng rất khó thực hiện hiệu quả.",
-                    "point_en": "Monitoring and enforcing a smoking ban across all public spaces is very hard to do effectively.",
-                    "point_collocations": [
-                      {
-                        "en": "enforcing a smoking ban",
-                        "vi": "thực thi lệnh cấm hút thuốc"
+                        "en": "risk of exposure",
+                        "vi": "nguy cơ tiếp xúc"
                       },
                       {
-                        "en": "public spaces",
-                        "vi": "không gian công cộng"
-                      }
-                    ],
-                    "evidence_vi": "Lực lượng chức năng không thể có mặt ở mọi con đường, công viên hay vỉa hè để kiểm tra từng người. Nếu ban hành lệnh cấm rộng rãi nhưng không xử phạt được nghiêm minh, người dân sẽ dần coi thường luật pháp. Do đó, chỉ nên cấm ở những nơi kín và nhạy cảm như bệnh viện, trường học thay vì cấm tràn lan mọi nơi.",
-                    "evidence_en": "Police and officers cannot be present on every street, park, or sidewalk to check everyone. If a broad ban is passed without strong enforcement, citizens may gradually stop taking the law seriously. Therefore, bans should focus on indoor and sensitive places like hospitals and schools instead of everywhere.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "police and officers",
-                          "vi": "cảnh sát và lực lượng chức năng"
-                        },
-                        {
-                          "en": "be present",
-                          "vi": "có mặt"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "strong enforcement",
-                          "vi": "sự thực thi nghiêm minh"
-                        },
-                        {
-                          "en": "taking the law seriously",
-                          "vi": "tôn trọng và tuân thủ luật pháp"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "indoor and sensitive places",
-                          "vi": "những nơi kín và nhạy cảm"
-                        },
-                        {
-                          "en": "hospitals and schools",
-                          "vi": "bệnh viện và trường học"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "enforcing a smoking ban",
-                        "vi": "thực thi lệnh cấm hút thuốc"
+                        "en": "depending on",
+                        "vi": "tùy thuộc vào"
                       },
                       {
-                        "en": "public spaces",
-                        "vi": "không gian công cộng"
+                        "en": "distance between people",
+                        "vi": "khoảng cách giữa mọi người"
                       },
                       {
-                        "en": "police and officers",
-                        "vi": "cảnh sát và lực lượng chức năng"
+                        "en": "therefore",
+                        "vi": "vì vậy"
                       },
                       {
-                        "en": "be present",
-                        "vi": "có mặt"
+                        "en": "introduce regulations",
+                        "vi": "đưa ra quy định"
                       },
                       {
-                        "en": "strong enforcement",
-                        "vi": "sự thực thi nghiêm minh"
-                      },
-                      {
-                        "en": "taking the law seriously",
-                        "vi": "tôn trọng và tuân thủ luật pháp"
-                      },
-                      {
-                        "en": "indoor and sensitive places",
-                        "vi": "những nơi kín và nhạy cảm"
-                      },
-                      {
-                        "en": "hospitals and schools",
-                        "vi": "bệnh viện và trường học"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO PHẢN ĐỐI 05: GIÁO DỤC SỨC KHỎE HIỆU QUẢ HƠN LÀ CHỈ DÙNG LỆNH CẤM",
-                    "point_vi": "Tuyên truyền giáo dục về tác hại của thuốc lá và hỗ trợ cai thuốc sẽ mang lại kết quả bền vững hơn lệnh cấm.",
-                    "point_en": "Health education about the harms of smoking and quitting support work better than bans alone.",
-                    "point_collocations": [
-                      {
-                        "en": "health education",
-                        "vi": "giáo dục sức khỏe"
-                      },
-                      {
-                        "en": "quitting support",
-                        "vi": "hỗ trợ cai thuốc"
-                      }
-                    ],
-                    "evidence_vi": "Nếu chỉ cấm ngoài đường, nhiều người nghiện thuốc lá có thể hút nhiều hơn ở trong nhà trước mặt gia đình mình. Ngược lại, khi được tư vấn y tế và hiểu rõ nguy cơ bệnh tật, họ sẽ chủ động muốn từ bỏ thuốc lá thật sự. Vì vậy, kết hợp giáo dục cộng đồng với khu vực hút thuốc riêng là cách giải quyết nhân văn và hiệu quả hơn.",
-                    "evidence_en": "If smoking is only banned outside, some heavy smokers may smoke even more inside their own homes. In contrast, when given medical advice and clear health warnings, they are more likely to truly quit. Therefore, combining public education with separate smoking zones is a kinder and smarter solution.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "heavy smokers",
-                          "vi": "người nghiện thuốc nặng"
-                        },
-                        {
-                          "en": "inside their own homes",
-                          "vi": "trong nhà của họ"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "medical advice",
-                          "vi": "tư vấn y tế"
-                        },
-                        {
-                          "en": "health warnings",
-                          "vi": "cảnh báo sức khỏe"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "public education",
-                          "vi": "giáo dục cộng đồng"
-                        },
-                        {
-                          "en": "smarter solution",
-                          "vi": "giải pháp thông minh hơn"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "health education",
-                        "vi": "giáo dục sức khỏe"
-                      },
-                      {
-                        "en": "quitting support",
-                        "vi": "hỗ trợ cai thuốc"
-                      },
-                      {
-                        "en": "heavy smokers",
-                        "vi": "người nghiện thuốc nặng"
-                      },
-                      {
-                        "en": "inside their own homes",
-                        "vi": "trong nhà của họ"
-                      },
-                      {
-                        "en": "medical advice",
-                        "vi": "tư vấn y tế"
-                      },
-                      {
-                        "en": "health warnings",
-                        "vi": "cảnh báo sức khỏe"
-                      },
-                      {
-                        "en": "public education",
-                        "vi": "giáo dục cộng đồng"
-                      },
-                      {
-                        "en": "smarter solution",
-                        "vi": "giải pháp thông minh hơn"
+                        "en": "different types of places",
+                        "vi": "các loại địa điểm khác nhau"
                       }
                     ]
                   }
@@ -396614,257 +397932,720 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO 01: HẠN CHẾ QUYỀN TỰ DO CÁ NHÂN CỦA NGƯỜI TRƯỞNG THÀNH",
-                    "point_vi": "Lệnh cấm hút thuốc tuyệt đối tại mọi địa điểm công cộng làm hạn chế quyền tự do cá nhân của công dân trưởng thành.",
-                    "point_en": "A total smoking ban across every public space restricts the personal freedom of law-abiding adults.",
+                    "title": "LÝ DO PHẢN ĐỐI 01: NGƯỜI TRƯỞNG THÀNH NÊN CÓ QUYỀN TỰ DO LỰA CHỌN",
+                    "point_vi": "Người trưởng thành nên có quyền tự do đưa ra lựa chọn của bản thân.",
+                    "point_en": "Adults should have the freedom to make their own choices.",
                     "point_collocations": [
                       {
-                        "en": "total smoking ban",
-                        "vi": "lệnh cấm hút thuốc tuyệt đối"
+                        "en": "adults",
+                        "vi": "người trưởng thành"
+                      },
+                      {
+                        "en": "have the freedom to",
+                        "vi": "có quyền tự do làm gì"
+                      },
+                      {
+                        "en": "make their own choices",
+                        "vi": "tự đưa ra lựa chọn của bản thân"
+                      }
+                    ],
+                    "evidence_vi": "Người trưởng thành nhìn chung có quyền tự do đưa ra quyết định cá nhân về lối sống của mình, bao gồm việc có hút thuốc hay không. Một số người có thể cho rằng lệnh cấm hoàn toàn ở mọi khu vực công cộng áp đặt những hạn chế không cần thiết lên quyền tự do cá nhân. Chính phủ nên phân biệt giữa việc hút thuốc tại không gian chung đông người và hút thuốc tại các khu vực ngoài trời được chỉ định. Một chính sách linh hoạt hơn có thể cân bằng giữa tự do cá nhân và nhu cầu bảo vệ người không hút thuốc.",
+                    "evidence_en": "Adults generally have the freedom to make personal decisions about their lifestyles, including whether to smoke. Some individuals may argue that a complete ban in every public area places unnecessary restrictions on personal freedom. Governments should distinguish between smoking in crowded shared spaces and smoking in designated outdoor areas. A more flexible policy could balance individual freedom with the need to protect non-smokers.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "make personal decisions",
+                          "vi": "đưa ra quyết định cá nhân"
+                        },
+                        {
+                          "en": "lifestyles",
+                          "vi": "lối sống"
+                        },
+                        {
+                          "en": "whether to smoke",
+                          "vi": "có hút thuốc hay không"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "a complete ban",
+                          "vi": "lệnh cấm hoàn toàn"
+                        },
+                        {
+                          "en": "unnecessary restrictions",
+                          "vi": "những hạn chế không cần thiết"
+                        },
+                        {
+                          "en": "personal freedom",
+                          "vi": "quyền tự do cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "distinguish between A and B",
+                          "vi": "phân biệt giữa A và B"
+                        },
+                        {
+                          "en": "crowded shared spaces",
+                          "vi": "không gian chung đông người"
+                        },
+                        {
+                          "en": "designated outdoor areas",
+                          "vi": "khu vực ngoài trời được chỉ định"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "flexible policy",
+                          "vi": "chính sách linh hoạt"
+                        },
+                        {
+                          "en": "balance A with B",
+                          "vi": "cân bằng A với B"
+                        },
+                        {
+                          "en": "protect non-smokers",
+                          "vi": "bảo vệ người không hút thuốc"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "adults",
+                        "vi": "người trưởng thành"
+                      },
+                      {
+                        "en": "have the freedom to",
+                        "vi": "có quyền tự do làm gì"
+                      },
+                      {
+                        "en": "make their own choices",
+                        "vi": "tự đưa ra lựa chọn của bản thân"
+                      },
+                      {
+                        "en": "make personal decisions",
+                        "vi": "đưa ra quyết định cá nhân"
+                      },
+                      {
+                        "en": "lifestyles",
+                        "vi": "lối sống"
+                      },
+                      {
+                        "en": "whether to smoke",
+                        "vi": "có hút thuốc hay không"
+                      },
+                      {
+                        "en": "a complete ban",
+                        "vi": "lệnh cấm hoàn toàn"
+                      },
+                      {
+                        "en": "unnecessary restrictions",
+                        "vi": "những hạn chế không cần thiết"
                       },
                       {
                         "en": "personal freedom",
                         "vi": "quyền tự do cá nhân"
                       },
                       {
-                        "en": "law-abiding adults",
-                        "vi": "công dân trưởng thành tuân thủ pháp luật"
-                      }
-                    ],
-                    "evidence_vi": "Thuốc lá vẫn là mặt hàng hợp pháp nên người trưởng thành có quyền quyết định thói quen riêng của mình tại các khu vực ngoài trời thoáng đãng. Việc cấm đoán hoàn toàn ở mọi nơi có thể khiến người hút thuốc có ý thức cảm thấy bị pháp luật đối xử thiếu công bằng.",
-                    "evidence_en": "Tobacco remains a legal product, so adult citizens should be free to manage their own habits in open outdoor spaces. Imposing a total ban everywhere can make considerate smokers feel treated unfairly by the law.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "legal product",
-                          "vi": "mặt hàng hợp pháp"
-                        },
-                        {
-                          "en": "manage their own habits",
-                          "vi": "tự quản lý thói quen của mình"
-                        },
-                        {
-                          "en": "open outdoor spaces",
-                          "vi": "khu vực ngoài trời thoáng đãng"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "imposing a total ban",
-                          "vi": "áp đặt lệnh cấm hoàn toàn"
-                        },
-                        {
-                          "en": "considerate smokers",
-                          "vi": "người hút thuốc có ý thức"
-                        },
-                        {
-                          "en": "treated unfairly",
-                          "vi": "bị đối xử thiếu công bằng"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "total smoking ban",
-                        "vi": "lệnh cấm hút thuốc tuyệt đối"
+                        "en": "distinguish between A and B",
+                        "vi": "phân biệt giữa A và B"
                       },
                       {
-                        "en": "personal freedom",
-                        "vi": "quyền tự do cá nhân"
+                        "en": "crowded shared spaces",
+                        "vi": "không gian chung đông người"
                       },
                       {
-                        "en": "law-abiding adults",
-                        "vi": "công dân trưởng thành tuân thủ pháp luật"
+                        "en": "designated outdoor areas",
+                        "vi": "khu vực ngoài trời được chỉ định"
                       },
                       {
-                        "en": "legal product",
-                        "vi": "mặt hàng hợp pháp"
+                        "en": "flexible policy",
+                        "vi": "chính sách linh hoạt"
                       },
                       {
-                        "en": "manage their own habits",
-                        "vi": "tự quản lý thói quen của mình"
+                        "en": "balance A with B",
+                        "vi": "cân bằng A với B"
                       },
                       {
-                        "en": "open outdoor spaces",
-                        "vi": "khu vực ngoài trời thoáng đãng"
-                      },
-                      {
-                        "en": "imposing a total ban",
-                        "vi": "áp đặt lệnh cấm hoàn toàn"
-                      },
-                      {
-                        "en": "considerate smokers",
-                        "vi": "người hút thuốc có ý thức"
-                      },
-                      {
-                        "en": "treated unfairly",
-                        "vi": "bị đối xử thiếu công bằng"
+                        "en": "protect non-smokers",
+                        "vi": "bảo vệ người không hút thuốc"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO 02: BỐ TRÍ KHU VỰC HÚT THUỐC RIÊNG LÀ GIẢI PHÁP HÀI HÒA HƠN",
-                    "point_vi": "Xây dựng các khu vực hút thuốc tách biệt là giải pháp công bằng và thực tế hơn so với lệnh cấm hoàn toàn.",
-                    "point_en": "Establishing designated smoking areas is a fairer and more practical alternative to a complete public ban.",
+                    "title": "LÝ DO PHẢN ĐỐI 02: LỆNH CẤM CÓ THỂ ẢNH HƯỞNG TIÊU CỰC ĐẾN MỘT SỐ DOANH NGHIỆP",
+                    "point_vi": "Lệnh cấm hút thuốc có thể ảnh hưởng tiêu cực đến một số hoạt động kinh doanh.",
+                    "point_en": "Smoking bans may negatively affect some businesses.",
                     "point_collocations": [
                       {
-                        "en": "designated smoking areas",
-                        "vi": "khu vực hút thuốc riêng biệt"
+                        "en": "smoking bans",
+                        "vi": "lệnh cấm hút thuốc"
                       },
                       {
-                        "en": "practical alternative",
-                        "vi": "giải pháp thay thế thực tế"
+                        "en": "negatively affect",
+                        "vi": "ảnh hưởng tiêu cực đến"
                       },
                       {
-                        "en": "complete public ban",
-                        "vi": "lệnh cấm công cộng hoàn toàn"
+                        "en": "some businesses",
+                        "vi": "một số doanh nghiệp"
                       }
                     ],
-                    "evidence_vi": "Chính quyền địa phương có thể bố trí các góc ngoài trời riêng biệt hoặc phòng hút thuốc khép kín có hệ thống lọc khí tốt tại sân bay và tòa nhà lớn. Cách tiếp cận cân bằng này vừa bảo vệ người không hút thuốc khỏi khói độc vừa tạo không gian rõ ràng cho người hút tuân thủ quy định.",
-                    "evidence_en": "Local authorities can create separate outdoor zones or enclosed smoking rooms equipped with proper ventilation in airports and modern public buildings. This balanced policy protects non-smokers from breathing smoke while giving smokers a clear and designated place to use.",
+                    "evidence_vi": "Một số nhà hàng, quán cà phê và địa điểm giải trí có thể thu hút khách hàng bằng cách bố trí khu vực hút thuốc riêng. Một lệnh cấm tuyệt đối không cân nhắc điều kiện kinh doanh có thể làm giảm sự hài lòng của một số nhóm khách hàng. Các chủ doanh nghiệp nhỏ có thể gặp khó khăn tài chính nếu họ mất đi một phần lượng khách hàng quen thuộc. Cho phép bố trí khu vực hút thuốc tách biệt hợp lý tại những địa điểm phù hợp giúp doanh nghiệp phục vụ nhiều nhóm khách đồng thời hạn chế khói thuốc thụ động.",
+                    "evidence_en": "Some restaurants, cafés, and entertainment venues may attract customers by providing designated smoking areas. A complete ban without considering business conditions could reduce customer satisfaction among certain groups. Small business owners may experience financial difficulties if they lose a part of their regular customer base. Allowing properly separated smoking areas in suitable locations could help businesses serve different customers while limiting exposure to second-hand smoke.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "local authorities",
-                          "vi": "chính quyền địa phương"
+                          "en": "entertainment venues",
+                          "vi": "địa điểm giải trí"
                         },
                         {
-                          "en": "enclosed smoking rooms",
-                          "vi": "phòng hút thuốc khép kín"
+                          "en": "attract customers",
+                          "vi": "thu hút khách hàng"
                         },
                         {
-                          "en": "proper ventilation",
-                          "vi": "hệ thống thông gió phù hợp"
+                          "en": "designated smoking areas",
+                          "vi": "khu vực hút thuốc riêng"
                         }
                       ],
                       [
                         {
-                          "en": "balanced policy",
-                          "vi": "chính sách cân bằng"
+                          "en": "business conditions",
+                          "vi": "điều kiện kinh doanh"
                         },
                         {
-                          "en": "breathing smoke",
-                          "vi": "hít phải khói thuốc"
+                          "en": "reduce customer satisfaction",
+                          "vi": "làm giảm sự hài lòng của khách hàng"
                         },
                         {
-                          "en": "designated place",
-                          "vi": "khu vực được chỉ định"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "designated smoking areas",
-                        "vi": "khu vực hút thuốc riêng biệt"
-                      },
-                      {
-                        "en": "practical alternative",
-                        "vi": "giải pháp thay thế thực tế"
-                      },
-                      {
-                        "en": "complete public ban",
-                        "vi": "lệnh cấm công cộng hoàn toàn"
-                      },
-                      {
-                        "en": "local authorities",
-                        "vi": "chính quyền địa phương"
-                      },
-                      {
-                        "en": "enclosed smoking rooms",
-                        "vi": "phòng hút thuốc khép kín"
-                      },
-                      {
-                        "en": "proper ventilation",
-                        "vi": "hệ thống thông gió phù hợp"
-                      },
-                      {
-                        "en": "balanced policy",
-                        "vi": "chính sách cân bằng"
-                      },
-                      {
-                        "en": "breathing smoke",
-                        "vi": "hít phải khói thuốc"
-                      },
-                      {
-                        "en": "designated place",
-                        "vi": "khu vực được chỉ định"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO 03: GÂY ẢNH HƯỞNG TIÊU CỰC ĐẾN CÁC CƠ SỞ KINH DOANH NHỎ",
-                    "point_vi": "Lệnh cấm đột ngột và triệt để có thể gây ảnh hưởng tiêu cực đến doanh thu của các quán cà phê và nhà hàng nhỏ.",
-                    "point_en": "A strict total ban can negatively affect the customer flow and income of small cafes and outdoor bars.",
-                    "point_collocations": [
-                      {
-                        "en": "customer flow",
-                        "vi": "lượng khách hàng"
-                      },
-                      {
-                        "en": "outdoor bars",
-                        "vi": "quán bar ngoài trời"
-                      }
-                    ],
-                    "evidence_vi": "Nhiều quán cà phê và nhà hàng địa phương phụ thuộc đáng kể vào nhóm khách trưởng thành quen ngồi thư giãn và trò chuyện ngoài trời. Nếu cấm hút thuốc ngay cả ở không gian mở, các chủ quán nhỏ có thể mất khách thường xuyên và sụt giảm thu nhập hằng ngày.",
-                    "evidence_en": "Many local coffee shops and restaurants rely heavily on regular adult customers who enjoy drinks and conversation outdoors. If smoking is banned even in open-air sections, small business owners may lose loyal patrons and experience lower daily revenue.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "rely heavily on",
-                          "vi": "phụ thuộc đáng kể vào"
-                        },
-                        {
-                          "en": "regular adult customers",
-                          "vi": "khách hàng trưởng thành thường xuyên"
+                          "en": "certain groups",
+                          "vi": "một số nhóm nhất định"
                         }
                       ],
                       [
-                        {
-                          "en": "open-air sections",
-                          "vi": "khu vực không gian mở"
-                        },
                         {
                           "en": "small business owners",
                           "vi": "chủ doanh nghiệp nhỏ"
                         },
                         {
-                          "en": "lose loyal patrons",
-                          "vi": "mất khách hàng trung thành"
+                          "en": "financial difficulties",
+                          "vi": "khó khăn tài chính"
+                        },
+                        {
+                          "en": "regular customer base",
+                          "vi": "lượng khách hàng quen thuộc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "separated smoking areas",
+                          "vi": "khu vực hút thuốc tách biệt"
+                        },
+                        {
+                          "en": "serve different customers",
+                          "vi": "phục vụ nhiều nhóm khách hàng"
+                        },
+                        {
+                          "en": "limit exposure to",
+                          "vi": "hạn chế sự tiếp xúc với"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "customer flow",
-                        "vi": "lượng khách hàng"
+                        "en": "smoking bans",
+                        "vi": "lệnh cấm hút thuốc"
                       },
                       {
-                        "en": "outdoor bars",
-                        "vi": "quán bar ngoài trời"
+                        "en": "negatively affect",
+                        "vi": "ảnh hưởng tiêu cực đến"
                       },
                       {
-                        "en": "rely heavily on",
-                        "vi": "phụ thuộc đáng kể vào"
+                        "en": "some businesses",
+                        "vi": "một số doanh nghiệp"
                       },
                       {
-                        "en": "regular adult customers",
-                        "vi": "khách hàng trưởng thành thường xuyên"
+                        "en": "entertainment venues",
+                        "vi": "địa điểm giải trí"
                       },
                       {
-                        "en": "open-air sections",
-                        "vi": "khu vực không gian mở"
+                        "en": "attract customers",
+                        "vi": "thu hút khách hàng"
+                      },
+                      {
+                        "en": "designated smoking areas",
+                        "vi": "khu vực hút thuốc riêng"
+                      },
+                      {
+                        "en": "business conditions",
+                        "vi": "điều kiện kinh doanh"
+                      },
+                      {
+                        "en": "reduce customer satisfaction",
+                        "vi": "làm giảm sự hài lòng của khách hàng"
+                      },
+                      {
+                        "en": "certain groups",
+                        "vi": "một số nhóm nhất định"
                       },
                       {
                         "en": "small business owners",
                         "vi": "chủ doanh nghiệp nhỏ"
                       },
                       {
-                        "en": "lose loyal patrons",
-                        "vi": "mất khách hàng trung thành"
+                        "en": "financial difficulties",
+                        "vi": "khó khăn tài chính"
+                      },
+                      {
+                        "en": "regular customer base",
+                        "vi": "lượng khách hàng quen thuộc"
+                      },
+                      {
+                        "en": "separated smoking areas",
+                        "vi": "khu vực hút thuốc tách biệt"
+                      },
+                      {
+                        "en": "serve different customers",
+                        "vi": "phục vụ nhiều nhóm khách hàng"
+                      },
+                      {
+                        "en": "limit exposure to",
+                        "vi": "hạn chế sự tiếp xúc với"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: KHU VỰC HÚT THUỐC ĐƯỢC CHỈ ĐỊNH LÀ GIẢI PHÁP HỢP LÝ",
+                    "point_vi": "Các khu vực hút thuốc được chỉ định có thể là một giải pháp hợp lý.",
+                    "point_en": "Designated smoking areas can provide a reasonable solution.",
+                    "point_collocations": [
+                      {
+                        "en": "designated smoking areas",
+                        "vi": "khu vực hút thuốc được chỉ định"
+                      },
+                      {
+                        "en": "reasonable solution",
+                        "vi": "giải pháp hợp lý"
+                      },
+                      {
+                        "en": "provide a solution",
+                        "vi": "đưa ra giải pháp"
+                      }
+                    ],
+                    "evidence_vi": "Cơ quan chức năng có thể thiết lập các khu vực hút thuốc được chỉ định tại những vị trí ngoài trời được lựa chọn cẩn thận. Những khu vực này nên được tách biệt rõ ràng khỏi nơi dành cho trẻ em, gia đình và những người dân khác. Biển báo rõ ràng và hệ thống thông gió phù hợp có thể giúp quản lý hoạt động hút thuốc tại các điểm được chỉ định. Cách tiếp cận này có thể giảm phơi nhiễm khói thuốc thụ động mà không cần áp đặt lệnh cấm hoàn toàn tại mọi nơi công cộng.",
+                    "evidence_en": "Authorities can establish designated smoking zones in carefully selected outdoor locations. These areas should be physically separated from places used by children, families, and other members of the public. Clear signs and appropriate ventilation systems can help manage smoking activities in designated locations. This approach may reduce second-hand smoke exposure without imposing a complete ban on smoking in every public area.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "authorities",
+                          "vi": "cơ quan chức năng"
+                        },
+                        {
+                          "en": "designated smoking zones",
+                          "vi": "khu vực hút thuốc được chỉ định"
+                        },
+                        {
+                          "en": "outdoor locations",
+                          "vi": "vị trí ngoài trời"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "physically separated from",
+                          "vi": "được tách biệt khỏi"
+                        },
+                        {
+                          "en": "children and families",
+                          "vi": "trẻ em và gia đình"
+                        },
+                        {
+                          "en": "members of the public",
+                          "vi": "cộng đồng người dân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "clear signs",
+                          "vi": "biển báo rõ ràng"
+                        },
+                        {
+                          "en": "ventilation systems",
+                          "vi": "hệ thống thông gió"
+                        },
+                        {
+                          "en": "designated locations",
+                          "vi": "địa điểm được chỉ định"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "second-hand smoke exposure",
+                          "vi": "phơi nhiễm khói thuốc thụ động"
+                        },
+                        {
+                          "en": "impose a complete ban",
+                          "vi": "áp đặt lệnh cấm hoàn toàn"
+                        },
+                        {
+                          "en": "every public area",
+                          "vi": "mọi khu vực công cộng"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "designated smoking areas",
+                        "vi": "khu vực hút thuốc được chỉ định"
+                      },
+                      {
+                        "en": "reasonable solution",
+                        "vi": "giải pháp hợp lý"
+                      },
+                      {
+                        "en": "provide a solution",
+                        "vi": "đưa ra giải pháp"
+                      },
+                      {
+                        "en": "authorities",
+                        "vi": "cơ quan chức năng"
+                      },
+                      {
+                        "en": "designated smoking zones",
+                        "vi": "khu vực hút thuốc được chỉ định"
+                      },
+                      {
+                        "en": "outdoor locations",
+                        "vi": "vị trí ngoài trời"
+                      },
+                      {
+                        "en": "physically separated from",
+                        "vi": "được tách biệt khỏi"
+                      },
+                      {
+                        "en": "children and families",
+                        "vi": "trẻ em và gia đình"
+                      },
+                      {
+                        "en": "members of the public",
+                        "vi": "cộng đồng người dân"
+                      },
+                      {
+                        "en": "clear signs",
+                        "vi": "biển báo rõ ràng"
+                      },
+                      {
+                        "en": "ventilation systems",
+                        "vi": "hệ thống thông gió"
+                      },
+                      {
+                        "en": "designated locations",
+                        "vi": "địa điểm được chỉ định"
+                      },
+                      {
+                        "en": "second-hand smoke exposure",
+                        "vi": "phơi nhiễm khói thuốc thụ động"
+                      },
+                      {
+                        "en": "impose a complete ban",
+                        "vi": "áp đặt lệnh cấm hoàn toàn"
+                      },
+                      {
+                        "en": "every public area",
+                        "vi": "mọi khu vực công cộng"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 04: CHÍNH PHỦ NÊN TẬP TRUNG VÀO GIÁO DỤC THAY VÌ XỬ PHẠT",
+                    "point_vi": "Chính phủ nên tập trung vào giáo dục thay vì xử phạt.",
+                    "point_en": "Governments should focus on education rather than punishment.",
+                    "point_collocations": [
+                      {
+                        "en": "focus on",
+                        "vi": "tập trung vào"
+                      },
+                      {
+                        "en": "education",
+                        "vi": "giáo dục"
+                      },
+                      {
+                        "en": "rather than punishment",
+                        "vi": "thay vì xử phạt"
+                      }
+                    ],
+                    "evidence_vi": "Các chiến dịch nâng cao nhận thức cộng đồng có thể giải thích cách khói thuốc thụ động ảnh hưởng đến người không hút thuốc, đặc biệt là trẻ em và người cao tuổi. Các chương trình giáo dục có thể khuyến khích người hút thuốc tôn trọng quyền lợi và sức khỏe của những người xung quanh. Chính phủ cũng có thể cung cấp thông tin về việc cai thuốc lá và các dịch vụ hỗ trợ y tế hiện có. Giáo dục kết hợp với các quy định rõ ràng có thể khuyến khích hành vi có trách nhiệm hơn tại không gian công cộng.",
+                    "evidence_en": "Public awareness campaigns can explain how second-hand smoke affects non-smokers, particularly children and elderly people. Educational programmes can encourage smokers to respect the rights and health of people around them. Governments can also provide information about quitting smoking and available medical support. Education combined with clear regulations may encourage more responsible behaviour in public spaces.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "public awareness campaigns",
+                          "vi": "chiến dịch nâng cao nhận thức cộng đồng"
+                        },
+                        {
+                          "en": "second-hand smoke",
+                          "vi": "khói thuốc thụ động"
+                        },
+                        {
+                          "en": "children and elderly people",
+                          "vi": "trẻ em và người cao tuổi"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "educational programmes",
+                          "vi": "chương trình giáo dục"
+                        },
+                        {
+                          "en": "respect the rights",
+                          "vi": "tôn trọng quyền lợi"
+                        },
+                        {
+                          "en": "people around them",
+                          "vi": "những người xung quanh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "provide information about",
+                          "vi": "cung cấp thông tin về"
+                        },
+                        {
+                          "en": "quitting smoking",
+                          "vi": "việc cai thuốc lá"
+                        },
+                        {
+                          "en": "available medical support",
+                          "vi": "sự hỗ trợ y tế sẵn có"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "combined with",
+                          "vi": "kết hợp với"
+                        },
+                        {
+                          "en": "clear regulations",
+                          "vi": "các quy định rõ ràng"
+                        },
+                        {
+                          "en": "responsible behaviour",
+                          "vi": "hành vi có trách nhiệm"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "focus on",
+                        "vi": "tập trung vào"
+                      },
+                      {
+                        "en": "education",
+                        "vi": "giáo dục"
+                      },
+                      {
+                        "en": "rather than punishment",
+                        "vi": "thay vì xử phạt"
+                      },
+                      {
+                        "en": "public awareness campaigns",
+                        "vi": "chiến dịch nâng cao nhận thức cộng đồng"
+                      },
+                      {
+                        "en": "second-hand smoke",
+                        "vi": "khói thuốc thụ động"
+                      },
+                      {
+                        "en": "children and elderly people",
+                        "vi": "trẻ em và người cao tuổi"
+                      },
+                      {
+                        "en": "educational programmes",
+                        "vi": "chương trình giáo dục"
+                      },
+                      {
+                        "en": "respect the rights",
+                        "vi": "tôn trọng quyền lợi"
+                      },
+                      {
+                        "en": "people around them",
+                        "vi": "những người xung quanh"
+                      },
+                      {
+                        "en": "provide information about",
+                        "vi": "cung cấp thông tin về"
+                      },
+                      {
+                        "en": "quitting smoking",
+                        "vi": "việc cai thuốc lá"
+                      },
+                      {
+                        "en": "available medical support",
+                        "vi": "sự hỗ trợ y tế sẵn có"
+                      },
+                      {
+                        "en": "combined with",
+                        "vi": "kết hợp với"
+                      },
+                      {
+                        "en": "clear regulations",
+                        "vi": "các quy định rõ ràng"
+                      },
+                      {
+                        "en": "responsible behaviour",
+                        "vi": "hành vi có trách nhiệm"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 05: KHÔNG PHẢI ĐỊA ĐIỂM CÔNG CỘNG NÀO CŨNG CÓ MỨC ĐỘ RỦI RO GIỐNG NHAU",
+                    "point_vi": "Không phải tất cả các địa điểm công cộng đều có mức độ rủi ro giống nhau.",
+                    "point_en": "Not all public places have the same level of risk.",
+                    "point_collocations": [
+                      {
+                        "en": "not all",
+                        "vi": "không phải tất cả"
+                      },
+                      {
+                        "en": "public places",
+                        "vi": "địa điểm công cộng"
+                      },
+                      {
+                        "en": "level of risk",
+                        "vi": "mức độ rủi ro"
+                      }
+                    ],
+                    "evidence_vi": "Các không gian trong nhà như nhà hàng, bệnh viện và phương tiện công cộng cần quy định hạn chế nghiêm ngặt hơn vì khói thuốc dễ tích tụ trong môi trường kín. Ngược lại, một số khu vực ngoài trời thông thoáng có thể giúp không khí lưu thông tốt hơn và làm giảm nồng độ khói thuốc lá. Áp dụng cùng một lệnh cấm cho mọi địa điểm công cộng có thể bỏ qua sự khác biệt về không gian, độ thông thoáng và mật độ người qua lại. Chính phủ nên xây dựng quy định dựa trên mức độ rủi ro và nhu cầu bảo vệ con người tại từng địa điểm cụ thể.",
+                    "evidence_en": "Indoor spaces such as restaurants, hospitals, and public transportation require stricter smoking restrictions because smoke can build up in enclosed environments. In contrast, certain open outdoor areas may allow better air circulation and lower the concentration of cigarette smoke. Applying identical restrictions to every public location may fail to consider differences in space, ventilation, and human traffic. Governments should develop regulations based on the level of risk and the need to protect people in each location.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "indoor spaces",
+                          "vi": "không gian trong nhà"
+                        },
+                        {
+                          "en": "stricter smoking restrictions",
+                          "vi": "quy định hạn chế hút thuốc nghiêm ngặt hơn"
+                        },
+                        {
+                          "en": "build up",
+                          "vi": "tích tụ"
+                        },
+                        {
+                          "en": "enclosed environments",
+                          "vi": "môi trường kín"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "in contrast",
+                          "vi": "ngược lại"
+                        },
+                        {
+                          "en": "air circulation",
+                          "vi": "sự lưu thông không khí"
+                        },
+                        {
+                          "en": "lower the concentration of",
+                          "vi": "làm giảm nồng độ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "identical restrictions",
+                          "vi": "những hạn chế giống hệt nhau"
+                        },
+                        {
+                          "en": "fail to consider",
+                          "vi": "không cân nhắc đến"
+                        },
+                        {
+                          "en": "human traffic",
+                          "vi": "mật độ người qua lại"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "develop regulations",
+                          "vi": "xây dựng quy định"
+                        },
+                        {
+                          "en": "based on",
+                          "vi": "dựa trên"
+                        },
+                        {
+                          "en": "the level of risk",
+                          "vi": "mức độ rủi ro"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "not all",
+                        "vi": "không phải tất cả"
+                      },
+                      {
+                        "en": "public places",
+                        "vi": "địa điểm công cộng"
+                      },
+                      {
+                        "en": "level of risk",
+                        "vi": "mức độ rủi ro"
+                      },
+                      {
+                        "en": "indoor spaces",
+                        "vi": "không gian trong nhà"
+                      },
+                      {
+                        "en": "stricter smoking restrictions",
+                        "vi": "quy định hạn chế hút thuốc nghiêm ngặt hơn"
+                      },
+                      {
+                        "en": "build up",
+                        "vi": "tích tụ"
+                      },
+                      {
+                        "en": "enclosed environments",
+                        "vi": "môi trường kín"
+                      },
+                      {
+                        "en": "in contrast",
+                        "vi": "ngược lại"
+                      },
+                      {
+                        "en": "air circulation",
+                        "vi": "sự lưu thông không khí"
+                      },
+                      {
+                        "en": "lower the concentration of",
+                        "vi": "làm giảm nồng độ"
+                      },
+                      {
+                        "en": "identical restrictions",
+                        "vi": "những hạn chế giống hệt nhau"
+                      },
+                      {
+                        "en": "fail to consider",
+                        "vi": "không cân nhắc đến"
+                      },
+                      {
+                        "en": "human traffic",
+                        "vi": "mật độ người qua lại"
+                      },
+                      {
+                        "en": "develop regulations",
+                        "vi": "xây dựng quy định"
+                      },
+                      {
+                        "en": "based on",
+                        "vi": "dựa trên"
+                      },
+                      {
+                        "en": "the level of risk",
+                        "vi": "mức độ rủi ro"
                       }
                     ]
                   }
-                ]
+                ],
+                "drawbacks": []
               },
               "sample_b1": "Nowadays, the idea that <strong>smoking should be banned in public places</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that <em>a complete ban in all public places can be seen as limiting the personal freedom of adults</em>.</strong> Cigarettes are still legal products, and adult buyers pay very high taxes on them. Many adults smoke in open outdoor spaces to relieve stress after long working hours. Therefore, a total ban everywhere outdoors may feel unfair to responsible smokers.\n\n<strong>Another important reason is that <em>creating separate smoking areas is a fairer solution than banning smoking completely</em>.</strong> Airports, office buildings, and large parks can easily set up smoking rooms or corners with air filters. This protects non-smokers from smoke while giving smokers a proper place with special bins. With this balanced approach, both groups feel respected and are more willing to follow the rules.\n\n<strong>A further reason supporting my viewpoint is that <em>a strict ban may reduce the number of customers at some cafes, bars, and restaurants</em>.</strong> Many customers enjoy drinking coffee or meeting friends outdoors while having a cigarette. If smoking is totally banned, they may visit less often and stay home, hurting small business owners. Thus, letting shop owners choose whether to offer an outdoor smoking section is more reasonable.\n\nIn conclusion, I strongly disagree with the idea that <strong>smoking should be banned in public places</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that governments and communities take this matter into consideration.",
               "sample_b2": "In recent years, the idea that <strong>smoking should be banned in public places</strong> has attracted considerable public attention and discussion. <strong>From my perspective, I completely disagree with this opinion for several important reasons.</strong> This essay will present the main arguments supporting my viewpoint.\n\n<strong>The first reason why I disagree with this opinion is that <em>a complete ban in every public place restricts adults' personal freedom</em>.</strong> Tobacco is a legal product, so adult citizens should have the right to decide their own habits in open outdoor areas. For some workers, smoking a cigarette during a short break helps them feel calmer after stressful hours. Forcing a total ban everywhere can make smokers feel treated unfairly by the law.\n\n<strong>Another important reason is that <em>setting up designated smoking areas is a fairer and more practical solution than a total ban</em>.</strong> Instead of banning smoking in all public spaces, local authorities can build separate outdoor zones or enclosed smoking rooms with good air systems. This balanced approach protects non-smokers from breathing smoke while still giving smokers a clear place to use. Many airports and modern cities already manage this successfully.\n\n<strong>A further reason supporting my viewpoint is that <em>a sudden total ban can negatively affect small businesses such as cafés and outdoor bars</em>.</strong> Many coffee shops and local restaurants rely on regular adult customers enjoying drinks and relaxing outdoors. If smoking is strictly banned even in open-air areas, some businesses may lose customers and face lower daily income. Flexible rules with clear separate sections can protect both public health and local businesses.\n\nIn conclusion, I strongly disagree with the idea that <strong>smoking should be banned in public places</strong>. The arguments presented above clearly explain why I oppose this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
