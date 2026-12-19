@@ -399006,285 +399006,508 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 01: MANG LẠI TRẢI NGHIỆM ĐỌC TỐT HƠN (A BETTER READING EXPERIENCE)",
-                "point_en": "Printed books, newspapers, and magazines provide a more comfortable reading experience because readers do not have to look at electronic screens for long periods.",
-                "point_vi": "Sách, báo và tạp chí in mang lại trải nghiệm đọc thoải mái hơn vì người đọc không phải nhìn màn hình điện tử trong thời gian dài.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 01: MANG LẠI TRẢI NGHIỆM ĐỌC THOẢI MÁI HƠN",
+                "point_vi": "Phương tiện truyền thông in ấn mang lại trải nghiệm đọc thoải mái hơn.",
+                "point_en": "Printed media provides a more comfortable reading experience.",
                 "point_collocations": [
+                  {
+                    "en": "printed media",
+                    "vi": "phương tiện truyền thông in ấn"
+                  },
+                  {
+                    "en": "provide",
+                    "vi": "mang lại"
+                  },
                   {
                     "en": "comfortable reading experience",
                     "vi": "trải nghiệm đọc thoải mái"
-                  },
-                  {
-                    "en": "electronic screens",
-                    "vi": "màn hình điện tử"
                   }
                 ],
-                "evidence_en": "Paper pages do not emit harsh blue light, so they reduce eye strain, dryness, and headaches after hours of reading.\nBecause reading on paper feels gentler on the eyes, many people still prefer printed books and newspapers to relax after a working day.",
-                "evidence_vi": "Trang giấy không phát ra ánh sáng xanh gay gắt nên giúp giảm mỏi mắt, khô mắt và đau đầu sau nhiều giờ đọc.\nVì đọc trên giấy dịu mắt hơn, nhiều người vẫn thích sách báo in để thư giãn sau một ngày làm việc.",
+                "evidence_vi": "Đọc sách, báo in có thể giúp mọi người tránh phải nhìn vào màn hình điện thoại hoặc máy tính trong thời gian dài. Một số người cảm thấy mắt dễ chịu hơn khi đọc nội dung trên giấy. Họ cũng có thể tập trung tốt hơn vì không bị thông báo từ các ứng dụng làm phiền.",
+                "evidence_en": "Reading printed books and newspapers can help people avoid looking at phone or computer screens for long periods. Some people find it more comfortable to read information on paper. They can also concentrate better because they are not disturbed by notifications from applications.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "harsh blue light",
-                      "vi": "ánh sáng xanh gay gắt"
+                      "en": "printed books and newspapers",
+                      "vi": "sách và báo in"
                     },
                     {
-                      "en": "reduce eye strain",
-                      "vi": "giảm mỏi mắt"
+                      "en": "avoid looking at",
+                      "vi": "tránh nhìn vào"
+                    },
+                    {
+                      "en": "for long periods",
+                      "vi": "trong thời gian dài"
                     }
                   ],
                   [
                     {
-                      "en": "gentler on the eyes",
-                      "vi": "dịu mắt hơn"
+                      "en": "find it comfortable to",
+                      "vi": "cảm thấy thoải mái khi"
                     },
                     {
-                      "en": "printed books",
-                      "vi": "sách in"
+                      "en": "read information",
+                      "vi": "đọc thông tin"
                     },
                     {
-                      "en": "working day",
-                      "vi": "ngày làm việc"
+                      "en": "on paper",
+                      "vi": "trên giấy"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "concentrate better",
+                      "vi": "tập trung tốt hơn"
+                    },
+                    {
+                      "en": "notifications",
+                      "vi": "thông báo"
+                    },
+                    {
+                      "en": "be disturbed by",
+                      "vi": "bị làm phiền bởi"
                     }
                   ]
                 ],
                 "collocations": [
                   {
+                    "en": "printed media",
+                    "vi": "phương tiện truyền thông in ấn"
+                  },
+                  {
+                    "en": "provide",
+                    "vi": "mang lại"
+                  },
+                  {
                     "en": "comfortable reading experience",
                     "vi": "trải nghiệm đọc thoải mái"
                   },
                   {
-                    "en": "electronic screens",
-                    "vi": "màn hình điện tử"
+                    "en": "printed books and newspapers",
+                    "vi": "sách và báo in"
                   },
                   {
-                    "en": "harsh blue light",
-                    "vi": "ánh sáng xanh gay gắt"
+                    "en": "avoid looking at",
+                    "vi": "tránh nhìn vào"
                   },
                   {
-                    "en": "reduce eye strain",
-                    "vi": "giảm mỏi mắt"
+                    "en": "for long periods",
+                    "vi": "trong thời gian dài"
                   },
                   {
-                    "en": "gentler on the eyes",
-                    "vi": "dịu mắt hơn"
+                    "en": "find it comfortable to",
+                    "vi": "cảm thấy thoải mái khi"
                   },
                   {
-                    "en": "printed books",
-                    "vi": "sách in"
+                    "en": "read information",
+                    "vi": "đọc thông tin"
                   },
                   {
-                    "en": "working day",
-                    "vi": "ngày làm việc"
+                    "en": "on paper",
+                    "vi": "trên giấy"
+                  },
+                  {
+                    "en": "concentrate better",
+                    "vi": "tập trung tốt hơn"
+                  },
+                  {
+                    "en": "notifications",
+                    "vi": "thông báo"
+                  },
+                  {
+                    "en": "be disturbed by",
+                    "vi": "bị làm phiền bởi"
                   }
                 ]
               },
               {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 02: KHÔNG PHẢI AI CŨNG CÓ ĐIỀU KIỆN TIẾP CẬN INTERNET VÀ THIẾT BỊ ĐIỆN TỬ (LIMITED DIGITAL ACCESS)",
-                "point_en": "Printed media remains necessary for people without access to the Internet or electronic devices.",
-                "point_vi": "Phương tiện truyền thông in ấn vẫn cần thiết cho những người không có điều kiện dùng Internet hoặc thiết bị điện tử.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 02: HỮU ÍCH VỚI NGƯỜI HẠN CHẾ TIẾP CẬN INTERNET",
+                "point_vi": "Phương tiện truyền thông in ấn hữu ích đối với những người có khả năng tiếp cận Internet hạn chế.",
+                "point_en": "Printed media is useful for people with limited access to the Internet.",
                 "point_collocations": [
                   {
                     "en": "printed media",
-                    "vi": "truyền thông in ấn"
+                    "vi": "phương tiện truyền thông in ấn"
                   },
                   {
-                    "en": "electronic devices",
-                    "vi": "thiết bị điện tử"
+                    "en": "useful for",
+                    "vi": "hữu ích đối với"
+                  },
+                  {
+                    "en": "limited access to the Internet",
+                    "vi": "khả năng tiếp cận Internet hạn chế"
                   }
                 ],
-                "evidence_en": "Some residents in rural or remote areas do not have stable Internet connections.\nLow-income people may not be able to afford smartphones, computers, or monthly Internet fees.\nPrinted newspapers and materials help these people continue accessing important news and knowledge.",
-                "evidence_vi": "Một số cư dân ở vùng nông thôn hoặc vùng sâu vùng xa không có kết nối Internet ổn định.\nNgười có thu nhập thấp có thể không đủ khả năng mua điện thoại thông minh, máy tính hoặc trả cước Internet hằng tháng.\nBáo và tài liệu in giúp họ tiếp tục tiếp cận tin tức và kiến thức cần thiết.",
+                "evidence_vi": "Không phải ai cũng có điện thoại thông minh, máy tính hoặc kết nối Internet ổn định. Người dân ở một số vùng nông thôn hoặc vùng xa có thể gặp khó khăn khi truy cập tin tức trực tuyến. Báo và tạp chí in vẫn giúp những người này cập nhật thông tin cần thiết.",
+                "evidence_en": "Not everyone has a smartphone, a computer, or a stable Internet connection. People in some rural or remote areas may have difficulty accessing online news. Printed newspapers and magazines still help these people get necessary information.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "rural or remote areas",
-                      "vi": "vùng nông thôn hoặc vùng sâu vùng xa"
+                      "en": "not everyone",
+                      "vi": "không phải ai cũng"
                     },
                     {
-                      "en": "stable Internet connections",
+                      "en": "stable Internet connection",
                       "vi": "kết nối Internet ổn định"
+                    },
+                    {
+                      "en": "have access to",
+                      "vi": "có khả năng tiếp cận"
                     }
                   ],
                   [
                     {
-                      "en": "low-income people",
-                      "vi": "người có thu nhập thấp"
+                      "en": "rural areas",
+                      "vi": "vùng nông thôn"
                     },
                     {
-                      "en": "monthly Internet fees",
-                      "vi": "cước Internet hằng tháng"
+                      "en": "remote areas",
+                      "vi": "vùng xa"
+                    },
+                    {
+                      "en": "have difficulty doing something",
+                      "vi": "gặp khó khăn khi làm gì"
                     }
                   ],
                   [
                     {
-                      "en": "printed newspapers",
-                      "vi": "báo in"
+                      "en": "printed newspapers and magazines",
+                      "vi": "báo và tạp chí in"
                     },
                     {
-                      "en": "important news and knowledge",
-                      "vi": "tin tức và kiến thức quan trọng"
+                      "en": "get information",
+                      "vi": "cập nhật thông tin"
+                    },
+                    {
+                      "en": "necessary information",
+                      "vi": "thông tin cần thiết"
                     }
                   ]
                 ],
                 "collocations": [
                   {
                     "en": "printed media",
-                    "vi": "truyền thông in ấn"
+                    "vi": "phương tiện truyền thông in ấn"
                   },
                   {
-                    "en": "electronic devices",
-                    "vi": "thiết bị điện tử"
+                    "en": "useful for",
+                    "vi": "hữu ích đối với"
                   },
                   {
-                    "en": "rural or remote areas",
-                    "vi": "vùng nông thôn hoặc vùng sâu vùng xa"
+                    "en": "limited access to the Internet",
+                    "vi": "khả năng tiếp cận Internet hạn chế"
                   },
                   {
-                    "en": "stable Internet connections",
+                    "en": "not everyone",
+                    "vi": "không phải ai cũng"
+                  },
+                  {
+                    "en": "stable Internet connection",
                     "vi": "kết nối Internet ổn định"
                   },
                   {
-                    "en": "low-income people",
-                    "vi": "người có thu nhập thấp"
+                    "en": "have access to",
+                    "vi": "có khả năng tiếp cận"
                   },
                   {
-                    "en": "monthly Internet fees",
-                    "vi": "cước Internet hằng tháng"
+                    "en": "rural areas",
+                    "vi": "vùng nông thôn"
                   },
                   {
-                    "en": "printed newspapers",
-                    "vi": "báo in"
+                    "en": "remote areas",
+                    "vi": "vùng xa"
                   },
                   {
-                    "en": "important news and knowledge",
-                    "vi": "tin tức và kiến thức quan trọng"
+                    "en": "have difficulty doing something",
+                    "vi": "gặp khó khăn khi làm gì"
+                  },
+                  {
+                    "en": "printed newspapers and magazines",
+                    "vi": "báo và tạp chí in"
+                  },
+                  {
+                    "en": "get information",
+                    "vi": "cập nhật thông tin"
+                  },
+                  {
+                    "en": "necessary information",
+                    "vi": "thông tin cần thiết"
                   }
                 ]
               },
               {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 03: GIÚP NGƯỜI ĐỌC TẬP TRUNG VÀ GHI NHỚ TỐT HƠN (BETTER FOCUS AND MEMORY)",
-                "point_en": "Reading printed materials can help people focus on content and remember information more effectively.",
-                "point_vi": "Đọc tài liệu in có thể giúp mọi người tập trung vào nội dung và ghi nhớ thông tin hiệu quả hơn.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 03: ĐÁNG TIN CẬY HƠN ĐỐI VỚI MỘT SỐ LOẠI THÔNG TIN",
+                "point_vi": "Phương tiện truyền thông in ấn có thể đáng tin cậy hơn đối với một số loại thông tin nhất định.",
+                "point_en": "Printed media can be more reliable for certain types of information.",
                 "point_collocations": [
                   {
-                    "en": "printed materials",
-                    "vi": "tài liệu in"
+                    "en": "printed media",
+                    "vi": "phương tiện truyền thông in ấn"
                   },
                   {
-                    "en": "focus on content",
-                    "vi": "tập trung vào nội dung"
+                    "en": "more reliable",
+                    "vi": "đáng tin cậy hơn"
                   },
                   {
-                    "en": "remember information",
-                    "vi": "ghi nhớ thông tin"
+                    "en": "certain types of information",
+                    "vi": "một số loại thông tin nhất định"
                   }
                 ],
-                "evidence_en": "When people read printed books, they are less distracted by messages and notifications from applications.\nThey can easily mark important information and write notes directly on the materials.\nThis helps school and university students study more effectively when they need to read long materials.",
-                "evidence_vi": "Khi đọc sách giấy, mọi người ít bị phân tâm bởi tin nhắn và thông báo từ các ứng dụng.\nHọ có thể dễ dàng đánh dấu thông tin quan trọng và ghi chú trực tiếp trên trang giấy.\nĐiều này giúp học sinh và sinh viên học tập hiệu quả hơn khi phải đọc tài liệu dài.",
+                "evidence_vi": "Một số ấn phẩm in được biên tập và kiểm tra nội dung cẩn thận trước khi phát hành. Người đọc có thể lưu giữ báo và tạp chí để xem lại khi cần thiết. Những tài liệu này có thể được sử dụng làm nguồn tham khảo trong học tập và nghiên cứu.",
+                "evidence_en": "Some printed publications are carefully edited and checked before they are released. Readers can keep newspapers and magazines to read again when necessary. These materials can be used as reference sources for studying and research.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "printed books",
-                      "vi": "sách giấy"
+                      "en": "carefully edited",
+                      "vi": "được biên tập cẩn thận"
                     },
                     {
-                      "en": "less distracted",
-                      "vi": "ít bị phân tâm hơn"
+                      "en": "be checked",
+                      "vi": "được kiểm tra"
+                    },
+                    {
+                      "en": "be released",
+                      "vi": "được phát hành"
                     }
                   ],
                   [
                     {
-                      "en": "mark important information",
-                      "vi": "đánh dấu thông tin quan trọng"
+                      "en": "keep",
+                      "vi": "lưu giữ"
                     },
                     {
-                      "en": "write notes",
-                      "vi": "viết ghi chú"
+                      "en": "read again",
+                      "vi": "đọc lại"
+                    },
+                    {
+                      "en": "when necessary",
+                      "vi": "khi cần thiết"
                     }
                   ],
                   [
                     {
-                      "en": "university students",
-                      "vi": "sinh viên đại học"
+                      "en": "be used as",
+                      "vi": "được sử dụng như"
                     },
                     {
-                      "en": "study more effectively",
-                      "vi": "học tập hiệu quả hơn"
+                      "en": "reference sources",
+                      "vi": "nguồn tham khảo"
                     },
                     {
-                      "en": "long materials",
-                      "vi": "tài liệu dài"
+                      "en": "research",
+                      "vi": "nghiên cứu"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "printed materials",
-                    "vi": "tài liệu in"
+                    "en": "printed media",
+                    "vi": "phương tiện truyền thông in ấn"
                   },
                   {
-                    "en": "focus on content",
-                    "vi": "tập trung vào nội dung"
+                    "en": "more reliable",
+                    "vi": "đáng tin cậy hơn"
                   },
                   {
-                    "en": "remember information",
-                    "vi": "ghi nhớ thông tin"
+                    "en": "certain types of information",
+                    "vi": "một số loại thông tin nhất định"
                   },
                   {
-                    "en": "printed books",
-                    "vi": "sách giấy"
+                    "en": "carefully edited",
+                    "vi": "được biên tập cẩn thận"
                   },
                   {
-                    "en": "less distracted",
-                    "vi": "ít bị phân tâm hơn"
+                    "en": "be checked",
+                    "vi": "được kiểm tra"
                   },
                   {
-                    "en": "mark important information",
-                    "vi": "đánh dấu thông tin quan trọng"
+                    "en": "be released",
+                    "vi": "được phát hành"
                   },
                   {
-                    "en": "write notes",
-                    "vi": "viết ghi chú"
+                    "en": "keep",
+                    "vi": "lưu giữ"
                   },
                   {
-                    "en": "university students",
-                    "vi": "sinh viên đại học"
+                    "en": "read again",
+                    "vi": "đọc lại"
                   },
                   {
-                    "en": "study more effectively",
-                    "vi": "học tập hiệu quả hơn"
+                    "en": "when necessary",
+                    "vi": "khi cần thiết"
                   },
                   {
-                    "en": "long materials",
-                    "vi": "tài liệu dài"
+                    "en": "be used as",
+                    "vi": "được sử dụng như"
+                  },
+                  {
+                    "en": "reference sources",
+                    "vi": "nguồn tham khảo"
+                  },
+                  {
+                    "en": "research",
+                    "vi": "nghiên cứu"
                   }
                 ]
               },
               {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 04: CÓ GIÁ TRỊ LƯU TRỮ VÀ SỬ DỤNG LÂU DÀI (LONG-TERM STORAGE AND PRESERVATION VALUE)",
-                "point_en": "Printed materials can be stored and used for a long time without depending on electronic devices or an Internet connection.",
-                "point_vi": "Tài liệu in có thể được lưu giữ và sử dụng lâu dài mà không phụ thuộc vào thiết bị điện tử hay kết nối Internet.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 04: VẪN CÒN GIÁ TRỊ QUAN TRỌNG TRONG GIÁO DỤC",
+                "point_vi": "Phương tiện truyền thông in ấn vẫn có giá trị trong giáo dục.",
+                "point_en": "Printed media is still valuable for education.",
                 "point_collocations": [
+                  {
+                    "en": "printed media",
+                    "vi": "phương tiện truyền thông in ấn"
+                  },
+                  {
+                    "en": "valuable",
+                    "vi": "có giá trị"
+                  },
+                  {
+                    "en": "for education",
+                    "vi": "trong giáo dục"
+                  }
+                ],
+                "evidence_vi": "Sách và tài liệu in giúp học sinh dễ dàng đọc và ghi chú trong quá trình học tập. Giáo viên có thể sử dụng báo và tạp chí để cung cấp tài liệu đọc cho học sinh. Những tài liệu này giúp học sinh phát triển kỹ năng đọc và mở rộng vốn từ vựng.",
+                "evidence_en": "Printed books and materials help students read and take notes easily during their studies. Teachers can use newspapers and magazines to provide reading materials for students. These materials help students develop reading skills and expand their vocabulary.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "printed materials",
+                      "vi": "tài liệu in"
+                    },
+                    {
+                      "en": "take notes",
+                      "vi": "ghi chú"
+                    },
+                    {
+                      "en": "during their studies",
+                      "vi": "trong quá trình học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "teachers",
+                      "vi": "giáo viên"
+                    },
+                    {
+                      "en": "provide reading materials",
+                      "vi": "cung cấp tài liệu đọc"
+                    },
+                    {
+                      "en": "newspapers and magazines",
+                      "vi": "báo và tạp chí"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "these materials",
+                      "vi": "những tài liệu này"
+                    },
+                    {
+                      "en": "develop reading skills",
+                      "vi": "phát triển kỹ năng đọc"
+                    },
+                    {
+                      "en": "expand vocabulary",
+                      "vi": "mở rộng vốn từ vựng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "printed media",
+                    "vi": "phương tiện truyền thông in ấn"
+                  },
+                  {
+                    "en": "valuable",
+                    "vi": "có giá trị"
+                  },
+                  {
+                    "en": "for education",
+                    "vi": "trong giáo dục"
+                  },
                   {
                     "en": "printed materials",
                     "vi": "tài liệu in"
                   },
                   {
-                    "en": "electronic devices",
-                    "vi": "thiết bị điện tử"
+                    "en": "take notes",
+                    "vi": "ghi chú"
                   },
                   {
-                    "en": "Internet connection",
-                    "vi": "kết nối Internet"
+                    "en": "during their studies",
+                    "vi": "trong quá trình học tập"
+                  },
+                  {
+                    "en": "teachers",
+                    "vi": "giáo viên"
+                  },
+                  {
+                    "en": "provide reading materials",
+                    "vi": "cung cấp tài liệu đọc"
+                  },
+                  {
+                    "en": "newspapers and magazines",
+                    "vi": "báo và tạp chí"
+                  },
+                  {
+                    "en": "these materials",
+                    "vi": "những tài liệu này"
+                  },
+                  {
+                    "en": "develop reading skills",
+                    "vi": "phát triển kỹ năng đọc"
+                  },
+                  {
+                    "en": "expand vocabulary",
+                    "vi": "mở rộng vốn từ vựng"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 05: MANG LẠI CẢM GIÁC SỞ HỮU VÀ GIÁ TRỊ CÁ NHÂN",
+                "point_vi": "Phương tiện truyền thông in ấn mang lại cảm giác sở hữu và giá trị cá nhân.",
+                "point_en": "Printed media offers a sense of ownership and personal value.",
+                "point_collocations": [
+                  {
+                    "en": "offer",
+                    "vi": "mang lại"
+                  },
+                  {
+                    "en": "a sense of ownership",
+                    "vi": "cảm giác sở hữu"
+                  },
+                  {
+                    "en": "personal value",
+                    "vi": "giá trị cá nhân"
                   }
                 ],
-                "evidence_en": "Readers can keep printed books and newspapers for many years and use them again when necessary.\nThey do not need a phone, computer, or Internet connection to access these materials.\nPrinted books and materials can also be passed down to family members or future generations.",
-                "evidence_vi": "Người đọc có thể giữ sách và báo giấy nhiều năm và dùng lại bất cứ khi nào cần.\nHọ không cần điện thoại, máy tính hay Internet để mở các tài liệu này.\nSách và tài liệu in còn có thể truyền lại cho người thân hoặc các thế hệ sau.",
+                "evidence_vi": "Nhiều người thích sở hữu những cuốn sách, tờ báo hoặc tạp chí bản giấy thay vì chỉ đọc chúng trên màn hình. Họ có thể sưu tầm những ấn phẩm yêu thích và giữ chúng trong nhiều năm. Một số người cảm thấy việc đọc sách hoặc tạp chí giấy mang lại trải nghiệm thú vị hơn.",
+                "evidence_en": "Many people enjoy owning printed books, newspapers, or magazines instead of only reading them on screens. They can collect their favourite publications and keep them for many years. Some people find reading printed books or magazines a more enjoyable experience.",
                 "evidence_collocations": [
                   [
                     {
+                      "en": "enjoy owning",
+                      "vi": "thích sở hữu"
+                    },
+                    {
                       "en": "printed books",
                       "vi": "sách in"
+                    },
+                    {
+                      "en": "on screens",
+                      "vi": "trên màn hình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "collect",
+                      "vi": "sưu tầm"
+                    },
+                    {
+                      "en": "favourite publications",
+                      "vi": "những ấn phẩm yêu thích"
                     },
                     {
                       "en": "for many years",
@@ -399293,168 +399516,67 @@ const ESSAY_DATA = [
                   ],
                   [
                     {
-                      "en": "Internet connection",
-                      "vi": "kết nối Internet"
+                      "en": "printed books or magazines",
+                      "vi": "sách hoặc tạp chí giấy"
                     },
                     {
-                      "en": "access these materials",
-                      "vi": "tiếp cận những tài liệu này"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "passed down",
-                      "vi": "được truyền lại"
+                      "en": "enjoyable experience",
+                      "vi": "trải nghiệm thú vị"
                     },
                     {
-                      "en": "family members",
-                      "vi": "thành viên gia đình"
-                    },
-                    {
-                      "en": "future generations",
-                      "vi": "các thế hệ tương lai"
+                      "en": "find something enjoyable",
+                      "vi": "thấy điều gì thú vị"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "printed materials",
-                    "vi": "tài liệu in"
+                    "en": "offer",
+                    "vi": "mang lại"
                   },
                   {
-                    "en": "electronic devices",
-                    "vi": "thiết bị điện tử"
+                    "en": "a sense of ownership",
+                    "vi": "cảm giác sở hữu"
                   },
                   {
-                    "en": "Internet connection",
-                    "vi": "kết nối Internet"
+                    "en": "personal value",
+                    "vi": "giá trị cá nhân"
+                  },
+                  {
+                    "en": "enjoy owning",
+                    "vi": "thích sở hữu"
                   },
                   {
                     "en": "printed books",
                     "vi": "sách in"
                   },
                   {
+                    "en": "on screens",
+                    "vi": "trên màn hình"
+                  },
+                  {
+                    "en": "collect",
+                    "vi": "sưu tầm"
+                  },
+                  {
+                    "en": "favourite publications",
+                    "vi": "những ấn phẩm yêu thích"
+                  },
+                  {
                     "en": "for many years",
                     "vi": "trong nhiều năm"
                   },
                   {
-                    "en": "Internet connection",
-                    "vi": "kết nối Internet"
+                    "en": "printed books or magazines",
+                    "vi": "sách hoặc tạp chí giấy"
                   },
                   {
-                    "en": "access these materials",
-                    "vi": "tiếp cận những tài liệu này"
+                    "en": "enjoyable experience",
+                    "vi": "trải nghiệm thú vị"
                   },
                   {
-                    "en": "passed down",
-                    "vi": "được truyền lại"
-                  },
-                  {
-                    "en": "family members",
-                    "vi": "thành viên gia đình"
-                  },
-                  {
-                    "en": "future generations",
-                    "vi": "các thế hệ tương lai"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 05: ĐÁP ỨNG NHU CẦU CỦA NHIỀU NHÓM ĐỘC GIẢ KHÁC NHAU (MEETING DIVERSE READER NEEDS)",
-                "point_en": "Printed media remains suitable for people with traditional reading habits or limited experience with technology.",
-                "point_vi": "Truyền thông in ấn vẫn phù hợp với người có thói quen đọc truyền thống hoặc ít quen thuộc với công nghệ.",
-                "point_collocations": [
-                  {
-                    "en": "printed media",
-                    "vi": "truyền thông in ấn"
-                  },
-                  {
-                    "en": "traditional reading habits",
-                    "vi": "thói quen đọc truyền thống"
-                  },
-                  {
-                    "en": "limited experience",
-                    "vi": "kinh nghiệm hạn chế"
-                  }
-                ],
-                "evidence_en": "Older people may find printed newspapers easier to read than using phones or computers.\nSome people enjoy holding books, turning pages, and reading without using electronic devices.\nTherefore, printed newspapers and books still meet the needs of readers with traditional reading habits.",
-                "evidence_vi": "Người cao tuổi có thể thấy báo giấy dễ đọc hơn so với dùng điện thoại hay máy tính.\nMột số người thích cầm sách, lật từng trang và đọc mà không cần thiết bị điện tử.\nVì vậy, báo và sách in vẫn đáp ứng tốt nhu cầu của nhóm độc giả có thói quen đọc truyền thống.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "older people",
-                      "vi": "người cao tuổi"
-                    },
-                    {
-                      "en": "printed newspapers",
-                      "vi": "báo giấy"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "holding books",
-                      "vi": "cầm sách"
-                    },
-                    {
-                      "en": "turning pages",
-                      "vi": "lật từng trang"
-                    },
-                    {
-                      "en": "electronic devices",
-                      "vi": "thiết bị điện tử"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "meet the needs",
-                      "vi": "đáp ứng nhu cầu"
-                    },
-                    {
-                      "en": "traditional reading habits",
-                      "vi": "thói quen đọc truyền thống"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "printed media",
-                    "vi": "truyền thông in ấn"
-                  },
-                  {
-                    "en": "traditional reading habits",
-                    "vi": "thói quen đọc truyền thống"
-                  },
-                  {
-                    "en": "limited experience",
-                    "vi": "kinh nghiệm hạn chế"
-                  },
-                  {
-                    "en": "older people",
-                    "vi": "người cao tuổi"
-                  },
-                  {
-                    "en": "printed newspapers",
-                    "vi": "báo giấy"
-                  },
-                  {
-                    "en": "holding books",
-                    "vi": "cầm sách"
-                  },
-                  {
-                    "en": "turning pages",
-                    "vi": "lật từng trang"
-                  },
-                  {
-                    "en": "electronic devices",
-                    "vi": "thiết bị điện tử"
-                  },
-                  {
-                    "en": "meet the needs",
-                    "vi": "đáp ứng nhu cầu"
-                  },
-                  {
-                    "en": "traditional reading habits",
-                    "vi": "thói quen đọc truyền thống"
+                    "en": "find something enjoyable",
+                    "vi": "thấy điều gì thú vị"
                   }
                 ]
               }
@@ -399464,561 +399586,707 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 01: MANG LẠI TRẢI NGHIỆM ĐỌC TỐT HƠN (A BETTER READING EXPERIENCE)",
-                "point_en": "Printed publications offer a healthier, more comfortable reading experience away from glowing screens.",
-                "point_vi": "Ấn phẩm in mang lại trải nghiệm đọc lành mạnh, thoải mái hơn và tránh xa màn hình điện tử.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 01: MANG LẠI TRẢI NGHIỆM ĐỌC THOẢI MÁI HƠN",
+                "point_vi": "Phương tiện truyền thông in ấn mang lại trải nghiệm đọc thoải mái hơn.",
+                "point_en": "Printed media provides a more comfortable reading experience.",
                 "point_collocations": [
                   {
-                    "en": "printed publications",
-                    "vi": "ấn phẩm in"
+                    "en": "printed media",
+                    "vi": "phương tiện truyền thông in ấn"
+                  },
+                  {
+                    "en": "provide",
+                    "vi": "mang lại"
+                  },
+                  {
+                    "en": "comfortable reading experience",
+                    "vi": "trải nghiệm đọc thoải mái"
+                  }
+                ],
+                "evidence_vi": "Tài liệu in cho phép người đọc tập trung vào nội dung chữ viết mà không bị gián đoạn bởi thông báo, quảng cáo hay các yếu tố gây xao nhãng số. Đọc trên giấy cũng có thể dễ chịu hơn đối với những người phải dành nhiều giờ làm việc với màn hình điện tử. Người đọc có thể đánh dấu thông tin quan trọng, ghi chú ở lề trang và dễ dàng quay lại những trang cụ thể. Những lợi thế này cho thấy ấn phẩm in vẫn có thể tiếp tục thu hút những người yêu thích trải nghiệm đọc truyền thống.",
+                "evidence_en": "Printed materials allow readers to focus on written content without being interrupted by notifications, advertisements, or other digital distractions. Reading on paper can also be more comfortable for people who spend many hours working with electronic screens. Readers can highlight important information, write notes in the margins, and easily return to particular pages. These advantages mean that printed publications can continue to attract people who prefer a traditional reading experience.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "written content",
+                      "vi": "nội dung chữ viết"
+                    },
+                    {
+                      "en": "be interrupted by",
+                      "vi": "bị gián đoạn bởi"
+                    },
+                    {
+                      "en": "digital distractions",
+                      "vi": "yếu tố gây xao nhãng kỹ thuật số"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reading on paper",
+                      "vi": "đọc trên giấy"
+                    },
+                    {
+                      "en": "spend many hours V-ing",
+                      "vi": "dành nhiều giờ làm gì"
+                    },
+                    {
+                      "en": "electronic screens",
+                      "vi": "màn hình điện tử"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "highlight important information",
+                      "vi": "đánh dấu thông tin quan trọng"
+                    },
+                    {
+                      "en": "write notes in the margins",
+                      "vi": "ghi chú ở lề trang"
+                    },
+                    {
+                      "en": "particular pages",
+                      "vi": "những trang cụ thể"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "printed publications",
+                      "vi": "các ấn phẩm in"
+                    },
+                    {
+                      "en": "continue to attract",
+                      "vi": "tiếp tục thu hút"
+                    },
+                    {
+                      "en": "traditional reading experience",
+                      "vi": "trải nghiệm đọc truyền thống"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "printed media",
+                    "vi": "phương tiện truyền thông in ấn"
+                  },
+                  {
+                    "en": "provide",
+                    "vi": "mang lại"
                   },
                   {
                     "en": "comfortable reading experience",
                     "vi": "trải nghiệm đọc thoải mái"
                   },
                   {
-                    "en": "glowing screens",
-                    "vi": "màn hình phát sáng"
-                  }
-                ],
-                "evidence_en": "Reading on bright digital screens for long periods frequently causes eye strain, dryness, and disrupted sleep late at night.\nIn contrast, printed books and newspapers reflect soft natural light and let readers rest their eyes after hours of computer work.\nTherefore, printed media remains attractive to readers who value physical comfort and want to limit daily screen exposure.",
-                "evidence_vi": "Đọc trên màn hình số sáng chói trong thời gian dài thường gây mỏi mắt, khô mắt và ảnh hưởng giấc ngủ vào ban đêm.\nNgược lại, sách và báo in phản chiếu ánh sáng dịu tự nhiên và giúp mắt người đọc được nghỉ ngơi sau nhiều giờ làm việc với máy tính.\nDo đó, truyền thông in ấn vẫn hấp dẫn những độc giả coi trọng sự thoải mái và muốn giảm thời gian nhìn màn hình hằng ngày.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "bright digital screens",
-                      "vi": "màn hình số sáng chói"
-                    },
-                    {
-                      "en": "causes eye strain",
-                      "vi": "gây mỏi mắt"
-                    },
-                    {
-                      "en": "disrupted sleep",
-                      "vi": "giấc ngủ bị gián đoạn"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "soft natural light",
-                      "vi": "ánh sáng dịu tự nhiên"
-                    },
-                    {
-                      "en": "rest their eyes",
-                      "vi": "cho mắt nghỉ ngơi"
-                    },
-                    {
-                      "en": "computer work",
-                      "vi": "làm việc với máy tính"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "physical comfort",
-                      "vi": "sự thoải mái về thể chất"
-                    },
-                    {
-                      "en": "daily screen exposure",
-                      "vi": "thời gian tiếp xúc màn hình hằng ngày"
-                    }
-                  ]
-                ],
-                "collocations": [
+                    "en": "written content",
+                    "vi": "nội dung chữ viết"
+                  },
+                  {
+                    "en": "be interrupted by",
+                    "vi": "bị gián đoạn bởi"
+                  },
+                  {
+                    "en": "digital distractions",
+                    "vi": "yếu tố gây xao nhãng kỹ thuật số"
+                  },
+                  {
+                    "en": "reading on paper",
+                    "vi": "đọc trên giấy"
+                  },
+                  {
+                    "en": "spend many hours V-ing",
+                    "vi": "dành nhiều giờ làm gì"
+                  },
+                  {
+                    "en": "electronic screens",
+                    "vi": "màn hình điện tử"
+                  },
+                  {
+                    "en": "highlight important information",
+                    "vi": "đánh dấu thông tin quan trọng"
+                  },
+                  {
+                    "en": "write notes in the margins",
+                    "vi": "ghi chú ở lề trang"
+                  },
+                  {
+                    "en": "particular pages",
+                    "vi": "những trang cụ thể"
+                  },
                   {
                     "en": "printed publications",
-                    "vi": "ấn phẩm in"
+                    "vi": "các ấn phẩm in"
                   },
                   {
-                    "en": "comfortable reading experience",
-                    "vi": "trải nghiệm đọc thoải mái"
+                    "en": "continue to attract",
+                    "vi": "tiếp tục thu hút"
                   },
                   {
-                    "en": "glowing screens",
-                    "vi": "màn hình phát sáng"
-                  },
-                  {
-                    "en": "bright digital screens",
-                    "vi": "màn hình số sáng chói"
-                  },
-                  {
-                    "en": "causes eye strain",
-                    "vi": "gây mỏi mắt"
-                  },
-                  {
-                    "en": "disrupted sleep",
-                    "vi": "giấc ngủ bị gián đoạn"
-                  },
-                  {
-                    "en": "soft natural light",
-                    "vi": "ánh sáng dịu tự nhiên"
-                  },
-                  {
-                    "en": "rest their eyes",
-                    "vi": "cho mắt nghỉ ngơi"
-                  },
-                  {
-                    "en": "computer work",
-                    "vi": "làm việc với máy tính"
-                  },
-                  {
-                    "en": "physical comfort",
-                    "vi": "sự thoải mái về thể chất"
-                  },
-                  {
-                    "en": "daily screen exposure",
-                    "vi": "thời gian tiếp xúc màn hình hằng ngày"
+                    "en": "traditional reading experience",
+                    "vi": "trải nghiệm đọc truyền thống"
                   }
                 ]
               },
               {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 02: KHÔNG PHẢI AI CŨNG CÓ ĐIỀU KIỆN TIẾP CẬN INTERNET VÀ THIẾT BỊ ĐIỆN TỬ (LIMITED DIGITAL ACCESS)",
-                "point_en": "Printed media remains vital for communities with limited Internet infrastructure or financial resources.",
-                "point_vi": "Truyền thông in ấn vẫn đóng vai trò thiết yếu đối với những cộng đồng hạn chế về hạ tầng Internet hoặc tài chính.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 02: HỮU ÍCH VỚI NGƯỜI HẠN CHẾ TIẾP CẬN INTERNET",
+                "point_vi": "Phương tiện truyền thông in ấn hữu ích đối với những người có khả năng tiếp cận Internet hạn chế.",
+                "point_en": "Printed media is useful for people with limited access to the Internet.",
                 "point_collocations": [
                   {
                     "en": "printed media",
-                    "vi": "truyền thông in ấn"
+                    "vi": "phương tiện truyền thông in ấn"
                   },
                   {
-                    "en": "Internet infrastructure",
-                    "vi": "hạ tầng Internet"
+                    "en": "useful for",
+                    "vi": "hữu ích đối với"
                   },
                   {
-                    "en": "financial resources",
-                    "vi": "nguồn lực tài chính"
+                    "en": "limited access to the Internet",
+                    "vi": "khả năng tiếp cận Internet hạn chế"
                   }
                 ],
-                "evidence_en": "Not all areas have well-developed Internet infrastructure, especially rural and remote regions.\nIn addition, some low-income families cannot afford to provide electronic devices for all their members.\nIn these situations, printed books, newspapers, and materials remain accessible sources of information without an Internet connection.\nTherefore, maintaining printed media helps reduce the information gap between people with different economic and technological conditions.",
-                "evidence_vi": "Không phải khu vực nào cũng có hạ tầng Internet phát triển, đặc biệt là nông thôn và vùng sâu vùng xa.\nNgoài ra, một số gia đình thu nhập thấp không đủ tiền mua thiết bị điện tử cho mọi thành viên.\nTrong những hoàn cảnh đó, sách, báo và tài liệu in vẫn là nguồn thông tin dễ tiếp cận mà không cần Internet.\nVì thế, duy trì truyền thông in ấn giúp thu hẹp khoảng cách thông tin giữa các nhóm có điều kiện kinh tế và công nghệ khác nhau.",
+                "evidence_vi": "Không phải tất cả mọi người trong xã hội đều có kết nối Internet ổn định hoặc thiết bị số phù hợp, đặc biệt là những người sống ở cộng đồng vùng sâu vùng xa. Một số người cao tuổi cũng có thể có kỹ năng số hạn chế và cảm thấy không thoải mái khi sử dụng các nền tảng trực tuyến. Báo và tạp chí in cho phép những cá nhân này tiếp cận thông tin quan trọng mà không phải phụ thuộc vào công nghệ số. Vì vậy, truyền thông in ấn vẫn có thể tiếp tục đóng vai trò quan trọng trong việc đảm bảo thông tin đến được với nhiều nhóm người trong xã hội.",
+                "evidence_en": "Not all members of society have reliable Internet access or suitable digital devices, particularly those living in remote communities. Some elderly people may also have limited digital skills and feel uncomfortable using online platforms. Printed newspapers and magazines allow these individuals to access important information without depending on digital technology. Therefore, printed media can continue to play an important role in ensuring that information is available to different groups in society.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "well-developed Internet infrastructure",
-                      "vi": "hạ tầng Internet phát triển tốt"
+                      "en": "reliable Internet access",
+                      "vi": "kết nối Internet đáng tin cậy"
                     },
                     {
-                      "en": "rural and remote regions",
-                      "vi": "vùng nông thôn và vùng sâu vùng xa"
+                      "en": "digital devices",
+                      "vi": "thiết bị kỹ thuật số"
+                    },
+                    {
+                      "en": "remote communities",
+                      "vi": "các cộng đồng vùng sâu vùng xa"
                     }
                   ],
                   [
                     {
-                      "en": "low-income families",
-                      "vi": "gia đình thu nhập thấp"
+                      "en": "elderly people",
+                      "vi": "người cao tuổi"
                     },
                     {
-                      "en": "electronic devices",
-                      "vi": "thiết bị điện tử"
+                      "en": "limited digital skills",
+                      "vi": "kỹ năng số hạn chế"
+                    },
+                    {
+                      "en": "online platforms",
+                      "vi": "các nền tảng trực tuyến"
                     }
                   ],
                   [
                     {
-                      "en": "accessible sources of information",
-                      "vi": "nguồn thông tin dễ tiếp cận"
+                      "en": "access important information",
+                      "vi": "tiếp cận thông tin quan trọng"
                     },
                     {
-                      "en": "Internet connection",
-                      "vi": "kết nối Internet"
+                      "en": "without depending on",
+                      "vi": "mà không phụ thuộc vào"
+                    },
+                    {
+                      "en": "digital technology",
+                      "vi": "công nghệ kỹ thuật số"
                     }
                   ],
                   [
                     {
-                      "en": "maintaining printed media",
-                      "vi": "duy trì truyền thông in ấn"
+                      "en": "play an important role in",
+                      "vi": "đóng vai trò quan trọng trong"
                     },
                     {
-                      "en": "reduce the information gap",
-                      "vi": "thu hẹp khoảng cách thông tin"
+                      "en": "ensure that",
+                      "vi": "đảm bảo rằng"
+                    },
+                    {
+                      "en": "different groups in society",
+                      "vi": "các nhóm khác nhau trong xã hội"
                     }
                   ]
                 ],
                 "collocations": [
                   {
                     "en": "printed media",
-                    "vi": "truyền thông in ấn"
+                    "vi": "phương tiện truyền thông in ấn"
                   },
                   {
-                    "en": "Internet infrastructure",
-                    "vi": "hạ tầng Internet"
+                    "en": "useful for",
+                    "vi": "hữu ích đối với"
                   },
                   {
-                    "en": "financial resources",
-                    "vi": "nguồn lực tài chính"
+                    "en": "limited access to the Internet",
+                    "vi": "khả năng tiếp cận Internet hạn chế"
                   },
                   {
-                    "en": "well-developed Internet infrastructure",
-                    "vi": "hạ tầng Internet phát triển tốt"
+                    "en": "reliable Internet access",
+                    "vi": "kết nối Internet đáng tin cậy"
                   },
                   {
-                    "en": "rural and remote regions",
-                    "vi": "vùng nông thôn và vùng sâu vùng xa"
+                    "en": "digital devices",
+                    "vi": "thiết bị kỹ thuật số"
                   },
                   {
-                    "en": "low-income families",
-                    "vi": "gia đình thu nhập thấp"
+                    "en": "remote communities",
+                    "vi": "các cộng đồng vùng sâu vùng xa"
                   },
                   {
-                    "en": "electronic devices",
-                    "vi": "thiết bị điện tử"
+                    "en": "elderly people",
+                    "vi": "người cao tuổi"
                   },
                   {
-                    "en": "accessible sources of information",
-                    "vi": "nguồn thông tin dễ tiếp cận"
+                    "en": "limited digital skills",
+                    "vi": "kỹ năng số hạn chế"
                   },
                   {
-                    "en": "Internet connection",
-                    "vi": "kết nối Internet"
+                    "en": "online platforms",
+                    "vi": "các nền tảng trực tuyến"
                   },
                   {
-                    "en": "maintaining printed media",
-                    "vi": "duy trì truyền thông in ấn"
+                    "en": "access important information",
+                    "vi": "tiếp cận thông tin quan trọng"
                   },
                   {
-                    "en": "reduce the information gap",
-                    "vi": "thu hẹp khoảng cách thông tin"
+                    "en": "without depending on",
+                    "vi": "mà không phụ thuộc vào"
+                  },
+                  {
+                    "en": "digital technology",
+                    "vi": "công nghệ kỹ thuật số"
+                  },
+                  {
+                    "en": "play an important role in",
+                    "vi": "đóng vai trò quan trọng trong"
+                  },
+                  {
+                    "en": "ensure that",
+                    "vi": "đảm bảo rằng"
+                  },
+                  {
+                    "en": "different groups in society",
+                    "vi": "các nhóm khác nhau trong xã hội"
                   }
                 ]
               },
               {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 03: GIÚP NGƯỜI ĐỌC TẬP TRUNG VÀ GHI NHỚ TỐT HƠN (BETTER FOCUS AND MEMORY)",
-                "point_en": "Printed texts support deeper concentration, stronger comprehension, and better long-term memory.",
-                "point_vi": "Văn bản in hỗ trợ khả năng tập trung sâu hơn, đọc hiểu tốt hơn và ghi nhớ kiến thức lâu hơn.",
-                "point_collocations": [
-                  {
-                    "en": "deeper concentration",
-                    "vi": "sự tập trung sâu hơn"
-                  },
-                  {
-                    "en": "stronger comprehension",
-                    "vi": "khả năng đọc hiểu tốt hơn"
-                  },
-                  {
-                    "en": "long-term memory",
-                    "vi": "trí nhớ dài hạn"
-                  }
-                ],
-                "evidence_en": "When users read on electronic devices, they can easily switch to social media, games, or other forms of entertainment.\nIn contrast, printed materials often help readers maintain their attention on a particular subject without interruption from online applications.\nReaders can underline, write notes, and highlight important passages for easier review later.\nThese activities can support reading comprehension and memory, especially among school and university students.",
-                "evidence_vi": "Khi đọc trên thiết bị điện tử, người dùng dễ chuyển sang mạng xã hội, trò chơi hoặc nội dung giải trí khác.\nNgược lại, tài liệu in giúp người đọc duy trì sự chú ý vào một chủ đề mà không bị ứng dụng trực tuyến làm gián đoạn.\nNgười đọc có thể gạch chân, ghi chú và tô sáng đoạn quan trọng để ôn tập dễ hơn.\nNhững thao tác này hỗ trợ khả năng đọc hiểu và ghi nhớ, nhất là đối với học sinh và sinh viên.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "electronic devices",
-                      "vi": "thiết bị điện tử"
-                    },
-                    {
-                      "en": "social media",
-                      "vi": "mạng xã hội"
-                    },
-                    {
-                      "en": "forms of entertainment",
-                      "vi": "hình thức giải trí"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "maintain their attention",
-                      "vi": "duy trì sự chú ý"
-                    },
-                    {
-                      "en": "online applications",
-                      "vi": "ứng dụng trực tuyến"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "write notes",
-                      "vi": "ghi chú"
-                    },
-                    {
-                      "en": "highlight important passages",
-                      "vi": "tô sáng các đoạn quan trọng"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "reading comprehension",
-                      "vi": "khả năng đọc hiểu"
-                    },
-                    {
-                      "en": "university students",
-                      "vi": "sinh viên đại học"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "deeper concentration",
-                    "vi": "sự tập trung sâu hơn"
-                  },
-                  {
-                    "en": "stronger comprehension",
-                    "vi": "khả năng đọc hiểu tốt hơn"
-                  },
-                  {
-                    "en": "long-term memory",
-                    "vi": "trí nhớ dài hạn"
-                  },
-                  {
-                    "en": "electronic devices",
-                    "vi": "thiết bị điện tử"
-                  },
-                  {
-                    "en": "social media",
-                    "vi": "mạng xã hội"
-                  },
-                  {
-                    "en": "forms of entertainment",
-                    "vi": "hình thức giải trí"
-                  },
-                  {
-                    "en": "maintain their attention",
-                    "vi": "duy trì sự chú ý"
-                  },
-                  {
-                    "en": "online applications",
-                    "vi": "ứng dụng trực tuyến"
-                  },
-                  {
-                    "en": "write notes",
-                    "vi": "ghi chú"
-                  },
-                  {
-                    "en": "highlight important passages",
-                    "vi": "tô sáng các đoạn quan trọng"
-                  },
-                  {
-                    "en": "reading comprehension",
-                    "vi": "khả năng đọc hiểu"
-                  },
-                  {
-                    "en": "university students",
-                    "vi": "sinh viên đại học"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 04: CÓ GIÁ TRỊ LƯU TRỮ VÀ SỬ DỤNG LÂU DÀI (LONG-TERM STORAGE AND PRESERVATION VALUE)",
-                "point_en": "Printed works hold lasting archival value and help preserve historical and cultural heritage.",
-                "point_vi": "Ấn phẩm in mang giá trị lưu trữ bền vững và góp phần bảo tồn di sản lịch sử, văn hóa.",
-                "point_collocations": [
-                  {
-                    "en": "lasting archival value",
-                    "vi": "giá trị lưu trữ lâu dài"
-                  },
-                  {
-                    "en": "cultural heritage",
-                    "vi": "di sản văn hóa"
-                  }
-                ],
-                "evidence_en": "Printed books, newspapers, and materials can be stored in libraries, schools, and homes for many years.\nReaders can continue using them even without electricity, the Internet, or electronic devices.\nMaterials with historical and cultural value can also be preserved as reliable sources for future research.\nTherefore, printed media still plays an important role in preserving knowledge and cultural heritage.",
-                "evidence_vi": "Sách, báo và tài liệu in có thể được lưu trữ trong thư viện, trường học và gia đình suốt nhiều năm.\nNgười đọc vẫn có thể sử dụng chúng ngay cả khi không có điện, Internet hay thiết bị điện tử.\nCác tài liệu có giá trị lịch sử và văn hóa còn được bảo quản làm nguồn tư liệu nghiên cứu tin cậy cho tương lai.\nVì vậy, truyền thông in ấn vẫn giữ vai trò quan trọng trong việc lưu giữ tri thức và di sản văn hóa.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "printed books",
-                      "vi": "sách in"
-                    },
-                    {
-                      "en": "stored in libraries",
-                      "vi": "lưu trữ trong thư viện"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "without electricity",
-                      "vi": "không có điện"
-                    },
-                    {
-                      "en": "electronic devices",
-                      "vi": "thiết bị điện tử"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "historical and cultural value",
-                      "vi": "giá trị lịch sử và văn hóa"
-                    },
-                    {
-                      "en": "reliable sources",
-                      "vi": "nguồn tư liệu tin cậy"
-                    },
-                    {
-                      "en": "future research",
-                      "vi": "nghiên cứu trong tương lai"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "preserving knowledge",
-                      "vi": "lưu giữ tri thức"
-                    },
-                    {
-                      "en": "cultural heritage",
-                      "vi": "di sản văn hóa"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "lasting archival value",
-                    "vi": "giá trị lưu trữ lâu dài"
-                  },
-                  {
-                    "en": "cultural heritage",
-                    "vi": "di sản văn hóa"
-                  },
-                  {
-                    "en": "printed books",
-                    "vi": "sách in"
-                  },
-                  {
-                    "en": "stored in libraries",
-                    "vi": "lưu trữ trong thư viện"
-                  },
-                  {
-                    "en": "without electricity",
-                    "vi": "không có điện"
-                  },
-                  {
-                    "en": "electronic devices",
-                    "vi": "thiết bị điện tử"
-                  },
-                  {
-                    "en": "historical and cultural value",
-                    "vi": "giá trị lịch sử và văn hóa"
-                  },
-                  {
-                    "en": "reliable sources",
-                    "vi": "nguồn tư liệu tin cậy"
-                  },
-                  {
-                    "en": "future research",
-                    "vi": "nghiên cứu trong tương lai"
-                  },
-                  {
-                    "en": "preserving knowledge",
-                    "vi": "lưu giữ tri thức"
-                  },
-                  {
-                    "en": "cultural heritage",
-                    "vi": "di sản văn hóa"
-                  }
-                ]
-              },
-              {
-                "title": "LÝ DO KHÔNG ĐỒNG Ý 05: ĐÁP ỨNG NHU CẦU CỦA NHIỀU NHÓM ĐỘC GIẢ KHÁC NHAU (MEETING DIVERSE READER NEEDS)",
-                "point_en": "Printed media continues to serve loyal reader segments with distinct habits and preferences.",
-                "point_vi": "Truyền thông in ấn tiếp tục phục vụ các nhóm độc giả trung thành với thói quen và sở thích riêng.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 03: ĐÁNG TIN CẬY HƠN ĐỐI VỚI MỘT SỐ LOẠI THÔNG TIN",
+                "point_vi": "Phương tiện truyền thông in ấn có thể đáng tin cậy hơn đối với một số loại thông tin nhất định.",
+                "point_en": "Printed media can be more reliable for certain types of information.",
                 "point_collocations": [
                   {
                     "en": "printed media",
-                    "vi": "truyền thông in ấn"
+                    "vi": "phương tiện truyền thông in ấn"
                   },
                   {
-                    "en": "loyal reader segments",
-                    "vi": "nhóm độc giả trung thành"
+                    "en": "more reliable",
+                    "vi": "đáng tin cậy hơn"
                   },
                   {
-                    "en": "habits and preferences",
-                    "vi": "thói quen và sở thích"
+                    "en": "certain types of information",
+                    "vi": "một số loại thông tin nhất định"
                   }
                 ],
-                "evidence_en": "Different groups of readers have different preferences and information habits, so not everyone wants to switch to digital platforms.\nOlder people or residents with limited exposure to technology may find it difficult to use online news applications.\nSome readers also appreciate the experience of holding books, turning pages, and reading in a traditional way.\nTherefore, publishers can still serve a loyal group of customers by maintaining printed products.",
-                "evidence_vi": "Các nhóm độc giả khác nhau có sở thích và thói quen tiếp nhận thông tin khác nhau nên không phải ai cũng muốn chuyển sang nền tảng số.\nNgười cao tuổi hoặc người ít tiếp xúc công nghệ có thể gặp khó khăn khi dùng ứng dụng đọc tin trực tuyến.\nNhiều độc giả cũng trân trọng cảm giác cầm sách, lật trang và đọc theo cách truyền thống.\nDo đó, các nhà xuất bản vẫn có thể phục vụ một tệp khách hàng trung thành khi duy trì ấn phẩm in.",
+                "evidence_vi": "Các tờ báo và tạp chí uy tín thường tuân theo quy trình biên tập cẩn thận trước khi xuất bản bài viết, điều này giúp duy trì chất lượng nội dung. Ấn phẩm in có thể cung cấp những bản lưu thông tin ổn định mà người đọc có thể giữ lại và tra cứu về sau. Bản in giấy cũng rất hữu ích tại thư viện, trường học và các viện nghiên cứu vì chúng có thể được lưu trữ và sắp xếp có hệ thống. Vì những lý do này, truyền thông in ấn vẫn giữ được giá trị cho mục đích giáo dục, lịch sử và tham khảo.",
+                "evidence_en": "Established newspapers and magazines often follow careful editing processes before publishing articles, which can help maintain content quality. Printed publications can provide stable records of information that readers can keep and refer to later. Physical copies are also useful in libraries, schools, and research institutions because they can be stored and organised systematically. For these reasons, printed media can remain valuable for educational, historical, and reference purposes.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "information habits",
-                      "vi": "thói quen tiếp nhận thông tin"
+                      "en": "established newspapers",
+                      "vi": "các tờ báo uy tín lâu năm"
                     },
                     {
-                      "en": "digital platforms",
-                      "vi": "nền tảng số"
+                      "en": "careful editing processes",
+                      "vi": "quy trình biên tập cẩn thận"
+                    },
+                    {
+                      "en": "maintain content quality",
+                      "vi": "duy trì chất lượng nội dung"
                     }
                   ],
                   [
                     {
-                      "en": "limited exposure to technology",
-                      "vi": "ít tiếp xúc với công nghệ"
+                      "en": "stable records",
+                      "vi": "bản lưu ổn định"
                     },
                     {
-                      "en": "online news applications",
-                      "vi": "ứng dụng đọc tin trực tuyến"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "holding books",
-                      "vi": "cầm sách"
+                      "en": "refer to later",
+                      "vi": "tra cứu lại sau này"
                     },
                     {
-                      "en": "turning pages",
-                      "vi": "lật trang"
-                    },
-                    {
-                      "en": "traditional way",
-                      "vi": "cách truyền thống"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "loyal group of customers",
-                      "vi": "nhóm khách hàng trung thành"
-                    },
-                    {
-                      "en": "printed products",
+                      "en": "printed publications",
                       "vi": "ấn phẩm in"
                     }
+                  ],
+                  [
+                    {
+                      "en": "physical copies",
+                      "vi": "bản in giấy"
+                    },
+                    {
+                      "en": "research institutions",
+                      "vi": "các viện nghiên cứu"
+                    },
+                    {
+                      "en": "organised systematically",
+                      "vi": "sắp xếp một cách có hệ thống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "remain valuable",
+                      "vi": "vẫn giữ được giá trị"
+                    },
+                    {
+                      "en": "historical purposes",
+                      "vi": "mục đích lịch sử"
+                    },
+                    {
+                      "en": "reference purposes",
+                      "vi": "mục đích tham khảo"
+                    }
                   ]
                 ],
                 "collocations": [
                   {
                     "en": "printed media",
-                    "vi": "truyền thông in ấn"
+                    "vi": "phương tiện truyền thông in ấn"
                   },
                   {
-                    "en": "loyal reader segments",
-                    "vi": "nhóm độc giả trung thành"
+                    "en": "more reliable",
+                    "vi": "đáng tin cậy hơn"
                   },
                   {
-                    "en": "habits and preferences",
-                    "vi": "thói quen và sở thích"
+                    "en": "certain types of information",
+                    "vi": "một số loại thông tin nhất định"
                   },
                   {
-                    "en": "information habits",
-                    "vi": "thói quen tiếp nhận thông tin"
+                    "en": "established newspapers",
+                    "vi": "các tờ báo uy tín lâu năm"
                   },
                   {
-                    "en": "digital platforms",
-                    "vi": "nền tảng số"
+                    "en": "careful editing processes",
+                    "vi": "quy trình biên tập cẩn thận"
                   },
                   {
-                    "en": "limited exposure to technology",
-                    "vi": "ít tiếp xúc với công nghệ"
+                    "en": "maintain content quality",
+                    "vi": "duy trì chất lượng nội dung"
                   },
                   {
-                    "en": "online news applications",
-                    "vi": "ứng dụng đọc tin trực tuyến"
+                    "en": "stable records",
+                    "vi": "bản lưu ổn định"
                   },
                   {
-                    "en": "holding books",
-                    "vi": "cầm sách"
+                    "en": "refer to later",
+                    "vi": "tra cứu lại sau này"
                   },
                   {
-                    "en": "turning pages",
-                    "vi": "lật trang"
-                  },
-                  {
-                    "en": "traditional way",
-                    "vi": "cách truyền thống"
-                  },
-                  {
-                    "en": "loyal group of customers",
-                    "vi": "nhóm khách hàng trung thành"
-                  },
-                  {
-                    "en": "printed products",
+                    "en": "printed publications",
                     "vi": "ấn phẩm in"
+                  },
+                  {
+                    "en": "physical copies",
+                    "vi": "bản in giấy"
+                  },
+                  {
+                    "en": "research institutions",
+                    "vi": "các viện nghiên cứu"
+                  },
+                  {
+                    "en": "organised systematically",
+                    "vi": "sắp xếp một cách có hệ thống"
+                  },
+                  {
+                    "en": "remain valuable",
+                    "vi": "vẫn giữ được giá trị"
+                  },
+                  {
+                    "en": "historical purposes",
+                    "vi": "mục đích lịch sử"
+                  },
+                  {
+                    "en": "reference purposes",
+                    "vi": "mục đích tham khảo"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 04: VẪN CÒN GIÁ TRỊ QUAN TRỌNG TRONG GIÁO DỤC",
+                "point_vi": "Phương tiện truyền thông in ấn vẫn có giá trị trong giáo dục.",
+                "point_en": "Printed media is still valuable for education.",
+                "point_collocations": [
+                  {
+                    "en": "printed media",
+                    "vi": "phương tiện truyền thông in ấn"
+                  },
+                  {
+                    "en": "valuable",
+                    "vi": "có giá trị"
+                  },
+                  {
+                    "en": "for education",
+                    "vi": "trong giáo dục"
+                  }
+                ],
+                "evidence_vi": "Sách giáo khoa và tài liệu học tập in vẫn hữu ích vì học sinh có thể đọc, gạch chân và ghi chú trực tiếp lên trang giấy. Giáo viên có thể chọn lọc các bài báo và tạp chí in để cung cấp cho học sinh thêm bài luyện đọc. Tài liệu học tập bản giấy cũng có thể giảm bớt các yếu tố gây xao nhãng từ thiết bị số trong giờ học. Nhờ đó, truyền thông in ấn vẫn tiếp tục hỗ trợ việc dạy và học ngay cả khi tài nguyên số ngày càng phổ biến.",
+                "evidence_en": "Printed textbooks and learning materials remain useful because students can read, underline, and add notes directly on the pages. Teachers can select printed articles and magazines to provide students with additional reading practice. Physical learning materials may also reduce digital distractions during classroom activities. As a result, printed media can continue to support teaching and learning even when digital resources are widely available.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "printed textbooks",
+                      "vi": "sách giáo khoa in"
+                    },
+                    {
+                      "en": "underline",
+                      "vi": "gạch chân"
+                    },
+                    {
+                      "en": "add notes directly",
+                      "vi": "ghi chú trực tiếp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "printed articles",
+                      "vi": "các bài báo in"
+                    },
+                    {
+                      "en": "provide somebody with",
+                      "vi": "cung cấp cho ai"
+                    },
+                    {
+                      "en": "additional reading practice",
+                      "vi": "bài luyện đọc bổ sung"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "physical learning materials",
+                      "vi": "tài liệu học tập bản giấy"
+                    },
+                    {
+                      "en": "reduce digital distractions",
+                      "vi": "giảm xao nhãng từ thiết bị số"
+                    },
+                    {
+                      "en": "classroom activities",
+                      "vi": "các hoạt động trên lớp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "support teaching and learning",
+                      "vi": "hỗ trợ việc dạy và học"
+                    },
+                    {
+                      "en": "digital resources",
+                      "vi": "tài nguyên kỹ thuật số"
+                    },
+                    {
+                      "en": "widely available",
+                      "vi": "có sẵn rộng rãi"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "printed media",
+                    "vi": "phương tiện truyền thông in ấn"
+                  },
+                  {
+                    "en": "valuable",
+                    "vi": "có giá trị"
+                  },
+                  {
+                    "en": "for education",
+                    "vi": "trong giáo dục"
+                  },
+                  {
+                    "en": "printed textbooks",
+                    "vi": "sách giáo khoa in"
+                  },
+                  {
+                    "en": "underline",
+                    "vi": "gạch chân"
+                  },
+                  {
+                    "en": "add notes directly",
+                    "vi": "ghi chú trực tiếp"
+                  },
+                  {
+                    "en": "printed articles",
+                    "vi": "các bài báo in"
+                  },
+                  {
+                    "en": "provide somebody with",
+                    "vi": "cung cấp cho ai"
+                  },
+                  {
+                    "en": "additional reading practice",
+                    "vi": "bài luyện đọc bổ sung"
+                  },
+                  {
+                    "en": "physical learning materials",
+                    "vi": "tài liệu học tập bản giấy"
+                  },
+                  {
+                    "en": "reduce digital distractions",
+                    "vi": "giảm xao nhãng từ thiết bị số"
+                  },
+                  {
+                    "en": "classroom activities",
+                    "vi": "các hoạt động trên lớp"
+                  },
+                  {
+                    "en": "support teaching and learning",
+                    "vi": "hỗ trợ việc dạy và học"
+                  },
+                  {
+                    "en": "digital resources",
+                    "vi": "tài nguyên kỹ thuật số"
+                  },
+                  {
+                    "en": "widely available",
+                    "vi": "có sẵn rộng rãi"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 05: MANG LẠI CẢM GIÁC SỞ HỮU VÀ GIÁ TRỊ CÁ NHÂN",
+                "point_vi": "Phương tiện truyền thông in ấn mang lại cảm giác sở hữu và giá trị cá nhân.",
+                "point_en": "Printed media offers a sense of ownership and personal value.",
+                "point_collocations": [
+                  {
+                    "en": "offer",
+                    "vi": "mang lại"
+                  },
+                  {
+                    "en": "a sense of ownership",
+                    "vi": "cảm giác sở hữu"
+                  },
+                  {
+                    "en": "personal value",
+                    "vi": "giá trị cá nhân"
+                  }
+                ],
+                "evidence_vi": "Nhiều độc giả trân trọng bản in giấy vì họ có thể xây dựng bộ sưu tập cá nhân gồm sách, tạp chí và báo. Ấn phẩm in có thể mang giá trị tinh thần sâu sắc, đặc biệt khi chúng gắn liền với kỷ niệm cá nhân hoặc các sự kiện quan trọng. Không giống một số nội dung số, bản in vật lý có thể được trưng bày, chia sẻ hoặc truyền lại cho các thành viên khác trong gia đình. Những lợi ích cá nhân và cảm xúc này có thể duy trì sự quan tâm của người tiêu dùng đối với ấn phẩm in bất chấp sự phát triển của truyền thông số.",
+                "evidence_en": "Many readers value physical copies because they can build personal collections of books, magazines, and newspapers. Printed publications can have emotional value, especially when they are connected with personal memories or important events. Unlike some digital content, physical copies can be displayed, shared, or passed down to other family members. These personal and emotional benefits can maintain consumer interest in printed materials despite the growth of digital media.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "value physical copies",
+                      "vi": "trân trọng các bản in giấy"
+                    },
+                    {
+                      "en": "build personal collections",
+                      "vi": "xây dựng bộ sưu tập cá nhân"
+                    },
+                    {
+                      "en": "books, magazines, and newspapers",
+                      "vi": "sách, tạp chí và báo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "emotional value",
+                      "vi": "giá trị tinh thần, tình cảm"
+                    },
+                    {
+                      "en": "be connected with",
+                      "vi": "gắn liền với"
+                    },
+                    {
+                      "en": "personal memories",
+                      "vi": "kỷ niệm cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "digital content",
+                      "vi": "nội dung số"
+                    },
+                    {
+                      "en": "be displayed",
+                      "vi": "được trưng bày"
+                    },
+                    {
+                      "en": "pass down to",
+                      "vi": "truyền lại cho"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "emotional benefits",
+                      "vi": "lợi ích về mặt cảm xúc"
+                    },
+                    {
+                      "en": "maintain consumer interest",
+                      "vi": "duy trì sự quan tâm của người tiêu dùng"
+                    },
+                    {
+                      "en": "despite the growth of",
+                      "vi": "bất chấp sự phát triển của"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "offer",
+                    "vi": "mang lại"
+                  },
+                  {
+                    "en": "a sense of ownership",
+                    "vi": "cảm giác sở hữu"
+                  },
+                  {
+                    "en": "personal value",
+                    "vi": "giá trị cá nhân"
+                  },
+                  {
+                    "en": "value physical copies",
+                    "vi": "trân trọng các bản in giấy"
+                  },
+                  {
+                    "en": "build personal collections",
+                    "vi": "xây dựng bộ sưu tập cá nhân"
+                  },
+                  {
+                    "en": "books, magazines, and newspapers",
+                    "vi": "sách, tạp chí và báo"
+                  },
+                  {
+                    "en": "emotional value",
+                    "vi": "giá trị tinh thần, tình cảm"
+                  },
+                  {
+                    "en": "be connected with",
+                    "vi": "gắn liền với"
+                  },
+                  {
+                    "en": "personal memories",
+                    "vi": "kỷ niệm cá nhân"
+                  },
+                  {
+                    "en": "digital content",
+                    "vi": "nội dung số"
+                  },
+                  {
+                    "en": "be displayed",
+                    "vi": "được trưng bày"
+                  },
+                  {
+                    "en": "pass down to",
+                    "vi": "truyền lại cho"
+                  },
+                  {
+                    "en": "emotional benefits",
+                    "vi": "lợi ích về mặt cảm xúc"
+                  },
+                  {
+                    "en": "maintain consumer interest",
+                    "vi": "duy trì sự quan tâm của người tiêu dùng"
+                  },
+                  {
+                    "en": "despite the growth of",
+                    "vi": "bất chấp sự phát triển của"
                   }
                 ]
               }
@@ -400559,285 +400827,508 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: MANG LẠI TRẢI NGHIỆM ĐỌC TỐT HƠN (A BETTER READING EXPERIENCE)",
-                    "point_en": "Printed books, newspapers, and magazines provide a more comfortable reading experience because readers do not have to look at electronic screens for long periods.",
-                    "point_vi": "Sách, báo và tạp chí in mang lại trải nghiệm đọc thoải mái hơn vì người đọc không phải nhìn màn hình điện tử trong thời gian dài.",
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: MANG LẠI TRẢI NGHIỆM ĐỌC THOẢI MÁI HƠN",
+                    "point_vi": "Phương tiện truyền thông in ấn mang lại trải nghiệm đọc thoải mái hơn.",
+                    "point_en": "Printed media provides a more comfortable reading experience.",
                     "point_collocations": [
+                      {
+                        "en": "printed media",
+                        "vi": "phương tiện truyền thông in ấn"
+                      },
+                      {
+                        "en": "provide",
+                        "vi": "mang lại"
+                      },
                       {
                         "en": "comfortable reading experience",
                         "vi": "trải nghiệm đọc thoải mái"
-                      },
-                      {
-                        "en": "electronic screens",
-                        "vi": "màn hình điện tử"
                       }
                     ],
-                    "evidence_en": "Paper pages do not emit harsh blue light, so they reduce eye strain, dryness, and headaches after hours of reading.\nBecause reading on paper feels gentler on the eyes, many people still prefer printed books and newspapers to relax after a working day.",
-                    "evidence_vi": "Trang giấy không phát ra ánh sáng xanh gay gắt nên giúp giảm mỏi mắt, khô mắt và đau đầu sau nhiều giờ đọc.\nVì đọc trên giấy dịu mắt hơn, nhiều người vẫn thích sách báo in để thư giãn sau một ngày làm việc.",
+                    "evidence_vi": "Đọc sách, báo in có thể giúp mọi người tránh phải nhìn vào màn hình điện thoại hoặc máy tính trong thời gian dài. Một số người cảm thấy mắt dễ chịu hơn khi đọc nội dung trên giấy. Họ cũng có thể tập trung tốt hơn vì không bị thông báo từ các ứng dụng làm phiền.",
+                    "evidence_en": "Reading printed books and newspapers can help people avoid looking at phone or computer screens for long periods. Some people find it more comfortable to read information on paper. They can also concentrate better because they are not disturbed by notifications from applications.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "harsh blue light",
-                          "vi": "ánh sáng xanh gay gắt"
+                          "en": "printed books and newspapers",
+                          "vi": "sách và báo in"
                         },
                         {
-                          "en": "reduce eye strain",
-                          "vi": "giảm mỏi mắt"
+                          "en": "avoid looking at",
+                          "vi": "tránh nhìn vào"
+                        },
+                        {
+                          "en": "for long periods",
+                          "vi": "trong thời gian dài"
                         }
                       ],
                       [
                         {
-                          "en": "gentler on the eyes",
-                          "vi": "dịu mắt hơn"
+                          "en": "find it comfortable to",
+                          "vi": "cảm thấy thoải mái khi"
                         },
                         {
-                          "en": "printed books",
-                          "vi": "sách in"
+                          "en": "read information",
+                          "vi": "đọc thông tin"
                         },
                         {
-                          "en": "working day",
-                          "vi": "ngày làm việc"
+                          "en": "on paper",
+                          "vi": "trên giấy"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "concentrate better",
+                          "vi": "tập trung tốt hơn"
+                        },
+                        {
+                          "en": "notifications",
+                          "vi": "thông báo"
+                        },
+                        {
+                          "en": "be disturbed by",
+                          "vi": "bị làm phiền bởi"
                         }
                       ]
                     ],
                     "collocations": [
                       {
+                        "en": "printed media",
+                        "vi": "phương tiện truyền thông in ấn"
+                      },
+                      {
+                        "en": "provide",
+                        "vi": "mang lại"
+                      },
+                      {
                         "en": "comfortable reading experience",
                         "vi": "trải nghiệm đọc thoải mái"
                       },
                       {
-                        "en": "electronic screens",
-                        "vi": "màn hình điện tử"
+                        "en": "printed books and newspapers",
+                        "vi": "sách và báo in"
                       },
                       {
-                        "en": "harsh blue light",
-                        "vi": "ánh sáng xanh gay gắt"
+                        "en": "avoid looking at",
+                        "vi": "tránh nhìn vào"
                       },
                       {
-                        "en": "reduce eye strain",
-                        "vi": "giảm mỏi mắt"
+                        "en": "for long periods",
+                        "vi": "trong thời gian dài"
                       },
                       {
-                        "en": "gentler on the eyes",
-                        "vi": "dịu mắt hơn"
+                        "en": "find it comfortable to",
+                        "vi": "cảm thấy thoải mái khi"
                       },
                       {
-                        "en": "printed books",
-                        "vi": "sách in"
+                        "en": "read information",
+                        "vi": "đọc thông tin"
                       },
                       {
-                        "en": "working day",
-                        "vi": "ngày làm việc"
+                        "en": "on paper",
+                        "vi": "trên giấy"
+                      },
+                      {
+                        "en": "concentrate better",
+                        "vi": "tập trung tốt hơn"
+                      },
+                      {
+                        "en": "notifications",
+                        "vi": "thông báo"
+                      },
+                      {
+                        "en": "be disturbed by",
+                        "vi": "bị làm phiền bởi"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: KHÔNG PHẢI AI CŨNG CÓ ĐIỀU KIỆN TIẾP CẬN INTERNET VÀ THIẾT BỊ ĐIỆN TỬ (LIMITED DIGITAL ACCESS)",
-                    "point_en": "Printed media remains necessary for people without access to the Internet or electronic devices.",
-                    "point_vi": "Phương tiện truyền thông in ấn vẫn cần thiết cho những người không có điều kiện dùng Internet hoặc thiết bị điện tử.",
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: HỮU ÍCH VỚI NGƯỜI HẠN CHẾ TIẾP CẬN INTERNET",
+                    "point_vi": "Phương tiện truyền thông in ấn hữu ích đối với những người có khả năng tiếp cận Internet hạn chế.",
+                    "point_en": "Printed media is useful for people with limited access to the Internet.",
                     "point_collocations": [
                       {
                         "en": "printed media",
-                        "vi": "truyền thông in ấn"
+                        "vi": "phương tiện truyền thông in ấn"
                       },
                       {
-                        "en": "electronic devices",
-                        "vi": "thiết bị điện tử"
+                        "en": "useful for",
+                        "vi": "hữu ích đối với"
+                      },
+                      {
+                        "en": "limited access to the Internet",
+                        "vi": "khả năng tiếp cận Internet hạn chế"
                       }
                     ],
-                    "evidence_en": "Some residents in rural or remote areas do not have stable Internet connections.\nLow-income people may not be able to afford smartphones, computers, or monthly Internet fees.\nPrinted newspapers and materials help these people continue accessing important news and knowledge.",
-                    "evidence_vi": "Một số cư dân ở vùng nông thôn hoặc vùng sâu vùng xa không có kết nối Internet ổn định.\nNgười có thu nhập thấp có thể không đủ khả năng mua điện thoại thông minh, máy tính hoặc trả cước Internet hằng tháng.\nBáo và tài liệu in giúp họ tiếp tục tiếp cận tin tức và kiến thức cần thiết.",
+                    "evidence_vi": "Không phải ai cũng có điện thoại thông minh, máy tính hoặc kết nối Internet ổn định. Người dân ở một số vùng nông thôn hoặc vùng xa có thể gặp khó khăn khi truy cập tin tức trực tuyến. Báo và tạp chí in vẫn giúp những người này cập nhật thông tin cần thiết.",
+                    "evidence_en": "Not everyone has a smartphone, a computer, or a stable Internet connection. People in some rural or remote areas may have difficulty accessing online news. Printed newspapers and magazines still help these people get necessary information.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "rural or remote areas",
-                          "vi": "vùng nông thôn hoặc vùng sâu vùng xa"
+                          "en": "not everyone",
+                          "vi": "không phải ai cũng"
                         },
                         {
-                          "en": "stable Internet connections",
+                          "en": "stable Internet connection",
                           "vi": "kết nối Internet ổn định"
+                        },
+                        {
+                          "en": "have access to",
+                          "vi": "có khả năng tiếp cận"
                         }
                       ],
                       [
                         {
-                          "en": "low-income people",
-                          "vi": "người có thu nhập thấp"
+                          "en": "rural areas",
+                          "vi": "vùng nông thôn"
                         },
                         {
-                          "en": "monthly Internet fees",
-                          "vi": "cước Internet hằng tháng"
+                          "en": "remote areas",
+                          "vi": "vùng xa"
+                        },
+                        {
+                          "en": "have difficulty doing something",
+                          "vi": "gặp khó khăn khi làm gì"
                         }
                       ],
                       [
                         {
-                          "en": "printed newspapers",
-                          "vi": "báo in"
+                          "en": "printed newspapers and magazines",
+                          "vi": "báo và tạp chí in"
                         },
                         {
-                          "en": "important news and knowledge",
-                          "vi": "tin tức và kiến thức quan trọng"
+                          "en": "get information",
+                          "vi": "cập nhật thông tin"
+                        },
+                        {
+                          "en": "necessary information",
+                          "vi": "thông tin cần thiết"
                         }
                       ]
                     ],
                     "collocations": [
                       {
                         "en": "printed media",
-                        "vi": "truyền thông in ấn"
+                        "vi": "phương tiện truyền thông in ấn"
                       },
                       {
-                        "en": "electronic devices",
-                        "vi": "thiết bị điện tử"
+                        "en": "useful for",
+                        "vi": "hữu ích đối với"
                       },
                       {
-                        "en": "rural or remote areas",
-                        "vi": "vùng nông thôn hoặc vùng sâu vùng xa"
+                        "en": "limited access to the Internet",
+                        "vi": "khả năng tiếp cận Internet hạn chế"
                       },
                       {
-                        "en": "stable Internet connections",
+                        "en": "not everyone",
+                        "vi": "không phải ai cũng"
+                      },
+                      {
+                        "en": "stable Internet connection",
                         "vi": "kết nối Internet ổn định"
                       },
                       {
-                        "en": "low-income people",
-                        "vi": "người có thu nhập thấp"
+                        "en": "have access to",
+                        "vi": "có khả năng tiếp cận"
                       },
                       {
-                        "en": "monthly Internet fees",
-                        "vi": "cước Internet hằng tháng"
+                        "en": "rural areas",
+                        "vi": "vùng nông thôn"
                       },
                       {
-                        "en": "printed newspapers",
-                        "vi": "báo in"
+                        "en": "remote areas",
+                        "vi": "vùng xa"
                       },
                       {
-                        "en": "important news and knowledge",
-                        "vi": "tin tức và kiến thức quan trọng"
+                        "en": "have difficulty doing something",
+                        "vi": "gặp khó khăn khi làm gì"
+                      },
+                      {
+                        "en": "printed newspapers and magazines",
+                        "vi": "báo và tạp chí in"
+                      },
+                      {
+                        "en": "get information",
+                        "vi": "cập nhật thông tin"
+                      },
+                      {
+                        "en": "necessary information",
+                        "vi": "thông tin cần thiết"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: GIÚP NGƯỜI ĐỌC TẬP TRUNG VÀ GHI NHỚ TỐT HƠN (BETTER FOCUS AND MEMORY)",
-                    "point_en": "Reading printed materials can help people focus on content and remember information more effectively.",
-                    "point_vi": "Đọc tài liệu in có thể giúp mọi người tập trung vào nội dung và ghi nhớ thông tin hiệu quả hơn.",
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: ĐÁNG TIN CẬY HƠN ĐỐI VỚI MỘT SỐ LOẠI THÔNG TIN",
+                    "point_vi": "Phương tiện truyền thông in ấn có thể đáng tin cậy hơn đối với một số loại thông tin nhất định.",
+                    "point_en": "Printed media can be more reliable for certain types of information.",
                     "point_collocations": [
                       {
-                        "en": "printed materials",
-                        "vi": "tài liệu in"
+                        "en": "printed media",
+                        "vi": "phương tiện truyền thông in ấn"
                       },
                       {
-                        "en": "focus on content",
-                        "vi": "tập trung vào nội dung"
+                        "en": "more reliable",
+                        "vi": "đáng tin cậy hơn"
                       },
                       {
-                        "en": "remember information",
-                        "vi": "ghi nhớ thông tin"
+                        "en": "certain types of information",
+                        "vi": "một số loại thông tin nhất định"
                       }
                     ],
-                    "evidence_en": "When people read printed books, they are less distracted by messages and notifications from applications.\nThey can easily mark important information and write notes directly on the materials.\nThis helps school and university students study more effectively when they need to read long materials.",
-                    "evidence_vi": "Khi đọc sách giấy, mọi người ít bị phân tâm bởi tin nhắn và thông báo từ các ứng dụng.\nHọ có thể dễ dàng đánh dấu thông tin quan trọng và ghi chú trực tiếp trên trang giấy.\nĐiều này giúp học sinh và sinh viên học tập hiệu quả hơn khi phải đọc tài liệu dài.",
+                    "evidence_vi": "Một số ấn phẩm in được biên tập và kiểm tra nội dung cẩn thận trước khi phát hành. Người đọc có thể lưu giữ báo và tạp chí để xem lại khi cần thiết. Những tài liệu này có thể được sử dụng làm nguồn tham khảo trong học tập và nghiên cứu.",
+                    "evidence_en": "Some printed publications are carefully edited and checked before they are released. Readers can keep newspapers and magazines to read again when necessary. These materials can be used as reference sources for studying and research.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "printed books",
-                          "vi": "sách giấy"
+                          "en": "carefully edited",
+                          "vi": "được biên tập cẩn thận"
                         },
                         {
-                          "en": "less distracted",
-                          "vi": "ít bị phân tâm hơn"
+                          "en": "be checked",
+                          "vi": "được kiểm tra"
+                        },
+                        {
+                          "en": "be released",
+                          "vi": "được phát hành"
                         }
                       ],
                       [
                         {
-                          "en": "mark important information",
-                          "vi": "đánh dấu thông tin quan trọng"
+                          "en": "keep",
+                          "vi": "lưu giữ"
                         },
                         {
-                          "en": "write notes",
-                          "vi": "viết ghi chú"
+                          "en": "read again",
+                          "vi": "đọc lại"
+                        },
+                        {
+                          "en": "when necessary",
+                          "vi": "khi cần thiết"
                         }
                       ],
                       [
                         {
-                          "en": "university students",
-                          "vi": "sinh viên đại học"
+                          "en": "be used as",
+                          "vi": "được sử dụng như"
                         },
                         {
-                          "en": "study more effectively",
-                          "vi": "học tập hiệu quả hơn"
+                          "en": "reference sources",
+                          "vi": "nguồn tham khảo"
                         },
                         {
-                          "en": "long materials",
-                          "vi": "tài liệu dài"
+                          "en": "research",
+                          "vi": "nghiên cứu"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "printed materials",
-                        "vi": "tài liệu in"
+                        "en": "printed media",
+                        "vi": "phương tiện truyền thông in ấn"
                       },
                       {
-                        "en": "focus on content",
-                        "vi": "tập trung vào nội dung"
+                        "en": "more reliable",
+                        "vi": "đáng tin cậy hơn"
                       },
                       {
-                        "en": "remember information",
-                        "vi": "ghi nhớ thông tin"
+                        "en": "certain types of information",
+                        "vi": "một số loại thông tin nhất định"
                       },
                       {
-                        "en": "printed books",
-                        "vi": "sách giấy"
+                        "en": "carefully edited",
+                        "vi": "được biên tập cẩn thận"
                       },
                       {
-                        "en": "less distracted",
-                        "vi": "ít bị phân tâm hơn"
+                        "en": "be checked",
+                        "vi": "được kiểm tra"
                       },
                       {
-                        "en": "mark important information",
-                        "vi": "đánh dấu thông tin quan trọng"
+                        "en": "be released",
+                        "vi": "được phát hành"
                       },
                       {
-                        "en": "write notes",
-                        "vi": "viết ghi chú"
+                        "en": "keep",
+                        "vi": "lưu giữ"
                       },
                       {
-                        "en": "university students",
-                        "vi": "sinh viên đại học"
+                        "en": "read again",
+                        "vi": "đọc lại"
                       },
                       {
-                        "en": "study more effectively",
-                        "vi": "học tập hiệu quả hơn"
+                        "en": "when necessary",
+                        "vi": "khi cần thiết"
                       },
                       {
-                        "en": "long materials",
-                        "vi": "tài liệu dài"
+                        "en": "be used as",
+                        "vi": "được sử dụng như"
+                      },
+                      {
+                        "en": "reference sources",
+                        "vi": "nguồn tham khảo"
+                      },
+                      {
+                        "en": "research",
+                        "vi": "nghiên cứu"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: CÓ GIÁ TRỊ LƯU TRỮ VÀ SỬ DỤNG LÂU DÀI (LONG-TERM STORAGE AND PRESERVATION VALUE)",
-                    "point_en": "Printed materials can be stored and used for a long time without depending on electronic devices or an Internet connection.",
-                    "point_vi": "Tài liệu in có thể được lưu giữ và sử dụng lâu dài mà không phụ thuộc vào thiết bị điện tử hay kết nối Internet.",
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: VẪN CÒN GIÁ TRỊ QUAN TRỌNG TRONG GIÁO DỤC",
+                    "point_vi": "Phương tiện truyền thông in ấn vẫn có giá trị trong giáo dục.",
+                    "point_en": "Printed media is still valuable for education.",
                     "point_collocations": [
+                      {
+                        "en": "printed media",
+                        "vi": "phương tiện truyền thông in ấn"
+                      },
+                      {
+                        "en": "valuable",
+                        "vi": "có giá trị"
+                      },
+                      {
+                        "en": "for education",
+                        "vi": "trong giáo dục"
+                      }
+                    ],
+                    "evidence_vi": "Sách và tài liệu in giúp học sinh dễ dàng đọc và ghi chú trong quá trình học tập. Giáo viên có thể sử dụng báo và tạp chí để cung cấp tài liệu đọc cho học sinh. Những tài liệu này giúp học sinh phát triển kỹ năng đọc và mở rộng vốn từ vựng.",
+                    "evidence_en": "Printed books and materials help students read and take notes easily during their studies. Teachers can use newspapers and magazines to provide reading materials for students. These materials help students develop reading skills and expand their vocabulary.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "printed materials",
+                          "vi": "tài liệu in"
+                        },
+                        {
+                          "en": "take notes",
+                          "vi": "ghi chú"
+                        },
+                        {
+                          "en": "during their studies",
+                          "vi": "trong quá trình học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "teachers",
+                          "vi": "giáo viên"
+                        },
+                        {
+                          "en": "provide reading materials",
+                          "vi": "cung cấp tài liệu đọc"
+                        },
+                        {
+                          "en": "newspapers and magazines",
+                          "vi": "báo và tạp chí"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "these materials",
+                          "vi": "những tài liệu này"
+                        },
+                        {
+                          "en": "develop reading skills",
+                          "vi": "phát triển kỹ năng đọc"
+                        },
+                        {
+                          "en": "expand vocabulary",
+                          "vi": "mở rộng vốn từ vựng"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "printed media",
+                        "vi": "phương tiện truyền thông in ấn"
+                      },
+                      {
+                        "en": "valuable",
+                        "vi": "có giá trị"
+                      },
+                      {
+                        "en": "for education",
+                        "vi": "trong giáo dục"
+                      },
                       {
                         "en": "printed materials",
                         "vi": "tài liệu in"
                       },
                       {
-                        "en": "electronic devices",
-                        "vi": "thiết bị điện tử"
+                        "en": "take notes",
+                        "vi": "ghi chú"
                       },
                       {
-                        "en": "Internet connection",
-                        "vi": "kết nối Internet"
+                        "en": "during their studies",
+                        "vi": "trong quá trình học tập"
+                      },
+                      {
+                        "en": "teachers",
+                        "vi": "giáo viên"
+                      },
+                      {
+                        "en": "provide reading materials",
+                        "vi": "cung cấp tài liệu đọc"
+                      },
+                      {
+                        "en": "newspapers and magazines",
+                        "vi": "báo và tạp chí"
+                      },
+                      {
+                        "en": "these materials",
+                        "vi": "những tài liệu này"
+                      },
+                      {
+                        "en": "develop reading skills",
+                        "vi": "phát triển kỹ năng đọc"
+                      },
+                      {
+                        "en": "expand vocabulary",
+                        "vi": "mở rộng vốn từ vựng"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: MANG LẠI CẢM GIÁC SỞ HỮU VÀ GIÁ TRỊ CÁ NHÂN",
+                    "point_vi": "Phương tiện truyền thông in ấn mang lại cảm giác sở hữu và giá trị cá nhân.",
+                    "point_en": "Printed media offers a sense of ownership and personal value.",
+                    "point_collocations": [
+                      {
+                        "en": "offer",
+                        "vi": "mang lại"
+                      },
+                      {
+                        "en": "a sense of ownership",
+                        "vi": "cảm giác sở hữu"
+                      },
+                      {
+                        "en": "personal value",
+                        "vi": "giá trị cá nhân"
                       }
                     ],
-                    "evidence_en": "Readers can keep printed books and newspapers for many years and use them again when necessary.\nThey do not need a phone, computer, or Internet connection to access these materials.\nPrinted books and materials can also be passed down to family members or future generations.",
-                    "evidence_vi": "Người đọc có thể giữ sách và báo giấy nhiều năm và dùng lại bất cứ khi nào cần.\nHọ không cần điện thoại, máy tính hay Internet để mở các tài liệu này.\nSách và tài liệu in còn có thể truyền lại cho người thân hoặc các thế hệ sau.",
+                    "evidence_vi": "Nhiều người thích sở hữu những cuốn sách, tờ báo hoặc tạp chí bản giấy thay vì chỉ đọc chúng trên màn hình. Họ có thể sưu tầm những ấn phẩm yêu thích và giữ chúng trong nhiều năm. Một số người cảm thấy việc đọc sách hoặc tạp chí giấy mang lại trải nghiệm thú vị hơn.",
+                    "evidence_en": "Many people enjoy owning printed books, newspapers, or magazines instead of only reading them on screens. They can collect their favourite publications and keep them for many years. Some people find reading printed books or magazines a more enjoyable experience.",
                     "evidence_collocations": [
                       [
                         {
+                          "en": "enjoy owning",
+                          "vi": "thích sở hữu"
+                        },
+                        {
                           "en": "printed books",
                           "vi": "sách in"
+                        },
+                        {
+                          "en": "on screens",
+                          "vi": "trên màn hình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "collect",
+                          "vi": "sưu tầm"
+                        },
+                        {
+                          "en": "favourite publications",
+                          "vi": "những ấn phẩm yêu thích"
                         },
                         {
                           "en": "for many years",
@@ -400846,168 +401337,67 @@ const ESSAY_DATA = [
                       ],
                       [
                         {
-                          "en": "Internet connection",
-                          "vi": "kết nối Internet"
+                          "en": "printed books or magazines",
+                          "vi": "sách hoặc tạp chí giấy"
                         },
                         {
-                          "en": "access these materials",
-                          "vi": "tiếp cận những tài liệu này"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "passed down",
-                          "vi": "được truyền lại"
+                          "en": "enjoyable experience",
+                          "vi": "trải nghiệm thú vị"
                         },
                         {
-                          "en": "family members",
-                          "vi": "thành viên gia đình"
-                        },
-                        {
-                          "en": "future generations",
-                          "vi": "các thế hệ tương lai"
+                          "en": "find something enjoyable",
+                          "vi": "thấy điều gì thú vị"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "printed materials",
-                        "vi": "tài liệu in"
+                        "en": "offer",
+                        "vi": "mang lại"
                       },
                       {
-                        "en": "electronic devices",
-                        "vi": "thiết bị điện tử"
+                        "en": "a sense of ownership",
+                        "vi": "cảm giác sở hữu"
                       },
                       {
-                        "en": "Internet connection",
-                        "vi": "kết nối Internet"
+                        "en": "personal value",
+                        "vi": "giá trị cá nhân"
+                      },
+                      {
+                        "en": "enjoy owning",
+                        "vi": "thích sở hữu"
                       },
                       {
                         "en": "printed books",
                         "vi": "sách in"
                       },
                       {
+                        "en": "on screens",
+                        "vi": "trên màn hình"
+                      },
+                      {
+                        "en": "collect",
+                        "vi": "sưu tầm"
+                      },
+                      {
+                        "en": "favourite publications",
+                        "vi": "những ấn phẩm yêu thích"
+                      },
+                      {
                         "en": "for many years",
                         "vi": "trong nhiều năm"
                       },
                       {
-                        "en": "Internet connection",
-                        "vi": "kết nối Internet"
+                        "en": "printed books or magazines",
+                        "vi": "sách hoặc tạp chí giấy"
                       },
                       {
-                        "en": "access these materials",
-                        "vi": "tiếp cận những tài liệu này"
+                        "en": "enjoyable experience",
+                        "vi": "trải nghiệm thú vị"
                       },
                       {
-                        "en": "passed down",
-                        "vi": "được truyền lại"
-                      },
-                      {
-                        "en": "family members",
-                        "vi": "thành viên gia đình"
-                      },
-                      {
-                        "en": "future generations",
-                        "vi": "các thế hệ tương lai"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: ĐÁP ỨNG NHU CẦU CỦA NHIỀU NHÓM ĐỘC GIẢ KHÁC NHAU (MEETING DIVERSE READER NEEDS)",
-                    "point_en": "Printed media remains suitable for people with traditional reading habits or limited experience with technology.",
-                    "point_vi": "Truyền thông in ấn vẫn phù hợp với người có thói quen đọc truyền thống hoặc ít quen thuộc với công nghệ.",
-                    "point_collocations": [
-                      {
-                        "en": "printed media",
-                        "vi": "truyền thông in ấn"
-                      },
-                      {
-                        "en": "traditional reading habits",
-                        "vi": "thói quen đọc truyền thống"
-                      },
-                      {
-                        "en": "limited experience",
-                        "vi": "kinh nghiệm hạn chế"
-                      }
-                    ],
-                    "evidence_en": "Older people may find printed newspapers easier to read than using phones or computers.\nSome people enjoy holding books, turning pages, and reading without using electronic devices.\nTherefore, printed newspapers and books still meet the needs of readers with traditional reading habits.",
-                    "evidence_vi": "Người cao tuổi có thể thấy báo giấy dễ đọc hơn so với dùng điện thoại hay máy tính.\nMột số người thích cầm sách, lật từng trang và đọc mà không cần thiết bị điện tử.\nVì vậy, báo và sách in vẫn đáp ứng tốt nhu cầu của nhóm độc giả có thói quen đọc truyền thống.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "older people",
-                          "vi": "người cao tuổi"
-                        },
-                        {
-                          "en": "printed newspapers",
-                          "vi": "báo giấy"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "holding books",
-                          "vi": "cầm sách"
-                        },
-                        {
-                          "en": "turning pages",
-                          "vi": "lật từng trang"
-                        },
-                        {
-                          "en": "electronic devices",
-                          "vi": "thiết bị điện tử"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "meet the needs",
-                          "vi": "đáp ứng nhu cầu"
-                        },
-                        {
-                          "en": "traditional reading habits",
-                          "vi": "thói quen đọc truyền thống"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "printed media",
-                        "vi": "truyền thông in ấn"
-                      },
-                      {
-                        "en": "traditional reading habits",
-                        "vi": "thói quen đọc truyền thống"
-                      },
-                      {
-                        "en": "limited experience",
-                        "vi": "kinh nghiệm hạn chế"
-                      },
-                      {
-                        "en": "older people",
-                        "vi": "người cao tuổi"
-                      },
-                      {
-                        "en": "printed newspapers",
-                        "vi": "báo giấy"
-                      },
-                      {
-                        "en": "holding books",
-                        "vi": "cầm sách"
-                      },
-                      {
-                        "en": "turning pages",
-                        "vi": "lật từng trang"
-                      },
-                      {
-                        "en": "electronic devices",
-                        "vi": "thiết bị điện tử"
-                      },
-                      {
-                        "en": "meet the needs",
-                        "vi": "đáp ứng nhu cầu"
-                      },
-                      {
-                        "en": "traditional reading habits",
-                        "vi": "thói quen đọc truyền thống"
+                        "en": "find something enjoyable",
+                        "vi": "thấy điều gì thú vị"
                       }
                     ]
                   }
@@ -401017,561 +401407,707 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: MANG LẠI TRẢI NGHIỆM ĐỌC TỐT HƠN (A BETTER READING EXPERIENCE)",
-                    "point_en": "Printed publications offer a healthier, more comfortable reading experience away from glowing screens.",
-                    "point_vi": "Ấn phẩm in mang lại trải nghiệm đọc lành mạnh, thoải mái hơn và tránh xa màn hình điện tử.",
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: MANG LẠI TRẢI NGHIỆM ĐỌC THOẢI MÁI HƠN",
+                    "point_vi": "Phương tiện truyền thông in ấn mang lại trải nghiệm đọc thoải mái hơn.",
+                    "point_en": "Printed media provides a more comfortable reading experience.",
                     "point_collocations": [
                       {
-                        "en": "printed publications",
-                        "vi": "ấn phẩm in"
+                        "en": "printed media",
+                        "vi": "phương tiện truyền thông in ấn"
+                      },
+                      {
+                        "en": "provide",
+                        "vi": "mang lại"
+                      },
+                      {
+                        "en": "comfortable reading experience",
+                        "vi": "trải nghiệm đọc thoải mái"
+                      }
+                    ],
+                    "evidence_vi": "Tài liệu in cho phép người đọc tập trung vào nội dung chữ viết mà không bị gián đoạn bởi thông báo, quảng cáo hay các yếu tố gây xao nhãng số. Đọc trên giấy cũng có thể dễ chịu hơn đối với những người phải dành nhiều giờ làm việc với màn hình điện tử. Người đọc có thể đánh dấu thông tin quan trọng, ghi chú ở lề trang và dễ dàng quay lại những trang cụ thể. Những lợi thế này cho thấy ấn phẩm in vẫn có thể tiếp tục thu hút những người yêu thích trải nghiệm đọc truyền thống.",
+                    "evidence_en": "Printed materials allow readers to focus on written content without being interrupted by notifications, advertisements, or other digital distractions. Reading on paper can also be more comfortable for people who spend many hours working with electronic screens. Readers can highlight important information, write notes in the margins, and easily return to particular pages. These advantages mean that printed publications can continue to attract people who prefer a traditional reading experience.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "written content",
+                          "vi": "nội dung chữ viết"
+                        },
+                        {
+                          "en": "be interrupted by",
+                          "vi": "bị gián đoạn bởi"
+                        },
+                        {
+                          "en": "digital distractions",
+                          "vi": "yếu tố gây xao nhãng kỹ thuật số"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "reading on paper",
+                          "vi": "đọc trên giấy"
+                        },
+                        {
+                          "en": "spend many hours V-ing",
+                          "vi": "dành nhiều giờ làm gì"
+                        },
+                        {
+                          "en": "electronic screens",
+                          "vi": "màn hình điện tử"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "highlight important information",
+                          "vi": "đánh dấu thông tin quan trọng"
+                        },
+                        {
+                          "en": "write notes in the margins",
+                          "vi": "ghi chú ở lề trang"
+                        },
+                        {
+                          "en": "particular pages",
+                          "vi": "những trang cụ thể"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "printed publications",
+                          "vi": "các ấn phẩm in"
+                        },
+                        {
+                          "en": "continue to attract",
+                          "vi": "tiếp tục thu hút"
+                        },
+                        {
+                          "en": "traditional reading experience",
+                          "vi": "trải nghiệm đọc truyền thống"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "printed media",
+                        "vi": "phương tiện truyền thông in ấn"
+                      },
+                      {
+                        "en": "provide",
+                        "vi": "mang lại"
                       },
                       {
                         "en": "comfortable reading experience",
                         "vi": "trải nghiệm đọc thoải mái"
                       },
                       {
-                        "en": "glowing screens",
-                        "vi": "màn hình phát sáng"
-                      }
-                    ],
-                    "evidence_en": "Reading on bright digital screens for long periods frequently causes eye strain, dryness, and disrupted sleep late at night.\nIn contrast, printed books and newspapers reflect soft natural light and let readers rest their eyes after hours of computer work.\nTherefore, printed media remains attractive to readers who value physical comfort and want to limit daily screen exposure.",
-                    "evidence_vi": "Đọc trên màn hình số sáng chói trong thời gian dài thường gây mỏi mắt, khô mắt và ảnh hưởng giấc ngủ vào ban đêm.\nNgược lại, sách và báo in phản chiếu ánh sáng dịu tự nhiên và giúp mắt người đọc được nghỉ ngơi sau nhiều giờ làm việc với máy tính.\nDo đó, truyền thông in ấn vẫn hấp dẫn những độc giả coi trọng sự thoải mái và muốn giảm thời gian nhìn màn hình hằng ngày.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "bright digital screens",
-                          "vi": "màn hình số sáng chói"
-                        },
-                        {
-                          "en": "causes eye strain",
-                          "vi": "gây mỏi mắt"
-                        },
-                        {
-                          "en": "disrupted sleep",
-                          "vi": "giấc ngủ bị gián đoạn"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "soft natural light",
-                          "vi": "ánh sáng dịu tự nhiên"
-                        },
-                        {
-                          "en": "rest their eyes",
-                          "vi": "cho mắt nghỉ ngơi"
-                        },
-                        {
-                          "en": "computer work",
-                          "vi": "làm việc với máy tính"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "physical comfort",
-                          "vi": "sự thoải mái về thể chất"
-                        },
-                        {
-                          "en": "daily screen exposure",
-                          "vi": "thời gian tiếp xúc màn hình hằng ngày"
-                        }
-                      ]
-                    ],
-                    "collocations": [
+                        "en": "written content",
+                        "vi": "nội dung chữ viết"
+                      },
+                      {
+                        "en": "be interrupted by",
+                        "vi": "bị gián đoạn bởi"
+                      },
+                      {
+                        "en": "digital distractions",
+                        "vi": "yếu tố gây xao nhãng kỹ thuật số"
+                      },
+                      {
+                        "en": "reading on paper",
+                        "vi": "đọc trên giấy"
+                      },
+                      {
+                        "en": "spend many hours V-ing",
+                        "vi": "dành nhiều giờ làm gì"
+                      },
+                      {
+                        "en": "electronic screens",
+                        "vi": "màn hình điện tử"
+                      },
+                      {
+                        "en": "highlight important information",
+                        "vi": "đánh dấu thông tin quan trọng"
+                      },
+                      {
+                        "en": "write notes in the margins",
+                        "vi": "ghi chú ở lề trang"
+                      },
+                      {
+                        "en": "particular pages",
+                        "vi": "những trang cụ thể"
+                      },
                       {
                         "en": "printed publications",
-                        "vi": "ấn phẩm in"
+                        "vi": "các ấn phẩm in"
                       },
                       {
-                        "en": "comfortable reading experience",
-                        "vi": "trải nghiệm đọc thoải mái"
+                        "en": "continue to attract",
+                        "vi": "tiếp tục thu hút"
                       },
                       {
-                        "en": "glowing screens",
-                        "vi": "màn hình phát sáng"
-                      },
-                      {
-                        "en": "bright digital screens",
-                        "vi": "màn hình số sáng chói"
-                      },
-                      {
-                        "en": "causes eye strain",
-                        "vi": "gây mỏi mắt"
-                      },
-                      {
-                        "en": "disrupted sleep",
-                        "vi": "giấc ngủ bị gián đoạn"
-                      },
-                      {
-                        "en": "soft natural light",
-                        "vi": "ánh sáng dịu tự nhiên"
-                      },
-                      {
-                        "en": "rest their eyes",
-                        "vi": "cho mắt nghỉ ngơi"
-                      },
-                      {
-                        "en": "computer work",
-                        "vi": "làm việc với máy tính"
-                      },
-                      {
-                        "en": "physical comfort",
-                        "vi": "sự thoải mái về thể chất"
-                      },
-                      {
-                        "en": "daily screen exposure",
-                        "vi": "thời gian tiếp xúc màn hình hằng ngày"
+                        "en": "traditional reading experience",
+                        "vi": "trải nghiệm đọc truyền thống"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: KHÔNG PHẢI AI CŨNG CÓ ĐIỀU KIỆN TIẾP CẬN INTERNET VÀ THIẾT BỊ ĐIỆN TỬ (LIMITED DIGITAL ACCESS)",
-                    "point_en": "Printed media remains vital for communities with limited Internet infrastructure or financial resources.",
-                    "point_vi": "Truyền thông in ấn vẫn đóng vai trò thiết yếu đối với những cộng đồng hạn chế về hạ tầng Internet hoặc tài chính.",
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: HỮU ÍCH VỚI NGƯỜI HẠN CHẾ TIẾP CẬN INTERNET",
+                    "point_vi": "Phương tiện truyền thông in ấn hữu ích đối với những người có khả năng tiếp cận Internet hạn chế.",
+                    "point_en": "Printed media is useful for people with limited access to the Internet.",
                     "point_collocations": [
                       {
                         "en": "printed media",
-                        "vi": "truyền thông in ấn"
+                        "vi": "phương tiện truyền thông in ấn"
                       },
                       {
-                        "en": "Internet infrastructure",
-                        "vi": "hạ tầng Internet"
+                        "en": "useful for",
+                        "vi": "hữu ích đối với"
                       },
                       {
-                        "en": "financial resources",
-                        "vi": "nguồn lực tài chính"
+                        "en": "limited access to the Internet",
+                        "vi": "khả năng tiếp cận Internet hạn chế"
                       }
                     ],
-                    "evidence_en": "Not all areas have well-developed Internet infrastructure, especially rural and remote regions.\nIn addition, some low-income families cannot afford to provide electronic devices for all their members.\nIn these situations, printed books, newspapers, and materials remain accessible sources of information without an Internet connection.\nTherefore, maintaining printed media helps reduce the information gap between people with different economic and technological conditions.",
-                    "evidence_vi": "Không phải khu vực nào cũng có hạ tầng Internet phát triển, đặc biệt là nông thôn và vùng sâu vùng xa.\nNgoài ra, một số gia đình thu nhập thấp không đủ tiền mua thiết bị điện tử cho mọi thành viên.\nTrong những hoàn cảnh đó, sách, báo và tài liệu in vẫn là nguồn thông tin dễ tiếp cận mà không cần Internet.\nVì thế, duy trì truyền thông in ấn giúp thu hẹp khoảng cách thông tin giữa các nhóm có điều kiện kinh tế và công nghệ khác nhau.",
+                    "evidence_vi": "Không phải tất cả mọi người trong xã hội đều có kết nối Internet ổn định hoặc thiết bị số phù hợp, đặc biệt là những người sống ở cộng đồng vùng sâu vùng xa. Một số người cao tuổi cũng có thể có kỹ năng số hạn chế và cảm thấy không thoải mái khi sử dụng các nền tảng trực tuyến. Báo và tạp chí in cho phép những cá nhân này tiếp cận thông tin quan trọng mà không phải phụ thuộc vào công nghệ số. Vì vậy, truyền thông in ấn vẫn có thể tiếp tục đóng vai trò quan trọng trong việc đảm bảo thông tin đến được với nhiều nhóm người trong xã hội.",
+                    "evidence_en": "Not all members of society have reliable Internet access or suitable digital devices, particularly those living in remote communities. Some elderly people may also have limited digital skills and feel uncomfortable using online platforms. Printed newspapers and magazines allow these individuals to access important information without depending on digital technology. Therefore, printed media can continue to play an important role in ensuring that information is available to different groups in society.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "well-developed Internet infrastructure",
-                          "vi": "hạ tầng Internet phát triển tốt"
+                          "en": "reliable Internet access",
+                          "vi": "kết nối Internet đáng tin cậy"
                         },
                         {
-                          "en": "rural and remote regions",
-                          "vi": "vùng nông thôn và vùng sâu vùng xa"
+                          "en": "digital devices",
+                          "vi": "thiết bị kỹ thuật số"
+                        },
+                        {
+                          "en": "remote communities",
+                          "vi": "các cộng đồng vùng sâu vùng xa"
                         }
                       ],
                       [
                         {
-                          "en": "low-income families",
-                          "vi": "gia đình thu nhập thấp"
+                          "en": "elderly people",
+                          "vi": "người cao tuổi"
                         },
                         {
-                          "en": "electronic devices",
-                          "vi": "thiết bị điện tử"
+                          "en": "limited digital skills",
+                          "vi": "kỹ năng số hạn chế"
+                        },
+                        {
+                          "en": "online platforms",
+                          "vi": "các nền tảng trực tuyến"
                         }
                       ],
                       [
                         {
-                          "en": "accessible sources of information",
-                          "vi": "nguồn thông tin dễ tiếp cận"
+                          "en": "access important information",
+                          "vi": "tiếp cận thông tin quan trọng"
                         },
                         {
-                          "en": "Internet connection",
-                          "vi": "kết nối Internet"
+                          "en": "without depending on",
+                          "vi": "mà không phụ thuộc vào"
+                        },
+                        {
+                          "en": "digital technology",
+                          "vi": "công nghệ kỹ thuật số"
                         }
                       ],
                       [
                         {
-                          "en": "maintaining printed media",
-                          "vi": "duy trì truyền thông in ấn"
+                          "en": "play an important role in",
+                          "vi": "đóng vai trò quan trọng trong"
                         },
                         {
-                          "en": "reduce the information gap",
-                          "vi": "thu hẹp khoảng cách thông tin"
+                          "en": "ensure that",
+                          "vi": "đảm bảo rằng"
+                        },
+                        {
+                          "en": "different groups in society",
+                          "vi": "các nhóm khác nhau trong xã hội"
                         }
                       ]
                     ],
                     "collocations": [
                       {
                         "en": "printed media",
-                        "vi": "truyền thông in ấn"
+                        "vi": "phương tiện truyền thông in ấn"
                       },
                       {
-                        "en": "Internet infrastructure",
-                        "vi": "hạ tầng Internet"
+                        "en": "useful for",
+                        "vi": "hữu ích đối với"
                       },
                       {
-                        "en": "financial resources",
-                        "vi": "nguồn lực tài chính"
+                        "en": "limited access to the Internet",
+                        "vi": "khả năng tiếp cận Internet hạn chế"
                       },
                       {
-                        "en": "well-developed Internet infrastructure",
-                        "vi": "hạ tầng Internet phát triển tốt"
+                        "en": "reliable Internet access",
+                        "vi": "kết nối Internet đáng tin cậy"
                       },
                       {
-                        "en": "rural and remote regions",
-                        "vi": "vùng nông thôn và vùng sâu vùng xa"
+                        "en": "digital devices",
+                        "vi": "thiết bị kỹ thuật số"
                       },
                       {
-                        "en": "low-income families",
-                        "vi": "gia đình thu nhập thấp"
+                        "en": "remote communities",
+                        "vi": "các cộng đồng vùng sâu vùng xa"
                       },
                       {
-                        "en": "electronic devices",
-                        "vi": "thiết bị điện tử"
+                        "en": "elderly people",
+                        "vi": "người cao tuổi"
                       },
                       {
-                        "en": "accessible sources of information",
-                        "vi": "nguồn thông tin dễ tiếp cận"
+                        "en": "limited digital skills",
+                        "vi": "kỹ năng số hạn chế"
                       },
                       {
-                        "en": "Internet connection",
-                        "vi": "kết nối Internet"
+                        "en": "online platforms",
+                        "vi": "các nền tảng trực tuyến"
                       },
                       {
-                        "en": "maintaining printed media",
-                        "vi": "duy trì truyền thông in ấn"
+                        "en": "access important information",
+                        "vi": "tiếp cận thông tin quan trọng"
                       },
                       {
-                        "en": "reduce the information gap",
-                        "vi": "thu hẹp khoảng cách thông tin"
+                        "en": "without depending on",
+                        "vi": "mà không phụ thuộc vào"
+                      },
+                      {
+                        "en": "digital technology",
+                        "vi": "công nghệ kỹ thuật số"
+                      },
+                      {
+                        "en": "play an important role in",
+                        "vi": "đóng vai trò quan trọng trong"
+                      },
+                      {
+                        "en": "ensure that",
+                        "vi": "đảm bảo rằng"
+                      },
+                      {
+                        "en": "different groups in society",
+                        "vi": "các nhóm khác nhau trong xã hội"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: GIÚP NGƯỜI ĐỌC TẬP TRUNG VÀ GHI NHỚ TỐT HƠN (BETTER FOCUS AND MEMORY)",
-                    "point_en": "Printed texts support deeper concentration, stronger comprehension, and better long-term memory.",
-                    "point_vi": "Văn bản in hỗ trợ khả năng tập trung sâu hơn, đọc hiểu tốt hơn và ghi nhớ kiến thức lâu hơn.",
-                    "point_collocations": [
-                      {
-                        "en": "deeper concentration",
-                        "vi": "sự tập trung sâu hơn"
-                      },
-                      {
-                        "en": "stronger comprehension",
-                        "vi": "khả năng đọc hiểu tốt hơn"
-                      },
-                      {
-                        "en": "long-term memory",
-                        "vi": "trí nhớ dài hạn"
-                      }
-                    ],
-                    "evidence_en": "When users read on electronic devices, they can easily switch to social media, games, or other forms of entertainment.\nIn contrast, printed materials often help readers maintain their attention on a particular subject without interruption from online applications.\nReaders can underline, write notes, and highlight important passages for easier review later.\nThese activities can support reading comprehension and memory, especially among school and university students.",
-                    "evidence_vi": "Khi đọc trên thiết bị điện tử, người dùng dễ chuyển sang mạng xã hội, trò chơi hoặc nội dung giải trí khác.\nNgược lại, tài liệu in giúp người đọc duy trì sự chú ý vào một chủ đề mà không bị ứng dụng trực tuyến làm gián đoạn.\nNgười đọc có thể gạch chân, ghi chú và tô sáng đoạn quan trọng để ôn tập dễ hơn.\nNhững thao tác này hỗ trợ khả năng đọc hiểu và ghi nhớ, nhất là đối với học sinh và sinh viên.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "electronic devices",
-                          "vi": "thiết bị điện tử"
-                        },
-                        {
-                          "en": "social media",
-                          "vi": "mạng xã hội"
-                        },
-                        {
-                          "en": "forms of entertainment",
-                          "vi": "hình thức giải trí"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "maintain their attention",
-                          "vi": "duy trì sự chú ý"
-                        },
-                        {
-                          "en": "online applications",
-                          "vi": "ứng dụng trực tuyến"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "write notes",
-                          "vi": "ghi chú"
-                        },
-                        {
-                          "en": "highlight important passages",
-                          "vi": "tô sáng các đoạn quan trọng"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "reading comprehension",
-                          "vi": "khả năng đọc hiểu"
-                        },
-                        {
-                          "en": "university students",
-                          "vi": "sinh viên đại học"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "deeper concentration",
-                        "vi": "sự tập trung sâu hơn"
-                      },
-                      {
-                        "en": "stronger comprehension",
-                        "vi": "khả năng đọc hiểu tốt hơn"
-                      },
-                      {
-                        "en": "long-term memory",
-                        "vi": "trí nhớ dài hạn"
-                      },
-                      {
-                        "en": "electronic devices",
-                        "vi": "thiết bị điện tử"
-                      },
-                      {
-                        "en": "social media",
-                        "vi": "mạng xã hội"
-                      },
-                      {
-                        "en": "forms of entertainment",
-                        "vi": "hình thức giải trí"
-                      },
-                      {
-                        "en": "maintain their attention",
-                        "vi": "duy trì sự chú ý"
-                      },
-                      {
-                        "en": "online applications",
-                        "vi": "ứng dụng trực tuyến"
-                      },
-                      {
-                        "en": "write notes",
-                        "vi": "ghi chú"
-                      },
-                      {
-                        "en": "highlight important passages",
-                        "vi": "tô sáng các đoạn quan trọng"
-                      },
-                      {
-                        "en": "reading comprehension",
-                        "vi": "khả năng đọc hiểu"
-                      },
-                      {
-                        "en": "university students",
-                        "vi": "sinh viên đại học"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: CÓ GIÁ TRỊ LƯU TRỮ VÀ SỬ DỤNG LÂU DÀI (LONG-TERM STORAGE AND PRESERVATION VALUE)",
-                    "point_en": "Printed works hold lasting archival value and help preserve historical and cultural heritage.",
-                    "point_vi": "Ấn phẩm in mang giá trị lưu trữ bền vững và góp phần bảo tồn di sản lịch sử, văn hóa.",
-                    "point_collocations": [
-                      {
-                        "en": "lasting archival value",
-                        "vi": "giá trị lưu trữ lâu dài"
-                      },
-                      {
-                        "en": "cultural heritage",
-                        "vi": "di sản văn hóa"
-                      }
-                    ],
-                    "evidence_en": "Printed books, newspapers, and materials can be stored in libraries, schools, and homes for many years.\nReaders can continue using them even without electricity, the Internet, or electronic devices.\nMaterials with historical and cultural value can also be preserved as reliable sources for future research.\nTherefore, printed media still plays an important role in preserving knowledge and cultural heritage.",
-                    "evidence_vi": "Sách, báo và tài liệu in có thể được lưu trữ trong thư viện, trường học và gia đình suốt nhiều năm.\nNgười đọc vẫn có thể sử dụng chúng ngay cả khi không có điện, Internet hay thiết bị điện tử.\nCác tài liệu có giá trị lịch sử và văn hóa còn được bảo quản làm nguồn tư liệu nghiên cứu tin cậy cho tương lai.\nVì vậy, truyền thông in ấn vẫn giữ vai trò quan trọng trong việc lưu giữ tri thức và di sản văn hóa.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "printed books",
-                          "vi": "sách in"
-                        },
-                        {
-                          "en": "stored in libraries",
-                          "vi": "lưu trữ trong thư viện"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "without electricity",
-                          "vi": "không có điện"
-                        },
-                        {
-                          "en": "electronic devices",
-                          "vi": "thiết bị điện tử"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "historical and cultural value",
-                          "vi": "giá trị lịch sử và văn hóa"
-                        },
-                        {
-                          "en": "reliable sources",
-                          "vi": "nguồn tư liệu tin cậy"
-                        },
-                        {
-                          "en": "future research",
-                          "vi": "nghiên cứu trong tương lai"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "preserving knowledge",
-                          "vi": "lưu giữ tri thức"
-                        },
-                        {
-                          "en": "cultural heritage",
-                          "vi": "di sản văn hóa"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "lasting archival value",
-                        "vi": "giá trị lưu trữ lâu dài"
-                      },
-                      {
-                        "en": "cultural heritage",
-                        "vi": "di sản văn hóa"
-                      },
-                      {
-                        "en": "printed books",
-                        "vi": "sách in"
-                      },
-                      {
-                        "en": "stored in libraries",
-                        "vi": "lưu trữ trong thư viện"
-                      },
-                      {
-                        "en": "without electricity",
-                        "vi": "không có điện"
-                      },
-                      {
-                        "en": "electronic devices",
-                        "vi": "thiết bị điện tử"
-                      },
-                      {
-                        "en": "historical and cultural value",
-                        "vi": "giá trị lịch sử và văn hóa"
-                      },
-                      {
-                        "en": "reliable sources",
-                        "vi": "nguồn tư liệu tin cậy"
-                      },
-                      {
-                        "en": "future research",
-                        "vi": "nghiên cứu trong tương lai"
-                      },
-                      {
-                        "en": "preserving knowledge",
-                        "vi": "lưu giữ tri thức"
-                      },
-                      {
-                        "en": "cultural heritage",
-                        "vi": "di sản văn hóa"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: ĐÁP ỨNG NHU CẦU CỦA NHIỀU NHÓM ĐỘC GIẢ KHÁC NHAU (MEETING DIVERSE READER NEEDS)",
-                    "point_en": "Printed media continues to serve loyal reader segments with distinct habits and preferences.",
-                    "point_vi": "Truyền thông in ấn tiếp tục phục vụ các nhóm độc giả trung thành với thói quen và sở thích riêng.",
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: ĐÁNG TIN CẬY HƠN ĐỐI VỚI MỘT SỐ LOẠI THÔNG TIN",
+                    "point_vi": "Phương tiện truyền thông in ấn có thể đáng tin cậy hơn đối với một số loại thông tin nhất định.",
+                    "point_en": "Printed media can be more reliable for certain types of information.",
                     "point_collocations": [
                       {
                         "en": "printed media",
-                        "vi": "truyền thông in ấn"
+                        "vi": "phương tiện truyền thông in ấn"
                       },
                       {
-                        "en": "loyal reader segments",
-                        "vi": "nhóm độc giả trung thành"
+                        "en": "more reliable",
+                        "vi": "đáng tin cậy hơn"
                       },
                       {
-                        "en": "habits and preferences",
-                        "vi": "thói quen và sở thích"
+                        "en": "certain types of information",
+                        "vi": "một số loại thông tin nhất định"
                       }
                     ],
-                    "evidence_en": "Different groups of readers have different preferences and information habits, so not everyone wants to switch to digital platforms.\nOlder people or residents with limited exposure to technology may find it difficult to use online news applications.\nSome readers also appreciate the experience of holding books, turning pages, and reading in a traditional way.\nTherefore, publishers can still serve a loyal group of customers by maintaining printed products.",
-                    "evidence_vi": "Các nhóm độc giả khác nhau có sở thích và thói quen tiếp nhận thông tin khác nhau nên không phải ai cũng muốn chuyển sang nền tảng số.\nNgười cao tuổi hoặc người ít tiếp xúc công nghệ có thể gặp khó khăn khi dùng ứng dụng đọc tin trực tuyến.\nNhiều độc giả cũng trân trọng cảm giác cầm sách, lật trang và đọc theo cách truyền thống.\nDo đó, các nhà xuất bản vẫn có thể phục vụ một tệp khách hàng trung thành khi duy trì ấn phẩm in.",
+                    "evidence_vi": "Các tờ báo và tạp chí uy tín thường tuân theo quy trình biên tập cẩn thận trước khi xuất bản bài viết, điều này giúp duy trì chất lượng nội dung. Ấn phẩm in có thể cung cấp những bản lưu thông tin ổn định mà người đọc có thể giữ lại và tra cứu về sau. Bản in giấy cũng rất hữu ích tại thư viện, trường học và các viện nghiên cứu vì chúng có thể được lưu trữ và sắp xếp có hệ thống. Vì những lý do này, truyền thông in ấn vẫn giữ được giá trị cho mục đích giáo dục, lịch sử và tham khảo.",
+                    "evidence_en": "Established newspapers and magazines often follow careful editing processes before publishing articles, which can help maintain content quality. Printed publications can provide stable records of information that readers can keep and refer to later. Physical copies are also useful in libraries, schools, and research institutions because they can be stored and organised systematically. For these reasons, printed media can remain valuable for educational, historical, and reference purposes.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "information habits",
-                          "vi": "thói quen tiếp nhận thông tin"
+                          "en": "established newspapers",
+                          "vi": "các tờ báo uy tín lâu năm"
                         },
                         {
-                          "en": "digital platforms",
-                          "vi": "nền tảng số"
+                          "en": "careful editing processes",
+                          "vi": "quy trình biên tập cẩn thận"
+                        },
+                        {
+                          "en": "maintain content quality",
+                          "vi": "duy trì chất lượng nội dung"
                         }
                       ],
                       [
                         {
-                          "en": "limited exposure to technology",
-                          "vi": "ít tiếp xúc với công nghệ"
+                          "en": "stable records",
+                          "vi": "bản lưu ổn định"
                         },
                         {
-                          "en": "online news applications",
-                          "vi": "ứng dụng đọc tin trực tuyến"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "holding books",
-                          "vi": "cầm sách"
+                          "en": "refer to later",
+                          "vi": "tra cứu lại sau này"
                         },
                         {
-                          "en": "turning pages",
-                          "vi": "lật trang"
-                        },
-                        {
-                          "en": "traditional way",
-                          "vi": "cách truyền thống"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "loyal group of customers",
-                          "vi": "nhóm khách hàng trung thành"
-                        },
-                        {
-                          "en": "printed products",
+                          "en": "printed publications",
                           "vi": "ấn phẩm in"
                         }
+                      ],
+                      [
+                        {
+                          "en": "physical copies",
+                          "vi": "bản in giấy"
+                        },
+                        {
+                          "en": "research institutions",
+                          "vi": "các viện nghiên cứu"
+                        },
+                        {
+                          "en": "organised systematically",
+                          "vi": "sắp xếp một cách có hệ thống"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "remain valuable",
+                          "vi": "vẫn giữ được giá trị"
+                        },
+                        {
+                          "en": "historical purposes",
+                          "vi": "mục đích lịch sử"
+                        },
+                        {
+                          "en": "reference purposes",
+                          "vi": "mục đích tham khảo"
+                        }
                       ]
                     ],
                     "collocations": [
                       {
                         "en": "printed media",
-                        "vi": "truyền thông in ấn"
+                        "vi": "phương tiện truyền thông in ấn"
                       },
                       {
-                        "en": "loyal reader segments",
-                        "vi": "nhóm độc giả trung thành"
+                        "en": "more reliable",
+                        "vi": "đáng tin cậy hơn"
                       },
                       {
-                        "en": "habits and preferences",
-                        "vi": "thói quen và sở thích"
+                        "en": "certain types of information",
+                        "vi": "một số loại thông tin nhất định"
                       },
                       {
-                        "en": "information habits",
-                        "vi": "thói quen tiếp nhận thông tin"
+                        "en": "established newspapers",
+                        "vi": "các tờ báo uy tín lâu năm"
                       },
                       {
-                        "en": "digital platforms",
-                        "vi": "nền tảng số"
+                        "en": "careful editing processes",
+                        "vi": "quy trình biên tập cẩn thận"
                       },
                       {
-                        "en": "limited exposure to technology",
-                        "vi": "ít tiếp xúc với công nghệ"
+                        "en": "maintain content quality",
+                        "vi": "duy trì chất lượng nội dung"
                       },
                       {
-                        "en": "online news applications",
-                        "vi": "ứng dụng đọc tin trực tuyến"
+                        "en": "stable records",
+                        "vi": "bản lưu ổn định"
                       },
                       {
-                        "en": "holding books",
-                        "vi": "cầm sách"
+                        "en": "refer to later",
+                        "vi": "tra cứu lại sau này"
                       },
                       {
-                        "en": "turning pages",
-                        "vi": "lật trang"
-                      },
-                      {
-                        "en": "traditional way",
-                        "vi": "cách truyền thống"
-                      },
-                      {
-                        "en": "loyal group of customers",
-                        "vi": "nhóm khách hàng trung thành"
-                      },
-                      {
-                        "en": "printed products",
+                        "en": "printed publications",
                         "vi": "ấn phẩm in"
+                      },
+                      {
+                        "en": "physical copies",
+                        "vi": "bản in giấy"
+                      },
+                      {
+                        "en": "research institutions",
+                        "vi": "các viện nghiên cứu"
+                      },
+                      {
+                        "en": "organised systematically",
+                        "vi": "sắp xếp một cách có hệ thống"
+                      },
+                      {
+                        "en": "remain valuable",
+                        "vi": "vẫn giữ được giá trị"
+                      },
+                      {
+                        "en": "historical purposes",
+                        "vi": "mục đích lịch sử"
+                      },
+                      {
+                        "en": "reference purposes",
+                        "vi": "mục đích tham khảo"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: VẪN CÒN GIÁ TRỊ QUAN TRỌNG TRONG GIÁO DỤC",
+                    "point_vi": "Phương tiện truyền thông in ấn vẫn có giá trị trong giáo dục.",
+                    "point_en": "Printed media is still valuable for education.",
+                    "point_collocations": [
+                      {
+                        "en": "printed media",
+                        "vi": "phương tiện truyền thông in ấn"
+                      },
+                      {
+                        "en": "valuable",
+                        "vi": "có giá trị"
+                      },
+                      {
+                        "en": "for education",
+                        "vi": "trong giáo dục"
+                      }
+                    ],
+                    "evidence_vi": "Sách giáo khoa và tài liệu học tập in vẫn hữu ích vì học sinh có thể đọc, gạch chân và ghi chú trực tiếp lên trang giấy. Giáo viên có thể chọn lọc các bài báo và tạp chí in để cung cấp cho học sinh thêm bài luyện đọc. Tài liệu học tập bản giấy cũng có thể giảm bớt các yếu tố gây xao nhãng từ thiết bị số trong giờ học. Nhờ đó, truyền thông in ấn vẫn tiếp tục hỗ trợ việc dạy và học ngay cả khi tài nguyên số ngày càng phổ biến.",
+                    "evidence_en": "Printed textbooks and learning materials remain useful because students can read, underline, and add notes directly on the pages. Teachers can select printed articles and magazines to provide students with additional reading practice. Physical learning materials may also reduce digital distractions during classroom activities. As a result, printed media can continue to support teaching and learning even when digital resources are widely available.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "printed textbooks",
+                          "vi": "sách giáo khoa in"
+                        },
+                        {
+                          "en": "underline",
+                          "vi": "gạch chân"
+                        },
+                        {
+                          "en": "add notes directly",
+                          "vi": "ghi chú trực tiếp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "printed articles",
+                          "vi": "các bài báo in"
+                        },
+                        {
+                          "en": "provide somebody with",
+                          "vi": "cung cấp cho ai"
+                        },
+                        {
+                          "en": "additional reading practice",
+                          "vi": "bài luyện đọc bổ sung"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "physical learning materials",
+                          "vi": "tài liệu học tập bản giấy"
+                        },
+                        {
+                          "en": "reduce digital distractions",
+                          "vi": "giảm xao nhãng từ thiết bị số"
+                        },
+                        {
+                          "en": "classroom activities",
+                          "vi": "các hoạt động trên lớp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "support teaching and learning",
+                          "vi": "hỗ trợ việc dạy và học"
+                        },
+                        {
+                          "en": "digital resources",
+                          "vi": "tài nguyên kỹ thuật số"
+                        },
+                        {
+                          "en": "widely available",
+                          "vi": "có sẵn rộng rãi"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "printed media",
+                        "vi": "phương tiện truyền thông in ấn"
+                      },
+                      {
+                        "en": "valuable",
+                        "vi": "có giá trị"
+                      },
+                      {
+                        "en": "for education",
+                        "vi": "trong giáo dục"
+                      },
+                      {
+                        "en": "printed textbooks",
+                        "vi": "sách giáo khoa in"
+                      },
+                      {
+                        "en": "underline",
+                        "vi": "gạch chân"
+                      },
+                      {
+                        "en": "add notes directly",
+                        "vi": "ghi chú trực tiếp"
+                      },
+                      {
+                        "en": "printed articles",
+                        "vi": "các bài báo in"
+                      },
+                      {
+                        "en": "provide somebody with",
+                        "vi": "cung cấp cho ai"
+                      },
+                      {
+                        "en": "additional reading practice",
+                        "vi": "bài luyện đọc bổ sung"
+                      },
+                      {
+                        "en": "physical learning materials",
+                        "vi": "tài liệu học tập bản giấy"
+                      },
+                      {
+                        "en": "reduce digital distractions",
+                        "vi": "giảm xao nhãng từ thiết bị số"
+                      },
+                      {
+                        "en": "classroom activities",
+                        "vi": "các hoạt động trên lớp"
+                      },
+                      {
+                        "en": "support teaching and learning",
+                        "vi": "hỗ trợ việc dạy và học"
+                      },
+                      {
+                        "en": "digital resources",
+                        "vi": "tài nguyên kỹ thuật số"
+                      },
+                      {
+                        "en": "widely available",
+                        "vi": "có sẵn rộng rãi"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: MANG LẠI CẢM GIÁC SỞ HỮU VÀ GIÁ TRỊ CÁ NHÂN",
+                    "point_vi": "Phương tiện truyền thông in ấn mang lại cảm giác sở hữu và giá trị cá nhân.",
+                    "point_en": "Printed media offers a sense of ownership and personal value.",
+                    "point_collocations": [
+                      {
+                        "en": "offer",
+                        "vi": "mang lại"
+                      },
+                      {
+                        "en": "a sense of ownership",
+                        "vi": "cảm giác sở hữu"
+                      },
+                      {
+                        "en": "personal value",
+                        "vi": "giá trị cá nhân"
+                      }
+                    ],
+                    "evidence_vi": "Nhiều độc giả trân trọng bản in giấy vì họ có thể xây dựng bộ sưu tập cá nhân gồm sách, tạp chí và báo. Ấn phẩm in có thể mang giá trị tinh thần sâu sắc, đặc biệt khi chúng gắn liền với kỷ niệm cá nhân hoặc các sự kiện quan trọng. Không giống một số nội dung số, bản in vật lý có thể được trưng bày, chia sẻ hoặc truyền lại cho các thành viên khác trong gia đình. Những lợi ích cá nhân và cảm xúc này có thể duy trì sự quan tâm của người tiêu dùng đối với ấn phẩm in bất chấp sự phát triển của truyền thông số.",
+                    "evidence_en": "Many readers value physical copies because they can build personal collections of books, magazines, and newspapers. Printed publications can have emotional value, especially when they are connected with personal memories or important events. Unlike some digital content, physical copies can be displayed, shared, or passed down to other family members. These personal and emotional benefits can maintain consumer interest in printed materials despite the growth of digital media.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "value physical copies",
+                          "vi": "trân trọng các bản in giấy"
+                        },
+                        {
+                          "en": "build personal collections",
+                          "vi": "xây dựng bộ sưu tập cá nhân"
+                        },
+                        {
+                          "en": "books, magazines, and newspapers",
+                          "vi": "sách, tạp chí và báo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "emotional value",
+                          "vi": "giá trị tinh thần, tình cảm"
+                        },
+                        {
+                          "en": "be connected with",
+                          "vi": "gắn liền với"
+                        },
+                        {
+                          "en": "personal memories",
+                          "vi": "kỷ niệm cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "digital content",
+                          "vi": "nội dung số"
+                        },
+                        {
+                          "en": "be displayed",
+                          "vi": "được trưng bày"
+                        },
+                        {
+                          "en": "pass down to",
+                          "vi": "truyền lại cho"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "emotional benefits",
+                          "vi": "lợi ích về mặt cảm xúc"
+                        },
+                        {
+                          "en": "maintain consumer interest",
+                          "vi": "duy trì sự quan tâm của người tiêu dùng"
+                        },
+                        {
+                          "en": "despite the growth of",
+                          "vi": "bất chấp sự phát triển của"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "offer",
+                        "vi": "mang lại"
+                      },
+                      {
+                        "en": "a sense of ownership",
+                        "vi": "cảm giác sở hữu"
+                      },
+                      {
+                        "en": "personal value",
+                        "vi": "giá trị cá nhân"
+                      },
+                      {
+                        "en": "value physical copies",
+                        "vi": "trân trọng các bản in giấy"
+                      },
+                      {
+                        "en": "build personal collections",
+                        "vi": "xây dựng bộ sưu tập cá nhân"
+                      },
+                      {
+                        "en": "books, magazines, and newspapers",
+                        "vi": "sách, tạp chí và báo"
+                      },
+                      {
+                        "en": "emotional value",
+                        "vi": "giá trị tinh thần, tình cảm"
+                      },
+                      {
+                        "en": "be connected with",
+                        "vi": "gắn liền với"
+                      },
+                      {
+                        "en": "personal memories",
+                        "vi": "kỷ niệm cá nhân"
+                      },
+                      {
+                        "en": "digital content",
+                        "vi": "nội dung số"
+                      },
+                      {
+                        "en": "be displayed",
+                        "vi": "được trưng bày"
+                      },
+                      {
+                        "en": "pass down to",
+                        "vi": "truyền lại cho"
+                      },
+                      {
+                        "en": "emotional benefits",
+                        "vi": "lợi ích về mặt cảm xúc"
+                      },
+                      {
+                        "en": "maintain consumer interest",
+                        "vi": "duy trì sự quan tâm của người tiêu dùng"
+                      },
+                      {
+                        "en": "despite the growth of",
+                        "vi": "bất chấp sự phát triển của"
                       }
                     ]
                   }
@@ -402112,236 +402648,296 @@ const ESSAY_DATA = [
               "ideas_b1": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: CẬP NHẬT TIN TỨC NHANH CHÓNG HƠN (FASTER NEWS UPDATES)",
-                    "point_en": "Online news platforms allow readers to access the latest information more quickly than printed newspapers and magazines.",
-                    "point_vi": "Các nền tảng tin tức trực tuyến cho phép người đọc tiếp cận thông tin mới nhất nhanh hơn báo và tạp chí in.",
+                    "title": "LÝ DO ĐỒNG Ý 01: TIN TỨC TRỰC TUYẾN TIỆN LỢI VÀ DỄ TIẾP CẬN HƠN",
+                    "point_vi": "Tin tức trực tuyến tiện lợi và dễ tiếp cận hơn.",
+                    "point_en": "Online news is more convenient and accessible.",
                     "point_collocations": [
                       {
-                        "en": "online news platforms",
-                        "vi": "nền tảng tin tức trực tuyến"
+                        "en": "online news",
+                        "vi": "tin tức trực tuyến"
                       },
                       {
-                        "en": "access the latest information",
-                        "vi": "tiếp cận thông tin mới nhất"
+                        "en": "convenient",
+                        "vi": "tiện lợi"
                       },
                       {
-                        "en": "printed newspapers",
-                        "vi": "báo in"
+                        "en": "accessible",
+                        "vi": "dễ tiếp cận"
                       }
                     ],
-                    "evidence_en": "News websites can publish information immediately after an event happens.\nReaders can check the news on their phones without waiting for printed newspapers to be published the next day.\nThis helps people follow important events more quickly and conveniently.",
-                    "evidence_vi": "Các trang tin điện tử có thể đăng tin ngay lập tức sau khi sự kiện diễn ra.\nNgười đọc có thể xem tin trên điện thoại mà không cần đợi báo giấy in vào hôm sau.\nĐiều này giúp mọi người theo dõi các sự kiện quan trọng nhanh chóng và thuận tiện hơn.",
+                    "evidence_vi": "Mọi người có thể đọc tin tức trực tuyến bất cứ lúc nào và ở bất cứ đâu chỉ với một chiếc điện thoại thông minh. Họ không cần đến cửa hàng để mua báo hoặc tạp chí. Điều này giúp mọi người tiết kiệm thời gian và dễ dàng cập nhật những thông tin mới nhất.",
+                    "evidence_en": "People can read online news anytime and anywhere with just a smartphone. They do not need to visit shops to buy newspapers or magazines. This helps people save time and easily get the latest information.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "news websites",
-                          "vi": "trang tin điện tử"
+                          "en": "read online news",
+                          "vi": "đọc tin tức trực tuyến"
                         },
                         {
-                          "en": "publish information immediately",
-                          "vi": "đăng tin ngay lập tức"
+                          "en": "anytime and anywhere",
+                          "vi": "bất cứ lúc nào và ở bất cứ đâu"
+                        },
+                        {
+                          "en": "smartphone",
+                          "vi": "điện thoại thông minh"
                         }
                       ],
                       [
                         {
-                          "en": "check the news",
-                          "vi": "xem tin tức"
+                          "en": "do not need to",
+                          "vi": "không cần phải"
                         },
                         {
-                          "en": "printed newspapers",
-                          "vi": "báo giấy"
+                          "en": "visit shops",
+                          "vi": "đến cửa hàng"
+                        },
+                        {
+                          "en": "newspapers and magazines",
+                          "vi": "báo và tạp chí"
                         }
                       ],
                       [
                         {
-                          "en": "follow important events",
-                          "vi": "theo dõi các sự kiện quan trọng"
+                          "en": "save time",
+                          "vi": "tiết kiệm thời gian"
                         },
                         {
-                          "en": "quickly and conveniently",
-                          "vi": "nhanh chóng và thuận tiện"
+                          "en": "easily",
+                          "vi": "một cách dễ dàng"
+                        },
+                        {
+                          "en": "the latest information",
+                          "vi": "thông tin mới nhất"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "online news platforms",
-                        "vi": "nền tảng tin tức trực tuyến"
+                        "en": "online news",
+                        "vi": "tin tức trực tuyến"
                       },
                       {
-                        "en": "access the latest information",
-                        "vi": "tiếp cận thông tin mới nhất"
+                        "en": "convenient",
+                        "vi": "tiện lợi"
                       },
                       {
-                        "en": "printed newspapers",
-                        "vi": "báo in"
+                        "en": "accessible",
+                        "vi": "dễ tiếp cận"
                       },
                       {
-                        "en": "news websites",
-                        "vi": "trang tin điện tử"
+                        "en": "read online news",
+                        "vi": "đọc tin tức trực tuyến"
                       },
                       {
-                        "en": "publish information immediately",
-                        "vi": "đăng tin ngay lập tức"
+                        "en": "anytime and anywhere",
+                        "vi": "bất cứ lúc nào và ở bất cứ đâu"
                       },
                       {
-                        "en": "check the news",
-                        "vi": "xem tin tức"
+                        "en": "smartphone",
+                        "vi": "điện thoại thông minh"
                       },
                       {
-                        "en": "printed newspapers",
-                        "vi": "báo giấy"
+                        "en": "do not need to",
+                        "vi": "không cần phải"
                       },
                       {
-                        "en": "follow important events",
-                        "vi": "theo dõi các sự kiện quan trọng"
+                        "en": "visit shops",
+                        "vi": "đến cửa hàng"
                       },
                       {
-                        "en": "quickly and conveniently",
-                        "vi": "nhanh chóng và thuận tiện"
+                        "en": "newspapers and magazines",
+                        "vi": "báo và tạp chí"
+                      },
+                      {
+                        "en": "save time",
+                        "vi": "tiết kiệm thời gian"
+                      },
+                      {
+                        "en": "easily",
+                        "vi": "một cách dễ dàng"
+                      },
+                      {
+                        "en": "the latest information",
+                        "vi": "thông tin mới nhất"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 02: THUẬN TIỆN VÀ DỄ DÀNG TIẾP CẬN THÔNG TIN (GREATER CONVENIENCE AND ACCESSIBILITY)",
-                    "point_en": "Digital media allows readers to access information anywhere and at any time through electronic devices.",
-                    "point_vi": "Truyền thông kỹ thuật số cho phép người đọc tiếp cận thông tin ở mọi nơi, mọi lúc qua thiết bị điện tử.",
+                    "title": "LÝ DO ĐỒNG Ý 02: TIN TỨC TRỰC TUYẾN RẺ HƠN CÁC ẤN PHẨM IN",
+                    "point_vi": "Tin tức trực tuyến rẻ hơn các ấn phẩm in.",
+                    "point_en": "Online news is cheaper than printed publications.",
                     "point_collocations": [
                       {
-                        "en": "digital media",
-                        "vi": "truyền thông kỹ thuật số"
+                        "en": "online news",
+                        "vi": "tin tức trực tuyến"
                       },
                       {
-                        "en": "access information",
-                        "vi": "tiếp cận thông tin"
+                        "en": "cheaper than",
+                        "vi": "rẻ hơn"
                       },
                       {
-                        "en": "electronic devices",
-                        "vi": "thiết bị điện tử"
+                        "en": "printed publications",
+                        "vi": "các ấn phẩm in"
                       }
                     ],
-                    "evidence_en": "Readers only need a phone or computer with an Internet connection to read the news.\nThey do not need to visit shops to buy newspapers or carry heavy books and magazines.\nThis makes accessing information faster and more convenient in daily life.",
-                    "evidence_vi": "Người đọc chỉ cần điện thoại hoặc máy tính có kết nối Internet để đọc tin.\nHọ không phải ra cửa hàng mua báo hay mang theo sách báo nặng.\nĐiều này giúp việc tiếp cận thông tin nhanh và tiện lợi hơn trong đời sống hằng ngày.",
+                    "evidence_vi": "Nhiều trang tin tức trực tuyến cung cấp thông tin miễn phí cho người đọc. Người đọc không cần chi tiền để mua báo hoặc tạp chí mỗi ngày. Điều này giúp mọi người tiết kiệm tiền, đặc biệt là khi họ đọc tin tức thường xuyên.",
+                    "evidence_en": "Many online news websites provide information free of charge. Readers do not need to spend money on newspapers or magazines every day. This helps people save money, especially if they read news regularly.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "Internet connection",
-                          "vi": "kết nối Internet"
+                          "en": "online news websites",
+                          "vi": "trang tin tức trực tuyến"
                         },
                         {
-                          "en": "read the news",
-                          "vi": "đọc tin tức"
+                          "en": "provide information",
+                          "vi": "cung cấp thông tin"
+                        },
+                        {
+                          "en": "free of charge",
+                          "vi": "miễn phí"
                         }
                       ],
                       [
                         {
-                          "en": "buy newspapers",
-                          "vi": "mua báo"
+                          "en": "readers",
+                          "vi": "người đọc"
                         },
                         {
-                          "en": "carry heavy books",
-                          "vi": "mang theo sách nặng"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "accessing information",
-                          "vi": "tiếp cận thông tin"
+                          "en": "spend money on",
+                          "vi": "chi tiền cho"
                         },
                         {
-                          "en": "daily life",
-                          "vi": "đời sống hằng ngày"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "digital media",
-                        "vi": "truyền thông kỹ thuật số"
-                      },
-                      {
-                        "en": "access information",
-                        "vi": "tiếp cận thông tin"
-                      },
-                      {
-                        "en": "electronic devices",
-                        "vi": "thiết bị điện tử"
-                      },
-                      {
-                        "en": "Internet connection",
-                        "vi": "kết nối Internet"
-                      },
-                      {
-                        "en": "read the news",
-                        "vi": "đọc tin tức"
-                      },
-                      {
-                        "en": "buy newspapers",
-                        "vi": "mua báo"
-                      },
-                      {
-                        "en": "carry heavy books",
-                        "vi": "mang theo sách nặng"
-                      },
-                      {
-                        "en": "accessing information",
-                        "vi": "tiếp cận thông tin"
-                      },
-                      {
-                        "en": "daily life",
-                        "vi": "đời sống hằng ngày"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 03: TIẾT KIỆM CHI PHÍ SẢN XUẤT VÀ PHÂN PHỐI (LOWER PRODUCTION AND DISTRIBUTION COSTS)",
-                    "point_en": "Digital media helps publishers reduce the costs of printing and transporting materials.",
-                    "point_vi": "Truyền thông kỹ thuật số giúp nhà xuất bản giảm chi phí in ấn và vận chuyển tài liệu.",
-                    "point_collocations": [
-                      {
-                        "en": "digital media",
-                        "vi": "truyền thông kỹ thuật số"
-                      },
-                      {
-                        "en": "reduce the costs",
-                        "vi": "giảm chi phí"
-                      },
-                      {
-                        "en": "transporting materials",
-                        "vi": "vận chuyển tài liệu"
-                      }
-                    ],
-                    "evidence_en": "Publishers do not need to use large amounts of paper and ink to produce digital news.\nThey also do not need to transport newspapers and magazines to shops or distributors.\nAs a result, businesses can save money and provide information at lower prices or for free.",
-                    "evidence_vi": "Nhà xuất bản không cần dùng lượng lớn giấy và mực in để sản xuất bản tin số.\nHọ cũng không cần vận chuyển báo và tạp chí đến các đại lý hay sạp báo.\nNhờ đó, doanh nghiệp tiết kiệm chi phí và cung cấp tin tức với giá thấp hơn hoặc miễn phí.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "paper and ink",
-                          "vi": "giấy và mực in"
-                        },
-                        {
-                          "en": "produce digital news",
-                          "vi": "sản xuất bản tin số"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "transport newspapers",
-                          "vi": "vận chuyển báo chí"
-                        },
-                        {
-                          "en": "shops or distributors",
-                          "vi": "cửa hàng hoặc đại lý phân phối"
+                          "en": "every day",
+                          "vi": "mỗi ngày"
                         }
                       ],
                       [
                         {
                           "en": "save money",
-                          "vi": "tiết kiệm chi phí"
+                          "vi": "tiết kiệm tiền"
                         },
                         {
-                          "en": "at lower prices",
-                          "vi": "với mức giá thấp hơn"
+                          "en": "read news",
+                          "vi": "đọc tin tức"
+                        },
+                        {
+                          "en": "regularly",
+                          "vi": "thường xuyên"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "online news",
+                        "vi": "tin tức trực tuyến"
+                      },
+                      {
+                        "en": "cheaper than",
+                        "vi": "rẻ hơn"
+                      },
+                      {
+                        "en": "printed publications",
+                        "vi": "các ấn phẩm in"
+                      },
+                      {
+                        "en": "online news websites",
+                        "vi": "trang tin tức trực tuyến"
+                      },
+                      {
+                        "en": "provide information",
+                        "vi": "cung cấp thông tin"
+                      },
+                      {
+                        "en": "free of charge",
+                        "vi": "miễn phí"
+                      },
+                      {
+                        "en": "readers",
+                        "vi": "người đọc"
+                      },
+                      {
+                        "en": "spend money on",
+                        "vi": "chi tiền cho"
+                      },
+                      {
+                        "en": "every day",
+                        "vi": "mỗi ngày"
+                      },
+                      {
+                        "en": "save money",
+                        "vi": "tiết kiệm tiền"
+                      },
+                      {
+                        "en": "read news",
+                        "vi": "đọc tin tức"
+                      },
+                      {
+                        "en": "regularly",
+                        "vi": "thường xuyên"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: TRUYỀN THÔNG SỐ CÓ NỘI DUNG HẤP DẪN VÀ TƯƠNG TÁC CAO",
+                    "point_vi": "Truyền thông kỹ thuật số cung cấp nội dung hấp dẫn và có tính tương tác cao hơn.",
+                    "point_en": "Digital media offers more attractive and interactive content.",
+                    "point_collocations": [
+                      {
+                        "en": "digital media",
+                        "vi": "truyền thông kỹ thuật số"
+                      },
+                      {
+                        "en": "attractive",
+                        "vi": "hấp dẫn"
+                      },
+                      {
+                        "en": "interactive content",
+                        "vi": "nội dung có tính tương tác"
+                      }
+                    ],
+                    "evidence_vi": "Các trang tin trực tuyến có thể kết hợp bài viết, hình ảnh, video và âm thanh. Những hình thức này giúp người đọc hiểu thông tin dễ dàng hơn. Người đọc cũng có thể bình luận và chia sẻ tin tức với bạn bè trên mạng xã hội.",
+                    "evidence_en": "Online news websites can combine articles, pictures, videos, and audio. These formats help readers understand information more easily. Readers can also comment on and share news with friends on social media.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "combine",
+                          "vi": "kết hợp"
+                        },
+                        {
+                          "en": "articles and pictures",
+                          "vi": "bài viết và hình ảnh"
+                        },
+                        {
+                          "en": "audio",
+                          "vi": "âm thanh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "formats",
+                          "vi": "hình thức"
+                        },
+                        {
+                          "en": "understand information",
+                          "vi": "hiểu thông tin"
+                        },
+                        {
+                          "en": "more easily",
+                          "vi": "dễ dàng hơn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "comment on",
+                          "vi": "bình luận về"
+                        },
+                        {
+                          "en": "share news",
+                          "vi": "chia sẻ tin tức"
+                        },
+                        {
+                          "en": "social media",
+                          "vi": "mạng xã hội"
                         }
                       ]
                     ],
@@ -402351,210 +402947,278 @@ const ESSAY_DATA = [
                         "vi": "truyền thông kỹ thuật số"
                       },
                       {
-                        "en": "reduce the costs",
-                        "vi": "giảm chi phí"
+                        "en": "attractive",
+                        "vi": "hấp dẫn"
                       },
                       {
-                        "en": "transporting materials",
-                        "vi": "vận chuyển tài liệu"
+                        "en": "interactive content",
+                        "vi": "nội dung có tính tương tác"
                       },
                       {
-                        "en": "paper and ink",
-                        "vi": "giấy và mực in"
+                        "en": "combine",
+                        "vi": "kết hợp"
                       },
                       {
-                        "en": "produce digital news",
-                        "vi": "sản xuất bản tin số"
+                        "en": "articles and pictures",
+                        "vi": "bài viết và hình ảnh"
                       },
                       {
-                        "en": "transport newspapers",
-                        "vi": "vận chuyển báo chí"
+                        "en": "audio",
+                        "vi": "âm thanh"
                       },
                       {
-                        "en": "shops or distributors",
-                        "vi": "cửa hàng hoặc đại lý phân phối"
+                        "en": "formats",
+                        "vi": "hình thức"
                       },
                       {
-                        "en": "save money",
-                        "vi": "tiết kiệm chi phí"
+                        "en": "understand information",
+                        "vi": "hiểu thông tin"
                       },
                       {
-                        "en": "at lower prices",
-                        "vi": "với mức giá thấp hơn"
+                        "en": "more easily",
+                        "vi": "dễ dàng hơn"
+                      },
+                      {
+                        "en": "comment on",
+                        "vi": "bình luận về"
+                      },
+                      {
+                        "en": "share news",
+                        "vi": "chia sẻ tin tức"
+                      },
+                      {
+                        "en": "social media",
+                        "vi": "mạng xã hội"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 04: CUNG CẤP NHIỀU HÌNH THỨC THÔNG TIN HẤP DẪN HƠN (MORE ENGAGING MULTIMEDIA FORMATS)",
-                    "point_en": "Digital platforms make information more engaging through images, videos, and audio.",
-                    "point_vi": "Các nền tảng kỹ thuật số giúp thông tin sinh động hơn thông qua hình ảnh, video và âm thanh.",
+                    "title": "LÝ DO ĐỒNG Ý 04: TRUYỀN THÔNG KỸ THUẬT SỐ CẬP NHẬT NHANH CHÓNG HƠN",
+                    "point_vi": "Truyền thông kỹ thuật số có thể được cập nhật nhanh chóng hơn.",
+                    "point_en": "Digital media can be updated more quickly.",
                     "point_collocations": [
                       {
-                        "en": "digital platforms",
-                        "vi": "nền tảng kỹ thuật số"
+                        "en": "digital media",
+                        "vi": "truyền thông kỹ thuật số"
                       },
                       {
-                        "en": "more engaging",
-                        "vi": "sinh động và hấp dẫn hơn"
+                        "en": "be updated",
+                        "vi": "được cập nhật"
+                      },
+                      {
+                        "en": "more quickly",
+                        "vi": "nhanh chóng hơn"
                       }
                     ],
-                    "evidence_en": "Readers can watch videos and view images to understand an event better.\nThey can also listen to audio news instead of reading all the content.\nThese formats make receiving information more interesting and easier to understand.",
-                    "evidence_vi": "Người đọc có thể xem video và hình ảnh để hiểu rõ sự kiện hơn.\nHọ cũng có thể nghe bản tin âm thanh thay vì phải đọc toàn bộ bài viết.\nCác định dạng này khiến việc tiếp nhận thông tin thú vị và dễ hiểu hơn.",
+                    "evidence_vi": "Các trang tin trực tuyến có thể đăng tải thông tin ngay sau khi một sự kiện xảy ra. Người đọc có thể theo dõi những diễn biến mới nhất mà không cần chờ báo được in. Vì vậy, tin tức trực tuyến rất phù hợp khi mọi người muốn cập nhật thông tin nhanh chóng.",
+                    "evidence_en": "Online news websites can publish information immediately after an event happens. Readers can follow the latest developments without waiting for newspapers to be printed. Therefore, online news is very suitable when people want to get information quickly.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "watch videos",
-                          "vi": "xem video"
+                          "en": "publish information",
+                          "vi": "đăng tải thông tin"
                         },
                         {
-                          "en": "view images",
-                          "vi": "xem hình ảnh"
+                          "en": "immediately",
+                          "vi": "ngay lập tức"
+                        },
+                        {
+                          "en": "an event happens",
+                          "vi": "một sự kiện xảy ra"
                         }
                       ],
                       [
                         {
-                          "en": "listen to audio news",
-                          "vi": "nghe bản tin âm thanh"
+                          "en": "follow",
+                          "vi": "theo dõi"
                         },
                         {
-                          "en": "reading all the content",
-                          "vi": "đọc toàn bộ nội dung"
+                          "en": "latest developments",
+                          "vi": "những diễn biến mới nhất"
+                        },
+                        {
+                          "en": "wait for",
+                          "vi": "chờ đợi"
                         }
                       ],
                       [
                         {
-                          "en": "receiving information",
-                          "vi": "tiếp nhận thông tin"
+                          "en": "online news",
+                          "vi": "tin tức trực tuyến"
                         },
                         {
-                          "en": "easier to understand",
-                          "vi": "dễ hiểu hơn"
+                          "en": "be suitable",
+                          "vi": "phù hợp"
+                        },
+                        {
+                          "en": "get information quickly",
+                          "vi": "cập nhật thông tin nhanh chóng"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "digital platforms",
-                        "vi": "nền tảng kỹ thuật số"
+                        "en": "digital media",
+                        "vi": "truyền thông kỹ thuật số"
                       },
                       {
-                        "en": "more engaging",
-                        "vi": "sinh động và hấp dẫn hơn"
+                        "en": "be updated",
+                        "vi": "được cập nhật"
                       },
                       {
-                        "en": "watch videos",
-                        "vi": "xem video"
+                        "en": "more quickly",
+                        "vi": "nhanh chóng hơn"
                       },
                       {
-                        "en": "view images",
-                        "vi": "xem hình ảnh"
+                        "en": "publish information",
+                        "vi": "đăng tải thông tin"
                       },
                       {
-                        "en": "listen to audio news",
-                        "vi": "nghe bản tin âm thanh"
+                        "en": "immediately",
+                        "vi": "ngay lập tức"
                       },
                       {
-                        "en": "reading all the content",
-                        "vi": "đọc toàn bộ nội dung"
+                        "en": "an event happens",
+                        "vi": "một sự kiện xảy ra"
                       },
                       {
-                        "en": "receiving information",
-                        "vi": "tiếp nhận thông tin"
+                        "en": "follow",
+                        "vi": "theo dõi"
                       },
                       {
-                        "en": "easier to understand",
-                        "vi": "dễ hiểu hơn"
+                        "en": "latest developments",
+                        "vi": "những diễn biến mới nhất"
+                      },
+                      {
+                        "en": "wait for",
+                        "vi": "chờ đợi"
+                      },
+                      {
+                        "en": "online news",
+                        "vi": "tin tức trực tuyến"
+                      },
+                      {
+                        "en": "be suitable",
+                        "vi": "phù hợp"
+                      },
+                      {
+                        "en": "get information quickly",
+                        "vi": "cập nhật thông tin nhanh chóng"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 05: GÓP PHẦN BẢO VỆ TÀI NGUYÊN VÀ MÔI TRƯỜNG (PROTECTING NATURAL RESOURCES)",
-                    "point_en": "Switching from printed newspapers to digital media can reduce paper consumption and limit the use of natural resources.",
-                    "point_vi": "Chuyển từ báo in sang truyền thông số có thể giảm tiêu thụ giấy và hạn chế khai thác tài nguyên thiên nhiên.",
+                    "title": "LÝ DO ĐỒNG Ý 05: TRUYỀN THÔNG SỐ THÂN THIỆN VỚI MÔI TRƯỜNG HƠN Ở MỘT SỐ KHÍA CẠNH",
+                    "point_vi": "Truyền thông kỹ thuật số thân thiện với môi trường hơn ở một số khía cạnh.",
+                    "point_en": "Digital media is more environmentally friendly in some ways.",
                     "point_collocations": [
                       {
-                        "en": "reduce paper consumption",
-                        "vi": "giảm tiêu thụ giấy"
+                        "en": "digital media",
+                        "vi": "truyền thông kỹ thuật số"
                       },
                       {
-                        "en": "natural resources",
-                        "vi": "tài nguyên thiên nhiên"
+                        "en": "environmentally friendly",
+                        "vi": "thân thiện với môi trường"
+                      },
+                      {
+                        "en": "in some ways",
+                        "vi": "ở một số khía cạnh"
                       }
                     ],
-                    "evidence_en": "Producing printed newspapers and magazines requires large amounts of paper from trees and wood.\nIf more people switch to reading news online, the demand for paper may decrease.\nThis can help save forest resources and reduce waste from printed products.",
-                    "evidence_vi": "Sản xuất báo và tạp chí in đòi hỏi lượng lớn giấy làm từ cây cối và gỗ.\nNếu nhiều người chuyển sang đọc tin trực tuyến, nhu cầu dùng giấy sẽ giảm.\nĐiều này giúp bảo vệ tài nguyên rừng và giảm rác thải từ sản phẩm in ấn.",
+                    "evidence_vi": "Sản xuất báo và tạp chí cần sử dụng một lượng lớn giấy. Việc sản xuất giấy có thể làm tăng nhu cầu khai thác gỗ và ảnh hưởng đến rừng. Đọc tin tức trực tuyến có thể giúp giảm nhu cầu sử dụng giấy cho các ấn phẩm báo chí.",
+                    "evidence_en": "Producing newspapers and magazines requires a large amount of paper. Paper production can increase the demand for wood and affect forests. Reading online news can help reduce the need for paper in news publications.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "printed newspapers",
-                          "vi": "báo in"
+                          "en": "produce",
+                          "vi": "sản xuất"
                         },
                         {
-                          "en": "large amounts of paper",
-                          "vi": "lượng lớn giấy"
+                          "en": "require",
+                          "vi": "đòi hỏi, cần"
+                        },
+                        {
+                          "en": "a large amount of paper",
+                          "vi": "một lượng lớn giấy"
                         }
                       ],
                       [
                         {
-                          "en": "reading news online",
-                          "vi": "đọc tin trực tuyến"
+                          "en": "paper production",
+                          "vi": "sản xuất giấy"
                         },
                         {
-                          "en": "demand for paper",
-                          "vi": "nhu cầu dùng giấy"
+                          "en": "demand for wood",
+                          "vi": "nhu cầu về gỗ"
+                        },
+                        {
+                          "en": "affect forests",
+                          "vi": "ảnh hưởng đến rừng"
                         }
                       ],
                       [
                         {
-                          "en": "save forest resources",
-                          "vi": "bảo vệ tài nguyên rừng"
+                          "en": "reading online news",
+                          "vi": "đọc tin tức trực tuyến"
                         },
                         {
-                          "en": "reduce waste",
-                          "vi": "giảm rác thải"
+                          "en": "reduce the need for",
+                          "vi": "giảm nhu cầu"
                         },
                         {
-                          "en": "printed products",
-                          "vi": "sản phẩm in ấn"
+                          "en": "news publications",
+                          "vi": "các ấn phẩm báo chí"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "reduce paper consumption",
-                        "vi": "giảm tiêu thụ giấy"
+                        "en": "digital media",
+                        "vi": "truyền thông kỹ thuật số"
                       },
                       {
-                        "en": "natural resources",
-                        "vi": "tài nguyên thiên nhiên"
+                        "en": "environmentally friendly",
+                        "vi": "thân thiện với môi trường"
                       },
                       {
-                        "en": "printed newspapers",
-                        "vi": "báo in"
+                        "en": "in some ways",
+                        "vi": "ở một số khía cạnh"
                       },
                       {
-                        "en": "large amounts of paper",
-                        "vi": "lượng lớn giấy"
+                        "en": "produce",
+                        "vi": "sản xuất"
                       },
                       {
-                        "en": "reading news online",
-                        "vi": "đọc tin trực tuyến"
+                        "en": "require",
+                        "vi": "đòi hỏi, cần"
                       },
                       {
-                        "en": "demand for paper",
-                        "vi": "nhu cầu dùng giấy"
+                        "en": "a large amount of paper",
+                        "vi": "một lượng lớn giấy"
                       },
                       {
-                        "en": "save forest resources",
-                        "vi": "bảo vệ tài nguyên rừng"
+                        "en": "paper production",
+                        "vi": "sản xuất giấy"
                       },
                       {
-                        "en": "reduce waste",
-                        "vi": "giảm rác thải"
+                        "en": "demand for wood",
+                        "vi": "nhu cầu về gỗ"
                       },
                       {
-                        "en": "printed products",
-                        "vi": "sản phẩm in ấn"
+                        "en": "affect forests",
+                        "vi": "ảnh hưởng đến rừng"
+                      },
+                      {
+                        "en": "reading online news",
+                        "vi": "đọc tin tức trực tuyến"
+                      },
+                      {
+                        "en": "reduce the need for",
+                        "vi": "giảm nhu cầu"
+                      },
+                      {
+                        "en": "news publications",
+                        "vi": "các ấn phẩm báo chí"
                       }
                     ]
                   }
@@ -402564,579 +403228,707 @@ const ESSAY_DATA = [
               "ideas_b2": {
                 "benefits": [
                   {
-                    "title": "LÝ DO ĐỒNG Ý 01: CẬP NHẬT TIN TỨC NHANH CHÓNG HƠN (FASTER NEWS UPDATES)",
-                    "point_en": "Digital news platforms deliver real-time updates far faster than traditional print media.",
-                    "point_vi": "Các nền tảng tin tức số cung cấp cập nhật theo thời gian thực nhanh hơn nhiều so với báo in truyền thống.",
+                    "title": "LÝ DO ĐỒNG Ý 01: TIN TỨC TRỰC TUYẾN TIỆN LỢI VÀ DỄ TIẾP CẬN HƠN",
+                    "point_vi": "Tin tức trực tuyến tiện lợi và dễ tiếp cận hơn.",
+                    "point_en": "Online news is more convenient and accessible.",
                     "point_collocations": [
                       {
-                        "en": "digital news platforms",
-                        "vi": "nền tảng tin tức số"
+                        "en": "online news",
+                        "vi": "tin tức trực tuyến"
                       },
                       {
-                        "en": "real-time updates",
-                        "vi": "cập nhật theo thời gian thực"
+                        "en": "convenient",
+                        "vi": "tiện lợi"
                       },
                       {
-                        "en": "traditional print media",
-                        "vi": "báo in truyền thống"
+                        "en": "accessible",
+                        "vi": "dễ tiếp cận"
                       }
                     ],
-                    "evidence_en": "Online news platforms can update information throughout the day as new developments occur.\nIn contrast, printed newspapers usually require time for editing, printing, and distribution before reaching readers.\nAs a result, some information in printed newspapers may no longer be up to date when readers receive it.\nThis makes digital media a more suitable choice for readers with a need for quick news updates.",
-                    "evidence_vi": "Các nền tảng tin trực tuyến có thể cập nhật liên tục trong ngày khi có diễn biến mới.\nNgược lại, báo in cần thời gian biên tập, in ấn và phân phối trước khi đến tay độc giả.\nKết quả là một số tin trên báo giấy có thể không còn mới khi người đọc nhận được.\nĐiều này khiến truyền thông số phù hợp hơn với độc giả cần cập nhật tin tức nhanh chóng.",
+                    "evidence_vi": "Các nền tảng số cho phép người đọc truy cập tin tức qua điện thoại thông minh, máy tính bảng và máy tính mà không cần mua ấn phẩm giấy. Mọi người có thể kiểm tra tin nóng ngay lập tức, ngay cả khi đang di chuyển hoặc làm việc bên ngoài nhà. Báo điện tử cũng cung cấp các bản cập nhật suốt cả ngày, trong khi ấn phẩm in thường tuân theo lịch xuất bản cố định. Do đó, tin tức kỹ thuật số đang trở thành lựa chọn thiết thực hơn đối với những người có lối sống bận rộn.",
+                    "evidence_en": "Digital platforms allow readers to access news through smartphones, tablets, and computers without purchasing physical publications. People can check breaking news immediately, even when they are travelling or working outside their homes. Online newspapers also provide updates throughout the day, while printed publications usually follow a fixed publishing schedule. As a result, digital news is becoming a more practical choice for people with busy lifestyles.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "online news platforms",
-                          "vi": "nền tảng tin trực tuyến"
+                          "en": "digital platforms",
+                          "vi": "các nền tảng kỹ thuật số"
                         },
                         {
-                          "en": "update information",
-                          "vi": "cập nhật thông tin"
+                          "en": "access news",
+                          "vi": "truy cập tin tức"
                         },
                         {
-                          "en": "new developments",
-                          "vi": "diễn biến mới"
+                          "en": "physical publications",
+                          "vi": "các ấn phẩm bản giấy"
                         }
                       ],
                       [
                         {
-                          "en": "printed newspapers",
-                          "vi": "báo in"
+                          "en": "check breaking news",
+                          "vi": "xem tin nóng"
                         },
                         {
-                          "en": "reaching readers",
-                          "vi": "đến tay độc giả"
+                          "en": "immediately",
+                          "vi": "ngay lập tức"
+                        },
+                        {
+                          "en": "working outside their homes",
+                          "vi": "làm việc bên ngoài"
                         }
                       ],
                       [
                         {
-                          "en": "printed newspapers",
-                          "vi": "báo giấy"
+                          "en": "provide updates",
+                          "vi": "cung cấp bản cập nhật"
                         },
                         {
-                          "en": "up to date",
-                          "vi": "còn mới, cập nhật"
+                          "en": "throughout the day",
+                          "vi": "suốt cả ngày"
+                        },
+                        {
+                          "en": "fixed publishing schedule",
+                          "vi": "lịch xuất bản cố định"
                         }
                       ],
                       [
                         {
-                          "en": "digital media",
-                          "vi": "truyền thông số"
+                          "en": "digital news",
+                          "vi": "tin tức kỹ thuật số"
                         },
                         {
-                          "en": "quick news updates",
-                          "vi": "cập nhật tin tức nhanh chóng"
+                          "en": "practical choice",
+                          "vi": "lựa chọn thiết thực"
+                        },
+                        {
+                          "en": "busy lifestyles",
+                          "vi": "lối sống bận rộn"
                         }
                       ]
                     ],
                     "collocations": [
                       {
+                        "en": "online news",
+                        "vi": "tin tức trực tuyến"
+                      },
+                      {
+                        "en": "convenient",
+                        "vi": "tiện lợi"
+                      },
+                      {
+                        "en": "accessible",
+                        "vi": "dễ tiếp cận"
+                      },
+                      {
+                        "en": "digital platforms",
+                        "vi": "các nền tảng kỹ thuật số"
+                      },
+                      {
+                        "en": "access news",
+                        "vi": "truy cập tin tức"
+                      },
+                      {
+                        "en": "physical publications",
+                        "vi": "các ấn phẩm bản giấy"
+                      },
+                      {
+                        "en": "check breaking news",
+                        "vi": "xem tin nóng"
+                      },
+                      {
+                        "en": "immediately",
+                        "vi": "ngay lập tức"
+                      },
+                      {
+                        "en": "working outside their homes",
+                        "vi": "làm việc bên ngoài"
+                      },
+                      {
+                        "en": "provide updates",
+                        "vi": "cung cấp bản cập nhật"
+                      },
+                      {
+                        "en": "throughout the day",
+                        "vi": "suốt cả ngày"
+                      },
+                      {
+                        "en": "fixed publishing schedule",
+                        "vi": "lịch xuất bản cố định"
+                      },
+                      {
+                        "en": "digital news",
+                        "vi": "tin tức kỹ thuật số"
+                      },
+                      {
+                        "en": "practical choice",
+                        "vi": "lựa chọn thiết thực"
+                      },
+                      {
+                        "en": "busy lifestyles",
+                        "vi": "lối sống bận rộn"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: TIN TỨC TRỰC TUYẾN RẺ HƠN CÁC ẤN PHẨM IN",
+                    "point_vi": "Tin tức trực tuyến rẻ hơn các ấn phẩm in.",
+                    "point_en": "Online news is cheaper than printed publications.",
+                    "point_collocations": [
+                      {
+                        "en": "online news",
+                        "vi": "tin tức trực tuyến"
+                      },
+                      {
+                        "en": "cheaper than",
+                        "vi": "rẻ hơn"
+                      },
+                      {
+                        "en": "printed publications",
+                        "vi": "các ấn phẩm in"
+                      }
+                    ],
+                    "evidence_vi": "Nhiều nền tảng tin tức số cung cấp bài viết miễn phí hoặc các gói đăng ký với giá cả phải chăng cho người đọc. Ngược lại, báo in đòi hỏi người đọc phải chi tiêu thường xuyên để mua từng số lẻ hoặc đặt báo dài hạn. Người đọc cũng có thể tiếp cận nhiều nguồn tin khác nhau chỉ trên một thiết bị số duy nhất thay vì mua nhiều ấn phẩm khác nhau. Lợi thế về chi phí này có thể khuyến khích nhiều người chọn tin trực tuyến và dần làm giảm nhu cầu đối với báo in.",
+                    "evidence_en": "Many digital news platforms provide free articles or affordable subscription plans for readers. In contrast, printed newspapers require regular spending on individual copies or subscriptions. Readers can also access different news sources through a single digital device instead of purchasing several publications. This cost advantage may encourage more people to choose online news and gradually reduce the demand for printed media.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "digital news platforms",
+                          "vi": "nền tảng tin tức số"
+                        },
+                        {
+                          "en": "free articles",
+                          "vi": "bài viết miễn phí"
+                        },
+                        {
+                          "en": "affordable subscription plans",
+                          "vi": "gói đăng ký giá cả phải chăng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "in contrast",
+                          "vi": "ngược lại"
+                        },
+                        {
+                          "en": "regular spending",
+                          "vi": "chi tiêu thường xuyên"
+                        },
+                        {
+                          "en": "individual copies",
+                          "vi": "từng bản báo lẻ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "different news sources",
+                          "vi": "nhiều nguồn tin khác nhau"
+                        },
+                        {
+                          "en": "a single digital device",
+                          "vi": "một thiết bị số duy nhất"
+                        },
+                        {
+                          "en": "purchasing several publications",
+                          "vi": "mua nhiều ấn phẩm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "cost advantage",
+                          "vi": "lợi thế về chi phí"
+                        },
+                        {
+                          "en": "gradually reduce",
+                          "vi": "dần làm giảm"
+                        },
+                        {
+                          "en": "the demand for",
+                          "vi": "nhu cầu đối với"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "online news",
+                        "vi": "tin tức trực tuyến"
+                      },
+                      {
+                        "en": "cheaper than",
+                        "vi": "rẻ hơn"
+                      },
+                      {
+                        "en": "printed publications",
+                        "vi": "các ấn phẩm in"
+                      },
+                      {
                         "en": "digital news platforms",
                         "vi": "nền tảng tin tức số"
                       },
                       {
-                        "en": "real-time updates",
-                        "vi": "cập nhật theo thời gian thực"
+                        "en": "free articles",
+                        "vi": "bài viết miễn phí"
                       },
                       {
-                        "en": "traditional print media",
-                        "vi": "báo in truyền thống"
+                        "en": "affordable subscription plans",
+                        "vi": "gói đăng ký giá cả phải chăng"
                       },
                       {
-                        "en": "online news platforms",
-                        "vi": "nền tảng tin trực tuyến"
+                        "en": "in contrast",
+                        "vi": "ngược lại"
                       },
                       {
-                        "en": "update information",
-                        "vi": "cập nhật thông tin"
+                        "en": "regular spending",
+                        "vi": "chi tiêu thường xuyên"
                       },
                       {
-                        "en": "new developments",
-                        "vi": "diễn biến mới"
+                        "en": "individual copies",
+                        "vi": "từng bản báo lẻ"
                       },
                       {
-                        "en": "printed newspapers",
-                        "vi": "báo in"
+                        "en": "different news sources",
+                        "vi": "nhiều nguồn tin khác nhau"
                       },
                       {
-                        "en": "reaching readers",
-                        "vi": "đến tay độc giả"
+                        "en": "a single digital device",
+                        "vi": "một thiết bị số duy nhất"
                       },
                       {
-                        "en": "printed newspapers",
-                        "vi": "báo giấy"
+                        "en": "purchasing several publications",
+                        "vi": "mua nhiều ấn phẩm"
                       },
                       {
-                        "en": "up to date",
-                        "vi": "còn mới, cập nhật"
+                        "en": "cost advantage",
+                        "vi": "lợi thế về chi phí"
                       },
+                      {
+                        "en": "gradually reduce",
+                        "vi": "dần làm giảm"
+                      },
+                      {
+                        "en": "the demand for",
+                        "vi": "nhu cầu đối với"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: TRUYỀN THÔNG SỐ CÓ NỘI DUNG HẤP DẪN VÀ TƯƠNG TÁC CAO",
+                    "point_vi": "Truyền thông kỹ thuật số cung cấp nội dung hấp dẫn và có tính tương tác cao hơn.",
+                    "point_en": "Digital media offers more attractive and interactive content.",
+                    "point_collocations": [
                       {
                         "en": "digital media",
-                        "vi": "truyền thông số"
+                        "vi": "truyền thông kỹ thuật số"
                       },
                       {
-                        "en": "quick news updates",
-                        "vi": "cập nhật tin tức nhanh chóng"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 02: THUẬN TIỆN VÀ DỄ DÀNG TIẾP CẬN THÔNG TIN (GREATER CONVENIENCE AND ACCESSIBILITY)",
-                    "point_en": "Mobile devices make digital content instantly accessible anytime and anywhere.",
-                    "point_vi": "Thiết bị di động giúp nội dung số có thể tiếp cận tức thì ở mọi lúc, mọi nơi.",
-                    "point_collocations": [
-                      {
-                        "en": "mobile devices",
-                        "vi": "thiết bị di động"
+                        "en": "attractive",
+                        "vi": "hấp dẫn"
                       },
                       {
-                        "en": "digital content",
-                        "vi": "nội dung số"
-                      },
-                      {
-                        "en": "instantly accessible",
-                        "vi": "tiếp cận tức thì"
+                        "en": "interactive content",
+                        "vi": "nội dung có tính tương tác"
                       }
                     ],
-                    "evidence_en": "Smartphones and tablets allow users to read the news at home, at work, or while travelling.\nThey can access thousands of articles and documents with just a few simple actions.\nUnlike printed newspapers, digital content does not need to be carried as physical copies and can be stored on compact devices.\nThis convenience makes online platforms increasingly attractive to people with active lifestyles.",
-                    "evidence_vi": "Điện thoại thông minh và máy tính bảng cho phép người dùng đọc tin ở nhà, nơi làm việc hoặc khi di chuyển.\nHọ có thể truy cập hàng nghìn bài báo và tài liệu chỉ bằng vài thao tác đơn giản.\nKhác với báo in, nội dung số không cần mang theo dạng bản in vật lý mà lưu gọn trong thiết bị nhỏ.\nSự tiện lợi này khiến các nền tảng trực tuyến ngày càng hấp dẫn với người có lối sống năng động.",
+                    "evidence_vi": "Các ấn phẩm số có thể trình bày thông tin thông qua video, bản ghi âm, hoạt hình và đồ họa tương tác. Những tính năng này giúp các câu chuyện tin tức phức tạp trở nên dễ hiểu và cuốn hút hơn với nhiều nhóm độc giả khác nhau. Người đọc cũng có thể tương tác với nội dung bằng cách để lại bình luận, tham gia thảo luận và chia sẻ bài viết. Ấn phẩm in không thể mang lại mức độ tương tác đa phương tiện tương tự, điều này có thể khiến chúng kém hấp dẫn hơn với độc giả trẻ.",
+                    "evidence_en": "Digital publications can present information through videos, audio recordings, animations, and interactive graphics. These features can make complex news stories easier to understand and more engaging for different audiences. Readers can also interact with content by leaving comments, joining discussions, and sharing articles. Printed publications cannot provide the same level of multimedia interaction, which may make them less attractive to younger readers.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "smartphones and tablets",
-                          "vi": "điện thoại thông minh và máy tính bảng"
+                          "en": "present information",
+                          "vi": "trình bày thông tin"
                         },
                         {
-                          "en": "read the news",
-                          "vi": "đọc tin tức"
+                          "en": "audio recordings",
+                          "vi": "bản ghi âm"
                         },
                         {
-                          "en": "while travelling",
-                          "vi": "khi đang di chuyển"
+                          "en": "interactive graphics",
+                          "vi": "đồ họa tương tác"
                         }
                       ],
                       [
                         {
-                          "en": "articles and documents",
-                          "vi": "bài báo và tài liệu"
+                          "en": "complex news stories",
+                          "vi": "các bản tin phức tạp"
                         },
                         {
-                          "en": "simple actions",
-                          "vi": "thao tác đơn giản"
+                          "en": "more engaging",
+                          "vi": "cuốn hút hơn"
+                        },
+                        {
+                          "en": "different audiences",
+                          "vi": "nhiều nhóm độc giả khác nhau"
                         }
                       ],
                       [
                         {
-                          "en": "physical copies",
-                          "vi": "bản in vật lý"
+                          "en": "interact with content",
+                          "vi": "tương tác với nội dung"
                         },
                         {
-                          "en": "compact devices",
-                          "vi": "thiết bị nhỏ gọn"
+                          "en": "leaving comments",
+                          "vi": "để lại bình luận"
+                        },
+                        {
+                          "en": "joining discussions",
+                          "vi": "tham gia thảo luận"
                         }
                       ],
                       [
                         {
-                          "en": "online platforms",
-                          "vi": "nền tảng trực tuyến"
+                          "en": "multimedia interaction",
+                          "vi": "sự tương tác đa phương tiện"
                         },
                         {
-                          "en": "active lifestyles",
-                          "vi": "lối sống năng động"
+                          "en": "less attractive to",
+                          "vi": "kém hấp dẫn hơn với"
+                        },
+                        {
+                          "en": "younger readers",
+                          "vi": "độc giả trẻ tuổi"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "mobile devices",
-                        "vi": "thiết bị di động"
+                        "en": "digital media",
+                        "vi": "truyền thông kỹ thuật số"
                       },
                       {
-                        "en": "digital content",
-                        "vi": "nội dung số"
+                        "en": "attractive",
+                        "vi": "hấp dẫn"
                       },
                       {
-                        "en": "instantly accessible",
-                        "vi": "tiếp cận tức thì"
+                        "en": "interactive content",
+                        "vi": "nội dung có tính tương tác"
                       },
                       {
-                        "en": "smartphones and tablets",
-                        "vi": "điện thoại thông minh và máy tính bảng"
+                        "en": "present information",
+                        "vi": "trình bày thông tin"
                       },
                       {
-                        "en": "read the news",
-                        "vi": "đọc tin tức"
+                        "en": "audio recordings",
+                        "vi": "bản ghi âm"
                       },
                       {
-                        "en": "while travelling",
-                        "vi": "khi đang di chuyển"
+                        "en": "interactive graphics",
+                        "vi": "đồ họa tương tác"
                       },
                       {
-                        "en": "articles and documents",
-                        "vi": "bài báo và tài liệu"
+                        "en": "complex news stories",
+                        "vi": "các bản tin phức tạp"
                       },
                       {
-                        "en": "simple actions",
-                        "vi": "thao tác đơn giản"
+                        "en": "more engaging",
+                        "vi": "cuốn hút hơn"
                       },
                       {
-                        "en": "physical copies",
-                        "vi": "bản in vật lý"
+                        "en": "different audiences",
+                        "vi": "nhiều nhóm độc giả khác nhau"
                       },
                       {
-                        "en": "compact devices",
-                        "vi": "thiết bị nhỏ gọn"
+                        "en": "interact with content",
+                        "vi": "tương tác với nội dung"
                       },
                       {
-                        "en": "online platforms",
-                        "vi": "nền tảng trực tuyến"
+                        "en": "leaving comments",
+                        "vi": "để lại bình luận"
                       },
                       {
-                        "en": "active lifestyles",
-                        "vi": "lối sống năng động"
+                        "en": "joining discussions",
+                        "vi": "tham gia thảo luận"
+                      },
+                      {
+                        "en": "multimedia interaction",
+                        "vi": "sự tương tác đa phương tiện"
+                      },
+                      {
+                        "en": "less attractive to",
+                        "vi": "kém hấp dẫn hơn với"
+                      },
+                      {
+                        "en": "younger readers",
+                        "vi": "độc giả trẻ tuổi"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 03: TIẾT KIỆM CHI PHÍ SẢN XUẤT VÀ PHÂN PHỐI (LOWER PRODUCTION AND DISTRIBUTION COSTS)",
-                    "point_en": "Digital publishing drastically lowers production, storage, and distribution costs for media companies.",
-                    "point_vi": "Xuất bản kỹ thuật số giúp các công ty truyền thông giảm mạnh chi phí sản xuất, lưu kho và phân phối.",
+                    "title": "LÝ DO ĐỒNG Ý 04: TRUYỀN THÔNG KỸ THUẬT SỐ CẬP NHẬT NHANH CHÓNG HƠN",
+                    "point_vi": "Truyền thông kỹ thuật số có thể được cập nhật nhanh chóng hơn.",
+                    "point_en": "Digital media can be updated more quickly.",
                     "point_collocations": [
                       {
-                        "en": "digital publishing",
-                        "vi": "xuất bản kỹ thuật số"
+                        "en": "digital media",
+                        "vi": "truyền thông kỹ thuật số"
                       },
                       {
-                        "en": "distribution costs",
-                        "vi": "chi phí phân phối"
+                        "en": "be updated",
+                        "vi": "được cập nhật"
                       },
                       {
-                        "en": "media companies",
-                        "vi": "công ty truyền thông"
+                        "en": "more quickly",
+                        "vi": "nhanh chóng hơn"
                       }
                     ],
-                    "evidence_en": "Producing printed newspapers and magazines requires spending money on paper, ink, machinery, and labour.\nPublishers also have to pay for packaging, storage, and transportation to sales outlets.\nMeanwhile, digital content can be distributed online to millions of readers without producing physical copies.\nLower operating costs help media companies use their resources more efficiently and reach a wider audience.",
-                    "evidence_vi": "Sản xuất báo và tạp chí in tốn kém tiền cho giấy, mực, máy móc và nhân công.\nNhà xuất bản còn phải trả phí đóng gói, lưu kho và vận chuyển đến điểm bán.\nTrong khi đó, nội dung số có thể phát hành trực tuyến tới hàng triệu độc giả mà không cần in bản giấy.\nChi phí vận hành thấp hơn giúp công ty truyền thông dùng nguồn lực hiệu quả và tiếp cận lượng độc giả rộng hơn.",
+                    "evidence_vi": "Các nhà xuất bản trực tuyến có thể cập nhật bài viết bất cứ khi nào có thông tin mới. Điều này cho phép người đọc theo dõi các tình huống đang diễn ra mà không phải chờ số báo in tiếp theo. Các nền tảng số cũng có thể sửa lỗi sai nhanh chóng và bổ sung chi tiết quan trọng vào các bài viết hiện có. Tốc độ xuất bản trực tuyến mang lại cho truyền thông kỹ thuật số một lợi thế đáng kể khi đưa tin về các sự kiện thời sự.",
+                    "evidence_en": "Online publishers can update articles whenever new information becomes available. This allows readers to follow developing situations without waiting for the next printed edition. Digital platforms can also correct mistakes quickly and add important details to existing articles. The speed of online publishing gives digital media a significant advantage in reporting current events.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "printed newspapers",
-                          "vi": "báo in"
+                          "en": "online publishers",
+                          "vi": "các nhà xuất bản trực tuyến"
                         },
                         {
-                          "en": "spending money",
-                          "vi": "chi tiêu tiền bạc"
+                          "en": "update articles",
+                          "vi": "cập nhật bài viết"
+                        },
+                        {
+                          "en": "become available",
+                          "vi": "có sẵn, xuất hiện"
                         }
                       ],
                       [
                         {
-                          "en": "pay for packaging",
-                          "vi": "trả phí đóng gói"
+                          "en": "developing situations",
+                          "vi": "các tình huống đang diễn ra"
                         },
                         {
-                          "en": "sales outlets",
-                          "vi": "điểm bán hàng"
+                          "en": "without waiting for",
+                          "vi": "mà không phải chờ đợi"
+                        },
+                        {
+                          "en": "printed edition",
+                          "vi": "ấn bản in"
                         }
                       ],
                       [
                         {
-                          "en": "distributed online",
-                          "vi": "phát hành trực tuyến"
+                          "en": "correct mistakes",
+                          "vi": "sửa lỗi sai"
                         },
                         {
-                          "en": "physical copies",
-                          "vi": "bản in vật lý"
+                          "en": "add important details",
+                          "vi": "bổ sung chi tiết quan trọng"
+                        },
+                        {
+                          "en": "existing articles",
+                          "vi": "các bài viết hiện có"
                         }
                       ],
                       [
                         {
-                          "en": "lower operating costs",
-                          "vi": "chi phí vận hành thấp hơn"
+                          "en": "online publishing",
+                          "vi": "xuất bản trực tuyến"
                         },
                         {
-                          "en": "reach a wider audience",
-                          "vi": "tiếp cận lượng độc giả rộng hơn"
+                          "en": "significant advantage",
+                          "vi": "lợi thế đáng kể"
+                        },
+                        {
+                          "en": "reporting current events",
+                          "vi": "đưa tin về các sự kiện thời sự"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "digital publishing",
-                        "vi": "xuất bản kỹ thuật số"
+                        "en": "digital media",
+                        "vi": "truyền thông kỹ thuật số"
                       },
                       {
-                        "en": "distribution costs",
-                        "vi": "chi phí phân phối"
+                        "en": "be updated",
+                        "vi": "được cập nhật"
                       },
                       {
-                        "en": "media companies",
-                        "vi": "công ty truyền thông"
+                        "en": "more quickly",
+                        "vi": "nhanh chóng hơn"
                       },
                       {
-                        "en": "printed newspapers",
-                        "vi": "báo in"
+                        "en": "online publishers",
+                        "vi": "các nhà xuất bản trực tuyến"
                       },
                       {
-                        "en": "spending money",
-                        "vi": "chi tiêu tiền bạc"
+                        "en": "update articles",
+                        "vi": "cập nhật bài viết"
                       },
                       {
-                        "en": "pay for packaging",
-                        "vi": "trả phí đóng gói"
+                        "en": "become available",
+                        "vi": "có sẵn, xuất hiện"
                       },
                       {
-                        "en": "sales outlets",
-                        "vi": "điểm bán hàng"
+                        "en": "developing situations",
+                        "vi": "các tình huống đang diễn ra"
                       },
                       {
-                        "en": "distributed online",
-                        "vi": "phát hành trực tuyến"
+                        "en": "without waiting for",
+                        "vi": "mà không phải chờ đợi"
                       },
                       {
-                        "en": "physical copies",
-                        "vi": "bản in vật lý"
+                        "en": "printed edition",
+                        "vi": "ấn bản in"
                       },
                       {
-                        "en": "lower operating costs",
-                        "vi": "chi phí vận hành thấp hơn"
+                        "en": "correct mistakes",
+                        "vi": "sửa lỗi sai"
                       },
                       {
-                        "en": "reach a wider audience",
-                        "vi": "tiếp cận lượng độc giả rộng hơn"
+                        "en": "add important details",
+                        "vi": "bổ sung chi tiết quan trọng"
+                      },
+                      {
+                        "en": "existing articles",
+                        "vi": "các bài viết hiện có"
+                      },
+                      {
+                        "en": "online publishing",
+                        "vi": "xuất bản trực tuyến"
+                      },
+                      {
+                        "en": "significant advantage",
+                        "vi": "lợi thế đáng kể"
+                      },
+                      {
+                        "en": "reporting current events",
+                        "vi": "đưa tin về các sự kiện thời sự"
                       }
                     ]
                   },
                   {
-                    "title": "LÝ DO ĐỒNG Ý 04: CUNG CẤP NHIỀU HÌNH THỨC THÔNG TIN HẤP DẪN HƠN (MORE ENGAGING MULTIMEDIA FORMATS)",
-                    "point_en": "Multimedia formats make digital news far more engaging and interactive than static printed pages.",
-                    "point_vi": "Các định dạng đa phương tiện giúp tin tức số sống động và tương tác hơn nhiều so với trang báo in tĩnh.",
+                    "title": "LÝ DO ĐỒNG Ý 05: TRUYỀN THÔNG SỐ THÂN THIỆN VỚI MÔI TRƯỜNG HƠN Ở MỘT SỐ KHÍA CẠNH",
+                    "point_vi": "Truyền thông kỹ thuật số thân thiện với môi trường hơn ở một số khía cạnh.",
+                    "point_en": "Digital media is more environmentally friendly in some ways.",
                     "point_collocations": [
                       {
-                        "en": "multimedia formats",
-                        "vi": "định dạng đa phương tiện"
+                        "en": "digital media",
+                        "vi": "truyền thông kỹ thuật số"
                       },
                       {
-                        "en": "digital news",
-                        "vi": "tin tức số"
+                        "en": "environmentally friendly",
+                        "vi": "thân thiện với môi trường"
                       },
                       {
-                        "en": "static printed pages",
-                        "vi": "trang báo in tĩnh"
+                        "en": "in some ways",
+                        "vi": "ở một số khía cạnh"
                       }
                     ],
-                    "evidence_en": "News websites can combine text, images, videos, graphics, and audio in the same article.\nVisual content helps readers understand complex events more clearly than text alone.\nVideo interviews and online broadcasts also allow readers to access different perspectives and sources of information.\nBy combining different forms of communication, digital media strongly attracts young people with modern digital habits.",
-                    "evidence_vi": "Trang tin điện tử có thể kết hợp văn bản, hình ảnh, video, đồ họa và âm thanh trong cùng một bài viết.\nNội dung trực quan giúp người đọc hiểu sự kiện phức tạp rõ ràng hơn chỉ đọc chữ.\nCác cuộc phỏng vấn video và chương trình phát sóng trực tuyến còn mang đến nhiều góc nhìn và nguồn tin đa dạng.\nNhờ kết hợp nhiều hình thức truyền đạt, truyền thông số thu hút mạnh giới trẻ có thói quen công nghệ hiện đại.",
+                    "evidence_vi": "Việc sản xuất báo in đòi hỏi giấy, mực in và năng lượng, trong khi in ấn quy mô lớn cũng tạo ra nhiều chất thải. Nhu cầu cao đối với các sản phẩm giấy có thể làm tăng áp lực lên tài nguyên rừng nếu không áp dụng phương pháp sản xuất bền vững. Ấn phẩm số có thể giảm nhu cầu về bản in giấy và lượng rác thải phát sinh từ những tờ báo không bán hết. Mặc dù công nghệ số cũng có chi phí môi trường riêng, nó vẫn mang lại giải pháp thay thế cho việc liên tục sản xuất tài liệu in.",
+                    "evidence_en": "The production of printed newspapers requires paper, ink, and energy, while large-scale printing also creates waste. High demand for paper products can increase pressure on forest resources if sustainable production methods are not used. Digital publications can reduce the need for physical copies and the waste associated with unsold newspapers. Although digital technology also has environmental costs, it offers an alternative to the continuous production of printed materials.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "news websites",
-                          "vi": "trang tin điện tử"
+                          "en": "paper, ink, and energy",
+                          "vi": "giấy, mực in và năng lượng"
                         },
                         {
-                          "en": "combine text",
-                          "vi": "kết hợp văn bản"
+                          "en": "large-scale printing",
+                          "vi": "in ấn quy mô lớn"
+                        },
+                        {
+                          "en": "create waste",
+                          "vi": "tạo ra chất thải"
                         }
                       ],
                       [
                         {
-                          "en": "visual content",
-                          "vi": "nội dung trực quan"
-                        },
-                        {
-                          "en": "complex events",
-                          "vi": "sự kiện phức tạp"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "video interviews",
-                          "vi": "phỏng vấn video"
-                        },
-                        {
-                          "en": "online broadcasts",
-                          "vi": "chương trình phát sóng trực tuyến"
-                        },
-                        {
-                          "en": "different perspectives",
-                          "vi": "nhiều góc nhìn khác nhau"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "forms of communication",
-                          "vi": "hình thức truyền đạt"
-                        },
-                        {
-                          "en": "modern digital habits",
-                          "vi": "thói quen công nghệ hiện đại"
-                        }
-                      ]
-                    ],
-                    "collocations": [
-                      {
-                        "en": "multimedia formats",
-                        "vi": "định dạng đa phương tiện"
-                      },
-                      {
-                        "en": "digital news",
-                        "vi": "tin tức số"
-                      },
-                      {
-                        "en": "static printed pages",
-                        "vi": "trang báo in tĩnh"
-                      },
-                      {
-                        "en": "news websites",
-                        "vi": "trang tin điện tử"
-                      },
-                      {
-                        "en": "combine text",
-                        "vi": "kết hợp văn bản"
-                      },
-                      {
-                        "en": "visual content",
-                        "vi": "nội dung trực quan"
-                      },
-                      {
-                        "en": "complex events",
-                        "vi": "sự kiện phức tạp"
-                      },
-                      {
-                        "en": "video interviews",
-                        "vi": "phỏng vấn video"
-                      },
-                      {
-                        "en": "online broadcasts",
-                        "vi": "chương trình phát sóng trực tuyến"
-                      },
-                      {
-                        "en": "different perspectives",
-                        "vi": "nhiều góc nhìn khác nhau"
-                      },
-                      {
-                        "en": "forms of communication",
-                        "vi": "hình thức truyền đạt"
-                      },
-                      {
-                        "en": "modern digital habits",
-                        "vi": "thói quen công nghệ hiện đại"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "LÝ DO ĐỒNG Ý 05: GÓP PHẦN BẢO VỆ TÀI NGUYÊN VÀ MÔI TRƯỜNG (PROTECTING NATURAL RESOURCES)",
-                    "point_en": "Moving away from print helps reduce paper waste and conserve forest resources.",
-                    "point_vi": "Giảm phụ thuộc vào ấn phẩm in giúp cắt giảm rác thải giấy và bảo tồn tài nguyên rừng.",
-                    "point_collocations": [
-                      {
-                        "en": "reduce paper waste",
-                        "vi": "cắt giảm rác thải giấy"
-                      },
-                      {
-                        "en": "conserve forest resources",
-                        "vi": "bảo tồn tài nguyên rừng"
-                      }
-                    ],
-                    "evidence_en": "The printing industry requires large amounts of paper, water, and energy to produce newspapers and magazines.\nHigh demand for paper can increase pressure on forest resources and related production activities.\nWhen readers switch to online platforms, the need to print and transport newspaper products may decrease.\nThis can help reduce paper waste and use resources more efficiently, although digital devices also consume energy.",
-                    "evidence_vi": "Ngành in ấn tiêu thụ lượng lớn giấy, nước và năng lượng để sản xuất báo và tạp chí.\nNhu cầu giấy cao gây áp lực lớn lên tài nguyên rừng và các ngành sản xuất liên quan.\nKhi độc giả chuyển sang nền tảng trực tuyến, nhu cầu in và vận chuyển báo chí sẽ giảm.\nĐiều này góp phần giảm rác thải giấy và sử dụng tài nguyên hiệu quả hơn, dù thiết bị số cũng tiêu tốn điện năng.",
-                    "evidence_collocations": [
-                      [
-                        {
-                          "en": "printing industry",
-                          "vi": "ngành in ấn"
-                        },
-                        {
-                          "en": "large amounts of paper",
-                          "vi": "lượng lớn giấy"
-                        }
-                      ],
-                      [
-                        {
-                          "en": "high demand for paper",
-                          "vi": "nhu cầu giấy cao"
+                          "en": "increase pressure on",
+                          "vi": "làm tăng áp lực lên"
                         },
                         {
                           "en": "forest resources",
                           "vi": "tài nguyên rừng"
                         },
                         {
-                          "en": "production activities",
-                          "vi": "hoạt động sản xuất"
+                          "en": "sustainable production methods",
+                          "vi": "phương pháp sản xuất bền vững"
                         }
                       ],
                       [
                         {
-                          "en": "online platforms",
-                          "vi": "nền tảng trực tuyến"
+                          "en": "reduce the need for",
+                          "vi": "giảm nhu cầu về"
                         },
                         {
-                          "en": "newspaper products",
-                          "vi": "sản phẩm báo chí"
+                          "en": "be associated with",
+                          "vi": "gắn liền với"
+                        },
+                        {
+                          "en": "unsold newspapers",
+                          "vi": "báo không bán hết"
                         }
                       ],
                       [
                         {
-                          "en": "reduce paper waste",
-                          "vi": "giảm rác thải giấy"
+                          "en": "environmental costs",
+                          "vi": "chi phí môi trường"
                         },
                         {
-                          "en": "use resources more efficiently",
-                          "vi": "sử dụng tài nguyên hiệu quả hơn"
+                          "en": "offer an alternative to",
+                          "vi": "mang lại giải pháp thay thế cho"
                         },
                         {
-                          "en": "consume energy",
-                          "vi": "tiêu tốn điện năng"
+                          "en": "continuous production",
+                          "vi": "sản xuất liên tục"
                         }
                       ]
                     ],
                     "collocations": [
                       {
-                        "en": "reduce paper waste",
-                        "vi": "cắt giảm rác thải giấy"
+                        "en": "digital media",
+                        "vi": "truyền thông kỹ thuật số"
                       },
                       {
-                        "en": "conserve forest resources",
-                        "vi": "bảo tồn tài nguyên rừng"
+                        "en": "environmentally friendly",
+                        "vi": "thân thiện với môi trường"
                       },
                       {
-                        "en": "printing industry",
-                        "vi": "ngành in ấn"
+                        "en": "in some ways",
+                        "vi": "ở một số khía cạnh"
                       },
                       {
-                        "en": "large amounts of paper",
-                        "vi": "lượng lớn giấy"
+                        "en": "paper, ink, and energy",
+                        "vi": "giấy, mực in và năng lượng"
                       },
                       {
-                        "en": "high demand for paper",
-                        "vi": "nhu cầu giấy cao"
+                        "en": "large-scale printing",
+                        "vi": "in ấn quy mô lớn"
+                      },
+                      {
+                        "en": "create waste",
+                        "vi": "tạo ra chất thải"
+                      },
+                      {
+                        "en": "increase pressure on",
+                        "vi": "làm tăng áp lực lên"
                       },
                       {
                         "en": "forest resources",
                         "vi": "tài nguyên rừng"
                       },
                       {
-                        "en": "production activities",
-                        "vi": "hoạt động sản xuất"
+                        "en": "sustainable production methods",
+                        "vi": "phương pháp sản xuất bền vững"
                       },
                       {
-                        "en": "online platforms",
-                        "vi": "nền tảng trực tuyến"
+                        "en": "reduce the need for",
+                        "vi": "giảm nhu cầu về"
                       },
                       {
-                        "en": "newspaper products",
-                        "vi": "sản phẩm báo chí"
+                        "en": "be associated with",
+                        "vi": "gắn liền với"
                       },
                       {
-                        "en": "reduce paper waste",
-                        "vi": "giảm rác thải giấy"
+                        "en": "unsold newspapers",
+                        "vi": "báo không bán hết"
                       },
                       {
-                        "en": "use resources more efficiently",
-                        "vi": "sử dụng tài nguyên hiệu quả hơn"
+                        "en": "environmental costs",
+                        "vi": "chi phí môi trường"
                       },
                       {
-                        "en": "consume energy",
-                        "vi": "tiêu tốn điện năng"
+                        "en": "offer an alternative to",
+                        "vi": "mang lại giải pháp thay thế cho"
+                      },
+                      {
+                        "en": "continuous production",
+                        "vi": "sản xuất liên tục"
                       }
                     ]
                   }
